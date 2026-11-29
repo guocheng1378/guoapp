@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2353,
-        "version": "0.2.105-2353",
-        "url": "https://guoapp.dpdns.org/zhenguojian-0.2.105+2353-arm64-v8a.apk",
-        "notes": "修复：原生网络限速器并发槽位超龄回收——被超时打断的 CGO 调用无法释放槽位，limiter.active 只增不减，漏满后所有源排队到超时报「站源响应超时」；现按 90s 槽位租约回收遗弃槽位并连带释放占用的 gate，排队改定时唤醒。修 2352 实测所有源仍不能播的问题。调试密钥自签，可直接覆盖安装。"
+        "build": 2354,
+        "version": "0.2.106-2354",
+        "url": "https://guoapp.dpdns.org/zhenguojian-0.2.106+2354-arm64-v8a.apk",
+        "notes": "fix(stream): CDN 证书不匹配时降级到 http（bb6eaff）。vcs.revision=bb6eaff77b50e89631bf6629bd610b6ecc2f9c85"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
