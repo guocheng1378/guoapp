@@ -5,14 +5,14 @@
         "title": "欢迎使用真果鉴",
         "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
         "button": "我知道了",
-        "link": "https://guocheng1378.dpdns.org/forum.html",
-        "image": "https://guocheng1378.dpdns.org/zhenguojian/notice_banner.png"
+        "link": "https://guoapp.pages.dev/forum",
+        "image": "https://guoapp.pages.dev/zhenguojian/notice_banner.png"
     },
     "update": {
         "enabled": true,
         "build": 2358,
         "version": "0.2.110-2358",
-        "url": "https://guoapp.dpdns.org/zhenguojian-0.2.110+2358-arm64-v8a.apk",
+        "url": "https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110%2B2358-arm64-v8a.apk",
         "notes": "0.2.110+2358：剧果「未返回完整的媒体凭证」修复、黄果旧版重启后 4007 修复、模块不自动同步修复（内置地址换新域名）。"
     },
     "sourceConfig": {
@@ -21,7 +21,7 @@
             "https://thu.agdkczeyx.cc",
             "https://pku.xxbgwypx.cc"
         ],
-        "moduleIndexUrl": "https://guocheng1378.dpdns.org/modules/index.json",
-        "appConfigUrl": "https://guocheng1378.dpdns.org/zhenguojian/app_config.json"
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json",
+        "appConfigUrl": "https://guoapp.pages.dev/zhenguojian/app_config.json"
     }
 }
