@@ -10,10 +10,10 @@
   },
   "update": {
     "enabled": true,
-    "build": 2342,
-    "version": "0.2.97-2342",
-    "url": "https://gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.96-2316/zhenguojian-0.2.96+2316-arm64-v8a.apk",
-    "notes": "反馈区四项修复 + 冷启动提速：\\n1. 自动连播/自动跳片尾切集不再震动，手动切集保留\\n2. 竖屏弹幕排进画面上下黑边，不再压住正片\\n3. 红果诊断区分「健康检查」与「最近一次取流失败」，不再自相矛盾\\n4. 剧库移到数据目录长久保存，清缓存不再丢几百部剧\\n5. 详情分集落盘：冷启动点追剧/历史秒进，不再等网络\\n6. 扩大贵源预取，冷启动自动预热内存缓存"
+    "build": 2358,
+    "version": "0.2.110-2358",
+    "url": "https://gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110+2358-arm64-v8a.apk",
+    "notes": "三项修复：\n1. 剧果「未返回完整的媒体凭证」修复，播放不再报凭证丢失\n2. 黄果旧版重启后重新登录触发 4007 修复，登录状态重启保留\n3. 模块不自动同步修复（内置地址换新域名，不再依赖旧域跳转）\n另外：黄果视频模块请更新到 1.0.5（修「连接被站点重置」）"
   },
   "sourceConfig": {
     "huangguoAIMirrors": [
