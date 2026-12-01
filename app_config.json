@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2362,
-        "version": "0.2.114-2362",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.114-2362/zhenguojian-0.2.114%2B2362-arm64-v8a.apk",
-        "notes": "修复黄果旧版仍播推广视频的根因：取流改模块优先（推广识别/多 CDN 换线/换会话重扫生效）"
+        "build": 2363,
+        "version": "0.2.115-2363",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.115-2363/zhenguojian-0.2.115%2B2363-arm64-v8a.apk",
+        "notes": "飞行层修复、细进度条移除、第五批倍速手势、海报信息层"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
