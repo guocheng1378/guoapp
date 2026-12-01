@@ -11,8 +11,8 @@
     "update": {
         "enabled": true,
         "build": 2361,
-        "version": "0.2.113-2361",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.113-2361/zhenguojian-0.2.113%2B2361-arm64-v8a.apk",
+        "version": "0.2.114-2362",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.114-2362/zhenguojian-0.2.113%2B2361-arm64-v8a.apk",
         "notes": "播放凭证过线路选择往返丢失修复（检测全绿播放 403 的真根因）；清空缓存连目录快照一起清"
     },
     "sourceConfig": {
