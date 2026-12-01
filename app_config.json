@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2359,
-        "version": "0.2.111-2359",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.111-2359/zhenguojian-0.2.111%2B2359-arm64-v8a.apk",
-        "notes": "0.2.111+2359：模块更新链 Pages 兜底（主域被 Cloudflare 整域拦截后自动落备用域）；激活服务改走 Pages 原生域、反馈区与公告链恢复旧域；检测页 403 诊断摘要（区分凭证缺失与 IP 风控）；站源管理新增「清空站源缓存」。"
+        "build": 2360,
+        "version": "0.2.112-2360",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.112-2360/zhenguojian-0.2.112%2B2360-arm64-v8a.apk",
+        "notes": "0.2.112+2360：剧果播放 403 根因修复（播放凭证贯通转换链）；模块返回数据来源补全（防「查无此源」）；清空站源缓存修复（清了不再回来）。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
