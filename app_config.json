@@ -13,7 +13,7 @@
         "build": 2360,
         "version": "0.2.112-2360",
         "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.112-2360/zhenguojian-0.2.112%2B2360-arm64-v8a.apk",
-        "notes": "0.2.112+2360：剧果播放 403 根因修复（播放凭证贯通转换链）；模块返回数据来源补全（防「查无此源」）；清空站源缓存修复（清了不再回来）。"
+        "notes": "剧果播放凭证贯通修复；模块来源补全+滑块求解器；清空缓存修复"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
