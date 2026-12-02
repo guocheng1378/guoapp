@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2366,
-        "version": "0.2.118-2366",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.118-2366/zhenguojian-0.2.118%2B2366-arm64-v8a.apk",
-        "notes": "TVBox 单站点导入分类补「黄果类」；XBPQ 规则重建保留分区；Rust 迁移总账建入仓库。"
+        "build": 2367,
+        "version": "0.2.119-2367",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.119-2367/zhenguojian-0.2.119%2B2367-arm64-v8a.apk",
+        "notes": "本次更新（0.2.119+2367）：\n\n- 懂片帝账号登录：站源账号页可直接登录，配额更高\n- 会话过期自动重试一次，不再静默失败到重启\n- 面板兑票画质优先，4K 票能兑到\n- 锁定态锁钮自动隐藏\n- 跨源本地榜清理"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
