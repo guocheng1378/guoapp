@@ -13,7 +13,7 @@
         "build": 2366,
         "version": "0.2.118-2366",
         "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.118-2366/zhenguojian-0.2.118%2B2366-arm64-v8a.apk",
-        "notes": "# 真果鉴 0.2.118-2366 更新说明\n\n本次更新（0.2.118+2366）：\n\n- TVBox 单站点导入的分类选择补上「黄果类」，与站源管理页改分类口径完全对齐\n- XBPQ 规则站重建时保留分区设置\n- Rust 迁移总账建入仓库，修正 42 处陈旧注释\n\n## 升级说明\n\n- 覆盖安装即可，无需卸载。"
+        "notes": "TVBox 单站点导入分类补「黄果类」；XBPQ 规则重建保留分区；Rust 迁移总账建入仓库。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
