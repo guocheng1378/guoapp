@@ -1,6 +1,6 @@
 package html
 
-// 本文件为 rust-anything 迁移导出包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移导出包装（录制包装，已随仓库入库）。
 // 迁移对象：x/net/html 的 token.go（词法分析器）与 doctype.go（parseDoctype）。
 // 与被迁逻辑同包（package html），直接调用原实现，保证被测逻辑就是依赖里的真实源码。
 // 两项已切 Rust（portapi-html-tokenizer-rs）：行为以迁移期对拍用例为准；包装层

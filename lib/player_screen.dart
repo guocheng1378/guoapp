@@ -326,14 +326,14 @@ class _PlayerScreenState extends State<PlayerScreen>
     if (_plan?.local == true) return '本地原画';
     // 实际播放档位优先：偏好里存的 1080P 换到只有 720P 的源时，后端会退到
     // 720P 播放（nativePlaybackChoices 找不到该档就不过滤），此时按偏好显示
-    // 「1080P」就是在骗人。
+    // 「1080P」就是在骗人。2160/1440 显示「4K」「2K」。
     final actual = _plan?.quality ?? 0;
-    if (actual > 0) return '${actual}P';
+    if (actual > 0) return playbackQualityLabel(actual);
     // plan 还没回来（解析中/换源）时才用持久化偏好兜底，避免按钮闪一下消失。
-    if (_requestedQuality > 0) return '${_requestedQuality}P';
+    if (_requestedQuality > 0) return playbackQualityLabel(_requestedQuality);
     final selectable = (_plan?.qualities ?? const <int>[]).where((q) => q > 0);
     if (selectable.isEmpty) return '';
-    return '${selectable.reduce((a, b) => a > b ? a : b)}P';
+    return playbackQualityLabel(selectable.reduce((a, b) => a > b ? a : b));
   }
 
   String get _session => _plan?.session ?? '';
@@ -407,6 +407,8 @@ class _PlayerScreenState extends State<PlayerScreen>
               enableHardwareAcceleration: !Platform.isIOS,
               // 解码方式偏好：auto 传 null 走平台默认（Android=auto-safe），
               // hw=auto-safe / sw=no 在控制器创建时一并下发，避免竞态。
+              // 直通档（Android）额外下发 vo=mediacodec_embed 零拷贝直出。
+              vo: playbackDecodeVo(_decodeMode),
               hwdec: playbackDecodeHwdec(_decodeMode),
             ),
           )
@@ -2253,6 +2255,8 @@ class _PlayerScreenState extends State<PlayerScreen>
 
   /// 播放中切换解码方式：改 mpv `hwdec`，mpv 会即时重建视频解码器。
   /// `auto` 恢复为控制器创建时的平台默认（Android=auto-safe / iOS=no / 桌面=auto）。
+  /// 直通档的 vo（mediacodec_embed）只在控制器创建时生效，播放中切过去
+  /// 只换解码器，零拷贝直出要重进播放页才完整生效。
   Future<void> _applyDecodeMode() async {
     try {
       final native = _player.platform;
@@ -2313,8 +2317,9 @@ class _PlayerScreenState extends State<PlayerScreen>
       await _setPreferences(_preferences.copyWith(danmaku: next));
       if (!mounted || _closed) return;
       // 开了却拿不到弹幕身份时立刻说清楚，别让用户对着空画面等
+      // （本地播放现在也挂会话，未缓存且模块无标识时同样报不支持）。
       if (next && !_danmaku.supported) {
-        _notice(_plan?.local == true ? '本地播放不加载弹幕' : '本集暂不支持弹幕');
+        _notice('本集暂不支持弹幕');
       }
     } catch (_) {
       _notice('弹幕偏好未能保存，请重试');

@@ -1,7 +1,7 @@
 package core
 
-// portapi_legacy.go：provider_legacy.go 纯函数的本地导出包装（仅本地副本，
-// 不入库）。网络路径 fetchAPI/legacyRequest/legacyAPIError 依赖 Downloader
+// portapi_legacy.go：provider_legacy.go 纯函数的本地导出包装（录制包装，
+// 已随仓库入库）。网络路径 fetchAPI/legacyRequest/legacyAPIError 依赖 Downloader
 // 与 HTTP 栈，不在迁移范围。
 
 import (

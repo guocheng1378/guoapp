@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_config_source.go 配置源覆盖集群（44 行 Go）。
 // setAppConfigSourceURL/appConfigSourceURL 是进程级全局状态（sync.RWMutex
 // 保护），录制按「set 后读回」的状态机语义展开：包装提供 set+get 复合探针，

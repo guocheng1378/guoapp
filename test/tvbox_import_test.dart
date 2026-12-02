@@ -369,6 +369,47 @@ void main() {
     expect(result!.sites.single.category, 'video');
   });
 
+  testWidgets('fallback picker offers huangguo and keeps content category',
+      (tester) async {
+    tester.view.physicalSize = const Size(1200, 2400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    TvboxImportPlan? result;
+    await tester.pumpWidget(
+      importHost((context) async {
+        result = await showTvboxImportDialog(
+          context,
+          fetcher: (url) async =>
+              throw const TvboxConfigException('地址返回 HTTP 404'),
+        );
+      }),
+    );
+    await tester.tap(find.byKey(const Key('open-import')));
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.byKey(const ValueKey('tvbox-import-input')),
+      'https://cms.example.com/api.php/provide/vod/?ac=list',
+    );
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('tvbox-import-parse')));
+    await tester.pumpAndSettle();
+    // 选择器与管理页「修改分类」同四档：三种内容类型 + 黄果类。
+    expect(find.byKey(const ValueKey('tvbox-import-fallback-category')),
+        findsOneWidget);
+    expect(find.text('黄果类'), findsOneWidget);
+    // 先选视频类再选黄果类：分区覆盖生效，底层内容类型保持视频类。
+    await tester.tap(find.text('视频类'));
+    await tester.pump();
+    await tester.tap(find.text('黄果类'));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('tvbox-import-confirm')));
+    await tester.pumpAndSettle();
+    expect(result, isNotNull);
+    expect(result!.sites.single.section, 'huangguo');
+    expect(result!.sites.single.category, 'video');
+  });
+
   testWidgets('non-tvbox response falls back to the input address as a site',
       (tester) async {
     tester.view.physicalSize = const Size(1200, 2400);
@@ -426,6 +467,32 @@ void main() {
   test('local category is not selectable when adding a source by hand', () {
     expect(CustomSourceSpec.categories, isNot(contains('local')));
     expect(CustomSourceSpec.categories, containsAll(<String>['shortDrama', 'video', 'adult']));
+  });
+
+  test('fallback plan carries huangguo section override with content category', () async {
+    // 选黄果类只改界面分区：底层内容类型保持所选值，导入后与管理页
+    // 「修改分类」的 section 覆盖口径一致。
+    final plan = cmsSitePlan(
+      'https://a.example.com',
+      category: 'video',
+      section: 'huangguo',
+    );
+    expect(plan?.sites.single.section, 'huangguo');
+    expect(plan?.sites.single.category, 'video');
+
+    final store = await buildStore();
+    final outcome = await applyTvboxImport(
+      store: store,
+      publish: (_) async {},
+      plan: plan!,
+    );
+    expect(outcome.sitesAdded, 1);
+    final spec = store.customSources.single;
+    expect(spec.section, 'huangguo');
+    expect(spec.category, 'video');
+    // 非黄果类选择不产生分区覆盖。
+    final plain = cmsSitePlan('https://b.example.com', category: 'shortDrama');
+    expect(plain?.sites.single.section, '');
   });
 
   test('local package sites land in the local category', () async {

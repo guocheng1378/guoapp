@@ -8,7 +8,7 @@ import (
 	"encoding/json"
 )
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // WebDAV 备份纯函数集群：webdavLoopbackHost / webdavParentDirs /
 // webdavSeal（确定性变体）/ webdavOpen / webdavEnvelopeHead。
 // webdavSeal 原函数用 crypto/rand 生成盐与 nonce，录制 diff 需要确定性，

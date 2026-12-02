@@ -12,6 +12,15 @@ import 'app_icons.dart';
 
 enum PlayerMenuSection { episodes, speed, quality, settings }
 
+/// 画质档位展示名：2160/1440 这类 K 后缀档位按行业习惯显示「4K」「2K」，
+/// 其余档位维持「1080P」样式。真果·鉴源的 4K 线识别为 2160 后，画质档
+/// 与工具行标签都走这里，界面上能直接看到「4K」字样。
+String playbackQualityLabel(int quality) {
+  if (quality == 2160) return '4K';
+  if (quality == 1440) return '2K';
+  return '${quality}P';
+}
+
 class PlayerMenu extends StatefulWidget {
   const PlayerMenu({
     super.key,
@@ -229,7 +238,7 @@ class _PlayerMenuState extends State<PlayerMenu> {
             widget.local
                 ? '本集正在播放本地原画，画质偏好用于后续在线播放。'
                 : widget.actualQuality > 0
-                ? '当前播放 ${widget.actualQuality}P'
+                ? '当前播放 ${playbackQualityLabel(widget.actualQuality)}'
                 : '使用源站可用画质',
             style: helperStyle,
           ),
@@ -243,7 +252,7 @@ class _PlayerMenuState extends State<PlayerMenu> {
               for (final quality in qualities.where((quality) => quality > 0))
                 ChoiceChip(
                   key: ValueKey('menu-quality-$quality'),
-                  label: Text('${quality}P'),
+                  label: Text(playbackQualityLabel(quality)),
                   // 用户没存过档（0）时高亮本集实际播放的那一档，别让整排
                   // 胶囊全是未选中态。
                   selected:

@@ -5,6 +5,10 @@
 *.yaml text eol=lf
 *.yml text eol=lf
 *.ps1 text eol=crlf
+# 金样本快照与模块输出逐字节对比（js_module_golden_test.go）：
+# 快照由 json.MarshalIndent 生成恒为 LF，checkout 也必须保持 LF，
+# 否则 Windows 上 text=auto 转成 CRLF 导致对比失败（CI 实测红点）。
+*.golden text eol=lf
 android/gradlew text eol=lf
 *.png binary
 *.ico binary

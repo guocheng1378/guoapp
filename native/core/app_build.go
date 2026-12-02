@@ -63,6 +63,12 @@ func nativeAuthorizeInput(input nativeInput) error {
 		if !nativeSourceAvailable(input.Source) {
 			return errNativeBuildSource
 		}
+	// 站源账号动作跟着站源走：源不可用（未开启/不存在）时账号请求一并拒绝，
+	// 避免借账号动作探测未授权站源。
+	case "sourceAccount":
+		if !nativeSourceAvailable(input.Source) {
+			return errNativeBuildSource
+		}
 	case "catalog", "cached", "categories", "sourceStatus", "sourceJob", "cancelSourceJob":
 		if !nativeSourceAvailable(input.Source) {
 			return errNativeBuildSource

@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_categories.go 纯函数集群：normalizeNativeSort / nativeCatalogKey /
 // validNativeCategory / filterDuanjuCategories。
 // 录制进程无 JS 模块注册，moduleDeclaresCapability 恒 false（与 Rust 侧一致）。

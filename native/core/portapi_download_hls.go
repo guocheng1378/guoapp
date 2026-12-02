@@ -1,6 +1,6 @@
 package core
 
-// 迁移试点导出包装，仅本地副本不入库。HLS 清单选择纯函数集群（app_download_hls.go）。
+// 迁移试点导出包装，录制包装，已随仓库入库。HLS 清单选择纯函数集群（app_download_hls.go）。
 
 import "encoding/json"
 

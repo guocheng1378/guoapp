@@ -1,6 +1,6 @@
 package core
 
-// CENC 加密样本布局的导出包装（仅本地副本，不入库）：
+// CENC 加密样本布局的导出包装（录制包装，已随仓库入库）：
 // moov/key/data 一律 hex 编码；PortCencLayout 返回布局 JSON（含改写后的 moov），
 // PortCencApply 按布局对任意偏移的数据流做 CTR 解密并还原 moov 区间。
 // 错误原样透出（harness 记为错误用例，Rust 侧返回 Err 对齐）。

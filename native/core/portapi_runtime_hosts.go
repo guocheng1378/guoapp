@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 )
 
-// 迁移试点导出包装，仅本地副本不入库。app_runtime.go 纯函数集群第三批：
+// 迁移试点导出包装，录制包装，已随仓库入库。app_runtime.go 纯函数集群第三批：
 // sanitizeProviderHosts（远程下发源域名覆盖表清洗）与
 // nativeResolveCacheKey（解析缓存键）。
 

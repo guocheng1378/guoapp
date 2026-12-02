@@ -344,11 +344,62 @@ pub fn port_duanju_host_of(address: String) -> Result<String, String> {
     })
 }
 
+/// Go `filepath.IsAbs` 的 Windows 语义：盘符后跟分隔符、根路径或 UNC。
+/// 独立成函数便于全平台编译与单测；仅 port_path_is_abs 按 target 选择。
+/// Go on Windows 对 `C:` / `C:foo`（盘相对路径）返回 false，这里保持一致。
+// 非 Windows 目标上仅测试引用，lib 构建视为 dead code。
+#[cfg_attr(not(target_family = "windows"), allow(dead_code))]
+fn windows_path_is_abs(path: &str) -> bool {
+    let bytes = path.as_bytes();
+    if bytes.is_empty() {
+        return false;
+    }
+    // 根路径（\foo、/foo）与 UNC（\\server\share）。
+    if bytes[0] == b'/' || bytes[0] == b'\\' {
+        return true;
+    }
+    // 盘符形态：X:\ 或 X:/（Go: 盘符后必须跟分隔符才算绝对）。
+    bytes.len() >= 3 && bytes[1] == b':' && (bytes[2] == b'\\' || bytes[2] == b'/')
+}
+
+/// Go `filepath.Clean` 的 Windows 语义：分隔符统一为 '\' 后按 unix 规则清洗。
+/// UNC 前缀 Go 会特判保留 `\\`；本函数输入只会是同平台 filepath.Join 的产物
+/// （非 UNC），按普通路径处理即可。
+#[cfg_attr(not(target_family = "windows"), allow(dead_code))]
+fn windows_path_clean(path: &str) -> String {
+    let unixified = path.replace('\\', "/");
+    go_path_clean(&unixified).replace('/', "\\")
+}
+
+/// Go `filepath.IsAbs` 平台相关：Windows 认盘符/UNC/反斜杠根，POSIX 只认前导 /。
+/// 下载位置由同平台运行时经 filepath.Join 写入（app_storage.go moveDownloads），
+/// Windows 上是 `X:\...` 反斜杠形态；此前 unix 版辅助函数只认 '/'，Windows 读回
+/// 时误判为相对路径而回退默认目录——CI 实测红点，也是 Windows 端重启后丢失
+/// 自定义下载位置的产品缺陷。
+fn port_path_is_abs(path: &str) -> bool {
+    #[cfg(target_family = "windows")]
+    let abs = windows_path_is_abs(path);
+    #[cfg(not(target_family = "windows"))]
+    let abs = go_path_is_abs(path);
+    abs
+}
+
+/// 同 port_path_is_abs，Clean 的平台分派：Windows 产物分隔符归一为 '\'。
+fn port_path_clean(path: &str) -> String {
+    #[cfg(target_family = "windows")]
+    let cleaned = windows_path_clean(path);
+    #[cfg(not(target_family = "windows"))]
+    let cleaned = go_path_clean(path);
+    cleaned
+}
+
 /// Port of `PortNativeDownloadLocation` (`core/portapi_misc_small.go:157`)；
 /// nativeDownloadLocation 读目录下 download-location.json，绝对路径则 Clean
 /// （app_storage.go:48）；读取/解码失败或非绝对路径回退 downloads 子目录。
 pub fn port_native_download_location(directory: String) -> Result<String, String> {
-    let fallback = || go_path_join(&[directory.as_str(), "downloads"]);
+    // 回退目录同样过平台 Clean：Windows 上 Go filepath.Join 产物是反斜杠形态，
+    // unix join 会留下混合分隔符，读回对比（测试断言 location == root）会失配。
+    let fallback = || port_path_clean(&go_path_join(&[directory.as_str(), "downloads"]));
     let target = std::fs::read(go_path_join(&[
         directory.as_str(),
         "download-location.json",
@@ -362,7 +413,49 @@ pub fn port_native_download_location(directory: String) -> Result<String, String
         Some(_) => None,
     });
     Ok(match target {
-        Some(t) if go_path_is_abs(&t) => go_path_clean(&t),
+        Some(t) if port_path_is_abs(&t) => port_path_clean(&t),
         _ => fallback(),
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn windows_path_is_abs_matches_go() {
+        assert!(windows_path_is_abs("C:\\Users\\x\\zhenguojian-downloads"));
+        assert!(windows_path_is_abs("C:/x"));
+        assert!(windows_path_is_abs("\\Temp"));
+        assert!(windows_path_is_abs("\\\\server\\share"));
+        // Go on Windows：盘相对路径不算绝对。
+        assert!(!windows_path_is_abs("C:foo"));
+        assert!(!windows_path_is_abs("C:"));
+        assert!(!windows_path_is_abs("downloads"));
+        assert!(!windows_path_is_abs(""));
+    }
+
+    #[test]
+    fn windows_path_clean_normalizes_separators() {
+        assert_eq!(windows_path_clean("C:\\Users\\x\\..\\y"), "C:\\Users\\y");
+        assert_eq!(windows_path_clean("C:/x"), "C:\\x");
+        assert_eq!(windows_path_clean("\\Temp\\a\\b\\..\\c"), "\\Temp\\a\\c");
+    }
+
+    // 读回持久化位置的端到端行为依赖平台分派，Windows 语义单列；
+    // POSIX 分派由 Go 侧迁移期对拍用例覆盖。
+    #[cfg(target_family = "windows")]
+    #[test]
+    fn download_location_keeps_persisted_windows_path() {
+        let dir = std::env::temp_dir().join("zl-dl-loc-test");
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(
+            dir.join("download-location.json"),
+            r#"{"directory":"C:\\Users\\x\\zhenguojian-downloads"}"#,
+        )
+        .unwrap();
+        let got = port_native_download_location(dir.to_string_lossy().into_owned()).unwrap();
+        assert_eq!(got, "C:\\Users\\x\\zhenguojian-downloads");
+        std::fs::remove_dir_all(&dir).ok();
+    }
 }

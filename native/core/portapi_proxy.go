@@ -12,7 +12,7 @@ import (
 // 的桥接导出。
 // 不迁：proxyRouter 状态机（锁与 30s 缓存）、engine 设置加载/落盘（文件 IO）、
 // platformSystemProxy 平台探测、updateSystemProxy 的注册表副作用。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 桥接口径（Rust 侧录制实现，行为以迁移期对拍用例为准）：
 //   - settings/proxy/request/env/aux 以 JSON 文本传入；解码失败属生产不可达

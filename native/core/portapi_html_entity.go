@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移导出包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移导出包装（录制包装，已随仓库入库）。
 // 迁移对象：golang.org/x/net@v0.48.0/html 的 entity.go / escape.go / const.go。
 // x/net/html 的 unescape/unescapeEntity/escapeCommentString/lower 为非导出函数，
 // 通过 //go:linkname 直接触达原实现，保证被测逻辑就是依赖里的真实源码（零拷贝）。

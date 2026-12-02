@@ -23,6 +23,18 @@ class SliderCaptcha {
     required this.templateWidth,
     required this.templateHeight,
   });
+
+  /// 模块返回的验证码载荷：图片是 data URI（base64 内联），尺寸是原图像素。
+  factory SliderCaptcha.fromJson(Map<String, dynamic> json) => SliderCaptcha(
+    id: json['id'] as String,
+    background: UriData.parse(json['backgroundImage'] as String).contentAsBytes(),
+    template: UriData.parse(json['templateImage'] as String).contentAsBytes(),
+    backgroundWidth: json['backgroundWidth'] as int,
+    backgroundHeight: json['backgroundHeight'] as int,
+    templateWidth: json['templateWidth'] as int,
+    templateHeight: json['templateHeight'] as int,
+  );
+
   final String id;
   final Uint8List background;
   final Uint8List template;

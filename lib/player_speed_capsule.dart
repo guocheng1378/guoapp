@@ -1,7 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart' show Colors;
+// 图标用 Material 字体（随安装包内置，真机必然可渲染）；
+// 此前用 CupertinoIcons 但工程未带 cupertino_icons 字体包，真机渲染成方框。
+import 'package:flutter/material.dart';
 
 import 'motion_tokens.dart';
 
@@ -11,7 +12,7 @@ enum SpeedCapsuleMode {
   /// 隐藏。
   hidden,
 
-  /// 倍速进行中：大号 `2×` + 浅蓝双箭头 + 圆点档位指示器 + `左右滑调速`。
+  /// 倍速进行中：单行长条 `< 2× > ^ 上滑锁定`（对齐设计稿）。
   boosting,
 
   /// 锁定预备：上滑超过阈值松手即锁，强调样式 `松手即可锁定 2×`。
@@ -24,7 +25,8 @@ enum SpeedCapsuleMode {
 /// 长按倍速 / 上滑锁定的顶部胶囊（真果·鉴自绘实现）。
 ///
 /// 与 [SpeedCapsuleMode] 对应的三态：
-/// - boosting：全圆角深底胶囊，大号速度标签 + 浅蓝双箭头 + 圆点档位刻度 + 操作提示；
+/// - boosting：单行长条胶囊 `< 2× > ^ 上滑锁定`——左右尖角对应横向换档，
+///   上尖角对应上滑锁定，一排说清两个手势；
 /// - lockReady：强调边框 + 轻微放大（1.04），提示变强调色；
 /// - locked：紧凑单行胶囊，可点恢复，3 秒后降透明度减少打扰。
 class PlayerSpeedCapsule extends StatefulWidget {
@@ -32,15 +34,11 @@ class PlayerSpeedCapsule extends StatefulWidget {
     super.key,
     required this.mode,
     required this.speed,
-    this.activeDetentIndex = 1,
-    this.detents = const <double>[1.5, 3.0, 6.0],
     this.onUnlockTap,
   });
 
   final SpeedCapsuleMode mode;
   final double speed;
-  final int activeDetentIndex;
-  final List<double> detents;
   final VoidCallback? onUnlockTap;
 
   /// 速度标签：整数倍速省小数（3.0→"3"），非整数保留原有精度（1.5→"1.5"）。
@@ -134,7 +132,7 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 const Icon(
-                  CupertinoIcons.lock_fill,
+                  Icons.lock,
                   color: Color(0xFF22D3EE),
                   size: 13.5,
                 ),
@@ -167,7 +165,7 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
                 ? 'player-speed-lock-ready-capsule'
                 : 'player-speed-boosting-capsule',
           ),
-          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 11),
           decoration: BoxDecoration(
             color: isLockReady
                 ? const Color(0xE013233A)
@@ -189,89 +187,52 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
               ),
             ],
           ),
-          child: Column(
+          // 单行长条（对齐设计稿）：< 2× > ^ 上滑锁定。
+          // 左右尖角对应横向换档，上尖角对应上滑锁定，一行说清两个手势。
+          child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              // 第一行：大号倍速标签 + 浅蓝双箭头（对齐设计稿的「2× >>」）。
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    '$speedLabel×',
-                    style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 22,
-                      fontWeight: FontWeight.w800,
-                      fontFeatures: [FontFeature.tabularFigures()],
-                    ),
-                  ),
-                  const SizedBox(width: 7),
-                  // 双箭头：前亮后淡、轻微重叠，营造「加速中」的层次感。
-                  const Icon(
-                    CupertinoIcons.chevron_forward,
-                    color: Color(0xFF8ECDFF),
-                    size: 15,
-                  ),
-                  Transform.translate(
-                    offset: const Offset(-7, 0),
-                    child: Icon(
-                      CupertinoIcons.chevron_forward,
-                      color: const Color(0xFF8ECDFF).withValues(alpha: 0.55),
-                      size: 15,
-                    ),
-                  ),
-                ],
+              const Icon(
+                Icons.chevron_left,
+                color: Color(0xCCFFFFFF),
+                size: 17,
               ),
-              const SizedBox(height: 7),
-              // 第二行：圆点档位指示器（当前档拉长蓝色药丸，其余灰点）。
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  for (var i = 0; i < widget.detents.length; i++) ...[
-                    if (i > 0) const SizedBox(width: 5),
-                    _DetentDot(
-                      key: Key('player-speed-detent-dot-$i'),
-                      active: i == widget.activeDetentIndex,
-                    ),
-                  ],
-                ],
-              ),
-              const SizedBox(height: 6),
+              const SizedBox(width: 6),
               Text(
-                isLockReady ? '松手即可锁定 $speedLabel×' : '左右滑调速',
+                '$speedLabel×',
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800,
+                  fontFeatures: [FontFeature.tabularFigures()],
+                ),
+              ),
+              const SizedBox(width: 6),
+              const Icon(
+                Icons.chevron_right,
+                color: Color(0xCCFFFFFF),
+                size: 17,
+              ),
+              const SizedBox(width: 12),
+              const Icon(
+                Icons.keyboard_arrow_up,
+                color: Color(0xCCFFFFFF),
+                size: 15,
+              ),
+              const SizedBox(width: 5),
+              Text(
+                isLockReady ? '松手即可锁定 $speedLabel×' : '上滑锁定',
                 style: TextStyle(
                   color: isLockReady
                       ? const Color(0xFF22D3EE)
-                      : Colors.white.withValues(alpha: 0.62),
-                  fontSize: 11.5,
-                  fontWeight: isLockReady ? FontWeight.w700 : FontWeight.w500,
+                      : Colors.white.withValues(alpha: 0.88),
+                  fontSize: 14,
+                  fontWeight: isLockReady ? FontWeight.w700 : FontWeight.w600,
                 ),
               ),
             ],
           ),
         ),
-      ),
-    );
-  }
-}
-
-/// 档位圆点指示器：当前档为拉长的蓝色药丸，其余为半透明灰点。
-class _DetentDot extends StatelessWidget {
-  final bool active;
-
-  const _DetentDot({required this.active, super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return AnimatedContainer(
-      duration: Duration(milliseconds: Motion.inTest ? 0 : MotionDurations.quick.inMilliseconds),
-      width: active ? 18 : 5,
-      height: 5,
-      decoration: BoxDecoration(
-        color: active
-            ? const Color(0xFF0A84FF)
-            : Colors.white.withValues(alpha: 0.28),
-        borderRadius: BorderRadius.circular(999),
       ),
     );
   }

@@ -1,6 +1,6 @@
 package core
 
-// HEIC 封面解析集群的导出包装（仅本地副本，不入库）：
+// HEIC 封面解析集群的导出包装（录制包装，已随仓库入库）：
 // 输入一律 hex 编码，输出 data 为 hex、filters 为 JSON 数组；
 // 错误原样透出（harness 记为错误用例，Rust 侧返回 Err 对齐）。
 

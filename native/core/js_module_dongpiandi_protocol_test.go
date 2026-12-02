@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"net/http"
 	"net/http/httptest"
+	"reflect"
 	"strings"
 	"testing"
 
@@ -13,9 +14,21 @@ import (
 
 // TestDongpiandiModuleSignature 验证 JS 模块的 HMAC 签名与 Go dongpiandiSign 逐字节一致。
 
-// fakeDongpiandiServer 按真网结构提供目录/详情/取流/建议接口。
-func fakeDongpiandiServer(t *testing.T) *httptest.Server {
+// fakeDongpiandiServer 按真网结构提供目录/详情/取流/建议接口，外加会话状态机
+// （登录/游客注册/兑票验会话）供账号与会话重试用例断言。
+type dongpiandiFakeState struct {
+	gen        int      // 当前有效会话代号；客户端 cookie 落后即报会话过期
+	loginCalls int      // 密码登录成功次数
+	anonCalls  int      // 游客会话注册次数
+	redeemed   []string // resolve-line 收到的票据顺序（验兑票优先级）
+}
+
+// expire 作废当前会话：模拟服务端会话过期，客户端下次兑票应自动重建。
+func (s *dongpiandiFakeState) expire() { s.gen++ }
+
+func fakeDongpiandiServer(t *testing.T) (*httptest.Server, *dongpiandiFakeState) {
 	t.Helper()
+	fake := &dongpiandiFakeState{}
 	mux := http.NewServeMux()
 	mux.HandleFunc("/v1/browse/catalog", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
@@ -37,7 +50,8 @@ func fakeDongpiandiServer(t *testing.T) *httptest.Server {
 			"description":"简介正文","available_episode_count":74,"total_episode_count":100,"update_status":"ongoing","episode_progress_text":"更新至74集",
 			"episodes":[
 				{"id":"d1e1","title":"第1集","number":1,"token":"tk-1"},
-				{"id":"d1e2","title":"第2集","number":2,"token":"tk-2"}
+				{"id":"d1e2","title":"第2集","number":2,"token":"tk-2"},
+				{"id":"d1e3","title":"第3集","number":3,"token":"tk-3"}
 			],
 			"playback_skip_settings_preset":{"intro_end_seconds":90,"outro_from_end_seconds":30}}
 			`)
@@ -83,9 +97,65 @@ func fakeDongpiandiServer(t *testing.T) *httptest.Server {
 			{"id":"c4","content":"第二条","status":"visible","metadata":{"playback_context":{"episode_id":"d1e1","position_seconds":"95.2"}}}
 		]}`)
 	})
+	// 会话状态机：游客注册与密码登录都发新代号 cookie；兑票校验 cookie
+	// 是否为当前代号，落后即报 playback_user_session_required。
+	mux.HandleFunc("/v1/users/anonymous", func(w http.ResponseWriter, r *http.Request) {
+		fake.anonCalls++
+		fake.gen++
+		http.SetCookie(w, &http.Cookie{Name: "ai_movie_session", Value: fmt.Sprintf("s%d", fake.gen)})
+		w.Header().Set("Content-Type", "application/json")
+		_, _ = fmt.Fprint(w, `{}`)
+	})
+	mux.HandleFunc("/v1/users/password/login", func(w http.ResponseWriter, r *http.Request) {
+		var body struct {
+			Account  string `json:"account"`
+			Password string `json:"password"`
+		}
+		_ = json.NewDecoder(r.Body).Decode(&body)
+		w.Header().Set("Content-Type", "application/json")
+		if body.Account != "tester" || body.Password != "pw123" {
+			w.WriteHeader(http.StatusUnauthorized)
+			_, _ = fmt.Fprint(w, `{"error":{"code":"invalid_credentials"}}`)
+			return
+		}
+		fake.loginCalls++
+		fake.gen++
+		http.SetCookie(w, &http.Cookie{Name: "ai_movie_session", Value: fmt.Sprintf("s%d", fake.gen)})
+		_, _ = fmt.Fprint(w, `{"object":"user","account":"tester"}`)
+	})
+	mux.HandleFunc("/v1/playback/resolve-line", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		if ck, err := r.Cookie("ai_movie_session"); err != nil || ck.Value != fmt.Sprintf("s%d", fake.gen) {
+			_, _ = fmt.Fprint(w, `{"error":{"code":"playback_user_session_required"}}`)
+			return
+		}
+		var body struct {
+			Ticket string `json:"ticket"`
+		}
+		_ = json.NewDecoder(r.Body).Decode(&body)
+		fake.redeemed = append(fake.redeemed, body.Ticket)
+		_, _ = fmt.Fprintf(w, `{"line":{"id":%q,"url":"%s/media/%s.m3u8","url_kind":"m3u8","label":"官方 %s"}}`,
+			body.Ticket, "http://"+r.Host, body.Ticket, body.Ticket)
+	})
+	// 面板兑票优先级用例：勾选线 + 画质档 + 权重三个维度互相打架——
+	// 4K 票权重垫底（992 < 999），旧排序下永远轮不到。
+	mux.HandleFunc("/v1/playback/resolve/tk-2", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		_, _ = fmt.Fprint(w, `{"object":"playback.resolve","token":"tk-2","line_options":[
+			{"id":"t-sel","label":"720P-官方S","url":"resolve://t-sel","resolved":false,"preference_weight":1000,"selected":true},
+			{"id":"t-1080","label":"1080P-官方A","url":"resolve://t-1080","resolved":false,"preference_weight":999},
+			{"id":"t-4k","label":"4K海外-官方C","url":"resolve://t-4k","resolved":false,"preference_weight":992}
+		]}`)
+	})
+	mux.HandleFunc("/v1/playback/resolve/tk-3", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		_, _ = fmt.Fprint(w, `{"object":"playback.resolve","token":"tk-3","line_options":[
+			{"id":"t-retry","label":"4K海外-官方C","url":"resolve://t-retry","resolved":false,"preference_weight":992}
+		]}`)
+	})
 	server := httptest.NewServer(mux)
 	t.Cleanup(server.Close)
-	return server
+	return server, fake
 }
 
 func installDongpiandiTestModule(t *testing.T, base, id string) string {
@@ -117,7 +187,7 @@ func installDongpiandiTestModule(t *testing.T, base, id string) string {
 
 // TestDongpiandiModuleProtocol 验证 JS 端口的字段映射与签名头：目录/搜索/详情/建议。
 func TestDongpiandiModuleProtocol(t *testing.T) {
-	server := fakeDongpiandiServer(t)
+	server, _ := fakeDongpiandiServer(t)
 	root := installDongpiandiTestModule(t, server.URL, "dptestclique")
 	d := &Downloader{client: server.Client()}
 	if _, err := RegisterJSModules(d, root); err != nil {
@@ -160,7 +230,7 @@ func TestDongpiandiModuleProtocol(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if drama.Title != "测试剧第一季" || len(chapters) != 2 {
+	if drama.Title != "测试剧第一季" || len(chapters) != 3 {
 		t.Fatalf("详情错位: title=%q chapters=%d", drama.Title, len(chapters))
 	}
 	if fmt.Sprintf("%v", drama.EpisodeCount) != "74" || drama.ReleaseStatus != "ongoing" {
@@ -238,7 +308,7 @@ func TestDongpiandiModuleProtocol(t *testing.T) {
 
 // TestDongpiandiModuleDanmaku 验证弹幕能力：IDs 提取 + 窗口分页 + 文本/状态过滤。
 func TestDongpiandiModuleDanmaku(t *testing.T) {
-	server := fakeDongpiandiServer(t)
+	server, _ := fakeDongpiandiServer(t)
 	root := installDongpiandiTestModule(t, server.URL, "dpdanmakuclique")
 	d := &Downloader{client: server.Client()}
 	if _, err := RegisterJSModules(d, root); err != nil {
@@ -284,7 +354,7 @@ func TestDongpiandiModuleDanmaku(t *testing.T) {
 
 // TestDongpiandiModuleHome 验证首页板块/翻页/追剧周表能力。
 func TestDongpiandiModuleHome(t *testing.T) {
-	server := fakeDongpiandiServer(t)
+	server, _ := fakeDongpiandiServer(t)
 	root := installDongpiandiTestModule(t, server.URL, "dphomeclique")
 	d := &Downloader{client: server.Client()}
 	if _, err := RegisterJSModules(d, root); err != nil {
@@ -348,5 +418,172 @@ func TestDongpiandiModuleHome(t *testing.T) {
 	}
 	if len(calendar.Days) != 2 || calendar.Days[0].Date != "2026-11-19" || len(calendar.Days[0].Items) != 1 {
 		t.Fatalf("homeCalendar = %s", string(raw))
+	}
+}
+
+// TestDongpiandiModuleAccount 验证账号能力：info 表单、错误凭据报错、
+// 登录落凭据、登出清会话。
+func TestDongpiandiModuleAccount(t *testing.T) {
+	server, fake := fakeDongpiandiServer(t)
+	root := installDongpiandiTestModule(t, server.URL, "dpacctclique")
+	d := &Downloader{client: server.Client()}
+	if _, err := RegisterJSModules(d, root); err != nil {
+		t.Fatal(err)
+	}
+	defer provider.Unregister("dpacctclique")
+	entry, _ := provider.Get("dpacctclique")
+	accountant, ok := entry.(moduleAccountProvider)
+	if !ok {
+		t.Fatal("模块未提供账号能力")
+	}
+	ctx := t.Context()
+
+	raw, err := accountant.ModuleAccount(ctx, d.host(), "info", nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	info, _ := raw.(map[string]any)
+	if info == nil || info["loggedIn"] == true {
+		t.Fatalf("初始 info 应未登录: %v", raw)
+	}
+	if fields, _ := info["fields"].([]any); len(fields) != 2 {
+		t.Fatalf("账号表单 = %v", info["fields"])
+	}
+
+	// 错误凭据：登录失败要报错，不能静默成功。
+	if _, err := accountant.ModuleAccount(ctx, d.host(), "login", json.RawMessage(`{"account":"tester","password":"wrong"}`)); err == nil {
+		t.Fatal("错误密码登录应报错")
+	}
+
+	raw, err = accountant.ModuleAccount(ctx, d.host(), "login", json.RawMessage(`{"account":"tester","password":"pw123"}`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	info, _ = raw.(map[string]any)
+	if info["loggedIn"] != true || info["name"] != "tester" {
+		t.Fatalf("登录后 info = %v", raw)
+	}
+	if fake.loginCalls != 1 {
+		t.Fatalf("登录次数 = %d, want 1", fake.loginCalls)
+	}
+
+	raw, err = accountant.ModuleAccount(ctx, d.host(), "logout", nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	info, _ = raw.(map[string]any)
+	if info["loggedIn"] != false {
+		t.Fatalf("登出后 info = %v", raw)
+	}
+}
+
+// TestDongpiandiModuleTicketOrder 验证面板兑票按画质优先（同步 1.6.8 修法），
+// 以及游客会话过期后兑票自动重建会话再试一次。
+func TestDongpiandiModuleTicketOrder(t *testing.T) {
+	server, fake := fakeDongpiandiServer(t)
+	root := installDongpiandiTestModule(t, server.URL, "dporderclique")
+	d := &Downloader{client: server.Client()}
+	if _, err := RegisterJSModules(d, root); err != nil {
+		t.Fatal(err)
+	}
+	defer provider.Unregister("dporderclique")
+	entry, _ := provider.Get("dporderclique")
+	routesProvider, ok := entry.(moduleRoutesProvider)
+	if !ok {
+		t.Fatal("模块未提供 routes 能力")
+	}
+	ctx := t.Context()
+
+	// 面板兑票：勾选线最优先，其余按画质降序——4K 票权重垫底（992<999）
+	// 也要排在 1080P 前面，否则预算内永远兑不到 4K。
+	lines, err := routesProvider.ModuleRoutes(ctx, d.host(), Task{
+		DramaID: "dporderclique:d1",
+		Chapter: Chapter{ID: "dporderclique:d1:d1e2", Source: "dporderclique", PageURL: server.URL + "/player/d1"},
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(lines) != 3 {
+		t.Fatalf("线路条数 = %d (%+v)", len(lines), lines)
+	}
+	want := []string{"t-sel", "t-4k", "t-1080"}
+	if !reflect.DeepEqual(fake.redeemed, want) {
+		t.Fatalf("兑票顺序 = %v, want %v", fake.redeemed, want)
+	}
+	if fake.anonCalls != 1 {
+		t.Fatalf("游客会话注册次数 = %d, want 1", fake.anonCalls)
+	}
+
+	// 会话过期：兑票遇 playback_user_session_required 自动重建游客会话再试一次，
+	// 不再静默失败到重启。
+	fake.expire()
+	lines, err = routesProvider.ModuleRoutes(ctx, d.host(), Task{
+		DramaID: "dporderclique:d1",
+		Chapter: Chapter{ID: "dporderclique:d1:d1e3", Source: "dporderclique", PageURL: server.URL + "/player/d1"},
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(lines) != 1 {
+		t.Fatalf("过期重建后线路条数 = %d (%+v)", len(lines), lines)
+	}
+	if fake.anonCalls != 2 {
+		t.Fatalf("过期后游客会话注册次数 = %d, want 2", fake.anonCalls)
+	}
+	if got := fake.redeemed[len(fake.redeemed)-1]; got != "t-retry" {
+		t.Fatalf("过期重建后兑票 = %v", fake.redeemed)
+	}
+}
+
+// TestDongpiandiModuleSessionRelogin 验证登录会话过期后自动重新登录再兑票，
+// 登录会话优先于游客会话。
+func TestDongpiandiModuleSessionRelogin(t *testing.T) {
+	server, fake := fakeDongpiandiServer(t)
+	root := installDongpiandiTestModule(t, server.URL, "dpreloginclique")
+	d := &Downloader{client: server.Client()}
+	if _, err := RegisterJSModules(d, root); err != nil {
+		t.Fatal(err)
+	}
+	defer provider.Unregister("dpreloginclique")
+	entry, _ := provider.Get("dpreloginclique")
+	accountant, ok := entry.(moduleAccountProvider)
+	if !ok {
+		t.Fatal("模块未提供账号能力")
+	}
+	routesProvider, ok := entry.(moduleRoutesProvider)
+	if !ok {
+		t.Fatal("模块未提供 routes 能力")
+	}
+	ctx := t.Context()
+
+	if _, err := accountant.ModuleAccount(ctx, d.host(), "login", json.RawMessage(`{"account":"tester","password":"pw123"}`)); err != nil {
+		t.Fatal(err)
+	}
+
+	lines, err := routesProvider.ModuleRoutes(ctx, d.host(), Task{
+		DramaID: "dpreloginclique:d1",
+		Chapter: Chapter{ID: "dpreloginclique:d1:d1e2", Source: "dpreloginclique", PageURL: server.URL + "/player/d1"},
+	})
+	if err != nil || len(lines) != 3 {
+		t.Fatalf("登录会话兑票 = %d err=%v", len(lines), err)
+	}
+	if fake.anonCalls != 0 {
+		t.Fatalf("登录会话不应注册游客会话，游客注册次数 = %d", fake.anonCalls)
+	}
+
+	// 会话过期：有凭据时自动重新登录（而非回落游客），重试一次成功。
+	fake.expire()
+	lines, err = routesProvider.ModuleRoutes(ctx, d.host(), Task{
+		DramaID: "dpreloginclique:d1",
+		Chapter: Chapter{ID: "dpreloginclique:d1:d1e3", Source: "dpreloginclique", PageURL: server.URL + "/player/d1"},
+	})
+	if err != nil || len(lines) != 1 {
+		t.Fatalf("重新登录后兑票 = %d err=%v", len(lines), err)
+	}
+	if fake.loginCalls != 2 {
+		t.Fatalf("登录次数 = %d, want 2", fake.loginCalls)
+	}
+	if fake.anonCalls != 0 {
+		t.Fatalf("有凭据时不应回落游客，游客注册次数 = %d", fake.anonCalls)
 	}
 }

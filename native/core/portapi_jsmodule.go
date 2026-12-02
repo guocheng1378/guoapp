@@ -1181,9 +1181,12 @@ func (runtime *jsModuleRuntime) hostReportProgress(items goja.Value) {
 
 // jsStatePath 返回模块状态文件绝对路径。状态按模块 id + key 隔离，
 // 落在模块目录的 state 子目录（随模块数据一起备份/清理）。
+// 键校验只拒路径分隔符与 NUL：键最终拼成单个文件名（key + ".json"），
+// 不含分隔符就无法穿越；此前把点号一并拒绝，「dp.lines.<id>」这类
+// 带点键全部落盘静默失败（线路缓存/会话 cookie 重启即失）。
 func (runtime *jsModuleRuntime) jsStatePath(key string) (string, error) {
 	key = strings.TrimSpace(key)
-	if key == "" || strings.ContainsAny(key, `/\\..\x00`) {
+	if key == "" || strings.ContainsAny(key, `/\\\x00`) {
 		return "", errors.New("状态键无效")
 	}
 	root := jsModuleRootPath

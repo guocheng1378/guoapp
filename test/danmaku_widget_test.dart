@@ -199,17 +199,20 @@ void main() {
     },
   );
 
-  testWidgets('local playback skips danmaku even when the switch is on', (
+  testWidgets('local playback loads danmaku like online when on', (
     tester,
   ) async {
     final repository = DanmakuFixtureRepository()..local = true;
     final player = ScriptedPlayer();
     final store = await mount(tester, repository, player);
-    expect(repository.danmakuCalls, isEmpty);
+    // 本地播放也支持弹幕：核心侧给本地计划挂会话（离线缓存优先），
+    // 开关打开时照常载入。
+    expect(player.state.playing, isTrue);
+    expect(find.text('合成弹幕 1001'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('player-danmaku-toggle')));
     await settle(tester);
     expect(store.playbackPreferences.danmaku, isFalse);
-    expect(repository.danmakuCalls, isEmpty);
+    expect(find.text('合成弹幕 1001'), findsNothing);
     await unmount(tester, player);
   });
 

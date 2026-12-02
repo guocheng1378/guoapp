@@ -16,12 +16,18 @@ class TvboxSite {
     this.extUrl = '',
     this.script = '',
     this.scriptUrl = '',
+    this.section = '',
   });
 
   final String name;
   final String url;
   final String category;
   final String typeId;
+
+  /// 界面分区覆盖：''（按 category 归类）或 'huangguo'（强制黄果类分区，
+  /// 此时 category 保持内容类型不变）。仅单站点回落计划由预览区选择产生，
+  /// 配置解析本身不产生分区覆盖，与站源管理页「修改分类」口径一致。
+  final String section;
 
   /// TVBox 的 ua / header 已合并成一张头表，随站源下发 Go 核心。
   final Map<String, String> headers;

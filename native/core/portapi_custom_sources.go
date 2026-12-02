@@ -10,7 +10,7 @@ import (
 // 不迁：provider.Register/UnregisterCustom 注册副作用（差量以 unregister
 // 列表交回调用方执行）；goja.Compile 脚本语法校验（JS 引擎独立评估项，
 // 桥接层校验后经 scriptValid 注入结果，Rust 侧不解析 JS）。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 桥接口径（Rust 侧录制实现，行为以迁移期对拍用例为准）：
 //   - raw/list 以 JSON 文本传入。解码失败属生产不可达路径（调用方已解码），

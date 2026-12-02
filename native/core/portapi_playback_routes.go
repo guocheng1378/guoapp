@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_playback_routes.go 线路选择纯函数集群：线路去重排序与清晰度
 // 过滤（nativePlaybackChoices）、线路显示名（nativeRouteLabels）、官方线
 // 标记（nativeRouteOfficial）。引擎会话状态、流服务器与凭证时效按范围跳过；

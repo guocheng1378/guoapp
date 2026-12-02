@@ -3,7 +3,7 @@ package provider
 import "encoding/json"
 
 // 迁移试点导出包装（models 数据集群）：把 models.go 的纯函数包成导出形式
-// 供 rust-anything 识别。仅本地副本，不入库。
+// 供 rust-anything 识别。录制包装，已随仓库入库。
 //
 // 桥接限制：any/map/struct 参数不能跨桥，统一用 JSON 字符串入参（Go 侧
 // encoding/json 解码），返回值也回 JSON 串（Go json.Marshal 语义）。

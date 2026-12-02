@@ -6,7 +6,7 @@ import (
 	"net/url"
 )
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖封面纯函数集群：validNativeCoverURL / nativeDecodeCover /
 // decodeBeaboxDataURLCover / nativeIsCoverImage / hongguoCoverAddress。
 // 二进制入参/出参走 base64（StdEncoding）；解码失败为包装层约定，

@@ -13,6 +13,8 @@ import 'floating_card.dart';
 import 'folme.dart';
 import 'local_store.dart';
 import 'models.dart';
+import 'source_account.dart';
+import 'source_account_view.dart';
 import 'sources_screen.dart';
 
 /// 把核心返回的模块列表登记进 SourceSite（站源菜单/管理页/授权自动感知）。
@@ -31,6 +33,12 @@ void applySourceModules(
       if ((entry['id'] as String? ?? '').isNotEmpty)
         entry['id'] as String: entry,
   };
+  // 支持账号的模块 id（导出 account 函数或清单声明 account 能力）：
+  // 登记进 SourceSite，登录入口（模块页/站源管理）据此显示。
+  SourceSite.registerAccountSources([
+    for (final module in modules)
+      if (moduleAccountAvailable(module)) module['id'] as String,
+  ]);
   SourceSite.registerModuleSites([
     for (final module in modules)
       if ((module['id'] as String? ?? '').isNotEmpty)
@@ -101,10 +109,21 @@ const _moduleCapabilityLabels = <String, String>{
   'rankings': '榜单',
   'mediaauth': '播放凭证',
   'catalogstate': '目录状态',
+  'account': '账号',
 };
 
 String moduleCapabilityLabel(String raw) =>
     _moduleCapabilityLabels[raw.trim().toLowerCase()] ?? raw;
+
+/// 模块是否支持站源账号：清单声明 account 能力或导出 account 函数任一即可
+/// （与 Go 侧 ProvidesCapability 的「导出即能力」语义一致）。
+bool moduleAccountAvailable(Map<String, dynamic> module) {
+  final capabilities =
+      (module['capabilities'] as List?)?.cast<String>() ?? const [];
+  return capabilities.any(
+    (item) => item.trim().toLowerCase() == 'account',
+  );
+}
 
 /// 模块的站源分类 key，与 SourceSite.classKey 同口径（短剧/视频/黄果/成人）。
 /// 黄果系成员与成人源按 id / adult 标记归入对应分区；manifest 显式声明的
@@ -315,6 +334,8 @@ class _JsModuleScreenState extends State<JsModuleScreen>
   bool _storeLoaded = false;
   String? _message;
   DateTime? _lastRefreshed;
+  // 模块列表代目：递增驱动账号按钮重拉账号快照（登录/安装后刷新状态）。
+  int _revision = 0;
 
   @override
   void initState() {
@@ -355,6 +376,7 @@ class _JsModuleScreenState extends State<JsModuleScreen>
       _modules = modules;
       _infos = infos;
       _loading = false;
+      _revision++;
     });
   }
 
@@ -497,9 +519,15 @@ class _JsModuleScreenState extends State<JsModuleScreen>
       final installed = await native.installJsModuleOnline(id);
       await _reload();
       await _enableSources([installed, id]);
+      final guestNote = await _ensureGuestAccount(installed);
       if (!mounted) return;
-      setState(() => _message = '已安装模块：$installed');
-      await _showInstallResult('已安装模块：$installed', true);
+      setState(
+        () => _message = guestNote ?? '已安装模块：$installed',
+      );
+      await _showInstallResult(
+        guestNote ?? '已安装模块：$installed',
+        guestNote == null,
+      );
     } on Object catch (error) {
       if (!mounted) return;
       setState(() => _message = '安装失败：$error');
@@ -562,6 +590,23 @@ class _JsModuleScreenState extends State<JsModuleScreen>
       } on Object {
         // 未注册/暂不可用的源写入失败不影响模块本身已安装。
       }
+    }
+  }
+
+  /// 安装后自动注册游客账号（对齐上游 #280）：模块支持账号且当前是未登录
+  /// 的 guest 时，用安装标识自动注册/登录。失败不回滚安装，只把原因拼进
+  /// 提示——用户稍后可在模块页手动登录。
+  Future<String?> _ensureGuestAccount(String id) async {
+    if (!sourceAccountAvailable(id)) return null;
+    try {
+      final account = await widget.repository.sourceAccount(id);
+      if (!account.guest || account.loggedIn) return null;
+      final result = await widget.repository.ensureGuestSourceAccount(id);
+      if (!result.loggedIn) throw AppFailure('游客账号注册未完成');
+      return null;
+    } on Object catch (failure) {
+      final name = SourceSite.byId(id)?.name ?? id;
+      return '$name 已安装，但$failure；稍后可在模块页手动登录';
     }
   }
 
@@ -702,8 +747,12 @@ class _JsModuleScreenState extends State<JsModuleScreen>
       final id = await native.installJsModuleToken(confirmed);
       await _reload();
       await _enableSources([id]);
+      final guestNote = await _ensureGuestAccount(id);
       if (!mounted) return;
-      setState(() => _message = id.isEmpty ? '已安装' : '已安装模块：$id');
+      setState(() {
+        _message = guestNote ??
+            (id.isEmpty ? '已安装' : '已安装模块：$id');
+      });
     } on Object catch (error) {
       if (!mounted) return;
       setState(() => _message = '安装失败：$error');
@@ -1064,6 +1113,15 @@ class _JsModuleScreenState extends State<JsModuleScreen>
       trailing: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
+          // 支持账号的模块：卡片上直接给登录/退出入口，不必进详情找。
+          if (moduleAccountAvailable(module))
+            SourceAccountButton(
+              key: ValueKey('source-account-button-$id'),
+              repository: widget.repository,
+              source: id,
+              sourceName: (module['name'] as String?) ?? id,
+              revision: _revision,
+            ),
           if (module['adult'] == true)
             const Chip(
               label: Text('限制级'),

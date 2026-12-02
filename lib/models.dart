@@ -245,6 +245,8 @@ class SourceSite {
   /// 可用站源列表 = 核心 Go 源 + 已装模块 + 自定义源。
   /// **不再取自硬编码的官方表**：没装模块的源在这里不出现，卸载模块后
   /// 该源从站源管理与菜单一起消失（官方表 only 用于 byId 解析与分类口径）。
+  /// 存在手动排序（[arrange]，管理员在站源管理页拖动产生）时按手动序重排：
+  /// 表内 id 按索引在前，不在表中的保持原相对顺序垫底。
   static List<SourceSite> get values {
     const base = _coreGoValues;
     final seen = <String>{};
@@ -252,7 +254,45 @@ class SourceSite {
     for (final site in [...base, ..._customSites, ..._moduleSites]) {
       if (seen.add(site.id)) out.add(site);
     }
-    return out;
+    return _applyManualOrder(out);
+  }
+
+  /// 站源手动排序（管理员长按拖动产生，随备份保存）。
+  /// 列表为站源 id 按用户期望顺序存放；这里只做内存态，持久化由
+  /// LocalStore（sourceOrder 键）负责，启动/恢复备份后回灌。
+  /// 单一事实源：[values] 排序后自动流向站源菜单、管理页与各处筛选，
+  /// 消费方无需逐点改造（对齐上游 guoapp #186 的 arrange 语义）。
+  static List<String> _manualOrder = const [];
+
+  /// 当前手动序（只读视图；空列表表示未设置手动序）。
+  static List<String> get manualOrder => List.unmodifiable(_manualOrder);
+
+  /// 灌入手动序。重复 id 以首次出现为准；表里没有的站源 id 无害——
+  /// [values] 只按命中的索引排序，模块暂时卸载后重装顺序不丢。
+  static void arrange(Iterable<String> order) {
+    final seen = <String>{};
+    _manualOrder = [
+      for (final id in order)
+        if (id.isNotEmpty && seen.add(id)) id,
+    ];
+  }
+
+  /// 按 [_manualOrder] 重排：命中的按表内索引排前，未命中的按原相对
+  /// 顺序垫底（新装模块、未拖动过的源自然落在已排序源的后面）。
+  static List<SourceSite> _applyManualOrder(List<SourceSite> sites) {
+    if (_manualOrder.isEmpty) return sites;
+    final index = <String, int>{
+      for (final (i, id) in _manualOrder.indexed) id: i,
+    };
+    final ordered = <SourceSite>[];
+    final rest = <SourceSite>[];
+    for (final site in sites) {
+      (index.containsKey(site.id) ? ordered : rest).add(site);
+    }
+    ordered.sort(
+      (a, b) => index[a.id]!.compareTo(index[b.id]!),
+    );
+    return [...ordered, ...rest];
   }
 
   /// 本机注册的自定义站源（`custom-<hash>`），由 LocalStore 全量同步
@@ -344,6 +384,16 @@ class SourceSite {
   static const loginRequiredIds = <String>{};
   static bool isLoginRequired(String id) => loginRequiredIds.contains(id);
   bool get loginRequired => SourceSite.isLoginRequired(id);
+
+  /// 支持账号的站源 id（运行时登记）：模块导出 account 函数或清单声明
+  /// account 能力时，applySourceModules 把模块 id 记进来（见
+  /// js_module_screen.dart）。官方表没有账号体系，重启后由模块登记重建；
+  /// 未登记的源一律视为不支持账号，界面不显示登录入口。
+  static final Set<String> _accountIds = <String>{};
+  static void registerAccountSources(Iterable<String> ids) => _accountIds
+    ..clear()
+    ..addAll(ids);
+  static bool isAccountSource(String id) => _accountIds.contains(id);
 
   /// 按 id 查站源；未知或已彻底下线的 id 返回 null，不再静默回退红果，
   /// 调用方按展示场景选择默认值或「未知源」。
@@ -787,6 +837,7 @@ class PlaybackPlan {
     this.qualities = const [],
     this.session = '',
     this.danmakuId = '',
+    this.danmakuLocal = false,
     this.prefetchedBytes = 0,
     this.expiresAt = 0,
     this.routeIndex = 0,
@@ -804,6 +855,9 @@ class PlaybackPlan {
   final List<int> qualities;
   final String session;
   final String danmakuId;
+
+  /// 弹幕来自离线缓存（本地播放挂载缓存文件时为 true）。
+  final bool danmakuLocal;
   final int prefetchedBytes;
   final int expiresAt;
   final int routeIndex;
@@ -854,6 +908,7 @@ class PlaybackPlan {
     qualities: qualities,
     session: session,
     danmakuId: danmakuId,
+    danmakuLocal: danmakuLocal,
     prefetchedBytes: prefetchedBytes,
     expiresAt: expiresAt,
     routeIndex: routeIndex,
@@ -877,6 +932,7 @@ class PlaybackPlan {
       ..sort((a, b) => b.compareTo(a)),
     session: json['session'] as String? ?? '',
     danmakuId: json['danmakuId'] as String? ?? '',
+    danmakuLocal: json['danmakuLocal'] == true,
     prefetchedBytes: intValue(json['prefetchedBytes']),
     expiresAt: intValue(json['expiresAt']),
     routeIndex: intValue(json['routeIndex']),
@@ -977,6 +1033,9 @@ class DownloadJob {
     this.created = 0,
     this.revision = 0,
     this.archived = false,
+    this.durationMs = 0,
+    this.danmakuCached = false,
+    this.danmakuCount = 0,
   });
   final int created;
   final int revision;
@@ -991,6 +1050,11 @@ class DownloadJob {
   final int quality;
   final int actualQuality;
   final String error;
+
+  /// 离线弹幕缓存状态：时长（补缓存兜底）、是否已缓存与缓存条数。
+  final int durationMs;
+  final bool danmakuCached;
+  final int danmakuCount;
   bool get completed => state == 'completed';
   bool get active => state == 'queued' || state == 'downloading';
   bool get resumable => state == 'paused' || state == 'failed';
@@ -1020,6 +1084,9 @@ class DownloadJob {
     created: intValue(value['created']),
     revision: intValue(value['revision']),
     archived: value['archived'] == true,
+    durationMs: intValue(value['durationMs']),
+    danmakuCached: value['danmakuCached'] == true,
+    danmakuCount: intValue(value['danmakuCount']),
   );
 }
 

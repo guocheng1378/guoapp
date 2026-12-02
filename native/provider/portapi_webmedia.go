@@ -1,7 +1,7 @@
 package provider
 
 // 迁移试点导出包装（webmedia.go + webhtml.go 纯字符串函数）：把不依赖
-// 网络与 DOM 树的纯函数包成导出形式供 rust-anything 识别。仅本地副本，不入库。
+// 网络与 DOM 树的纯函数包成导出形式供 rust-anything 识别。录制包装，已随仓库入库。
 //
 // 依赖说明：
 //   - ResolveWebMedia 依赖 Host 接口（真实网络拉播放列表），不迁；

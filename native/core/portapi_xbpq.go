@@ -13,7 +13,7 @@ import (
 // provider_xbpq_template.go 的模板家族，以及 provider_xbpq_maccms.go 的
 // maccmsSourceIDFromURL / maccmsNormalizePlaybackURL / maccmsDecodeUnicode。
 // 不迁：p:/jsoup: 选择器（依赖 x/net/html）、网络抓取、令牌刷新、站源包装。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 桥接口径：
 //   - xbpqRule → JSON {"fields":{...}}。order 只用于导入导出保真与令牌刷新

@@ -1,29 +1,47 @@
 class DownloadPreferences {
-  const DownloadPreferences({this.quality = 0, this.includeVip = false});
+  const DownloadPreferences({
+    this.quality = 0,
+    this.includeVip = false,
+    this.downloadDanmaku = true,
+  });
   static const qualities = [0, 1080, 720, 480];
   final int quality;
   final bool includeVip;
+
+  /// 下载完成后自动缓存整集弹幕（离线播放优先用，对齐上游 #263）。
+  final bool downloadDanmaku;
   String get qualityLabel => quality == 0 ? '自动 · 优先高清' : '${quality}P';
 
-  DownloadPreferences copyWith({int? quality, bool? includeVip}) =>
-      DownloadPreferences(
-        quality: quality ?? this.quality,
-        includeVip: includeVip ?? this.includeVip,
-      );
+  DownloadPreferences copyWith({
+    int? quality,
+    bool? includeVip,
+    bool? downloadDanmaku,
+  }) => DownloadPreferences(
+    quality: quality ?? this.quality,
+    includeVip: includeVip ?? this.includeVip,
+    downloadDanmaku: downloadDanmaku ?? this.downloadDanmaku,
+  );
 
   factory DownloadPreferences.fromJson(Map<String, dynamic> json) {
     final quality = json['quality'] ?? 0;
     final includeVip = json['includeVip'] ?? false;
+    final downloadDanmaku = json['downloadDanmaku'] ?? true;
     if (quality is! int ||
         !qualities.contains(quality) ||
-        includeVip is! bool) {
+        includeVip is! bool ||
+        downloadDanmaku is! bool) {
       throw const FormatException('下载偏好无效');
     }
-    return DownloadPreferences(quality: quality, includeVip: includeVip);
+    return DownloadPreferences(
+      quality: quality,
+      includeVip: includeVip,
+      downloadDanmaku: downloadDanmaku,
+    );
   }
 
   Map<String, dynamic> toJson() => {
     'quality': quality,
     'includeVip': includeVip,
+    'downloadDanmaku': downloadDanmaku,
   };
 }

@@ -100,6 +100,35 @@ class LocalStore extends ChangeNotifier {
     }
   }
 
+  /// 站源手动序上限：与上游 guoapp #186 一致，防异常备份撑爆快照。
+  static const _sourceOrderLimit = 100;
+
+  /// 站源手动序（管理员拖动产生，设备级全局配置，随备份保存）。
+  List<String> _sourceOrder = const [];
+
+  void _loadSourceOrder() {
+    try {
+      final raw = _string('sourceOrder');
+      final decoded = raw == null ? null : jsonDecode(raw);
+      if (decoded is! List) {
+        _sourceOrder = const [];
+        return;
+      }
+      _sourceOrder = [
+        for (final id in decoded)
+          if (id is String && id.isNotEmpty) id,
+      ];
+      if (_sourceOrder.length > _sourceOrderLimit) {
+        _sourceOrder = _sourceOrder.sublist(0, _sourceOrderLimit);
+      }
+    } catch (_) {
+      _sourceOrder = const [];
+    }
+    // 回灌进 SourceSite 静态表：values 立即按手动序输出，菜单/管理页/
+    // 筛选无需逐点感知（见 SourceSite.arrange 注释）。
+    SourceSite.arrange(_sourceOrder);
+  }
+
   void _initialize() {
     try {
       _snapshot = LocalSnapshot(preferences, files: files);
@@ -107,6 +136,7 @@ class LocalStore extends ChangeNotifier {
       // 重启后用户显式设置的开/关状态会全部回落到默认值。
       _loadSourceSwitches();
       _loadSourceUsage();
+      _loadSourceOrder();
       _loadLiveSources();
       _loadCustomSources();
       final raw = _snapshot!.getString('profiles');
@@ -263,6 +293,38 @@ class LocalStore extends ChangeNotifier {
     });
   }
 
+  /// 站源手动序（只读视图；空列表表示未设置，界面按使用频率/定义序展示）。
+  List<String> get sourceOrder => List.unmodifiable(_sourceOrder);
+
+  /// 写入站源手动序（管理员在站源管理页拖动产生）。
+  ///
+  /// 新序里的 id 必须是当前可用的站源；已有手动序里的残留 id（模块暂时
+  /// 卸载）保留原位，重装模块后顺序不丢。重复 id 以首次出现为准，超过
+  /// [_sourceOrderLimit] 截断。写入后回灌 [SourceSite.arrange]，菜单/
+  /// 管理页/筛选立即跟随（对齐上游 guoapp #186 的 setSourceOrder 语义）。
+  Future<void> setSourceOrder(List<String> order) {
+    final known = <String>{for (final site in SourceSite.values) site.id};
+    final merged = <String>[];
+    for (final id in order) {
+      final keep = id.isNotEmpty &&
+          !merged.contains(id) &&
+          (known.contains(id) || _sourceOrder.contains(id));
+      if (keep) merged.add(id);
+    }
+    if (merged.length > _sourceOrderLimit) {
+      merged.removeRange(_sourceOrderLimit, merged.length);
+    }
+    final epoch = _epoch;
+    return _queue(() async {
+      _requireAdmin();
+      if (epoch != _epoch) throw StateError('当前用户已变更，请重试');
+      await _commit({'sourceOrder': jsonEncode(merged)});
+      _sourceOrder = merged;
+      SourceSite.arrange(merged);
+      _notify();
+    });
+  }
+
   void _loadLiveSources() {
     // 快照仍是单个 JSON 字符串；元素兼容旧版纯 URL 与新版描述对象。
     _liveSources
@@ -354,6 +416,9 @@ class LocalStore extends ChangeNotifier {
     String rule = '',
     // drpy 脚本站源：与 rule 互斥，非空时走 Go 侧 drpySource 引擎。
     String script = '',
+    // 界面分区覆盖：''（按 category 归类）或 'huangguo'（强制黄果类分区，
+    // category 保持内容类型不变），与 updateCustomSourceClassification 口径一致。
+    String section = '',
   }) {
     final error = CustomSourceSpec.validate(
       name: name,
@@ -389,6 +454,7 @@ class LocalStore extends ChangeNotifier {
         localPackage: localPackage,
         rule: rule,
         script: script,
+        section: section == 'huangguo' ? 'huangguo' : '',
       ),
     ];
     return _commitCustomSources(next);
@@ -1613,6 +1679,8 @@ class LocalStore extends ChangeNotifier {
       // 设备级全局键：旧版备份没有这两段，恢复时用当前值兜底，避免被 replace 清空。
       'liveSources': _string('liveSources') ?? '[]',
       'customSources': _string('customSources') ?? '[]',
+      // 站源手动序随备份走：旧版备份没有该键，恢复时用当前值兜底。
+      'sourceOrder': _string('sourceOrder') ?? '[]',
       'libraries': {
         for (final profile in _profiles)
           profile.id: {
@@ -1676,6 +1744,24 @@ class LocalStore extends ChangeNotifier {
     }
     for (final key in const ['liveSources', 'customSources']) {
       if (data.containsKey(key) && data[key] is! String) {
+        throw const FormatException('备份站源配置无效');
+      }
+    }
+    if (data.containsKey('sourceOrder')) {
+      if (data['sourceOrder'] is! String) {
+        throw const FormatException('备份站源配置无效');
+      }
+      // 手动序内容校验：必须是字符串 id 列表，条数不超上限；坏数据
+      // 整份备份作废，与 liveSources 同款严格口径。
+      final Object? decoded;
+      try {
+        decoded = jsonDecode(data['sourceOrder'] as String);
+      } on FormatException {
+        throw const FormatException('备份站源配置无效');
+      }
+      if (decoded is! List ||
+          decoded.length > _sourceOrderLimit ||
+          decoded.any((id) => id is! String || id.isEmpty)) {
         throw const FormatException('备份站源配置无效');
       }
     }
@@ -1781,6 +1867,10 @@ class LocalStore extends ChangeNotifier {
       'customSources': data['customSources'] is String
           ? data['customSources'] as String
           : (_string('customSources') ?? '[]'),
+      // 手动序随备份恢复：旧版备份没有该键时用当前值兜底（不丢已有排序）。
+      'sourceOrder': data['sourceOrder'] is String
+          ? data['sourceOrder'] as String
+          : (_string('sourceOrder') ?? '[]'),
     };
     final libraries = data['libraries'] as Map;
     for (final profile in profiles) {
@@ -1830,6 +1920,7 @@ class LocalStore extends ChangeNotifier {
     _loadLibrary();
     _loadLiveSources();
     _loadCustomSources();
+    _loadSourceOrder();
     _epoch++;
     _notify();
   }

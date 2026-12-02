@@ -70,6 +70,21 @@ class DownloadPreferencesScreen extends StatelessWidget {
                           ),
                         ),
                 ),
+                SwitchListTile(
+                  value: preferences.downloadDanmaku,
+                  title: const Text('下载时同时缓存弹幕'),
+                  subtitle: const Text(
+                    '支持弹幕的站源在视频下载完成后自动缓存弹幕，离线播放时优先使用。',
+                  ),
+                  onChanged: !store.canDownload
+                      ? null
+                      : (value) => saveUserChange(
+                          context,
+                          () => store.setDownloadPreferences(
+                            preferences.copyWith(downloadDanmaku: value),
+                          ),
+                        ),
+                ),
                 const Padding(
                   padding: EdgeInsets.all(16),
                   child: Text('偏好保存在当前用户中，应用于下载选集、批量下载和更新本剧。'),

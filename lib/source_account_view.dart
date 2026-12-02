@@ -1,0 +1,844 @@
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import 'app_layout.dart';
+import 'core_bridge.dart';
+import 'floating_card.dart';
+import 'models.dart';
+import 'slider_captcha_solver.dart';
+import 'source_account.dart';
+
+/// 站源账号登录/登出 UI（对齐上游 #280 的 source_account_view，按真果鉴
+/// 结构改写：无 FocusRing/翻译层，弹窗走统一的玻璃浮卡）。
+
+String _resolveSourceName(String source, String? sourceName) {
+  final given = sourceName?.trim() ?? '';
+  if (given.isNotEmpty) return given;
+  final siteName = SourceSite.byId(source)?.name.trim() ?? '';
+  return siteName.isNotEmpty ? siteName : source;
+}
+
+/// 打开登录弹窗：成功返回登录后的账号快照（取消/失败返回 null）。
+Future<SourceAccount?> showSourceAccountLogin(
+  BuildContext context, {
+  required AppRepository repository,
+  required String source,
+  String? sourceName,
+}) => showFloatingDialog<SourceAccount>(
+  context: context,
+  barrierLabel: '登录站源账号',
+  width: 352,
+  title: Text('登录${_resolveSourceName(source, sourceName)}'),
+  content: _SourceLoginForm(
+    repository: repository,
+    source: source,
+    sourceName: _resolveSourceName(source, sourceName),
+  ),
+);
+
+/// 模块卡片上的登录/退出按钮：自己拉账号快照，登录走弹窗，退出直接调接口。
+class SourceAccountButton extends StatefulWidget {
+  const SourceAccountButton({
+    super.key,
+    required this.repository,
+    required this.source,
+    this.sourceName,
+    this.revision = 0,
+  });
+
+  final AppRepository repository;
+  final String source;
+  final String? sourceName;
+
+  /// 外部（模块页刷新）递增时强制重拉账号快照。
+  final int revision;
+
+  @override
+  State<SourceAccountButton> createState() => _SourceAccountButtonState();
+}
+
+class _SourceAccountButtonState extends State<SourceAccountButton> {
+  SourceAccount? _account;
+  var _busy = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _load());
+  }
+
+  @override
+  void didUpdateWidget(SourceAccountButton oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.source != widget.source ||
+        oldWidget.revision != widget.revision) {
+      _account = null;
+      _busy = false;
+      _load();
+    }
+  }
+
+  Future<void> _load() async {
+    final source = widget.source;
+    final account = await widget.repository
+        .sourceAccount(source)
+        .catchError((_) => const SourceAccount());
+    if (mounted && widget.source == source) setState(() => _account = account);
+  }
+
+  Future<void> _login() async {
+    final source = widget.source;
+    final account = await showSourceAccountLogin(
+      context,
+      repository: widget.repository,
+      source: source,
+      sourceName: widget.sourceName,
+    );
+    if (account != null && mounted && widget.source == source) {
+      setState(() => _account = account);
+    }
+  }
+
+  Future<void> _logout() async {
+    final source = widget.source;
+    setState(() => _busy = true);
+    try {
+      final account = await widget.repository.sourceAccountLogout(source);
+      if (mounted && widget.source == source) {
+        setState(() => _account = account);
+      }
+    } catch (failure) {
+      if (mounted) {
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text('$failure')));
+      }
+    } finally {
+      if (mounted && widget.source == source) setState(() => _busy = false);
+    }
+  }
+
+  void _toggle() {
+    final account = _account;
+    if (account == null || _busy) return;
+    account.loggedIn ? _logout() : _login();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final loggedIn = _account?.loggedIn ?? false;
+    return IconButton(
+      key: ValueKey('source-account-${widget.source}'),
+      tooltip: loggedIn ? '退出登录' : '登录',
+      onPressed: _account != null && !_busy ? _toggle : null,
+      icon: Icon(loggedIn ? Icons.logout_rounded : Icons.login_rounded),
+    );
+  }
+}
+
+/// 登录弹窗内容：先拉账号配置（表单字段/验证码类型/注册链接），提交时
+/// 滑块验证码自动求解（失败自动换码重试，最多 3 次），也支持手动拖动。
+class _SourceLoginForm extends StatefulWidget {
+  const _SourceLoginForm({
+    required this.repository,
+    required this.source,
+    required this.sourceName,
+  });
+
+  final AppRepository repository;
+  final String source;
+  final String sourceName;
+
+  @override
+  State<_SourceLoginForm> createState() => _SourceLoginFormState();
+}
+
+class _SourceLoginFormState extends State<_SourceLoginForm> {
+  static const _autoSolveAttempts = 3;
+
+  SourceAccount? _config;
+  String? _loadError;
+  List<SourceAccountField> _fields = const [];
+  final _controllers = <TextEditingController>[];
+  final _focusNodes = <FocusNode>[];
+  var _verifying = false;
+  var _busy = false;
+  var _reloading = false;
+  var _captchaGeneration = 0;
+  SliderCaptcha? _captcha;
+  String? _error;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadConfig();
+  }
+
+  @override
+  void dispose() {
+    _clearFieldInputs();
+    super.dispose();
+  }
+
+  void _clearFieldInputs() {
+    for (final controller in _controllers) {
+      controller.dispose();
+    }
+    for (final node in _focusNodes) {
+      node.dispose();
+    }
+    _controllers.clear();
+    _focusNodes.clear();
+  }
+
+  /// 按账号配置重建表单控件（配置可能随重试变化）。
+  void _installFields(SourceAccount config) {
+    _clearFieldInputs();
+    final fields = config.effectiveFields;
+    _fields = fields;
+    for (var i = 0; i < fields.length; i++) {
+      _controllers.add(TextEditingController());
+      _focusNodes.add(FocusNode());
+    }
+    _config = config;
+  }
+
+  Future<void> _loadConfig() async {
+    setState(() {
+      _config = null;
+      _loadError = null;
+    });
+    try {
+      final config = await widget.repository.sourceAccount(widget.source);
+      if (!mounted) return;
+      setState(() => _installFields(config));
+    } catch (failure) {
+      if (mounted) setState(() => _loadError = '$failure');
+    }
+  }
+
+  /// 收集表单载荷：必填项为空时标错并聚焦，返回 null 表示不提交。
+  Map<String, Object?>? _collectPayload() {
+    final payload = <String, Object?>{};
+    for (var i = 0; i < _fields.length; i++) {
+      final field = _fields[i];
+      final raw = _controllers[i].text;
+      final value = field.obscure ? raw : raw.trim();
+      if (field.required && value.isEmpty) {
+        setState(() => _error = '请输入${field.label}');
+        _focusNodes[i].requestFocus();
+        return null;
+      }
+      payload[field.key] = value;
+    }
+    return payload;
+  }
+
+  void _next() {
+    final config = _config;
+    if (config == null || _busy) return;
+    final payload = _collectPayload();
+    if (payload == null) return;
+    if (config.usesSliderCaptcha) {
+      // 滑块源先进「验证中」视图：自动求解成功直接关弹窗，失败落回手动拖动。
+      setState(() {
+        _verifying = true;
+        _error = null;
+        _captcha = null;
+      });
+      _autoSolve(payload, 1);
+      return;
+    }
+    _submit(payload);
+  }
+
+  /// 自动过滑块：取码 → 求解轨迹 → 提交；验证码类失败自动换码重试。
+  Future<void> _autoSolve(Map<String, Object?> payload, int attempt) async {
+    if (!mounted) return;
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
+    try {
+      final captcha = await widget.repository.sourceAccountCaptcha(
+        widget.source,
+      );
+      if (!mounted) return;
+      setState(() => _captcha = captcha);
+      final track = await solveSliderCaptcha(captcha);
+      if (!mounted) return;
+      final body = Map<String, Object?>.from(payload);
+      body['captchaId'] = captcha.id;
+      body['track'] = track.toJson();
+      final account = await widget.repository.sourceAccountLogin(
+        widget.source,
+        body,
+      );
+      if (mounted) Navigator.pop(context, account);
+    } catch (failure) {
+      if (!mounted) return;
+      final message = '$failure';
+      final retryable = message.contains('安全验证') || message.contains('验证码');
+      if (retryable && attempt < _autoSolveAttempts) {
+        await _autoSolve(payload, attempt + 1);
+        return;
+      }
+      setState(() {
+        _busy = false;
+        _error = message;
+        if (!retryable) _verifying = false;
+      });
+      if (retryable) await _reloadCaptcha();
+    }
+  }
+
+  /// 换一张验证码：代际计数防止过期响应覆盖新状态。
+  Future<void> _reloadCaptcha({bool clearError = false}) async {
+    final generation = ++_captchaGeneration;
+    setState(() {
+      _reloading = true;
+      _captcha = null;
+      if (clearError) _error = null;
+    });
+    try {
+      final captcha = await widget.repository.sourceAccountCaptcha(
+        widget.source,
+      );
+      if (mounted && _verifying && generation == _captchaGeneration) {
+        setState(() {
+          _captcha = captcha;
+          _reloading = false;
+        });
+      }
+    } catch (failure) {
+      if (mounted && _verifying && generation == _captchaGeneration) {
+        setState(() {
+          _reloading = false;
+          _error = '$failure';
+        });
+      }
+    }
+  }
+
+  /// 手动拖动完成：把轨迹并进表单载荷提交。
+  Future<void> _submitSlider(SliderCaptchaTrack track) async {
+    final captcha = _captcha;
+    if (captcha == null || _busy) return;
+    final payload = _collectPayload();
+    if (payload == null) {
+      setState(() => _verifying = false);
+      return;
+    }
+    payload['captchaId'] = captcha.id;
+    payload['track'] = track.toJson();
+    await _submit(payload, fromCaptcha: true);
+  }
+
+  Future<void> _submit(
+    Map<String, Object?> payload, {
+    bool fromCaptcha = false,
+  }) async {
+    if (_busy) return;
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
+    try {
+      final account = await widget.repository.sourceAccountLogin(
+        widget.source,
+        payload,
+      );
+      if (mounted) Navigator.pop(context, account);
+    } catch (failure) {
+      if (!mounted) return;
+      final message = '$failure';
+      final captchaFailure =
+          message.contains('安全验证') || message.contains('验证码');
+      setState(() {
+        _busy = false;
+        _error = message;
+        if (fromCaptcha && !captchaFailure) _verifying = false;
+      });
+      if (_verifying) await _reloadCaptcha();
+    }
+  }
+
+  /// 跳浏览器注册：打不开时把链接复制到剪贴板兜底。
+  Future<void> _register(String url) async {
+    final opened = await launchUrl(
+      Uri.parse(url),
+      mode: LaunchMode.externalApplication,
+    ).catchError((_) => false);
+    if (opened) return;
+    await Clipboard.setData(ClipboardData(text: url));
+    if (mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('无法打开浏览器，链接已复制')));
+    }
+  }
+
+  Widget _loadingBody() {
+    if (_loadError case final error?) {
+      return Text(
+        error,
+        style: TextStyle(color: Theme.of(context).colorScheme.error),
+      );
+    }
+    return const SizedBox(
+      height: 120,
+      child: Center(child: CircularProgressIndicator()),
+    );
+  }
+
+  Widget _form(SourceAccount config) {
+    final colors = Theme.of(context).colorScheme;
+    final registerUrl = validAccountRegisterUrl(config.registerUrl)
+        ? config.registerUrl
+        : '';
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (config.hint.isNotEmpty) ...[
+          Text(
+            config.hint,
+            style: Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
+          ),
+          const SizedBox(height: 12),
+        ],
+        for (var i = 0; i < _fields.length; i++) ...[
+          TextFormField(
+            key: ValueKey('source-account-field-${_fields[i].key}'),
+            controller: _controllers[i],
+            focusNode: _focusNodes[i],
+            autofocus: i == 0,
+            enabled: !_busy,
+            obscureText: _fields[i].obscure,
+            keyboardType: _fields[i].multiline
+                ? TextInputType.multiline
+                : _fields[i].url
+                ? TextInputType.url
+                : null,
+            enableSuggestions: !_fields[i].obscure && !_fields[i].url,
+            autocorrect: !_fields[i].obscure && !_fields[i].url,
+            maxLines: _fields[i].multiline ? 4 : 1,
+            maxLength: _fields[i].effectiveMaxLength,
+            onFieldSubmitted: _fields[i].multiline
+                ? null
+                : (_) {
+                    if (i + 1 < _focusNodes.length) {
+                      _focusNodes[i + 1].requestFocus();
+                    } else {
+                      _next();
+                    }
+                  },
+            decoration: InputDecoration(
+              labelText: _fields[i].label,
+              hintText: _fields[i].hint.isEmpty ? null : _fields[i].hint,
+              counterText: '',
+            ),
+          ),
+          const SizedBox(height: 12),
+        ],
+        if (_error case final error?)
+          Text(error, style: TextStyle(color: colors.error)),
+        if (registerUrl.isNotEmpty)
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton(
+              onPressed: _busy ? null : () => _register(registerUrl),
+              child: const Text('没有账号？在浏览器中注册'),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _verification() {
+    final captcha = _captcha;
+    final error = _error;
+    final television = AppLayout.isTelevision(context);
+    if (_busy) {
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Text('正在完成安全验证'),
+          const SizedBox(height: 12),
+          const SizedBox(
+            height: 180,
+            child: Center(child: CircularProgressIndicator()),
+          ),
+        ],
+      );
+    }
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text(
+          television
+              ? '按左右方向键移动拼图块，对齐后按确定键'
+              : '拖动下方滑块，让拼图块与缺口重合',
+        ),
+        const SizedBox(height: 12),
+        if (_reloading || (captcha == null && error == null))
+          const SizedBox(
+            height: 180,
+            child: Center(child: CircularProgressIndicator()),
+          )
+        else if (captcha != null)
+          _SliderCaptcha(
+            key: ValueKey(captcha.id),
+            captcha: captcha,
+            enabled: !_busy && !_reloading,
+            onTrack: _submitSlider,
+          ),
+        if (error != null)
+          Text(
+            error,
+            style: TextStyle(color: Theme.of(context).colorScheme.error),
+          ),
+      ],
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final config = _config;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SizedBox(
+          width: 352,
+          child: SingleChildScrollView(
+            child: config == null
+                ? _loadingBody()
+                : _verifying
+                ? _verification()
+                : _form(config),
+          ),
+        ),
+        const SizedBox(height: 12),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.end,
+          children: [
+            TextButton(
+              onPressed: _busy
+                  ? null
+                  : _verifying
+                  ? () {
+                      ++_captchaGeneration;
+                      setState(() {
+                        _verifying = false;
+                        _reloading = false;
+                        _error = null;
+                      });
+                    }
+                  : () => Navigator.pop(context),
+              child: Text(_verifying ? '返回' : '取消'),
+            ),
+            if (config == null && _loadError != null)
+              FilledButton(onPressed: _loadConfig, child: const Text('重试'))
+            else if (_verifying)
+              TextButton(
+                onPressed: _busy || _reloading
+                    ? null
+                    : () => _reloadCaptcha(clearError: true),
+                child: const Text('换一张'),
+              )
+            else if (config != null)
+              FilledButton(
+                onPressed: _busy ? null : _next,
+                child: Text(config.usesSliderCaptcha ? '下一步' : '登录'),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+/// 手动滑块拼图：拖动下方滑块让拼图块对准缺口；TV 端用方向键移动、
+/// 确认键提交。轨迹按 down/move/up 采样，键名对齐上游滑块服务端协议。
+class _SliderCaptcha extends StatefulWidget {
+  const _SliderCaptcha({
+    super.key,
+    required this.captcha,
+    required this.enabled,
+    required this.onTrack,
+  });
+
+  final SliderCaptcha captcha;
+  final bool enabled;
+  final ValueChanged<SliderCaptchaTrack> onTrack;
+
+  @override
+  State<_SliderCaptcha> createState() => _SliderCaptchaState();
+}
+
+class _SliderCaptchaState extends State<_SliderCaptcha> {
+  static const _maxPoints = 4000;
+  static const _keyStep = 4.0;
+  final _points = <SliderCaptchaPoint>[];
+  final _focus = FocusNode();
+  Offset? _origin;
+  DateTime? _started;
+  double _offset = 0;
+  bool _keyboard = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && AppLayout.isTelevision(context)) _focus.requestFocus();
+    });
+  }
+
+  @override
+  void dispose() {
+    _focus.dispose();
+    super.dispose();
+  }
+
+  /// 方向键移动：首次按键当作按下原点，之后按步进累积偏移。
+  void _keyMove(double delta, double limit) {
+    if (_origin == null) {
+      _keyboard = true;
+      _points.clear();
+      _origin = Offset.zero;
+      _started = DateTime.now();
+      _record(Offset.zero, 'down', limit);
+    } else if (!_keyboard) {
+      return;
+    }
+    final x = (_offset + delta).clamp(0.0, limit);
+    setState(() => _record(Offset(x, 0), 'move', limit));
+  }
+
+  KeyEventResult _keyEvent(
+    KeyEvent event,
+    Size background,
+    Size template,
+    double limit,
+  ) {
+    if (!widget.enabled || event is KeyUpEvent) {
+      return KeyEventResult.ignored;
+    }
+    final key = event.logicalKey;
+    if (key == LogicalKeyboardKey.arrowLeft ||
+        key == LogicalKeyboardKey.arrowRight) {
+      _keyMove(
+        key == LogicalKeyboardKey.arrowRight ? _keyStep : -_keyStep,
+        limit,
+      );
+      return KeyEventResult.handled;
+    }
+    if (key == LogicalKeyboardKey.enter ||
+        key == LogicalKeyboardKey.numpadEnter ||
+        key == LogicalKeyboardKey.select ||
+        key == LogicalKeyboardKey.space ||
+        key == LogicalKeyboardKey.gameButtonA) {
+      if (_origin != null && _keyboard) {
+        _up(Offset(_offset, 0), background, template, limit);
+      }
+      return KeyEventResult.handled;
+    }
+    return KeyEventResult.ignored;
+  }
+
+  /// 采样一个轨迹点；超过上限后只保留收尾的 up 点，避免轨迹无限膨胀。
+  void _record(Offset position, String type, double limit) {
+    final origin = _origin!;
+    final delta = position - origin;
+    final x = delta.dx.clamp(0.0, limit);
+    _offset = x;
+    if (_points.length < _maxPoints || type == 'up') {
+      _points.add(
+        SliderCaptchaPoint(
+          x.round(),
+          delta.dy.round(),
+          type,
+          DateTime.now().difference(_started!).inMilliseconds,
+        ),
+      );
+    }
+  }
+
+  void _down(PointerDownEvent event, double limit) {
+    if (!widget.enabled || _origin != null) return;
+    _keyboard = false;
+    _points.clear();
+    _origin = event.position;
+    _started = DateTime.now();
+    setState(() => _record(event.position, 'down', limit));
+  }
+
+  void _move(PointerMoveEvent event, double limit) {
+    if (_origin == null || _keyboard) return;
+    setState(() => _record(event.position, 'move', limit));
+  }
+
+  void _pointerUp(
+    PointerUpEvent event,
+    Size background,
+    Size template,
+    double limit,
+  ) {
+    if (_keyboard) return;
+    _up(event.position, background, template, limit);
+  }
+
+  void _pointerCancel() {
+    if (_origin == null || _keyboard) return;
+    setState(() {
+      _origin = null;
+      _offset = 0;
+    });
+  }
+
+  /// 抬手提交：位移过小或采样不足视为误触，归零重拖。
+  void _up(Offset position, Size background, Size template, double limit) {
+    if (_origin == null) return;
+    _record(position, 'up', limit);
+    final started = _started!;
+    _origin = null;
+    if (_offset < 2 || _points.length < 2) {
+      setState(() => _offset = 0);
+      return;
+    }
+    setState(() {});
+    widget.onTrack(
+      SliderCaptchaTrack(
+        backgroundWidth: background.width.round(),
+        backgroundHeight: background.height.round(),
+        templateWidth: template.width.round(),
+        templateHeight: template.height.round(),
+        startTime: started.millisecondsSinceEpoch,
+        stopTime: DateTime.now().millisecondsSinceEpoch,
+        points: List.of(_points),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final captcha = widget.captcha;
+      final width = math.min(300.0, constraints.maxWidth).floorToDouble();
+      final scale = width / captcha.backgroundWidth;
+      final background = Size(width, captcha.backgroundHeight * scale);
+      final template = Size(
+        captcha.templateWidth * scale,
+        captcha.templateHeight * scale,
+      );
+      final limit = width - template.width;
+      final colors = Theme.of(context).colorScheme;
+      return Focus(
+        focusNode: _focus,
+        onKeyEvent: (_, event) =>
+            _keyEvent(event, background, template, limit),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: SizedBox.fromSize(
+                size: background,
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      child: Image.memory(
+                        captcha.background,
+                        fit: BoxFit.fill,
+                        gaplessPlayback: true,
+                      ),
+                    ),
+                    Positioned(
+                      left: _offset,
+                      top: 0,
+                      width: template.width,
+                      height: template.height,
+                      child: Image.memory(
+                        captcha.template,
+                        fit: BoxFit.fill,
+                        gaplessPlayback: true,
+                      ),
+                    ),
+                    if (!widget.enabled)
+                      const Positioned.fill(
+                        child: ColoredBox(
+                          color: Color(0x66000000),
+                          child: Center(child: CircularProgressIndicator()),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+            SizedBox(
+              width: width,
+              height: 44,
+              child: Stack(
+                children: [
+                  Positioned.fill(
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: colors.surfaceContainerHighest,
+                        borderRadius: BorderRadius.circular(22),
+                      ),
+                    ),
+                  ),
+                  Positioned(
+                    left: 0,
+                    top: 0,
+                    bottom: 0,
+                    width: _offset + template.width,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: colors.primaryContainer,
+                        borderRadius: BorderRadius.circular(22),
+                      ),
+                    ),
+                  ),
+                  Positioned(
+                    left: _offset,
+                    top: 0,
+                    bottom: 0,
+                    width: template.width,
+                    child: Listener(
+                      behavior: HitTestBehavior.opaque,
+                      onPointerDown: (event) => _down(event, limit),
+                      onPointerMove: (event) => _move(event, limit),
+                      onPointerUp: (event) =>
+                          _pointerUp(event, background, template, limit),
+                      onPointerCancel: (_) => _pointerCancel(),
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: widget.enabled
+                              ? colors.primary
+                              : colors.onSurface.withValues(alpha: 0.38),
+                          borderRadius: BorderRadius.circular(22),
+                        ),
+                        child: Icon(
+                          Icons.arrow_forward_rounded,
+                          color: colors.onPrimary,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      );
+    },
+  );
+}

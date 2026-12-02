@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_build.go 站源可用性集群。录制环境为旧红果鉴变体
 // （AllSources=false）；变体已删除，现口径为注册表命中即可用，
 // 豆瓣为榜单专用源恒可用。重录制前 Rust 侧行为以旧口径对拍。

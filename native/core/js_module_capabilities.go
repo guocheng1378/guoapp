@@ -485,6 +485,8 @@ func capabilityExports(name string) []string {
 		return []string{"searchWithWarning"}
 	case "catalogstate":
 		return []string{"catalogState", "restoreCatalogState"}
+	case "account":
+		return []string{"account"}
 	default:
 		return nil
 	}

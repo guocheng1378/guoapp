@@ -35,9 +35,9 @@ class DanmakuController extends ChangeNotifier {
   double _anchorRate = 1;
   bool _anchorMoving = false;
 
+  // 本地播放也支持弹幕：核心侧给本地计划挂会话（离线缓存优先）。
   bool get supported =>
       _plan != null &&
-      !_plan!.local &&
       _plan!.session.isNotEmpty &&
       _plan!.danmakuId.isNotEmpty;
   bool get visible =>
@@ -54,12 +54,15 @@ class DanmakuController extends ChangeNotifier {
   bool get canRetry => visible && _failures.isNotEmpty;
   String get status {
     if (!_enabled) return '弹幕已关闭';
-    if (_plan?.local == true) return '本地播放不加载弹幕';
     if (_plan != null && !supported) return '本集暂不支持弹幕';
     if (canRetry) return '弹幕暂不可用，可重试';
     if (loading && _pages.isEmpty) return '正在加载弹幕';
     if (_pages.isNotEmpty) {
-      return items.isEmpty ? '这段暂无弹幕' : '已载入 ${items.length} 条弹幕';
+      if (items.isEmpty) return '这段暂无弹幕';
+      // 离线缓存与在线弹幕分开说，用户能看出当前走的是本地数据。
+      return _plan?.danmakuLocal == true
+          ? '已载入 ${items.length} 条离线弹幕'
+          : '已载入 ${items.length} 条弹幕';
     }
     return '等待播放';
   }

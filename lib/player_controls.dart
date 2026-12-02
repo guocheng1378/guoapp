@@ -172,6 +172,13 @@ class _PlayerControlsState extends State<PlayerControls>
   bool _lockHint = false;
   Timer? _lockHintTimer;
 
+  /// 锁定态锁钮自动隐藏（对齐 HGhubX #380）：锁定后锁钮显示 2.2s，
+  /// 无操作自动消失；轻触画面重新唤出。未锁定时锁钮跟控制栏一起显隐，
+  /// 不走这条。原来「常驻不消失」是怕加载中/出错时锁钮被藏、用户解不开
+  /// 锁——轻触唤出把两头都照顾到了（_tap 不受 enabled 门控）。
+  bool _lockBtnShown = true;
+  Timer? _lockBtnTimer;
+
   /// 控制栏子树是否在树上：淡出 220ms 窗口内保持，结束后下线停绘。
   bool _fading = true;
   Timer? _fadeTimer;
@@ -239,6 +246,8 @@ class _PlayerControlsState extends State<PlayerControls>
       _locked = false;
       _visible = true;
       _fading = true;
+      _lockBtnTimer?.cancel();
+      _lockBtnShown = true;
       _scheduleHide();
       // 离开横屏版式自动解锁：外层钉住的方向也要一并松开，
       // 否则退回竖屏后方向还被锁着。
@@ -356,13 +365,18 @@ class _PlayerControlsState extends State<PlayerControls>
       return;
     }
     if (_locked) {
-      // 锁定态点击不再静默：轻触感 + 短暂提示解锁入口在哪。
+      // 锁定态点击不再静默：轻触感 + 短暂提示解锁入口在哪，
+      // 同时把自动隐藏的锁钮重新唤出并续期。
       AppHaptics.selection();
-      setState(() => _lockHint = true);
+      setState(() {
+        _lockHint = true;
+        _lockBtnShown = true;
+      });
       _lockHintTimer?.cancel();
       _lockHintTimer = Timer(const Duration(milliseconds: 1600), () {
         if (mounted) setState(() => _lockHint = false);
       });
+      _armLockBtnHide();
       return;
     }
     widget.onFocusSurface();
@@ -390,9 +404,21 @@ class _PlayerControlsState extends State<PlayerControls>
     if (_locked) {
       _hideTimer?.cancel();
       _scheduleControlsOffline();
+      // 锁定后锁钮先亮 2.2s 再自动隐藏，轻触画面可唤出。
+      _armLockBtnHide();
     } else {
+      _lockBtnTimer?.cancel();
+      _lockBtnShown = true;
       _scheduleHide();
     }
+  }
+
+  /// 锁定态锁钮 2.2s 无操作自动隐藏；轻触画面（_tap）会重置计时。
+  void _armLockBtnHide() {
+    _lockBtnTimer?.cancel();
+    _lockBtnTimer = Timer(const Duration(milliseconds: 2200), () {
+      if (mounted) setState(() => _lockBtnShown = false);
+    });
   }
 
   Future<void> _panel(Future<void> Function() open) async {
@@ -487,6 +513,7 @@ class _PlayerControlsState extends State<PlayerControls>
     _hideTimer?.cancel();
     _fadeTimer?.cancel();
     _multiTapCloseTimer?.cancel();
+    _lockBtnTimer?.cancel();
     _lockHintTimer?.cancel();
     _chromeFade.dispose();
     widget.interactions.removeListener(_interactionChanged);
@@ -644,10 +671,10 @@ class _PlayerControlsState extends State<PlayerControls>
                   ),
                 ),
                 // 左中锁钮：横屏全屏常驻（控制栏显示时也在）。
-                // 锁定时不看 enabled：加载中/出错时若把锁钮一起藏掉，用户就
-                // 再也解不开锁、只能退出页面。
+                // 锁定后锁钮亮 2.2s 自动隐藏，轻触画面唤出（_tap 不看
+                // enabled，加载中/出错时轻触照样能唤出，不会解不开锁）。
                 if (widget.landscapeChrome && (widget.enabled || _locked))
-                  _lockButton(visible || _locked),
+                  _lockButton(_locked ? _lockBtnShown : visible),
                 if (_lockHint)
                   IgnorePointer(
                     child: Align(
@@ -1602,7 +1629,6 @@ class _PlayerControlsState extends State<PlayerControls>
     if (status.isEmpty) return null;
     const labels = {
       '本集暂不支持弹幕': '不支持',
-      '本地播放不加载弹幕': '本地',
       '弹幕暂不可用，可重试': '重试',
       '正在加载弹幕': '加载中',
       '这段暂无弹幕': '暂无',
@@ -1610,7 +1636,8 @@ class _PlayerControlsState extends State<PlayerControls>
     for (final entry in labels.entries) {
       if (status == entry.key) return entry.value;
     }
-    final loaded = RegExp(r'^已载入 (\d+) 条弹幕$').firstMatch(status);
+    // 在线与离线弹幕共用「N 条」徽标，离线多出的「离线」字样不占位。
+    final loaded = RegExp(r'^已载入 (\d+) 条(?:离线)?弹幕$').firstMatch(status);
     if (loaded != null) return '${loaded.group(1)} 条';
     return null; // 已关闭 / 等待播放：按钮颜色已经说明，不再占位
   }
@@ -1734,10 +1761,6 @@ class _PlayerControlsState extends State<PlayerControls>
               child: PlayerSpeedCapsule(
                 mode: mode,
                 speed: interactions.boostSpeed,
-                // 档位刻度与点亮位置跟随实际换档：此前写死旧档位表和
-                // 固定下标，导致胶囊在换档时纹丝不动（速率其实在变）。
-                detents: interactions.speedDetents,
-                activeDetentIndex: interactions.activeSpeedStep,
                 onUnlockTap: interactions.restoreFromLock,
               ),
             ),

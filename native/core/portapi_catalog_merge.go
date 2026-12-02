@@ -4,7 +4,7 @@ import "encoding/json"
 
 // 迁移导出包装（剧库目录缓存合并纯函数集群）：app_catalog_cache.go 的
 // migrateNativeDrama / mergeNativeCatalog / mergeNativeDrama /
-// nativeGenericCategory / catalogBaseSource。仅本地副本，不入库。
+// nativeGenericCategory / catalogBaseSource。录制包装，已随仓库入库。
 //
 // 桥接口径：nativeDrama / []nativeDrama 以 JSON 串入参，json.Unmarshal
 // 解码（解码错误原样以 "ERR:"+err 返回，供错误路径对齐）；结果经

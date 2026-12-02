@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_lan.go 局域网地址纯函数集群。
 // 范围说明：nativeLANRandom 输出非确定（crypto/rand），无法参与录制 diff，
 // Rust 侧已实现但不导出；nativeLANCertificate/newNativeLANServer/nativeLAN

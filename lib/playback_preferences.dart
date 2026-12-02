@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'video_enhancement_preferences.dart';
 
 const playbackSpeeds = [.5, .75, 1.0, 1.1, 1.25, 1.5, 2.0, 3.0];
@@ -17,30 +19,46 @@ String danmakuSpeedLabel(double speed) {
   return '$text×';
 }
 
-/// 解码方式：跟随平台默认 / 硬解·兼容（auto-safe）/ 软解·兼容（关硬解）。
-/// 用于排查部分电视盒子硬解「有声无画」的问题。
+/// 解码方式：跟随平台默认 / 硬解·兼容（auto-safe）/ 软解·兼容（关硬解）/
+/// 硬解·直通（Android 零拷贝直出，专治电视投影 1080P 卡顿）。
 const playbackDecodeAuto = 'auto';
 const playbackDecodeHardware = 'hw';
 const playbackDecodeSoftware = 'sw';
+const playbackDecodeDirect = 'direct';
 const playbackDecodeModes = [
   playbackDecodeAuto,
   playbackDecodeHardware,
   playbackDecodeSoftware,
+  playbackDecodeDirect,
 ];
 
 String playbackDecodeLabel(String decode) => switch (decode) {
   playbackDecodeHardware => '硬解 · 兼容',
+  playbackDecodeDirect => '硬解 · 直通',
   playbackDecodeSoftware => '软解 · 兼容',
   _ => '自动',
 };
 
 /// 偏好到 mpv `hwdec` 属性的映射；`auto` 返回 null 表示不动平台默认
 /// （Android 媒体引擎默认 auto-safe，Windows 默认 auto）。
-String? playbackDecodeHwdec(String decode) => switch (decode) {
+/// 直通档用 mediacodec 原生解码；仅 Android 有对应直出输出，
+/// 其余平台回落兼容档（对齐上游 guoapp 4d3e726c）。
+/// `android` 供测试注入平台，缺省按运行平台判断。
+String? playbackDecodeHwdec(String decode, {bool? android}) => switch (decode) {
   playbackDecodeHardware => 'auto-safe',
+  playbackDecodeDirect =>
+    (android ?? Platform.isAndroid) ? 'mediacodec' : 'auto-safe',
   playbackDecodeSoftware => 'no',
   _ => null,
 };
+
+/// 直通档的视频输出：Android 用 `mediacodec_embed` 把解码结果直接送到
+/// 画面（零拷贝），其余平台无对应输出返回 null 走默认。
+/// 注意 vo 只在控制器创建时生效，播放中切到直通档要重进播放页才完整生效。
+String? playbackDecodeVo(String decode, {bool? android}) =>
+    decode == playbackDecodeDirect && (android ?? Platform.isAndroid)
+    ? 'mediacodec_embed'
+    : null;
 
 class PlaybackPreferences {
   const PlaybackPreferences({

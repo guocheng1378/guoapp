@@ -27,6 +27,8 @@ import 'catalog_updates.dart';
 import 'download_collections.dart';
 import 'resource_settings.dart';
 import 'usage_stats.dart';
+import 'source_account.dart';
+import 'slider_captcha_solver.dart';
 
 typedef _NativeRequest = Pointer<Utf8> Function(Pointer<Utf8>);
 typedef _DartRequest = Pointer<Utf8> Function(Pointer<Utf8>);
@@ -469,6 +471,35 @@ abstract class AppRepository {
   /// 默认 0 表示没有数据源（测试替身/纯 Dart 环境不显示网速）。
   Future<int> streamSpeed() async => 0;
 
+  /// 站源账号接口（对齐上游 #280）：模块导出 account 函数即支持。
+  /// 默认实现按「不支持」处理，测试替身按需覆写。
+
+  /// 站源账号快照（account('info')）。
+  Future<SourceAccount> sourceAccount(String source) async =>
+      const SourceAccount();
+
+  /// 取登录滑块验证码（account('captcha')）。
+  Future<SliderCaptcha> sourceAccountCaptcha(String source) async =>
+      throw AppFailure('当前版本不支持登录此站源');
+
+  /// 提交登录表单（account('login')，payload 含表单字段与验证码轨迹）。
+  Future<SourceAccount> sourceAccountLogin(
+    String source,
+    Map<String, Object?> payload,
+  ) async => throw AppFailure('当前版本不支持登录此站源');
+
+  /// 退出登录（account('logout')）。
+  Future<SourceAccount> sourceAccountLogout(String source) async =>
+      const SourceAccount();
+
+  /// 本机安装标识（游客注册的账号名/密码来源）。
+  Future<String> installId() async => '';
+
+  /// 确保站源的游客账号已注册并登录：未登录的 guest 源自动注册。
+  /// 默认实现不做任何事（非原生核心没有游客注册）。
+  Future<SourceAccount> ensureGuestSourceAccount(String source) async =>
+      sourceAccount(source);
+
   Future<PlaybackPlan?> prepareHandoff(
     Drama drama,
     Episode episode, {
@@ -682,6 +713,11 @@ abstract class AppRepository {
     int quality = 0,
   }) async => throw AppFailure('当前环境不支持下载');
   Future<void> controlDownloads(String command, {String id = ''}) async {}
+
+  /// 缓存一集的离线弹幕（下载完成后调用），返回缓存的弹幕条数。
+  /// durationMs 为视频时长（毫秒），缺省时核心侧用任务记录的时长兜底。
+  Future<int> cacheDownloadDanmaku(String id, {int durationMs = 0}) async =>
+      throw AppFailure('当前环境不支持缓存弹幕');
   Future<DownloadBatchResult> controlDownloadBatch(
     String command,
     List<String> ids, {
@@ -1020,6 +1056,160 @@ class NativeRepository extends AppRepository {
     }
   }
 
+  /// 站源账号的权限口径与资源设置一致：锁屏或非管理员一律拒绝，
+  /// 避免访客用户借账号动作改动站源会话。
+  void _sourceAccountPermission() {
+    if (access != null && (access!.locked || !access!.profile.admin)) {
+      throw AppFailure('仅管理员可登录或退出站源账号');
+    }
+  }
+
+  @override
+  Future<SourceAccount> sourceAccount(String source) async =>
+      SourceAccount.fromJson(
+        await _call({'action': 'sourceAccount', 'source': source}),
+      );
+
+  @override
+  Future<SliderCaptcha> sourceAccountCaptcha(String source) async {
+    _sourceAccountPermission();
+    return SliderCaptcha.fromJson(
+      await _call({
+        'action': 'sourceAccount',
+        'source': source,
+        'command': 'captcha',
+      }),
+    );
+  }
+
+  @override
+  Future<SourceAccount> sourceAccountLogin(
+    String source,
+    Map<String, Object?> payload,
+  ) async {
+    _sourceAccountPermission();
+    return SourceAccount.fromJson(
+      await _call({
+        'action': 'sourceAccount',
+        'source': source,
+        'command': 'login',
+        'account': payload,
+      }),
+    );
+  }
+
+  @override
+  Future<SourceAccount> sourceAccountLogout(String source) async {
+    _sourceAccountPermission();
+    return SourceAccount.fromJson(
+      await _call({
+        'action': 'sourceAccount',
+        'source': source,
+        'command': 'logout',
+      }),
+    );
+  }
+
+  @override
+  Future<String> installId() async =>
+      (await _call({'action': 'installId'}))['id'] as String? ?? '';
+
+  /// 游客注册的在途去重：同一站源并发触发时共享同一个 Future，
+  /// 避免重复注册把模块端的限频打爆。
+  final _guestLogins = <String, Future<SourceAccount>>{};
+
+  @override
+  Future<SourceAccount> ensureGuestSourceAccount(String source) async {
+    _sourceAccountPermission();
+    final pending = _guestLogins[source];
+    if (pending != null) return pending;
+    late final Future<SourceAccount> future;
+    future = _ensureGuestSourceAccount(source).whenComplete(() {
+      // 完成后摘表；期间若被并发覆盖（理论上不会），保留最新的。
+      if (identical(_guestLogins[source], future)) {
+        _guestLogins.remove(source);
+      }
+    });
+    _guestLogins[source] = future;
+    return future;
+  }
+
+  /// 游客注册流程：查当前账号 → 已登录或非 guest 直接返回 → 取安装标识 →
+  /// 先注册（已存在则转登录）→ 注册/登录要过滑块验证码，验证码失败自动
+  /// 重试（最多 3 次）。
+  Future<SourceAccount> _ensureGuestSourceAccount(String source) async {
+    final current = await sourceAccount(source);
+    if (current.loggedIn || !current.guest) return current;
+    final id = (await installId()).trim();
+    if (!RegExp(r'^[0-9a-f]{32}$').hasMatch(id)) {
+      throw AppFailure('设备号无效');
+    }
+    try {
+      final registered = await _guestAccount(source, 'register', id);
+      if (registered.loggedIn) return registered;
+    } catch (failure) {
+      // 模块端报「已存在/已注册」说明这台设备注册过：转登录复用旧号。
+      if (!_guestAccountExists(failure)) rethrow;
+    }
+    return _guestAccount(source, 'login', id);
+  }
+
+  /// 游客注册/登录：账号名与密码都用安装标识，验证码失败（「安全验证」/
+  /// 「验证码」字样）自动换一张重试，最多 3 次。
+  Future<SourceAccount> _guestAccount(
+    String source,
+    String command,
+    String id,
+  ) async {
+    final scene = command == 'register' ? 'register' : 'login';
+    for (var attempt = 0; attempt < 3; attempt++) {
+      final captcha = await _guestCaptcha(source, scene);
+      final track = await solveSliderCaptcha(captcha);
+      try {
+        return SourceAccount.fromJson(
+          await _call({
+            'action': 'sourceAccount',
+            'source': source,
+            'command': command,
+            'account': {
+              'identifier': id,
+              'password': id,
+              'captchaId': captcha.id,
+              'track': track.toJson(),
+            },
+          }),
+        );
+      } catch (failure) {
+        if (attempt == 2 || !_guestCaptchaFailure(failure)) rethrow;
+      }
+    }
+    throw AppFailure('安全验证失败');
+  }
+
+  /// 取游客场景的滑块验证码（scene 告诉模块按注册还是登录口径发码）。
+  Future<SliderCaptcha> _guestCaptcha(String source, String scene) async =>
+      SliderCaptcha.fromJson(
+        await _call({
+          'action': 'sourceAccount',
+          'source': source,
+          'command': 'captcha',
+          'account': {'scene': scene},
+        }),
+      );
+
+  bool _guestCaptchaFailure(Object failure) {
+    final message = '$failure';
+    return message.contains('安全验证') || message.contains('验证码');
+  }
+
+  bool _guestAccountExists(Object failure) {
+    final message = '$failure';
+    return message.contains('已存在') ||
+        message.contains('已注册') ||
+        message.contains('重复') ||
+        message.contains('占用');
+  }
+
   @override
   Future<ResourceSettings> resourceSettings() async {
     _adminPermission();
@@ -1105,7 +1295,9 @@ class NativeRepository extends AppRepository {
     required int durationMs,
   }) async {
     _authorize('hongguo');
-    if (plan.local || plan.session.isEmpty || plan.danmakuId.isEmpty) {
+    // 本地播放也支持弹幕：核心侧会给本地计划挂会话（离线缓存优先，
+    // 没缓存回落在线模块），这里只要求会话与弹幕标识齐全。
+    if (plan.session.isEmpty || plan.danmakuId.isEmpty) {
       throw AppFailure('本集暂不支持弹幕');
     }
     return DanmakuPage.fromJson(
@@ -1525,6 +1717,7 @@ class NativeRepository extends AppRepository {
             'downloads',
             'controlDownloads',
             'controlDownloadBatch',
+            'cacheDownloadDanmaku',
             'storage',
             'downloadDirectory',
             'moveDownloads',
@@ -1546,6 +1739,9 @@ class NativeRepository extends AppRepository {
         Duration(
           seconds: action == 'moveDownloads'
               ? 620
+              // 整集弹幕逐页拉取（页间限速），给足两分钟。
+              : action == 'cacheDownloadDanmaku'
+              ? 130
               : action == 'danmaku'
               ? 15
               : action == 'preload'
@@ -2033,6 +2229,17 @@ class NativeRepository extends AppRepository {
     });
     if ((result['url'] as String? ?? '').isEmpty) return null;
     return PlaybackPlan.fromJson(result);
+  }
+
+  @override
+  Future<int> cacheDownloadDanmaku(String id, {int durationMs = 0}) async {
+    _downloadPermission();
+    final result = await _call({
+      'action': 'cacheDownloadDanmaku',
+      'jobId': id,
+      if (durationMs > 0) 'durationMs': durationMs,
+    });
+    return intValue(result['count']);
   }
 
   @override

@@ -39,6 +39,11 @@ type nativeDownloadJob struct {
 	Error         string      `json:"error,omitempty"`
 	Created       int64       `json:"created"`
 	Revision      int64       `json:"revision,omitempty"`
+	// 离线弹幕缓存状态（缓存成功后回写）：时长兜底下次补缓存、
+	// Cached/Count 供下载页展示「已缓存 N 条」。
+	DurationMS    int64 `json:"durationMs,omitempty"`
+	DanmakuCached bool  `json:"danmakuCached,omitempty"`
+	DanmakuCount  int   `json:"danmakuCount,omitempty"`
 }
 
 type nativeDownloadRecord struct {
@@ -138,6 +143,7 @@ func (manager *nativeDownloads) load() error {
 			if err := os.RemoveAll(manager.jobDirectory(record.nativeDownloadJob)); err != nil {
 				return err
 			}
+			manager.removeDanmakuFile(record.ID)
 			continue
 		case "downloading", "queued":
 			record.State = "paused"
@@ -476,6 +482,7 @@ func (manager *nativeDownloads) controlExpected(id, action, version string) erro
 			}
 			return errors.New(job.Error)
 		}
+		manager.removeDanmakuFile(id)
 		delete(manager.jobs, id)
 		if !manager.batchSave {
 			if err := manager.saveLocked(); err != nil {
@@ -560,6 +567,7 @@ func (manager *nativeDownloads) run(ctx context.Context, job nativeDownloadJob) 
 	switch {
 	case record.State == "removing":
 		if removeErr := os.RemoveAll(manager.jobDirectory(job)); removeErr == nil {
+			manager.removeDanmakuFile(job.ID)
 			delete(manager.jobs, job.ID)
 		} else {
 			record.State, record.Error = "failed", "文件无法删除，请稍后重试"
@@ -638,6 +646,32 @@ func (manager *nativeDownloads) localPlan(drama string, index int) (nativePlan, 
 	}
 	return nativePlan{URL: path, Key: record.Key, Local: true, Quality: record.ActualQuality,
 		Qualities: []int{}, Headers: map[string]string{}, RouteCount: 1}, true, nil
+}
+
+// danmakuFile 是任务离线弹幕缓存的落盘路径（下载根目录下的 danmaku 子目录，
+// 与任务视频目录分开，避免整目录删除/迁移时误伤或漏删）。
+func (manager *nativeDownloads) danmakuFile(id string) string {
+	return filepath.Join(manager.root, "danmaku", id+".json")
+}
+
+// recordSnapshot 取任务与其弹幕文件路径的快照：本地播放挂弹幕会话时
+// 用，锁内拷贝避免持有 manager.mu 做网络/JS 调用。
+func (manager *nativeDownloads) recordSnapshot(drama string, index int) (nativeDownloadRecord, string, bool) {
+	manager.mu.Lock()
+	defer manager.mu.Unlock()
+	record := manager.jobs[nativeDownloadID(drama, index)]
+	if record == nil {
+		return nativeDownloadRecord{}, "", false
+	}
+	return *record, manager.danmakuFile(record.ID), true
+}
+
+// removeDanmakuFile 删除任务的离线弹幕缓存；文件本就不存在不算错。
+func (manager *nativeDownloads) removeDanmakuFile(id string) {
+	if err := os.Remove(manager.danmakuFile(id)); err != nil && !os.IsNotExist(err) {
+		// 删不掉不阻塞任务删除：残留文件会在下次缓存时被覆盖。
+		_ = err
+	}
 }
 
 func (manager *nativeDownloads) close() {

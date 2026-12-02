@@ -16,6 +16,17 @@ func (engine *nativeEngine) nativeDanmaku(ctx context.Context, input nativeInput
 	if !exists || time.Since(choice.created) > 12*time.Hour {
 		return hongguoDanmakuPage{}, errors.New("播放会话已过期")
 	}
+	// 离线弹幕缓存优先：本地播放（或缓存了弹幕的会话）直接切缓存文件，
+	// 不打网络；缓存缺失/损坏时回落下面的在线模块。
+	if choice.danmakuFile != "" {
+		if cached, ok := readOfflineDanmaku(choice.danmakuFile); ok {
+			episodeID := choice.danmakuID
+			if episodeID == "" {
+				episodeID = choice.danmakuVideo
+			}
+			return sliceOfflineDanmaku(cached, episodeID, input.StartMS, input.DurationMS), ctx.Err()
+		}
+	}
 	if choice.danmakuSeries == "" || choice.danmakuVideo == "" {
 		return hongguoDanmakuPage{}, errors.New("本集暂不支持弹幕")
 	}

@@ -98,6 +98,7 @@ class LocalSnapshot {
     'showNetworkSpeed',
     'showClock',
     'sourceSwitches',
+    'sourceOrder',
     'liveSources',
     'customSources',
   };

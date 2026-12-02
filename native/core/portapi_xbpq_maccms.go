@@ -1,6 +1,6 @@
 package core
 
-// 迁移试点导出包装，仅本地副本不入库。MacCMS 模板家族解析纯函数集群
+// 迁移试点导出包装，录制包装，已随仓库入库。MacCMS 模板家族解析纯函数集群
 // （provider_xbpq_maccms.go；SourceIDFromURL/NormalizePlaybackURL/DecodeUnicode
 // 已随第 16 单元 portapi-xbpq-rs 迁移，不重复）。
 // DOM 入口已随第 22 批切换 Rust（整页解析在 Rust 侧完成；Go html.Parse 对

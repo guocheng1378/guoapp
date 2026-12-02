@@ -483,6 +483,9 @@ class _SourcesScreenState extends State<SourcesScreen> {
           final bFirst = b.id == widget.initialSource ? 0 : 1;
           if (aFirst != bFirst) return aFirst.compareTo(bFirst);
           // 失联站源沉底显示：不隐藏不删除，站点可能复活；其余保持原序。
+          // 管理员手动排序（sourceOrder 非空）优先于失联沉底——强制沉底
+          // 会和拖动后的顺序打架，此时失联只显角标不再挪位置。
+          if (widget.store.sourceOrder.isNotEmpty) return 0;
           final aStale = _statuses[a.id]?.stale == true ? 1 : 0;
           final bStale = _statuses[b.id]?.stale == true ? 1 : 0;
           return aStale.compareTo(bStale);
@@ -681,9 +684,13 @@ class _SourcesScreenState extends State<SourcesScreen> {
     final shortDrama = rest
         .where((site) => site.classKey == 'shortDrama')
         .toList();
-    final video = SourceSite.orderVideoGroup(
-      rest.where((site) => site.classKey == 'video'),
-    );
+    // 视频类恒以真果·鉴打头；管理员手动排序（sourceOrder 非空）时让位——
+    // values 已按手动序输出，再硬置顶会把拖动后的顺序顶回去。
+    final video = widget.store.sourceOrder.isEmpty
+        ? SourceSite.orderVideoGroup(
+            rest.where((site) => site.classKey == 'video'),
+          )
+        : rest.where((site) => site.classKey == 'video').toList();
     final local = rest.where((site) => site.classKey == 'local').toList();
     final adult = rest.where((site) => site.classKey == 'adult').toList();
     return [
@@ -744,6 +751,12 @@ class _SourcesScreenState extends State<SourcesScreen> {
     required List<SourceSite> sources,
   }) {
     final expanded = _expandedCategories.contains(id);
+    // 拖动排序（对齐上游 guoapp #186）：仅管理员、未锁定、区内源数 > 1
+    // 时启用；长按卡片进入拖动，松手即落盘为全局手动序。
+    final canReorder =
+        widget.store.profile.admin &&
+        !widget.store.locked &&
+        sources.length > 1;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -765,9 +778,83 @@ class _SourcesScreenState extends State<SourcesScreen> {
             expanded: expanded,
           ),
         ),
-        if (expanded) ..._sourceGroupsOf(sources),
+        if (expanded)
+          canReorder
+              // 分区内拖动：shrinkWrap 嵌进外层滚动列表，不自带滚动手势；
+              // 拖动只重排本区 id，其他分区的相对位置不动（见 _reorderSection）。
+              ? ReorderableListView(
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  buildDefaultDragHandles: false,
+                  padding: EdgeInsets.zero,
+                  // onReorderItem 已代为修正「往尾部插时 newIndex 减一」，
+                  // 回调里直接按收到的下标重排。
+                  onReorderItem: (oldIndex, newIndex) =>
+                      _reorderSection(sources, oldIndex, newIndex),
+                  // 拖动中的卡片轻微放大，给出「已抓起」的视觉反馈。
+                  proxyDecorator: (child, index, animation) =>
+                      ScaleTransition(
+                        scale: Tween<double>(
+                          begin: 1,
+                          end: 1.03,
+                        ).animate(animation),
+                        child: child,
+                      ),
+                  children: [
+                    for (final (i, source) in sources.indexed)
+                      // 长按 500ms 左右才进入拖动，不与点按/开关冲突。
+                      ReorderableDelayedDragStartListener(
+                        key: ValueKey('reorder-${source.id}'),
+                        index: i,
+                        child: _sourceCard(source),
+                      ),
+                  ],
+                )
+              : Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: _sourceGroupsOf(sources),
+                ),
       ],
     );
+  }
+
+  /// 分区内拖动落盘：把区内新序按「全局序中该区 id 占位替换」合并回
+  /// 全局手动序——其他分区的 id 位置不动，跨区相对顺序保持不变。
+  void _reorderSection(
+    List<SourceSite> sources,
+    int oldIndex,
+    int newIndex,
+  ) {
+    final sectionIds = [for (final site in sources) site.id];
+    if (oldIndex < 0 ||
+        oldIndex >= sectionIds.length ||
+        newIndex < 0 ||
+        newIndex >= sectionIds.length) {
+      return;
+    }
+    final moved = sectionIds.removeAt(oldIndex);
+    sectionIds.insert(newIndex, moved);
+    // 基准序：已有手动序沿用；首次拖动以 values（定义序）为基准。
+    final base = widget.store.sourceOrder.isEmpty
+        ? [for (final site in SourceSite.values) site.id]
+        : widget.store.sourceOrder.toList();
+    final sectionSet = sectionIds.toSet();
+    final merged = <String>[];
+    var cursor = 0;
+    for (final id in base) {
+      if (sectionSet.contains(id)) {
+        // 该区占位：按区内新序逐个填回。
+        if (cursor < sectionIds.length) merged.add(sectionIds[cursor]);
+        cursor++;
+      } else {
+        merged.add(id);
+      }
+    }
+    // 区内 id 在基准序中缺失时（新装模块还没进手动序），追加到末尾。
+    for (var i = cursor; i < sectionIds.length; i++) {
+      merged.add(sectionIds[i]);
+    }
+    widget.store.setSourceOrder(merged);
   }
 
   Widget _categoryHeader(

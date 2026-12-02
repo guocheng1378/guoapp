@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_sources.go 站源任务状态机的纯函数集群：记录恢复修复、状态组装、
 // 启动校验闸门、任务收尾分类、补齐资料选择、分页推进。
 // 引擎互斥锁、goroutine 调度、磁盘读写与 catalogStates 副作用按范围跳过；

@@ -1,6 +1,6 @@
 package core
 
-// 迁移导出包装（仅本地副本，不入库）：app_live_epg.go 纯函数集群。
+// 迁移导出包装（录制包装，已随仓库入库）：app_live_epg.go 纯函数集群。
 // 时间统一走 RFC3339 字符串进出，包装层负责与 time.Time 互转。
 
 import (

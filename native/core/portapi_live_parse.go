@@ -2,7 +2,7 @@ package core
 
 import "encoding/json"
 
-// 迁移试点导出包装，仅本地副本不入库。直播播放列表解析纯函数集群（app_live.go）。
+// 迁移试点导出包装，录制包装，已随仓库入库。直播播放列表解析纯函数集群（app_live.go）。
 
 // PortParseLiveExtinf 包装 parseLiveExtinf（EXTINF 行解析）。
 func PortParseLiveExtinf(rest string) (string, string, string, string) {

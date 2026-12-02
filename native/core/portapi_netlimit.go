@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 网络限流纯函数集群：catalogResponseBlockReason / requestBackoff.Error /
 // isolatedBackoff / rateLimitBackoffShared / observeBlock 的退避时长计算与
 // 连续失败计数状态机 / observe 与 observeMedia 的记录门槛 / 并发数钳制。

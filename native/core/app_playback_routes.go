@@ -16,6 +16,9 @@ type nativePlaybackChoice struct {
 	danmakuSource string
 	danmakuSeries string
 	danmakuVideo  string
+	// 离线弹幕缓存文件路径：非空时弹幕接口直接切缓存（本地播放挂载）。
+	danmakuID   string
+	danmakuFile string
 	// 社区跳过预设（真果·鉴）：片头结束秒数 / 片尾起点距结尾秒数。
 	skipIntro        int
 	skipOutroFromEnd int
@@ -167,6 +170,64 @@ func (engine *nativeEngine) nativeOpenPlayback(ctx context.Context, choice nativ
 		return nativePlan{}, err
 	}
 	return plan, nil
+}
+
+// attachLocalPlayback 给本地播放计划挂弹幕会话：本地播放不走流代理、
+// 没有播放会话，弹幕接口无从寻址。这里补登记一个会话——有离线弹幕缓存
+// 时直接指向缓存文件（零网络），没有时尝试模块弹幕标识，让本地播放也能
+// 挂在线弹幕（对齐上游 guoapp 13fb987c）。
+func (engine *nativeEngine) attachLocalPlayback(ctx context.Context, plan nativePlan, dramaID string, index int) nativePlan {
+	if engine.downloads == nil || !plan.Local {
+		return plan
+	}
+	record, file, ok := engine.downloads.recordSnapshot(dramaID, index)
+	if !ok {
+		return plan
+	}
+	cached, hasOffline := readOfflineDanmaku(file)
+	danmakuSource, danmakuSeries, danmakuVideo := "", "", ""
+	// 有缓存时不打网络：弹幕直接走缓存文件，标识用缓存里存的分集 ID。
+	// 没缓存才问模块要标识，成功则本地播放也能挂在线弹幕。
+	if !hasOffline && engine.downloader != nil {
+		if dm, supported := moduleCapabilityProvider(canonicalProviderSource(record.Chapter.Source)).(moduleDanmakuProvider); supported {
+			task := Task{DramaID: record.Drama.ID, DramaTitle: record.Drama.Title, Chapter: record.Chapter, Index: record.Index}
+			if series, video, valid := dm.ModuleDanmakuIDs(ctx, engine.downloader.host(), task); valid {
+				danmakuSource, danmakuSeries, danmakuVideo = canonicalProviderSource(record.Chapter.Source), series, video
+			}
+		}
+	}
+	danmakuID := danmakuVideo
+	if danmakuID == "" && hasOffline {
+		danmakuID = cached.EpisodeID
+	}
+	if danmakuID == "" {
+		return plan
+	}
+	localFile := ""
+	if hasOffline {
+		localFile = file
+	}
+	tokenBytes := make([]byte, 24)
+	if _, err := rand.Read(tokenBytes); err != nil {
+		return plan
+	}
+	plan.Session = hex.EncodeToString(tokenBytes)
+	engine.mu.Lock()
+	if engine.playbacks == nil {
+		engine.playbacks = map[string]nativePlaybackChoice{}
+	}
+	engine.playbacks[plan.Session] = nativePlaybackChoice{
+		danmakuID:     danmakuID,
+		danmakuFile:   localFile,
+		danmakuSource: danmakuSource,
+		danmakuSeries: danmakuSeries,
+		danmakuVideo:  danmakuVideo,
+		created:       time.Now(),
+	}
+	engine.mu.Unlock()
+	plan.DanmakuID = danmakuID
+	plan.DanmakuLocal = hasOffline
+	return plan
 }
 
 func (engine *nativeEngine) nativeNextPlayback(ctx context.Context, session string) (nativePlan, error) {

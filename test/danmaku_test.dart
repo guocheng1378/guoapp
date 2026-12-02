@@ -175,29 +175,38 @@ void main() {
   );
 
   test(
-    'local playback and unsupported sessions make no danmaku requests',
+    'local playback with danmaku id loads like online, without id stays silent',
     () async {
       final repository = DanmakuFixtureRepository();
       final controller = DanmakuController(repository);
       addTearDown(controller.dispose);
-      for (final plan in [
-        const PlaybackPlan(
-          url: 'file:///synthetic.mp4',
-          local: true,
-          session: 'local',
-          danmakuId: '1001',
-        ),
-        const PlaybackPlan(
-          url: 'https://media.example.test/other.mp4',
-          session: 'other',
-        ),
-      ]) {
-        controller.setPlan(plan);
-        updateDanmaku(controller);
-        expect(controller.visible, isFalse);
-      }
+      // 本地播放现在也支持弹幕：核心侧给本地计划挂会话（离线缓存优先），
+      // 带 danmakuId 的本地计划要照常发请求。
+      final local = const PlaybackPlan(
+        url: 'file:///synthetic.mp4',
+        local: true,
+        session: 'local',
+        danmakuId: '1001',
+      );
+      controller.setPlan(local);
+      updateDanmaku(controller);
       await flushDanmaku();
-      expect(repository.danmakuCalls, isEmpty);
+      expect(repository.danmakuCalls, isNotEmpty);
+      expect(repository.danmakuCalls.single.plan.danmakuId, '1001');
+      repository.danmakuCalls.single.result.complete(
+        DanmakuFixtureRepository.page(repository.danmakuCalls.single),
+      );
+      await flushDanmaku();
+      // 不带 danmakuId 的会话依旧静默：本集确实没有弹幕可载。
+      final silent = const PlaybackPlan(
+        url: 'https://media.example.test/other.mp4',
+        session: 'other',
+      );
+      controller.setPlan(silent);
+      updateDanmaku(controller);
+      await flushDanmaku();
+      expect(controller.visible, isFalse);
+      expect(controller.status, '本集暂不支持弹幕');
     },
   );
 

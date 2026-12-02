@@ -11,7 +11,7 @@ package core
 // 不迁：cencLayout/cencBytes（portapi-cenc-rs 已覆盖）、duanjuDo/duanjuJSON/
 // duanjuCachedToken（网络与注册表运行时）、setAppConfigSourceURL
 // （portapi-config-source-rs 已覆盖）。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 桥接口径：
 //   - 布尔导出统一输出 "true"/"false" 字符串。

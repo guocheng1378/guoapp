@@ -1,6 +1,6 @@
 package core
 
-// 迁移试点导出包装，仅本地副本不入库。
+// 迁移试点导出包装，录制包装，已随仓库入库。
 
 // PortNativePruneAdSegments 包装 nativePruneAdSegments。
 func PortNativePruneAdSegments(lines []string, base string) []string {

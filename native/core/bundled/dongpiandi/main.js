@@ -4,16 +4,18 @@
 //   payload = `${METHOD}\n${pathWithQuery}\n${timestamp}\n${nonce}`
 //   signature = hex(HMAC-SHA256(KEY, payload))
 // 固定请求头：x-ai-movie-timestamp/nonce/signature/site-host。
-// 官方线的 resolve:// 票据需匿名会话（POST /v1/users/anonymous 的 set-cookie）
-// 后再 POST /v1/playback/resolve-line?view=full 兑换真实直链。
+// 官方线的 resolve:// 票据需服务端会话（账号密码登录优先，游客会话兜底，
+// POST /v1/users/anonymous 种 ai_movie_session cookie），会话过期自动重建
+// 重试一次，再 POST /v1/playback/resolve-line?view=full 兑换真实直链。
 
 var SIGN_KEY = '8b9a908a05eac640e1ee06f52acaa741bfe4ba9e004eeffdbeb635e532e06666';
 var SITE_HOST = 'dongpiandi.ai';
 var UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15';
 var CHANNEL = '真果·鉴';
 var PAGE_SIZE = 20;
-var ANON_STATE = 'dp.anon';
 var COOKIE_STATE = 'dp.cookie';
+var SESSION_STATE = 'dp.session';
+var ACCOUNT_STATE = 'dp.acct';
 var LINE_TTL_MS = 20 * 60 * 1000;
 var LINE_STATE_PREFIX = 'dp.lines.';
 // 线路面板与起播线路表的上限：官方线优先，按分值取前 N 条。全量拉线
@@ -22,8 +24,8 @@ var ROUTE_LIMIT = 5;
 
 var lineCache = {};       // episodeID -> { lines, tickets, at, complete }
 var ticketCache = {};     // episodeID -> resolve:// ticket line
-var anonReady = false;
-var anonTried = false;
+var sessionReady = false; // 进程内会话就绪标志（落盘会话重启后经 ensureSession 复认）
+var loginTried = false;   // 进程内登录尝试标志：失败不固化，避免每次兑票都打登录接口
 
 // ---------------------------------------------------------------- 基础工具
 
@@ -122,6 +124,81 @@ function saveCookie(jar) {
   scStateSave(COOKIE_STATE, jar);
 }
 
+// ---------------------------------------------------------------- 会话管理
+
+// 会话模式落盘（dp.session）：account=登录会话（配额更高）、anon=游客会话。
+// 账号凭据落盘（dp.acct）仅存本机模块状态，不进备份明文、不上报。
+function sessionState() {
+  return scStateLoad(SESSION_STATE);
+}
+
+function saveSessionState(state) {
+  scStateSave(SESSION_STATE, state || {});
+}
+
+function loadAccount() {
+  return scStateLoad(ACCOUNT_STATE);
+}
+
+function saveAccount(acct) {
+  scStateSave(ACCOUNT_STATE, acct || {});
+}
+
+// 清掉会话与 cookie（保留账号凭据），下次按凭据重建：有凭据走登录，没有走游客。
+function resetSession() {
+  saveCookie({});
+  saveSessionState({});
+  sessionReady = false;
+  loginTried = false;
+}
+
+// 账号密码登录：成功后会话 cookie 进 jar、凭据落盘。服务端 200 带 error 或
+// 非 2xx 都算失败，由调用方决定回落策略。
+function loginWithAccount(account, password) {
+  var ack = apiPost('/v1/users/password/login', { account: account, password: password }, false);
+  if (ack && ack.error) {
+    var reason = ack.error.code || ack.error.message || '未知错误';
+    throw new Error('真果·鉴：登录失败（' + truncate(reason, 120) + '）');
+  }
+  saveAccount({ account: account, password: password });
+  saveSessionState({ mode: 'account', account: account });
+  sessionReady = true;
+  return true;
+}
+
+// 确保可用会话：落盘会话仍在（cookie jar 非空）直接复用；存有凭据先试登录
+//（配额更高），失败回落游客；都没有则注册匿名游客会话。惰性一次，
+// 失败不固化（下次重试）。会话过期由兑票重试兜底（见 redeemTicket）。
+function ensureSession() {
+  if (sessionReady) return true;
+  var mode = text(sessionState().mode);
+  if ((mode === 'account' || mode === 'anon') && cookieHeader() !== '') {
+    sessionReady = true;
+    return true;
+  }
+  if (!loginTried) {
+    loginTried = true;
+    var acct = loadAccount();
+    var user = trim(acct.account);
+    var pass = trim(acct.password);
+    if (user !== '' && pass !== '') {
+      try {
+        loginWithAccount(user, pass);
+        return true;
+      } catch (e) { /* 登录失败回落游客 */ }
+    }
+  }
+  try {
+    var aid = host.hexEncode(host.randomBytes(8));
+    apiPost('/v1/users/anonymous', { anonymous_id: 'web_' + aid }, false);
+    saveSessionState({ mode: 'anon', account: '' });
+    sessionReady = true;
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
 // request(method, path, params, body, withCookie) -> { status, body, headers }
 // 统一构造签名头、UA、Origin/Referer；带 cookie 时附加匿名会话。
 function request(method, path, params, body, withCookie) {
@@ -179,21 +256,6 @@ function apiGet(path, params, withCookie) {
 
 function apiPost(path, body, withCookie) {
   return request('POST', path, null, body, withCookie);
-}
-
-// 匿名会话：官方线兑换要求服务端会话。惰性建号一次，失败不固化（下次重试）。
-function ensureAnonymous() {
-  if (anonReady) return true;
-  if (anonTried && !anonReady) return false;
-  anonTried = true;
-  try {
-    var aid = host.hexEncode(host.randomBytes(8));
-    apiPost('/v1/users/anonymous', { anonymous_id: 'web_' + aid }, false);
-    anonReady = true;
-    return true;
-  } catch (e) {
-    return false;
-  }
 }
 
 // ---------------------------------------------------------------- 字段映射
@@ -438,6 +500,15 @@ function lineHostLabel(url) {
 
 function lineQuality(label) {
   var s = text(label);
+  // 4K/2K：K 后缀画质先行识别（4K=2160、2K=1440）。「4K-官方X」这类
+  // label 不带 P，漏识别会让 4K 线画质分归零——排序垫底、热切换
+  // 与面板画质档全错位（真机反馈「4K 线没显示」的成因之一）。
+  var kMatch = s.match(/(\d{1,2})\s*[kK]/);
+  if (kMatch) {
+    var kValue = parseInt(kMatch[1], 10);
+    if (kValue === 4) return 2160;
+    if (kValue === 2) return 1440;
+  }
   for (var i = 0; i < s.length; i++) {
     if (s.charAt(i) !== 'p' && s.charAt(i) !== 'P') continue;
     var j = i - 1;
@@ -463,15 +534,28 @@ function lineToMedia(line) {
   };
 }
 
-// 兑换单条 resolve:// 票据线。失败返回 null（不连累同剧其它集）。
-function redeemTicket(line) {
+// 会话过期哨兵：兑票遇 playback_user_session_required 时返回，
+// redeemTicket 据此重建会话再试一次（学 Python 脚本 _resolve_line 的做法）。
+var SESSION_EXPIRED = { session: true };
+
+// 从响应 error 字段提取错误码（兼容字符串与 {code}/{message} 对象两种形态）。
+function errorText(err) {
+  if (!err) return '';
+  if (typeof err === 'string') return trim(err);
+  return text(err.code) || text(err.message) || '';
+}
+
+// 兑换单条 resolve:// 票据线（单次尝试）。失败返回 null（不连累同剧其它集）；
+// 会话过期返回 SESSION_EXPIRED 交由 redeemTicket 重建会话重试。
+function redeemTicketAttempt(line) {
   var url = trim(line.url);
   if (url.indexOf('resolve://') !== 0) return null;
   var ticket = url.slice('resolve://'.length);
   if (ticket === '') return null;
-  if (!ensureAnonymous()) return null;
+  if (!ensureSession()) return null;
   try {
     var ack = apiPost('/v1/playback/resolve-line?view=full', { ticket: ticket }, true);
+    if (errorText(ack && ack.error) === 'playback_user_session_required') return SESSION_EXPIRED;
     var redeemed = ack && ack.line;
     if (!redeemed) return null;
     var mediaUrl = trim(redeemed.url);
@@ -486,8 +570,34 @@ function redeemTicket(line) {
     out.preference_weight = line.preference_weight;
     return out;
   } catch (e) {
+    // 非 2xx 时 request() 把响应体带进报错文案，一并识别过期码。
+    if (text(e && e.message).indexOf('playback_user_session_required') >= 0) return SESSION_EXPIRED;
     return null;
   }
+}
+
+// 兑换单条 resolve:// 票据线。失败返回 null（不连累同剧其它集）；
+// 会话过期（playback_user_session_required）时清掉旧会话重建
+//（有凭据走登录，没有走游客）再试一次——此前会话一旦过期，
+// 兑票静默失败直到重启 App 才能恢复。
+function redeemTicket(line) {
+  var out = redeemTicketAttempt(line);
+  if (out !== SESSION_EXPIRED) return out;
+  resetSession();
+  if (!ensureSession()) return null;
+  out = redeemTicketAttempt(line);
+  return out === SESSION_EXPIRED ? null : out;
+}
+
+// 面板兑票顺序：站点勾选线最优先（面板保留站点推荐的那条），其余按
+// 画质降序、再按站点权重。只影响兑票先后，不改变线路展示排序——
+// 展示序由 lineScore 与 App 侧的官方组画质排序共同决定。
+function ticketRedeemOrder(a, b) {
+  var sa = !!((a || {}).selected), sb = !!((b || {}).selected);
+  if (sa !== sb) return sa ? -1 : 1;
+  var qa = lineQuality(lineLabel(a)), qb = lineQuality(lineLabel(b));
+  if (qa !== qb) return qb - qa;
+  return lineScore(b) - lineScore(a);
 }
 
 // resolveLinesSet(episodeToken, full) -> { lines, tickets, redeemed, complete, ticketLines }
@@ -510,7 +620,12 @@ function resolveLinesSet(episodeToken, mode) {
     line.official = false;
     lines.push(line);
   }
-  tickets.sort(function (a, b) { return lineScore(b) - lineScore(a); });
+  // 面板模式（full）兑票按画质优先：站点权重把 4K 票排末位（如 992/999），
+  // 预算只有 ROUTE_LIMIT 条时 4K 永远兑不到——线路面板与画质档就少了 4K
+  //（真机反馈「4K 不出来」的根因）。勾选线仍最优先，保证面板里有站点
+  // 推荐的那条；起播模式维持权重序，默认地址不变。
+  if (mode === 'full') tickets.sort(ticketRedeemOrder);
+  else tickets.sort(function (a, b) { return lineScore(b) - lineScore(a); });
   var budget = mode === 'start' ? (lines.length > 0 ? 0 : 1) : ROUTE_LIMIT;
   var redeemed = 0;
   var pending = [];
@@ -949,12 +1064,15 @@ function routes(task) {
 }
 
 // 补兑遗留票据：官方线分值最高，补满 ROUTE_LIMIT 条官方线即停；
-// 仍失败的票据留在 pending，下次面板打开再试。
+// 仍失败的票据留在 pending，下次面板打开再试。补兑顺序同样按画质优先
+//（ticketRedeemOrder）——起播快速路径留下的 pending 若按权重序补兑，
+// 4K 票照样排末位轮不到。
 function redeemPending(set) {
   var officials = 0;
   for (var i = 0; i < set.lines.length; i++) {
     if (set.lines[i].official) officials++;
   }
+  set.pending.sort(ticketRedeemOrder);
   var failed = [];
   while (set.pending.length > 0 && officials < ROUTE_LIMIT) {
     var ticket = set.pending.shift();
@@ -1125,6 +1243,49 @@ function danmaku(series, video, startMS, durationMS) {
   return { episodeId: video, items: pageItems, startMs: start, nextMs: next, total: items.length };
 }
 
+// ---------------------------------------------------------------- 账号（登录）
+
+// account(command, payload)：站源账号能力（对齐核心 app_source_account.go 契约，
+// command ∈ info/login/logout/captcha）。登录走 POST /v1/users/password/login
+//（body {account, password}，无验证码、不需要滑块），成功后会话 cookie 进 jar、
+// 凭据只落本机模块状态（dp.acct），不进备份明文、不上报。
+function account(command, payload) {
+  var action = trim(command).toLowerCase();
+  var input = payload || {};
+  if (action === 'info') {
+    var state = sessionState();
+    var loggedIn = text(state.mode) === 'account' && cookieHeader() !== '';
+    return {
+      loggedIn: loggedIn,
+      guest: text(state.mode) === 'anon',
+      name: loggedIn ? text(state.account) : '',
+      hint: loggedIn ? '' : '登录后官方线路配额更高；没有账号也可以直接用游客会话观看。',
+      registerUrl: '',
+      captcha: '',
+      fields: [
+        { key: 'account', label: '账号', type: 'text', required: true },
+        { key: 'password', label: '密码', type: 'password', required: true }
+      ]
+    };
+  }
+  if (action === 'login') {
+    var user = trim(input.account || input.identifier);
+    var pass = text(input.password);
+    if (user === '' || pass === '') throw new Error('真果·鉴：请填写账号和密码');
+    loginWithAccount(user, pass);
+    return account('info');
+  }
+  if (action === 'logout') {
+    saveAccount({});
+    resetSession();
+    return account('info');
+  }
+  if (action === 'captcha') {
+    throw new Error('真果·鉴：本站源登录无需验证码');
+  }
+  throw new Error('真果·鉴：未知账号动作 ' + action);
+}
+
 module.exports = {
   categories: categories,
   catalogPage: catalogPage,
@@ -1139,7 +1300,8 @@ module.exports = {
   homeCalendar: homeCalendar,
   skipPreset: skipPreset,
   danmakuIds: danmakuIds,
-  danmaku: danmaku
+  danmaku: danmaku,
+  account: account
 };
 
 // === session-core.begin v1 ===

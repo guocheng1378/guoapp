@@ -12,6 +12,7 @@ import 'floating_card.dart';
 import 'glass.dart';
 import 'local_store.dart';
 import 'local_media_screen.dart';
+import 'media_pipeline.dart';
 import 'models.dart';
 import 'player_screen.dart';
 import 'remote_widgets.dart';
@@ -250,6 +251,113 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
       _message(_updater.error ?? _updater.status);
       await _refresh();
     }
+  }
+
+  /// 解析一集的时长：优先用任务记录，缺失时打开本地播放会话探测。
+  Future<int> _resolveJobDurationMs(DownloadJob job) async {
+    if (job.durationMs > 0) return job.durationMs;
+    final plan = await widget.repository.localPlayback(job.drama, job.episode);
+    if (plan == null) {
+      throw AppFailure('第 ${job.episode.number} 集本地文件不可用');
+    }
+    try {
+      final probe = await FFmpegExecutor().probe(plan.url);
+      if (probe.duration > 0) return (probe.duration * 1000).round();
+      throw AppFailure('无法读取第 ${job.episode.number} 集时长');
+    } finally {
+      // 探测用的本地会话用完即还，避免占着播放通道。
+      if (plan.session.isNotEmpty) {
+        unawaited(widget.repository.release(plan.session));
+      }
+    }
+  }
+
+  /// 手动补缓存所选任务的离线弹幕：带进度对话框逐集拉取，结束给汇总。
+  /// 对齐上游 #263 的「仅补未缓存 / 全部更新」交互，这里简化为按所选
+  /// 任务执行（已缓存的集由核心侧覆盖更新）。
+  Future<void> _cacheDanmaku(Iterable<DownloadJob> source) async {
+    if (_busy || !_allowed) return;
+    // 只处理已下载的任务：未完成的集没有本地文件，弹幕也无从按时间切片。
+    final jobs = source.where((job) => job.completed).toList();
+    if (jobs.isEmpty) {
+      _message('没有已下载的任务可缓存弹幕');
+      return;
+    }
+    final messenger = ScaffoldMessenger.of(context);
+    final navigator = Navigator.of(context, rootNavigator: true);
+    setState(() {
+      _busy = true;
+      _stopBatch = false;
+      _retryCommand = null;
+    });
+    final progress = ValueNotifier(0);
+    var stopped = false;
+    showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => PopScope(
+        canPop: false,
+        child: AlertDialog(
+          title: const Text('缓存弹幕'),
+          content: ValueListenableBuilder(
+            valueListenable: progress,
+            builder: (context, count, _) => Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text('已处理 $count / ${jobs.length} 集'),
+                const SizedBox(height: 16),
+                LinearProgressIndicator(value: count / jobs.length),
+              ],
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => stopped = true,
+              child: const Text('停止'),
+            ),
+          ],
+        ),
+      ),
+    );
+    var succeeded = 0;
+    var totalItems = 0;
+    final failures = <String>[];
+    for (final job in jobs) {
+      if (stopped || !mounted || !_allowed) break;
+      try {
+        final durationMs = await _resolveJobDurationMs(job);
+        if (stopped) break;
+        totalItems += await widget.repository.cacheDownloadDanmaku(
+          job.id,
+          durationMs: durationMs,
+        );
+        succeeded++;
+      } catch (error) {
+        failures.add(friendlyError(error));
+      }
+      progress.value++;
+    }
+    navigator.pop();
+    progress.dispose();
+    if (mounted) {
+      setState(() {
+        _busy = false;
+        _operation = '';
+      });
+    }
+    await _refresh();
+    messenger.showSnackBar(
+      SnackBar(
+        content: Text(
+          stopped
+              ? '已停止，已缓存 $succeeded 集弹幕（共 $totalItems 条）'
+              : failures.isEmpty
+              ? '已缓存 $succeeded 集弹幕，共 $totalItems 条'
+              : '已缓存 $succeeded 集，${failures.length} 集失败：${failures.first}',
+        ),
+      ),
+    );
   }
 
   Future<void> _play(DownloadJob job) async {
@@ -497,6 +605,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
               _update(collection.drama);
             } else if (value == 'select') {
               _select(collection.jobs);
+            } else if (value == 'danmaku') {
+              _cacheDanmaku(collection.jobs);
             } else {
               _batch(value, collection.jobs);
             }
@@ -507,6 +617,7 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
               enabled: !_updater.busy,
               child: const Text('更新本剧 · 补充新增与缺失'),
             ),
+            const PopupMenuItem(value: 'danmaku', child: Text('缓存本合集弹幕')),
             const PopupMenuItem(value: 'select', child: Text('选择本合集')),
             const PopupMenuItem(value: 'pause', child: Text('暂停本合集')),
             const PopupMenuItem(value: 'resume', child: Text('继续 / 重试本合集')),
@@ -560,6 +671,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                     onSelected: (value) {
                       if (value == 'play') {
                         _play(job);
+                      } else if (value == 'danmaku') {
+                        _cacheDanmaku([job]);
                       } else {
                         _batch(value, [job]);
                       }
@@ -567,6 +680,11 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                     itemBuilder: (_) => [
                       if (job.completed)
                         const PopupMenuItem(value: 'play', child: Text('本地播放')),
+                      if (job.completed)
+                        const PopupMenuItem(
+                          value: 'danmaku',
+                          child: Text('缓存弹幕'),
+                        ),
                       if (job.active)
                         const PopupMenuItem(value: 'pause', child: Text('暂停')),
                       if (job.resumable)
@@ -628,6 +746,12 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                         ),
                   child: Text(entry.value),
                 ),
+              TextButton(
+                onPressed: _selected.isEmpty
+                    ? null
+                    : () => _cacheDanmaku(_selectedJobs),
+                child: const Text('缓存弹幕'),
+              ),
               if (_retryCommand != null)
                 FilledButton(
                   onPressed: () => _batch(
@@ -724,6 +848,12 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
             icon: AppIcon(AppIcons.cloudDownload),
             enabled: !_updater.busy,
           ),
+          TelevisionAction(
+            value: 'danmaku',
+            label: '缓存弹幕',
+            description: '为已下载分集补齐离线弹幕',
+            icon: AppIcon(AppIcons.danmaku),
+          ),
           const TelevisionAction(
             value: 'select',
             label: '选择本合集',
@@ -765,6 +895,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
       await _update(collection.drama);
     } else if (value == 'select') {
       _select(collection.jobs);
+    } else if (value == 'danmaku') {
+      await _cacheDanmaku(collection.jobs);
     } else {
       await _batch(value, collection.jobs);
     }
@@ -781,6 +913,13 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
               value: 'play',
               label: '本地播放',
               icon: AppIcon(AppIcons.playCircle),
+            ),
+          if (job.completed)
+            const TelevisionAction(
+              value: 'danmaku',
+              label: '缓存弹幕',
+              description: '拉取本集离线弹幕',
+              icon: AppIcon(AppIcons.danmaku),
             ),
           if (job.active)
             const TelevisionAction(
@@ -811,6 +950,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
     if (value == null || !mounted) return;
     if (value == 'play') {
       await _play(job);
+    } else if (value == 'danmaku') {
+      await _cacheDanmaku([job]);
     } else {
       await _batch(value, [job]);
     }
@@ -918,6 +1059,12 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
           '保留视频',
           AppIcon(AppIcons.archive),
           _selected.isEmpty ? null : () => _batch('archive', _selectedJobs),
+        ),
+        (
+          'danmaku',
+          '缓存弹幕',
+          AppIcon(AppIcons.danmaku),
+          _selected.isEmpty ? null : () => _cacheDanmaku(_selectedJobs),
         ),
         (
           'remove',

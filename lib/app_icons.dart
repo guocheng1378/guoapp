@@ -95,6 +95,7 @@ class AppIcons {
   static const String premium = 'premium';
   static const String pin = 'pin';
   static const String offlinePin = 'offline-pin';
+  static const String danmaku = 'danmaku';
 
   // 下载与文件
   static const String download = 'download';

@@ -1,8 +1,8 @@
 {
   "id": "dongpiandi",
   "name": "真果·鉴",
-  "version": "1.6.1",
-  "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设）",
+  "version": "1.6.2",
+  "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 会话过期重试 + 面板画质优先兑票）",
   "runtime": "js",
   "api": 1,
   "main": "main.js",
@@ -20,7 +20,8 @@
     "routes",
     "homefeed",
     "calendar",
-    "skippreset"
+    "skippreset",
+    "account"
   ],
   "adult": true,
   "category": "video",

@@ -140,6 +140,9 @@ type nativeInput struct {
 	WebDAV     json.RawMessage `json:"webdav"`
 	// Address：模块安装直链（prepareModule 用）。
 	Address string `json:"address,omitempty"`
+	// Account 是站源账号动作的透传载荷（登录表单、验证码轨迹、验证码场景等），
+	// 核心不理解其结构，原样交给模块的 account 函数（见 app_source_account.go）。
+	Account json.RawMessage `json:"account,omitempty"`
 }
 
 type nativeCatalogResult struct {
@@ -156,6 +159,7 @@ type nativePlan struct {
 	ExpiresAt       int64  `json:"expiresAt,omitempty"`
 	PrefetchedBytes int64  `json:"prefetchedBytes,omitempty"`
 	DanmakuID       string `json:"danmakuId,omitempty"`
+	DanmakuLocal    bool   `json:"danmakuLocal,omitempty"`
 	// 社区跳过预设（秒，真果·鉴下发）：片头结束位置 / 片尾起点距结尾。
 	// 0 表示站源未下发，播放器按既有手动标定逻辑处理。
 	SkipIntroSeconds        int               `json:"skipIntroSeconds,omitempty"`
@@ -180,7 +184,10 @@ type nativeEngine struct {
 	lan        *nativeLANServer
 	settingsMu sync.Mutex
 	settings   nativeResourceSettings
-	readMu     sync.Mutex
+	// installIDMu 串行化安装标识的读改写：并发首启时避免各自生成不同 id
+	// 互相覆盖（游客注册依赖它稳定，见 app_source_account.go）。
+	installIDMu sync.Mutex
+	readMu      sync.Mutex
 	reads      map[string]nativeReadRequest
 	readCount  int
 	work       map[string]bool
@@ -611,6 +618,9 @@ func nativeDispatch(input nativeInput) (any, error) {
 	duration := 60 * time.Second
 	if input.Action == "moveDownloads" {
 		duration = 10 * time.Minute
+	} else if input.Action == "cacheDownloadDanmaku" {
+		// 整集弹幕逐页拉取（页间限速），给足两分钟。
+		duration = 2 * time.Minute
 	} else if input.Action == "danmaku" {
 		duration = 10 * time.Second
 	} else if input.Action == "preload" {
@@ -761,6 +771,14 @@ func nativeDispatch(input nativeInput) (any, error) {
 		return map[string]string{"directory": root, "leftover": leftover}, nil
 	case "storage":
 		return engine.storage()
+	// installId：游客注册用的本机安装标识（32 位十六进制，落盘复用）。
+	case "installId":
+		id, err := engine.installID()
+		return map[string]string{"id": id}, err
+	// sourceAccount：站源账号动作（info/captcha/login/logout），原样转发给
+	// 模块的 account 函数；模块没提供账号能力时报「模块未提供该能力」。
+	case "sourceAccount":
+		return engine.sourceAccount(ctx, canonicalProviderSource(input.Source), input.Command, input.Account)
 	case "moveDownloads":
 		if err := engine.moveDownloads(ctx, input.Directory); err != nil {
 			return nil, err
@@ -781,8 +799,13 @@ func nativeDispatch(input nativeInput) (any, error) {
 		return map[string]int{"added": added}, err
 	case "controlDownloads":
 		return true, engine.downloads.control(input.JobID, input.Command)
+	case "cacheDownloadDanmaku":
+		return engine.cacheDownloadDanmaku(ctx, input.JobID, input.DurationMS)
 	case "localPlayback":
 		plan, _, err := engine.downloads.localPlan(input.Drama.ID, input.Index)
+		if err == nil {
+			plan = engine.attachLocalPlayback(ctx, plan, input.Drama.ID, input.Index)
+		}
 		return plan, err
 	case "catalog":
 		return engine.nativeCatalog(ctx, input)
@@ -1168,6 +1191,9 @@ func (engine *nativeEngine) nativeResolve(ctx context.Context, input nativeInput
 	if !input.Force && engine.downloads != nil {
 		if plan, found, err := engine.downloads.localPlan(input.Drama.ID, input.Index); found || err != nil {
 			if input.Action != "prepareHandoff" || !errors.Is(err, errNativeLocalFile) {
+				if err == nil {
+					plan = engine.attachLocalPlayback(ctx, plan, input.Drama.ID, input.Index)
+				}
 				return plan, err
 			}
 		}

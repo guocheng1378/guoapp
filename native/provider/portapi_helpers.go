@@ -4,7 +4,7 @@ import "encoding/json"
 
 // 迁移试点导出包装（provider/helpers.go 纯函数集群）：把 helpers.go 中
 // 不依赖注册表运行时状态的纯函数包成导出形式供 rust-anything 识别。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 依赖说明：
 //   - 桥接层不支持 any / map[string]any 参数，凡原始签名含 any 的函数

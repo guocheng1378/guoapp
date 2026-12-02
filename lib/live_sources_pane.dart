@@ -9,9 +9,7 @@ import 'tvbox_import.dart';
 
 /// 自定义直播源管理面板：通过统一对话框添加直播订阅与站源、设置 EPG。
 ///
-/// 同时被两处复用：
-///  - 独立「直播源管理」页（[LiveSourcesScreen]）；
-///  - 「内置站源」页里的「自定义直播源」分区（compact 模式）。
+/// 「内置站源」页里的「自定义直播源」分区以 compact 模式复用本面板；
 /// 逻辑只有一份，避免两处 UI 行为分叉。
 class LiveSourcesPane extends StatefulWidget {
   const LiveSourcesPane({

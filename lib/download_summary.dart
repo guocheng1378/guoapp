@@ -6,6 +6,8 @@ import 'package:flutter/foundation.dart';
 
 import 'core_bridge.dart';
 import 'local_store.dart';
+import 'media_pipeline.dart';
+import 'models.dart';
 import 'motion.dart';
 
 /// 下载完成/失败的全局汇总。
@@ -40,6 +42,11 @@ class DownloadSummary extends ChangeNotifier {
   // 已计过数的事件：无论完成还是失败，一个任务只计一次首个终态事件，
   // 防止「失败→重试→完成」被反复累计。
   final _counted = <String>{};
+
+  // 离线弹幕自动补缓存：下载完成且偏好开启的任务进入串行队列，
+  // 逐个解析时长后调用核心缓存；失败静默，下载页手动入口可重试。
+  final _danmakuQueue = <DownloadJob>[];
+  bool _danmakuPumping = false;
 
   /// 自上次 [markSeen] 以来的完成数。
   int completed = 0;
@@ -131,6 +138,7 @@ class DownloadSummary extends ChangeNotifier {
             failed += job.state == 'failed' ? 1 : 0;
             _counted.add(job.id);
             changed = true;
+            _maybeQueueDanmaku(job);
           }
           continue;
         }
@@ -139,6 +147,7 @@ class DownloadSummary extends ChangeNotifier {
           completed++;
           _counted.add(job.id);
           changed = true;
+          _maybeQueueDanmaku(job);
         } else if (job.state == 'failed' && previous != 'failed') {
           failed++;
           _counted.add(job.id);
@@ -166,6 +175,71 @@ class DownloadSummary extends ChangeNotifier {
     }
   }
 
+  /// 下载完成且偏好开启时入队自动补缓存；测试环境跳过（fake 仓库没有
+  /// 真实本地文件，探测只会白跑，还会拖慢用例）。
+  void _maybeQueueDanmaku(DownloadJob job) {
+    if (Motion.inTest || !job.completed || job.danmakuCached) return;
+    final store = _store;
+    if (store == null || !store.downloadPreferences.downloadDanmaku) return;
+    if (!_danmakuQueue.any((entry) => entry.id == job.id)) {
+      _danmakuQueue.add(job);
+    }
+    unawaited(_pumpDanmakuQueue());
+  }
+
+  /// 串行消费补缓存队列：一次只处理一集，避免并发探测挤占解码器。
+  Future<void> _pumpDanmakuQueue() async {
+    final repository = _repository;
+    if (_danmakuPumping || repository == null) return;
+    _danmakuPumping = true;
+    try {
+      while (_danmakuQueue.isNotEmpty) {
+        final job = _danmakuQueue.removeAt(0);
+        await _cacheDanmakuQuietly(repository, job);
+      }
+    } finally {
+      _danmakuPumping = false;
+    }
+  }
+
+  /// 静默补缓存一集：任务被清理/已缓存则跳过，时长缺失时用本地文件
+  /// 探测兜底；任何失败都不打扰用户（自动补缓存是尽力而为）。
+  Future<void> _cacheDanmakuQuietly(
+    AppRepository repository,
+    DownloadJob job,
+  ) async {
+    try {
+      // 重新拉取最新任务状态：入队到执行之间任务可能已被删除或手动补过。
+      final current = (await repository.downloads())
+          .where((entry) => entry.id == job.id)
+          .firstOrNull;
+      if (current == null || !current.completed || current.danmakuCached) {
+        return;
+      }
+      var durationMs = current.durationMs;
+      if (durationMs <= 0) {
+        final plan = await repository.localPlayback(
+          current.drama,
+          current.episode,
+        );
+        if (plan == null) return;
+        try {
+          final probe = await FFmpegExecutor().probe(plan.url);
+          if (probe.duration <= 0) return;
+          durationMs = (probe.duration * 1000).round();
+        } finally {
+          // 探测用的本地会话用完即还，避免占着播放通道。
+          if (plan.session.isNotEmpty) {
+            unawaited(repository.release(plan.session));
+          }
+        }
+      }
+      await repository.cacheDownloadDanmaku(current.id, durationMs: durationMs);
+    } catch (_) {
+      // 静默：失败留给下载页手动「缓存弹幕」重试。
+    }
+  }
+
   /// 测试辅助：解除绑定并清空全部状态（含停掉定时器）。
   @visibleForTesting
   void unbind() {
@@ -175,6 +249,7 @@ class DownloadSummary extends ChangeNotifier {
     _store = null;
     _watching = false;
     _ticking = false;
+    _danmakuQueue.clear();
     _epoch = -1;
     _resetForEpoch();
   }

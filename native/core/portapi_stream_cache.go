@@ -2,7 +2,7 @@ package core
 
 import "net/http"
 
-// 迁移试点导出包装，仅本地副本不入库。流缓存纯函数集群（app_stream_cache.go）。
+// 迁移试点导出包装，录制包装，已随仓库入库。流缓存纯函数集群（app_stream_cache.go）。
 
 // PortNativeCacheableAsset 包装 nativeCacheableAsset（整集预读资格判断）。
 func PortNativeCacheableAsset(data []byte, contentType string, address string) bool {

@@ -219,31 +219,38 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
     final sources = _visibleSources;
     // 用户定调（2026-11-18）：分组里的源按使用频率排，不再把某个源硬置顶。
     // 未使用过（次数 0）的源保持定义顺序，避免每次 build 时相互跳动。
+    // 管理员手动排序（sourceOrder 非空）优先：values 已按手动序输出，
+    // 分组内直接沿用过滤后的原序，使用频率排序与真果·鉴硬置顶都退位
+    // （对齐上游 guoapp #186：站源菜单跟随管理页拖动）。
     // 分组统一按 classKey 判定（含改分类覆盖）：与站源管理页四分类同口径，
     // 否则改完分类后菜单分组与管理页分区对不上。
+    final manual = widget.store.sourceOrder.isNotEmpty;
     final usage = widget.store.sourceUsage;
-    final huangguo = SourceSite.orderByUsage(
+    List<SourceSite> group(Iterable<SourceSite> items) => manual
+        ? items.toList()
+        : SourceSite.orderByUsage(items, usage);
+    final huangguo = group(
       sources.where((source) => source.classKey == 'huangguo'),
-      usage,
     );
     final rest = sources
         .where((source) => source.classKey != 'huangguo')
         .toList();
-    final shortDrama = SourceSite.orderByUsage(
+    final shortDrama = group(
       rest.where((source) => source.classKey == 'shortDrama'),
-      usage,
     );
-    final video = SourceSite.orderByUsage(
-      rest.where((source) => source.classKey == 'video'),
-      usage,
-    );
-    final local = SourceSite.orderByUsage(
+    final video = manual
+        ? rest.where((source) => source.classKey == 'video').toList()
+        : SourceSite.orderVideoGroup(
+            SourceSite.orderByUsage(
+              rest.where((source) => source.classKey == 'video'),
+              usage,
+            ),
+          );
+    final local = group(
       rest.where((source) => source.classKey == 'local'),
-      usage,
     );
-    final adult = SourceSite.orderByUsage(
+    final adult = group(
       rest.where((source) => source.classKey == 'adult'),
-      usage,
     );
     return [
       if (shortDrama.isNotEmpty) SourceGroup('cat-short', '短剧类', shortDrama),

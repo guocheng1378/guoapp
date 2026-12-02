@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移录制包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移录制包装（录制包装，已随仓库入库）。
 // 覆盖 app_stream_diagnostics.go 诊断纯函数集群。
 // nativeLog/nativeLogError 是服务器方法（依赖 downloader 记录器），
 // nativeDiagnosticBody 是 io 包装，按范围跳过；mime.ParseMediaType 仅在

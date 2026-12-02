@@ -117,6 +117,21 @@ void main() {
     return true;
   }
 
+  /// 锁定态锁钮是否可点：自动隐藏后 IgnorePointer(ignoring) 包着它，
+  /// 轻触画面唤出后才恢复可点。
+  bool lockBtnInteractive(WidgetTester tester) {
+    final lock = find.byKey(const ValueKey('player-lock'));
+    if (lock.evaluate().isEmpty) return false;
+    final blockers = find.ancestor(
+      of: lock,
+      matching: find.byType(IgnorePointer),
+    );
+    for (final element in blockers.evaluate()) {
+      if ((element.widget as IgnorePointer).ignoring) return false;
+    }
+    return true;
+  }
+
   testWidgets('横屏锁定：控制栏不再出现、点画面不唤出、只留左中锁钮', (tester) async {
     // 短剧进入即竖屏全屏，再点竖屏下行的「横屏全屏」切到横屏版式
     //（原顶栏「转横屏」已随清理移除）。
@@ -147,18 +162,42 @@ void main() {
       reason: '锁定后控制栏立即收起',
     );
     expect(
-      find.byKey(const ValueKey('player-lock')),
-      findsOneWidget,
-      reason: '锁钮常驻，否则锁了就解不开',
+      lockBtnInteractive(tester),
+      isTrue,
+      reason: '锁定后锁钮先亮着',
+    );
+
+    // 对齐 HGhubX #380：锁定态锁钮 2.2s 无操作自动隐藏，轻触画面唤出。
+    await tester.pump(const Duration(milliseconds: 2300));
+    await settle(tester);
+    expect(
+      lockBtnInteractive(tester),
+      isFalse,
+      reason: '锁定态锁钮 2.2s 无操作自动隐藏',
     );
 
     await tapScreen(tester);
+    expect(
+      lockBtnInteractive(tester),
+      isTrue,
+      reason: '锁定态轻触画面重新唤出锁钮',
+    );
     expect(
       chromeVisible(tester, 'player-fullscreen-exit'),
       isFalse,
       reason: '锁定期间点画面不再唤出控制栏',
     );
 
+    await tester.pump(const Duration(milliseconds: 2300));
+    await settle(tester);
+    expect(
+      lockBtnInteractive(tester),
+      isFalse,
+      reason: '唤出后再次无操作仍会自动隐藏',
+    );
+
+    // 隐藏后先轻触唤出，再点锁钮解锁。
+    await tapScreen(tester);
     await tester.tap(find.byKey(const ValueKey('player-lock')));
     await settle(tester);
     expect(

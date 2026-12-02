@@ -1,6 +1,6 @@
 package core
 
-// 迁移试点导出包装，仅本地副本不入库。下载纯函数集群（app_downloads.go）。
+// 迁移试点导出包装，录制包装，已随仓库入库。下载纯函数集群（app_downloads.go）。
 
 // PortNativeDownloadID 包装 nativeDownloadID（下载任务 ID）。
 func PortNativeDownloadID(drama string, episode int) string {

@@ -1,7 +1,7 @@
 package core
 
 // portDrpyAESRun 是包装层的参数处理路径：逐字转写 aesCall 的 base64 解码、
-// mode/padding 默认值与块构造逻辑（仅本地副本，不入库），再调真实
+// mode/padding 默认值与块构造逻辑（录制包装，已随仓库入库），再调真实
 // drpyAESCBC/drpyAESECB。mode 由 ECB 标志区分（aesCall 的 switch）。
 
 import (

@@ -10,7 +10,7 @@ import (
 
 // 迁移试点导出包装（maccmsapi 纯解析函数集群）：把 maccmsapi.go 中不依赖
 // 网络与运行时状态的解析函数包成导出形式供 rust-anything 识别。
-// 仅本地副本，不入库。
+// 录制包装，已随仓库入库。
 //
 // 依赖说明：
 //   - dramas 依赖 Source.spec（只取 ID/Name）→ specID 入参；SourceName 依赖

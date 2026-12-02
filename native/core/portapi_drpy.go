@@ -1,6 +1,6 @@
 package core
 
-// 本文件为 rust-anything 迁移导出包装（仅本地副本，不入库）。
+// 本文件为 rust-anything 迁移导出包装（录制包装，已随仓库入库）。
 // 与被迁逻辑同包（package core），仅薄封装 Port* 导出。
 //
 // provider_drpy.go 的纯函数仅 AES 加解密集群（drpyAESCBC/drpyAESECB/drpyPad/

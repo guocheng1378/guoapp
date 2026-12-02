@@ -130,6 +130,7 @@ Future<TvboxImportOutcome> applyTvboxImport({
           typeId: site.typeId,
           headers: site.headers,
           script: body,
+          section: site.section,
         );
       } on TvboxConfigException catch (error) {
         errors.add('${site.name}：${error.message}');
@@ -167,6 +168,7 @@ Future<TvboxImportOutcome> applyTvboxImport({
         localPackage: plan.localPackage,
         rule: site.rule,
         script: site.script,
+        section: site.section,
       );
       addedIds.add(CustomSourceSpec.idFor(site.url));
       existing.add(site.url);
@@ -377,6 +379,8 @@ Future<TvboxSite> _resolveXbpqExtSite(
     typeId: site.typeId,
     headers: site.headers,
     rule: jsonEncode(ruleMap),
+    // 重建时保留分区覆盖：与 drpy 重建路径同口径，避免字段静默丢失。
+    section: site.section,
   );
 }
 
@@ -435,6 +439,7 @@ TvboxImportPlan? liveSubscriptionPlan(String url, {bool localPackage = false}) {
 TvboxImportPlan? cmsSitePlan(
   String url, {
   String category = 'shortDrama',
+  String section = '',
   TvboxNotice? notice,
   bool localPackage = false,
 }) {
@@ -451,6 +456,7 @@ TvboxImportPlan? cmsSitePlan(
         name: uri.host,
         url: CustomSourceSpec.normalizeUrl(trimmed),
         category: category,
+        section: section,
       ),
     ],
     notices: [
@@ -610,6 +616,10 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
   /// 单站点回落计划当前选中的内容分类。
   String _fallbackCategory = 'shortDrama';
 
+  /// 单站点回落计划当前选中的界面分区：''（按内容分类归类）或
+  /// 'huangguo'（强制黄果类分区），与站源管理页「修改分类」口径一致。
+  String _fallbackSection = '';
+
   @override
   void dispose() {
     _controller.dispose();
@@ -661,6 +671,7 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
         if (fallback != null) {
           _plan = fallback;
           _fallbackUrl = text;
+          _fallbackSection = '';
           _error = null;
         }
       }
@@ -681,6 +692,7 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
         if (fallback != null) {
           _plan = fallback;
           _fallbackUrl = text;
+          _fallbackSection = '';
           _error = null;
         } else {
           _plan = null;
@@ -768,14 +780,20 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
   }
 
   /// 单站点回落计划：预览区切换内容分类时按当前来源地址重建计划。
+  /// 选「黄果类」只改界面分区，底层内容类型保持当前 [_fallbackCategory]
+  /// 不变，与站源管理页「修改分类」的口径一致。
   void _setFallbackCategory(String category) {
     final url = _fallbackUrl;
     if (url == null) return;
-    final plan = cmsSitePlan(url, category: category);
+    final section = category == 'huangguo' ? 'huangguo' : '';
+    final effectiveCategory =
+        category == 'huangguo' ? _fallbackCategory : category;
+    final plan = cmsSitePlan(url, category: effectiveCategory, section: section);
     if (plan != null) {
       setState(() {
         _plan = plan;
-        _fallbackCategory = category;
+        _fallbackCategory = effectiveCategory;
+        _fallbackSection = section;
       });
     }
   }
@@ -874,6 +892,7 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
               style: const TextStyle(fontWeight: FontWeight.w600),
             ),
             // 单站点回落：识别出的站点默认归短剧类，这里允许改分类。
+            // 选项与站源管理页「修改分类」对齐：三种内容类型 + 黄果类分区。
             if (_fallbackUrl != null &&
                 plan.sites.length == 1 &&
                 plan.liveSources.isEmpty)
@@ -882,13 +901,20 @@ class _TvboxImportBodyState extends State<_TvboxImportBody> {
                 child: SegmentedButton<String>(
                   key: const ValueKey('tvbox-import-fallback-category'),
                   segments: [
-                    for (final item in CustomSourceSpec.categories)
+                    for (final item in [
+                      ...CustomSourceSpec.categories,
+                      'huangguo',
+                    ])
                       ButtonSegment(
                         value: item,
                         label: Text(CustomSourceSpec.categoryLabel(item)),
                       ),
                   ],
-                  selected: {plan.sites.first.category},
+                  selected: {
+                    _fallbackSection == 'huangguo'
+                        ? 'huangguo'
+                        : plan.sites.first.category,
+                  },
                   onSelectionChanged: (value) =>
                       _setFallbackCategory(value.first),
                 ),
