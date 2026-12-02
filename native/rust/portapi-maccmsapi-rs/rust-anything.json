@@ -1,0 +1,264 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "sources/maccmsapi/maccmsapi.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-maccmsapi-rs",
+  "exports": [
+    {
+      "name": "PortVodActors",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 22,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortVodActors(raw string) string"
+    },
+    {
+      "name": "PortVodTimeOnlineDate",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "rawJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortVodTimeOnlineDate(rawJSON string) string"
+    },
+    {
+      "name": "PortVodDurationSeconds",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 33,
+      "params": [
+        {
+          "name": "rawJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(float64)",
+      "prototype": "func PortVodDurationSeconds(rawJSON string) float64"
+    },
+    {
+      "name": "PortVodText",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 38,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortVodText(valueJSON string) string"
+    },
+    {
+      "name": "PortVodIDString",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 47,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortVodIDString(valueJSON string) string"
+    },
+    {
+      "name": "PortStripHTMLTags",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 56,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortStripHTMLTags(s string) string"
+    },
+    {
+      "name": "PortFirstMediaURL",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "play",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFirstMediaURL(play string) string"
+    },
+    {
+      "name": "PortSearchURL",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 62,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSearchURL(base, query string, page int) string"
+    },
+    {
+      "name": "PortCatalogURL",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 65,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "typeID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCatalogURL(base, typeID string, page int) string"
+    },
+    {
+      "name": "PortDramas",
+      "file": "sources/maccmsapi/portapi_maccmsapi.go",
+      "line": 70,
+      "params": [
+        {
+          "name": "decodedJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "specID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "channel",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDramas(decodedJSON, specID, channel string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

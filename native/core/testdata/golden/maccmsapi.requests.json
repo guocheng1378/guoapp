@@ -1,0 +1,45 @@
+{
+  "base": "https://replay.maccmsapi.test",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/api.php/provide/vod/?ac=list&pg=1",
+      "response": {
+        "status": 200,
+        "body": "{\"code\":1,\"page\":1,\"pagecount\":2,\"total\":2,\"list\":[{\"vod_id\":42,\"vod_name\":\"测试剧\",\"type_id\":12,\"type_name\":\"短剧\",\"vod_pic\":\"https://img.example/cover.jpg\",\"vod_content\":\"<p>简介&nbsp;正文</p>\",\"vod_remarks\":\"更新至3集\",\"vod_actor\":\"演员甲、演员乙\",\"vod_time\":\"2026-05-06 12:00:00\",\"vod_area\":\"内地\",\"vod_year\":2026,\"vod_score\":\"8.5\",\"vod_duration\":\"45:12\"},{\"vod_id\":43,\"vod_name\":\"第二部\",\"type_id\":13,\"type_name\":\"动漫\",\"vod_pic\":\"\",\"vod_content\":\"\",\"vod_remarks\":\"\",\"vod_time\":\"\"}]}"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api.php/provide/vod/?ac=list&pg=2",
+      "response": {
+        "status": 200,
+        "body": "{\"code\":1,\"page\":2,\"pagecount\":2,\"total\":2,\"list\":[]}"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api.php/provide/vod/?ac=list&t=12&pg=1",
+      "response": {
+        "status": 200,
+        "body": "{\"code\":1,\"page\":1,\"pagecount\":2,\"total\":2,\"list\":[{\"vod_id\":42,\"vod_name\":\"测试剧\",\"type_id\":12,\"type_name\":\"短剧\",\"vod_pic\":\"https://img.example/cover.jpg\",\"vod_content\":\"<p>简介&nbsp;正文</p>\",\"vod_remarks\":\"更新至3集\",\"vod_actor\":\"演员甲、演员乙\",\"vod_time\":\"2026-05-06 12:00:00\",\"vod_area\":\"内地\",\"vod_year\":2026,\"vod_score\":\"8.5\",\"vod_duration\":\"45:12\"}]}"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api.php/provide/vod/?ac=detail&ids=42",
+      "response": {
+        "status": 200,
+        "body": "{\"code\":1,\"pagecount\":1,\"total\":1,\"list\":[{\"vod_id\":42,\"vod_name\":\"测试剧\",\"type_id\":12,\"type_name\":\"短剧\",\"vod_pic\":\"https://img.example/cover.jpg\",\"vod_content\":\"<p>简介&nbsp;正文</p>\",\"vod_remarks\":\"更新至3集\",\"vod_actor\":\"演员甲、演员乙\",\"vod_time\":\"2026-05-06 12:00:00\",\"vod_area\":\"内地\",\"vod_year\":2026,\"vod_score\":\"8.5\",\"vod_duration\":\"45:12\",\"vod_play_from\":\"kankun$$$other\",\"vod_play_url\":\"第1集$https://cdn.example/a.m3u8#第2集$https://cdn.example/b.m3u8$$$第1集$https://site.example/play/1/1.html\"}]}"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "/api.php/provide/vod/?ac=list&wd=%E6%B5%8B%E8%AF%95&pg=1",
+      "response": {
+        "status": 200,
+        "body": "{\"code\":1,\"page\":1,\"pagecount\":1,\"total\":1,\"list\":[{\"vod_id\":99,\"vod_name\":\"搜索命中\",\"type_id\":12,\"type_name\":\"短剧\",\"vod_pic\":\"\",\"vod_content\":\"\",\"vod_remarks\":\"\",\"vod_time\":\"\"}]}"
+      }
+    }
+  ]
+}

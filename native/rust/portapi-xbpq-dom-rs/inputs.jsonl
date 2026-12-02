@@ -1,0 +1,222 @@
+{"fn": "PortXbpqParseSelector", "args": ["p:div.a"]}
+{"fn": "PortXbpqParseSelector", "args": ["jsoup:li.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:"]}
+{"fn": "PortXbpqParseSelector", "args": ["jsoup:"]}
+{"fn": "PortXbpqParseSelector", "args": [""]}
+{"fn": "PortXbpqParseSelector", "args": ["plain"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:"]}
+{"fn": "PortXbpqParseSelector", "args": ["P:div"]}
+{"fn": "PortXbpqParseSelector", "args": ["Jsoup:div"]}
+{"fn": "PortXbpqParseSelector", "args": ["p: div.a"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap > ul.list > li.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap ul.list li.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap>ul.list>li.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap  >   ul.list  >  li.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.a>span.b>li.c"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一,第二]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[不包含:广告]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一][不包含:广告]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一][包含:加粗]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[不包含:广告][不包含:第二]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含: ]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[未知:第一]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[包含:第一]]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:li.item[ 包含 :第一]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[unclosed"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.a[unclosed > span"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:   "]}
+{"fn": "PortXbpqParseSelector", "args": ["p:> >"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:>>"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[href]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[data-id=1]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[data-id='1']"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[data-id=\"1\"]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[data-id]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[href][data-id]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:a[data-id][href]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div#top"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div#top.wrap"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap#top.main"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:#top"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:.item"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:.item.on"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:DIV"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div."]}
+{"fn": "PortXbpqParseSelector", "args": ["p:.a#"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div##x"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.a.b.c#d#e"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[DATA-ID=1]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[ data-x = 1 ]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[data-x=`1`]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[data-x=``]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[data-x=']"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[data-x=\"\"]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[data-x=]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[ ]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div[包含:第一,第二][不包含:广告]"]}
+{"fn": "PortXbpqParseSelector", "args": ["p:div.wrap[包含:加粗]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div.a"]}
+{"fn": "PortXbpqParseSelectorPart", "args": [".a"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["#x"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div#x"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div.a#x"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div.a.b"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div."]}
+{"fn": "PortXbpqParseSelectorPart", "args": [".a."]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a##b"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["##"]}
+{"fn": "PortXbpqParseSelectorPart", "args": [".."]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[href]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=1]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id='1']"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=\"1\"]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[ ]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=`v`]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=`]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=''"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[DATA-ID=1]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[ data-id = 1 ]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[href][data-id]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id][href]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[unclosed"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[unclosed"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data=x]y[z]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div.a#x[href=`v`][data-y]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data=x=y]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[=v]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[=]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[`=`]"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a['=']"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["大写"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["div.中文"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[href]=x"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id='a\"b']"]}
+{"fn": "PortXbpqParseSelectorPart", "args": ["a[data-id=`a`b`]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:ul.list > li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:ul.list > li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div.wrap > ul.list > li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div.wrap > ul.list > li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[包含:第一]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[包含:第一]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[不包含:广告]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[不包含:广告]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[包含:第一,第二][不包含:广告]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[包含:第一,第二][不包含:广告]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[href]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[href]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[data-id=1]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[data-id=1]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[data-id]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:a[data-id]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div#top"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div#top"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:b"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:b"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:script"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:script"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:style"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:style"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.ad"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.ad"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li[包含:集]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li[包含:集]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div.wrap > li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div.wrap > li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:ul > div.wrap"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:ul > div.wrap"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:html > div.wrap"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:html > div.wrap"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:body li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:body li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[html]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[html]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[text]"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:li.item[text]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "jsoup:li.item"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "jsoup:li.item"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:xxx"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:xxx"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div[unclosed"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>", "p:div[unclosed"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["   ", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["   ", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["   ", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["   ", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div>未闭合", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div>未闭合", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<div>未闭合", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div>未闭合", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div><span>嵌套</div></span>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div><span>嵌套</div></span>", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<div><span>嵌套</div></span>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div><span>嵌套</div></span>", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<li class='x'>裸li</li>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<li class='x'>裸li</li>", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<li class='x'>裸li</li>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<li class='x'>裸li</li>", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<p>a</p><p>b</p>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<p>a</p><p>b</p>", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<p>a</p><p>b</p>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<p>a</p><p>b</p>", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<table><tr><td>cell</td></tr></table>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<table><tr><td>cell</td></tr></table>", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<table><tr><td>cell</td></tr></table>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<table><tr><td>cell</td></tr></table>", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["纯文本没有标签", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["纯文本没有标签", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["纯文本没有标签", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["纯文本没有标签", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>一</li><li>二</li></ul>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>一</li><li>二</li></ul>", "p:li.x"]}
+{"fn": "PortXbpqSelectorFirstString", "args": ["<ul><li>一</li><li>二</li></ul>", "p:li"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>一</li><li>二</li></ul>", "p:"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<a href=\"  /sp  \">x</a>", "p:a[href]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<a href=\"\t/tab\t\">x</a>", "p:a[href]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<DIV><LI CLASS='it'>大写</LI></DIV>", "p:li.it"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<Div><Li Class='it'>混合</Li></Div>", "p:li.it"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<a href=\"/one\" href=\"/two\">x</a>", "p:a[href]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:div.a > div.b > span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:div.b > span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:div.a > span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:div.a div.b span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"a\"><div class=\"b\"><span class=\"t\">目标</span></div></div>", "p:div.b > div.a > span.t"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>第一集 <b>加粗</b></li><li>第二集</li></ul>", "p:li[包含:加粗]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>第一集</li><li>第二集</li></ul>", "p:li[包含:第一集]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<ul><li>第一集</li></ul>", "p:li[不包含:第二]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"x\"><b>粗</b>文本</div>", "p:div.x[html]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div html=\"hv\">内容</div>", "p:div[html]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div>可见<script>不可见</script><style>也不可见</style>尾部</div>", "p:div"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div><script>var x=\"</div>\";</script></div>", "p:div"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div>前<!-- 注释 -->后</div>", "p:div"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div class=\"x\" data-q=\"a&quot;b\">t &amp; u <br>换行</div>", "p:div.x[html]"]}
+{"fn": "PortXbpqSelectorStrings", "args": ["<div><img src=\"a.png\"><br/></div>", "p:div[html]"]}
+{"fn": "PortHTMLText", "args": ["<html><head><title>测试页面</title></head><body><div class=\"wrap main\" id=\"top\" data-x=\"1\"><ul class=\"list\"><li class=\"item on\">第一集 <b>加粗</b></li><li class=\"item\">第二集</li><li class=\"ad\">广告</li></ul><a href=\"/v/1\" data-id=\"1\">链接一</a><a href=\"https://ext.com/v/2\">链接二</a><script>var a = \"<div>not real</div>\";</script><style>.x{color:red}</style><!-- 注释 --></div></body></html>"]}
+{"fn": "PortHTMLText", "args": [""]}
+{"fn": "PortHTMLText", "args": ["<p>你好 世界</p>"]}
+{"fn": "PortHTMLText", "args": ["<script>var a=1;</script><style>.b{}</style><p>正文</p>"]}
+{"fn": "PortHTMLText", "args": ["<div>a</div><div>b</div>"]}
+{"fn": "PortHTMLText", "args": ["纯文本 & <br> 实体"]}
+{"fn": "PortHTMLText", "args": ["<div><span>嵌</span><span>套</span></div>"]}
+{"fn": "PortHTMLText", "args": ["<div>&lt;tag&gt; &amp; &quot;q&quot;</div>"]}
+{"fn": "PortHTMLText", "args": ["<div>多   空白\t与\n换行</div>"]}
+{"fn": "PortHTMLText", "args": ["<SCRIPT>大写脚本</SCRIPT><p>保留</p>"]}
+{"fn": "PortHTMLText", "args": ["<div><!-- 注释 -->文本</div>"]}

@@ -6,6 +6,7 @@ import (
 	"regexp"
 	"strings"
 	"testing"
+	"time"
 )
 
 // 最后一组可能不足 5 字符（148 字符码按 5 分组余 3）。
@@ -46,9 +47,13 @@ func TestInteractiveIssuePermanent(t *testing.T) {
 	if code == "" {
 		t.Fatalf("未从输出提取到授权码:\n%s", out)
 	}
-	dev, days, err := VerifyLicense(pub, code)
+	dev, days, gotDate, err := VerifyLicense(pub, code)
 	if err != nil || dev != "ABCDEFGHIJ" || days != 0 {
 		t.Fatalf("交互签发的码验签失败: err=%v dev=%s days=%d", err, dev, days)
+	}
+	// V2：交互模式签发的码应带今天的签发日期。
+	if gotDate != time.Now().Format(issueDateLayout) {
+		t.Fatalf("交互签发签发日期异常: got %q", gotDate)
 	}
 }
 
@@ -57,7 +62,7 @@ func TestInteractiveCustomDays(t *testing.T) {
 	pub := priv.Public().(ed25519.PublicKey)
 	out := runInteract(t, priv, "5\n45\nzzzzz23456\nq\n")
 	code := extractCode(out)
-	dev, days, err := VerifyLicense(pub, code)
+	dev, days, _, err := VerifyLicense(pub, code)
 	if err != nil || dev != "ZZZZZ23456" || days != 45 {
 		t.Fatalf("自定义天数签发异常: err=%v dev=%s days=%d\n%s", err, dev, days, out)
 	}
@@ -105,11 +110,11 @@ func TestInteractiveConsecutiveIssues(t *testing.T) {
 	if len(codes) < 2 {
 		t.Fatalf("连续签发应产生两张码，实际 %d:\n%s", len(codes), out)
 	}
-	dev1, days1, err := VerifyLicense(pub, codes[len(codes)-2])
+	dev1, days1, _, err := VerifyLicense(pub, codes[len(codes)-2])
 	if err != nil || dev1 != "AAAAAAAAAA" || days1 != 0 {
 		t.Fatalf("第一张码异常: err=%v dev=%s days=%d", err, dev1, days1)
 	}
-	dev2, days2, err := VerifyLicense(pub, codes[len(codes)-1])
+	dev2, days2, _, err := VerifyLicense(pub, codes[len(codes)-1])
 	if err != nil || dev2 != "BBBBBBBBBB" || days2 != 30 {
 		t.Fatalf("第二张码异常: err=%v dev=%s days=%d", err, dev2, days2)
 	}

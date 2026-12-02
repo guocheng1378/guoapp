@@ -1,0 +1,20 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_live.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-live-aux-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {"name": "PortLiveTextHasAny", "file": "core/portapi_live_aux.go", "line": 14, "params": [{"name": "text", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}, {"name": "wordsJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortLiveTextHasAny(text string, wordsJSON string) string"},
+    {"name": "PortFindLiveListDef", "file": "core/portapi_live_aux.go", "line": 22, "params": [{"name": "id", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortFindLiveListDef(id string) string"},
+    {"name": "PortSanitizeLiveHeaders", "file": "core/portapi_live_aux.go", "line": 36, "params": [{"name": "headersJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortSanitizeLiveHeaders(headersJSON string) string"},
+    {"name": "PortLiveSchemeValid", "file": "core/portapi_live_aux.go", "line": 50, "params": [{"name": "raw", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "bool", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(bool)", "prototype": "func PortLiveSchemeValid(raw string) bool"},
+    {"name": "PortLiveValidURL", "file": "core/portapi_live_aux.go", "line": 54, "params": [{"name": "raw", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "bool", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(bool)", "prototype": "func PortLiveValidURL(raw string) bool"},
+    {"name": "PortFirstLiveString", "file": "core/portapi_live_aux.go", "line": 58, "params": [{"name": "entryJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}, {"name": "keysJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortFirstLiveString(entryJSON string, keysJSON string) string"},
+    {"name": "PortLiveJSONURLs", "file": "core/portapi_live_aux.go", "line": 70, "params": [{"name": "rawJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortLiveJSONURLs(rawJSON string) string"},
+    {"name": "PortLiveGroupsFromLists", "file": "core/portapi_live_aux.go", "line": 86, "params": [{"name": "listsJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}], "returns": "string", "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false, "native_return": "(string)", "prototype": "func PortLiveGroupsFromLists(listsJSON string) string"}
+  ]
+}

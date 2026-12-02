@@ -1,0 +1,253 @@
+# 本文件由 scripts/gen_rust_combined.py 生成，请勿手改；成员变化后重跑该脚本。
+# 合并全部 portapi 包装包为单一 cdylib：std 与公共依赖只链接一次，
+# 替代逐包 cdylib 随 APK 重复打包的旧方案（体积减半以上）。
+[package]
+name = "portapi-combined-rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+portapi_beabox_rs = { path = "../portapi-beabox-rs", package = "portapi-beabox-rs", optional = true }
+portapi_build_rs = { path = "../portapi-build-rs", package = "portapi-build-rs", optional = true }
+portapi_catalog_key_rs = { path = "../portapi-catalog-key-rs", package = "portapi-catalog-key-rs", optional = true }
+portapi_catalog_merge_rs = { path = "../portapi-catalog-merge-rs", package = "portapi-catalog-merge-rs", optional = true }
+portapi_categories_rs = { path = "../portapi-categories-rs", package = "portapi-categories-rs", optional = true }
+portapi_cenc_rs = { path = "../portapi-cenc-rs", package = "portapi-cenc-rs", optional = true }
+portapi_cluster_a_rs = { path = "../portapi-cluster-a-rs", package = "portapi-cluster-a-rs", optional = true }
+portapi_cluster_b_rs = { path = "../portapi-cluster-b-rs", package = "portapi-cluster-b-rs", optional = true }
+portapi_config_source_rs = { path = "../portapi-config-source-rs", package = "portapi-config-source-rs", optional = true }
+portapi_core_misc_rs = { path = "../portapi-core-misc-rs", package = "portapi-core-misc-rs", optional = true }
+portapi_cover_rs = { path = "../portapi-cover-rs", package = "portapi-cover-rs", optional = true }
+portapi_custom_sources_rs = { path = "../portapi-custom-sources-rs", package = "portapi-custom-sources-rs", optional = true }
+portapi_danmaku_page_rs = { path = "../portapi-danmaku-page-rs", package = "portapi-danmaku-page-rs", optional = true }
+portapi_danmaku_rs = { path = "../portapi-danmaku-rs", package = "portapi-danmaku-rs", optional = true }
+portapi_dongpiandi_rs = { path = "../portapi-dongpiandi-rs", package = "portapi-dongpiandi-rs", optional = true }
+portapi_download_hls_rs = { path = "../portapi-download-hls-rs", package = "portapi-download-hls-rs", optional = true }
+portapi_downloads_rs = { path = "../portapi-downloads-rs", package = "portapi-downloads-rs", optional = true }
+portapi_drpy_parse_rs = { path = "../portapi-drpy-parse-rs", package = "portapi-drpy-parse-rs", optional = true }
+portapi_drpy_rs = { path = "../portapi-drpy-rs", package = "portapi-drpy-rs", optional = true }
+portapi_drpy_rule_rs = { path = "../portapi-drpy-rule-rs", package = "portapi-drpy-rule-rs", optional = true }
+portapi_drpy_source_rs = { path = "../portapi-drpy-source-rs", package = "portapi-drpy-source-rs", optional = true }
+portapi_duanju_rs = { path = "../portapi-duanju-rs", package = "portapi-duanju-rs", optional = true }
+portapi_hanxiaoquan_rs = { path = "../portapi-hanxiaoquan-rs", package = "portapi-hanxiaoquan-rs", optional = true }
+portapi_heif_rs = { path = "../portapi-heif-rs", package = "portapi-heif-rs", optional = true }
+portapi_heitao_rs = { path = "../portapi-heitao-rs", package = "portapi-heitao-rs", optional = true }
+portapi_helpers_rs = { path = "../portapi-helpers-rs", package = "portapi-helpers-rs", optional = true }
+portapi_hongguo_rs = { path = "../portapi-hongguo-rs", package = "portapi-hongguo-rs", optional = true }
+portapi_hongguo_search_seasons_rs = { path = "../portapi-hongguo-search-seasons-rs", package = "portapi-hongguo-search-seasons-rs", optional = true }
+portapi_hongguo_sign_rs = { path = "../portapi-hongguo-sign-rs", package = "portapi-hongguo-sign-rs", optional = true }
+portapi_hongguo_v5_sign_rs = { path = "../portapi-hongguo-v5-sign-rs", package = "portapi-hongguo-v5-sign-rs", optional = true }
+portapi_html_entity_rs = { path = "../portapi-html-entity-rs", package = "portapi-html-entity-rs", optional = true }
+portapi_html_parser_rs = { path = "../portapi-html-parser-rs", package = "portapi-html-parser-rs", optional = true }
+portapi_html_tokenizer_rs = { path = "../portapi-html-tokenizer-rs", package = "portapi-html-tokenizer-rs", optional = true }
+portapi_huangdou_rs = { path = "../portapi-huangdou-rs", package = "portapi-huangdou-rs", optional = true }
+portapi_huangju_rs = { path = "../portapi-huangju-rs", package = "portapi-huangju-rs", optional = true }
+portapi_jinguoduanju_rs = { path = "../portapi-jinguoduanju-rs", package = "portapi-jinguoduanju-rs", optional = true }
+portapi_jsmanifest_rs = { path = "../portapi-jsmanifest-rs", package = "portapi-jsmanifest-rs", optional = true }
+portapi_jsmodule_rs = { path = "../portapi-jsmodule-rs", package = "portapi-jsmodule-rs", optional = true }
+portapi_lan_rs = { path = "../portapi-lan-rs", package = "portapi-lan-rs", optional = true }
+portapi_legacy_rs = { path = "../portapi-legacy-rs", package = "portapi-legacy-rs", optional = true }
+portapi_live_aux_rs = { path = "../portapi-live-aux-rs", package = "portapi-live-aux-rs", optional = true }
+portapi_live_parse_rs = { path = "../portapi-live-parse-rs", package = "portapi-live-parse-rs", optional = true }
+portapi_liveepg_rs = { path = "../portapi-liveepg-rs", package = "portapi-liveepg-rs", optional = true }
+portapi_maccmsapi_rs = { path = "../portapi-maccmsapi-rs", package = "portapi-maccmsapi-rs", optional = true }
+portapi_merge_rs = { path = "../portapi-merge-rs", package = "portapi-merge-rs", optional = true }
+portapi_misc_small_rs = { path = "../portapi-misc-small-rs", package = "portapi-misc-small-rs", optional = true }
+portapi_misc_small2_rs = { path = "../portapi-misc-small2-rs", package = "portapi-misc-small2-rs", optional = true }
+portapi_misc_small3_rs = { path = "../portapi-misc-small3-rs", package = "portapi-misc-small3-rs", optional = true }
+portapi_misc_small4_rs = { path = "../portapi-misc-small4-rs", package = "portapi-misc-small4-rs", optional = true }
+portapi_models_rs = { path = "../portapi-models-rs", package = "portapi-models-rs", optional = true }
+portapi_net_misc_rs = { path = "../portapi-net-misc-rs", package = "portapi-net-misc-rs", optional = true }
+portapi_netlimit_rs = { path = "../portapi-netlimit-rs", package = "portapi-netlimit-rs", optional = true }
+portapi_normalize_rs = { path = "../portapi-normalize-rs", package = "portapi-normalize-rs", optional = true }
+portapi_playback_routes_rs = { path = "../portapi-playback-routes-rs", package = "portapi-playback-routes-rs", optional = true }
+portapi_proxy_rs = { path = "../portapi-proxy-rs", package = "portapi-proxy-rs", optional = true }
+portapi_rankings_core_rs = { path = "../portapi-rankings-core-rs", package = "portapi-rankings-core-rs", optional = true }
+portapi_rankings_douban_rs = { path = "../portapi-rankings-douban-rs", package = "portapi-rankings-douban-rs", optional = true }
+portapi_rankings_hongguo_doc_rs = { path = "../portapi-rankings-hongguo-doc-rs", package = "portapi-rankings-hongguo-doc-rs", optional = true }
+portapi_rankings_hongguo_rs = { path = "../portapi-rankings-hongguo-rs", package = "portapi-rankings-hongguo-rs", optional = true }
+portapi_rankings_huangdou_rs = { path = "../portapi-rankings-huangdou-rs", package = "portapi-rankings-huangdou-rs", optional = true }
+portapi_runtime_hosts_rs = { path = "../portapi-runtime-hosts-rs", package = "portapi-runtime-hosts-rs", optional = true }
+portapi_runtime_normalize_rs = { path = "../portapi-runtime-normalize-rs", package = "portapi-runtime-normalize-rs", optional = true }
+portapi_runtime_rs = { path = "../portapi-runtime-rs", package = "portapi-runtime-rs", optional = true }
+portapi_sort_rs = { path = "../portapi-sort-rs", package = "portapi-sort-rs", optional = true }
+portapi_sortmeta_rs = { path = "../portapi-sortmeta-rs", package = "portapi-sortmeta-rs", optional = true }
+portapi_sources_rs = { path = "../portapi-sources-rs", package = "portapi-sources-rs", optional = true }
+portapi_stream_cache_rs = { path = "../portapi-stream-cache-rs", package = "portapi-stream-cache-rs", optional = true }
+portapi_stream_diag_rs = { path = "../portapi-stream-diag-rs", package = "portapi-stream-diag-rs", optional = true }
+portapi_stream_rewrite_rs = { path = "../portapi-stream-rewrite-rs", package = "portapi-stream-rewrite-rs", optional = true }
+portapi_stream_rs = { path = "../portapi-stream-rs", package = "portapi-stream-rs", optional = true }
+portapi_suggest_rs = { path = "../portapi-suggest-rs", package = "portapi-suggest-rs", optional = true }
+portapi_webdav_rs = { path = "../portapi-webdav-rs", package = "portapi-webdav-rs", optional = true }
+portapi_webmedia_rs = { path = "../portapi-webmedia-rs", package = "portapi-webmedia-rs", optional = true }
+portapi_xbpq_dom_rs = { path = "../portapi-xbpq-dom-rs", package = "portapi-xbpq-dom-rs", optional = true }
+portapi_xbpq_maccms_rs = { path = "../portapi-xbpq-maccms-rs", package = "portapi-xbpq-maccms-rs", optional = true }
+portapi_xbpq_rs = { path = "../portapi-xbpq-rs", package = "portapi-xbpq-rs", optional = true }
+portapi_yeguo_rs = { path = "../portapi-yeguo-rs", package = "portapi-yeguo-rs", optional = true }
+
+[features]
+# 默认全开：宿主机直接 cargo build 即得全量库，供 go build/tests 链接。
+default = [
+    "portapi_beabox_rs",
+    "portapi_build_rs",
+    "portapi_catalog_key_rs",
+    "portapi_catalog_merge_rs",
+    "portapi_categories_rs",
+    "portapi_cenc_rs",
+    "portapi_cluster_a_rs",
+    "portapi_cluster_b_rs",
+    "portapi_config_source_rs",
+    "portapi_core_misc_rs",
+    "portapi_cover_rs",
+    "portapi_custom_sources_rs",
+    "portapi_danmaku_page_rs",
+    "portapi_danmaku_rs",
+    "portapi_dongpiandi_rs",
+    "portapi_download_hls_rs",
+    "portapi_downloads_rs",
+    "portapi_drpy_parse_rs",
+    "portapi_drpy_rs",
+    "portapi_drpy_rule_rs",
+    "portapi_drpy_source_rs",
+    "portapi_duanju_rs",
+    "portapi_hanxiaoquan_rs",
+    "portapi_heif_rs",
+    "portapi_heitao_rs",
+    "portapi_helpers_rs",
+    "portapi_hongguo_rs",
+    "portapi_hongguo_search_seasons_rs",
+    "portapi_hongguo_sign_rs",
+    "portapi_hongguo_v5_sign_rs",
+    "portapi_html_entity_rs",
+    "portapi_html_parser_rs",
+    "portapi_html_tokenizer_rs",
+    "portapi_huangdou_rs",
+    "portapi_huangju_rs",
+    "portapi_jinguoduanju_rs",
+    "portapi_jsmanifest_rs",
+    "portapi_jsmodule_rs",
+    "portapi_lan_rs",
+    "portapi_legacy_rs",
+    "portapi_live_aux_rs",
+    "portapi_live_parse_rs",
+    "portapi_liveepg_rs",
+    "portapi_maccmsapi_rs",
+    "portapi_merge_rs",
+    "portapi_misc_small_rs",
+    "portapi_misc_small2_rs",
+    "portapi_misc_small3_rs",
+    "portapi_misc_small4_rs",
+    "portapi_models_rs",
+    "portapi_net_misc_rs",
+    "portapi_netlimit_rs",
+    "portapi_normalize_rs",
+    "portapi_playback_routes_rs",
+    "portapi_proxy_rs",
+    "portapi_rankings_core_rs",
+    "portapi_rankings_douban_rs",
+    "portapi_rankings_hongguo_doc_rs",
+    "portapi_rankings_hongguo_rs",
+    "portapi_rankings_huangdou_rs",
+    "portapi_runtime_hosts_rs",
+    "portapi_runtime_normalize_rs",
+    "portapi_runtime_rs",
+    "portapi_sort_rs",
+    "portapi_sortmeta_rs",
+    "portapi_sources_rs",
+    "portapi_stream_cache_rs",
+    "portapi_stream_diag_rs",
+    "portapi_stream_rewrite_rs",
+    "portapi_stream_rs",
+    "portapi_suggest_rs",
+    "portapi_webdav_rs",
+    "portapi_webmedia_rs",
+    "portapi_xbpq_dom_rs",
+    "portapi_xbpq_maccms_rs",
+    "portapi_xbpq_rs",
+    "portapi_yeguo_rs",
+]
+portapi_beabox_rs = ["dep:portapi_beabox_rs"]
+portapi_build_rs = ["dep:portapi_build_rs"]
+portapi_catalog_key_rs = ["dep:portapi_catalog_key_rs"]
+portapi_catalog_merge_rs = ["dep:portapi_catalog_merge_rs"]
+portapi_categories_rs = ["dep:portapi_categories_rs"]
+portapi_cenc_rs = ["dep:portapi_cenc_rs"]
+portapi_cluster_a_rs = ["dep:portapi_cluster_a_rs"]
+portapi_cluster_b_rs = ["dep:portapi_cluster_b_rs"]
+portapi_config_source_rs = ["dep:portapi_config_source_rs"]
+portapi_core_misc_rs = ["dep:portapi_core_misc_rs"]
+portapi_cover_rs = ["dep:portapi_cover_rs"]
+portapi_custom_sources_rs = ["dep:portapi_custom_sources_rs"]
+portapi_danmaku_page_rs = ["dep:portapi_danmaku_page_rs"]
+portapi_danmaku_rs = ["dep:portapi_danmaku_rs"]
+portapi_dongpiandi_rs = ["dep:portapi_dongpiandi_rs"]
+portapi_download_hls_rs = ["dep:portapi_download_hls_rs"]
+portapi_downloads_rs = ["dep:portapi_downloads_rs"]
+portapi_drpy_parse_rs = ["dep:portapi_drpy_parse_rs"]
+portapi_drpy_rs = ["dep:portapi_drpy_rs"]
+portapi_drpy_rule_rs = ["dep:portapi_drpy_rule_rs"]
+portapi_drpy_source_rs = ["dep:portapi_drpy_source_rs"]
+portapi_duanju_rs = ["dep:portapi_duanju_rs"]
+portapi_hanxiaoquan_rs = ["dep:portapi_hanxiaoquan_rs"]
+portapi_heif_rs = ["dep:portapi_heif_rs"]
+portapi_heitao_rs = ["dep:portapi_heitao_rs"]
+portapi_helpers_rs = ["dep:portapi_helpers_rs"]
+portapi_hongguo_rs = ["dep:portapi_hongguo_rs"]
+portapi_hongguo_search_seasons_rs = ["dep:portapi_hongguo_search_seasons_rs"]
+portapi_hongguo_sign_rs = ["dep:portapi_hongguo_sign_rs"]
+portapi_hongguo_v5_sign_rs = ["dep:portapi_hongguo_v5_sign_rs"]
+portapi_html_entity_rs = ["dep:portapi_html_entity_rs"]
+portapi_html_parser_rs = ["dep:portapi_html_parser_rs"]
+portapi_html_tokenizer_rs = ["dep:portapi_html_tokenizer_rs"]
+portapi_huangdou_rs = ["dep:portapi_huangdou_rs"]
+portapi_huangju_rs = ["dep:portapi_huangju_rs"]
+portapi_jinguoduanju_rs = ["dep:portapi_jinguoduanju_rs"]
+portapi_jsmanifest_rs = ["dep:portapi_jsmanifest_rs"]
+portapi_jsmodule_rs = ["dep:portapi_jsmodule_rs"]
+portapi_lan_rs = ["dep:portapi_lan_rs"]
+portapi_legacy_rs = ["dep:portapi_legacy_rs"]
+portapi_live_aux_rs = ["dep:portapi_live_aux_rs"]
+portapi_live_parse_rs = ["dep:portapi_live_parse_rs"]
+portapi_liveepg_rs = ["dep:portapi_liveepg_rs"]
+portapi_maccmsapi_rs = ["dep:portapi_maccmsapi_rs"]
+portapi_merge_rs = ["dep:portapi_merge_rs"]
+portapi_misc_small_rs = ["dep:portapi_misc_small_rs"]
+portapi_misc_small2_rs = ["dep:portapi_misc_small2_rs"]
+portapi_misc_small3_rs = ["dep:portapi_misc_small3_rs"]
+portapi_misc_small4_rs = ["dep:portapi_misc_small4_rs"]
+portapi_models_rs = ["dep:portapi_models_rs"]
+portapi_net_misc_rs = ["dep:portapi_net_misc_rs"]
+portapi_netlimit_rs = ["dep:portapi_netlimit_rs"]
+portapi_normalize_rs = ["dep:portapi_normalize_rs"]
+portapi_playback_routes_rs = ["dep:portapi_playback_routes_rs"]
+portapi_proxy_rs = ["dep:portapi_proxy_rs"]
+portapi_rankings_core_rs = ["dep:portapi_rankings_core_rs"]
+portapi_rankings_douban_rs = ["dep:portapi_rankings_douban_rs"]
+portapi_rankings_hongguo_doc_rs = ["dep:portapi_rankings_hongguo_doc_rs"]
+portapi_rankings_hongguo_rs = ["dep:portapi_rankings_hongguo_rs"]
+portapi_rankings_huangdou_rs = ["dep:portapi_rankings_huangdou_rs"]
+portapi_runtime_hosts_rs = ["dep:portapi_runtime_hosts_rs"]
+portapi_runtime_normalize_rs = ["dep:portapi_runtime_normalize_rs"]
+portapi_runtime_rs = ["dep:portapi_runtime_rs"]
+portapi_sort_rs = ["dep:portapi_sort_rs"]
+portapi_sortmeta_rs = ["dep:portapi_sortmeta_rs"]
+portapi_sources_rs = ["dep:portapi_sources_rs"]
+portapi_stream_cache_rs = ["dep:portapi_stream_cache_rs"]
+portapi_stream_diag_rs = ["dep:portapi_stream_diag_rs"]
+portapi_stream_rewrite_rs = ["dep:portapi_stream_rewrite_rs"]
+portapi_stream_rs = ["dep:portapi_stream_rs"]
+portapi_suggest_rs = ["dep:portapi_suggest_rs"]
+portapi_webdav_rs = ["dep:portapi_webdav_rs"]
+portapi_webmedia_rs = ["dep:portapi_webmedia_rs"]
+portapi_xbpq_dom_rs = ["dep:portapi_xbpq_dom_rs"]
+portapi_xbpq_maccms_rs = ["dep:portapi_xbpq_maccms_rs"]
+portapi_xbpq_rs = ["dep:portapi_xbpq_rs"]
+portapi_yeguo_rs = ["dep:portapi_yeguo_rs"]
+
+[profile.release]
+lto = true
+# 产物直接进 APK，构建期剥掉符号表，省去额外 strip 步骤。
+strip = "symbols"

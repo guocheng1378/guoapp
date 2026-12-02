@@ -1,0 +1,131 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "xnet-html-mirror/parse.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-html-parser-rs",
+  "exports": [
+    {
+      "name": "PortHtmlParseRender",
+      "file": "xnet-html-mirror/portapi_html_parser.go",
+      "line": 22,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "scripting",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlParseRender(s string, scripting bool) string"
+    },
+    {
+      "name": "PortHtmlParseTree",
+      "file": "xnet-html-mirror/portapi_html_parser.go",
+      "line": 63,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "scripting",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlParseTree(s string, scripting bool) string"
+    },
+    {
+      "name": "PortHtmlParseFragmentRender",
+      "file": "xnet-html-mirror/portapi_html_parser.go",
+      "line": 83,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "contextTag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "scripting",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlParseFragmentRender(s string, contextTag string, scripting bool) string"
+    },
+    {
+      "name": "PortHtmlIterate",
+      "file": "xnet-html-mirror/portapi_html_parser.go",
+      "line": 119,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "scripting",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlIterate(s string, scripting bool) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

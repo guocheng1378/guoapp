@@ -1,0 +1,81 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_misc_small4.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-misc-small4-rs",
+  "exports": [
+    {
+      "name": "PortDefaultResourceSettings",
+      "file": "core/portapi_misc_small4.go",
+      "line": 9,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDefaultResourceSettings() string"
+    },
+    {
+      "name": "PortNativeResourceSettingsValidate",
+      "file": "core/portapi_misc_small4.go",
+      "line": 17,
+      "params": [
+        {
+          "name": "settingsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeResourceSettingsValidate(settingsJSON string) string"
+    },
+    {
+      "name": "PortNativeSaveErrorMessage",
+      "file": "core/portapi_misc_small4.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "causeMsg",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "isLimit",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeSaveErrorMessage(label, causeMsg string, isLimit bool) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

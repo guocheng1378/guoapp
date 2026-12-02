@@ -1,0 +1,270 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_huangdou.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-huangdou-rs",
+  "exports": [
+    {
+      "name": "PortHuangdouQuickHosts",
+      "file": "core/portapi_huangdou.go",
+      "line": 19,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouQuickHosts() string"
+    },
+    {
+      "name": "PortHuangdouHostName",
+      "file": "core/portapi_huangdou.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouHostName(raw string) string"
+    },
+    {
+      "name": "PortHuangdouProbeCandidates",
+      "file": "core/portapi_huangdou.go",
+      "line": 33,
+      "params": [
+        {
+          "name": "current",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouProbeCandidates(current string) string"
+    },
+    {
+      "name": "PortHuangdouPreviewOnly",
+      "file": "core/portapi_huangdou.go",
+      "line": 43,
+      "params": [
+        {
+          "name": "dataJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "media",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHuangdouPreviewOnly(dataJSON, media, host string) bool"
+    },
+    {
+      "name": "PortHuangdouKeyWith",
+      "file": "core/portapi_huangdou.go",
+      "line": 55,
+      "params": [
+        {
+          "name": "rid",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "platformKey",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouKeyWith(rid, platformKey string) string"
+    },
+    {
+      "name": "PortHuangdouAESCBC",
+      "file": "core/portapi_huangdou.go",
+      "line": 65,
+      "params": [
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ivHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "encrypt",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouAESCBC(dataHex, keyHex, ivHex string, encrypt bool) string"
+    },
+    {
+      "name": "PortHuangdouDecode",
+      "file": "core/portapi_huangdou.go",
+      "line": 92,
+      "params": [
+        {
+          "name": "blobHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouDecode(blobHex, keyHex string) string"
+    },
+    {
+      "name": "PortHuangdouDataMap",
+      "file": "core/portapi_huangdou.go",
+      "line": 113,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouDataMap(vJSON string) string"
+    },
+    {
+      "name": "PortHuangdouList",
+      "file": "core/portapi_huangdou.go",
+      "line": 128,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouList(vJSON string) string"
+    },
+    {
+      "name": "PortHuangdouAtoiDefault",
+      "file": "core/portapi_huangdou.go",
+      "line": 143,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fallback",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortHuangdouAtoiDefault(s string, fallback int) int"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

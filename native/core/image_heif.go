@@ -1,7 +1,10 @@
 package core
 
 import (
+	rustHeif "rust-anything.local/portapi_heif_rs"
 	"encoding/binary"
+	"encoding/hex"
+	"encoding/json"
 	"errors"
 )
 
@@ -71,23 +74,8 @@ func heifBoxData(boxes []heifBox, kind string) []byte {
 }
 
 func isHEICImage(data []byte) bool {
-	if len(data) < 16 || string(data[4:8]) != "ftyp" {
-		return false
-	}
-	size := uint64(binary.BigEndian.Uint32(data))
-	if size < 16 || size > uint64(len(data)) || size > 256 {
-		return false
-	}
-	for offset := 8; offset+4 <= int(size); offset += 4 {
-		if offset == 12 {
-			continue
-		}
-		switch string(data[offset : offset+4]) {
-		case "heic", "heix", "hevc", "hevx":
-			return true
-		}
-	}
-	return false
+	// 已切 Rust（portapi-heif-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustHeif.PortHeicIsImage(hex.EncodeToString(data))
 }
 
 type heifImage struct {
@@ -96,47 +84,26 @@ type heifImage struct {
 }
 
 func extractHEICImage(data []byte) (heifImage, error) {
-	var image heifImage
-	if len(data) > nativeCoverMaxBytes || !isHEICImage(data) {
-		return image, errors.New("不是支持的 HEIC 封面")
-	}
-	boxes, err := heifBoxes(data)
+	// 已切 Rust（portapi-heif-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	out, err := rustHeif.PortHeicExtract(hex.EncodeToString(data))
 	if err != nil {
-		return image, err
+		return heifImage{}, err
 	}
-	meta := heifBoxData(boxes, "meta")
-	if len(meta) < 4 || meta[0] != 0 {
-		return image, errors.New("HEIC 缺少图片元数据")
+	var parsed struct {
+		Data    string   `json:"data"`
+		Filters []string `json:"filters"`
 	}
-	children, err := heifBoxes(meta[4:])
-	if err != nil {
-		return image, err
+	if err := json.Unmarshal([]byte(out), &parsed); err != nil {
+		return heifImage{}, errors.New("不是支持的 HEIC 封面")
 	}
-	primary := &heifReader{data: heifBoxData(children, "pitm")}
-	version := primary.uint(1)
-	primary.take(3)
-	idSize := 2
-	if version == 1 {
-		idSize = 4
+	image := heifImage{filters: parsed.Filters}
+	if parsed.Data != "" {
+		image.data, err = hex.DecodeString(parsed.Data)
+		if err != nil {
+			return heifImage{}, errors.New("不是支持的 HEIC 封面")
+		}
 	}
-	itemID := primary.uint(idSize)
-	if primary.err != nil || version > 1 || itemID == 0 {
-		return image, errors.New("HEIC 主图片标识无效")
-	}
-	if err := validateHEICItem(heifBoxData(children, "iinf"), itemID); err != nil {
-		return image, err
-	}
-	config, filters, err := heifItemProperties(heifBoxData(children, "iprp"), itemID)
-	if err != nil {
-		return image, err
-	}
-	item, err := heifItemData(heifBoxData(children, "iloc"), itemID, data, heifBoxData(children, "idat"))
-	if err != nil {
-		return image, err
-	}
-	image.data, err = heifAnnexB(config, item)
-	image.filters = filters
-	return image, err
+	return image, nil
 }
 
 func validateHEICItem(data []byte, itemID uint64) error {

@@ -1,0 +1,50 @@
+# 统一发布动作：把产物挂到 GitHub Release。
+# - tag 构建（push v*）→ 挂到该 tag 的 Release
+# - 手动构建（workflow_dispatch）→ 挂到 release_tag 指定的 Release；
+#   未指定则挂到 manual-<platform>-<run_id>
+# 不上传 Actions artifact：免费账户 artifact 存储配额容易满，产物直接进 Release。
+name: attach-release
+description: Attach build artifacts to a GitHub Release with a deterministic tag
+inputs:
+  release_tag:
+    description: '手动构建时使用的 Release tag（tag 构建自动用 GITHUB_REF_NAME）'
+    required: false
+    default: ''
+  platform:
+    description: '平台标识，用于默认 manual tag（android/windows/macos/ios）'
+    required: true
+  artifacts:
+    description: '要上传的产物 glob（相对仓库根，如 dist/android/*.apk）'
+    required: true
+  notes:
+    description: 'Release 说明（新建 Release 时写入）'
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Resolve release tag and attach
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        INPUT_RELEASE_TAG: ${{ inputs.release_tag }}
+        INPUT_PLATFORM: ${{ inputs.platform }}
+        INPUT_ARTIFACTS: ${{ inputs.artifacts }}
+        INPUT_NOTES: ${{ inputs.notes }}
+      run: |
+        set -euo pipefail
+        if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+          TAG="$GITHUB_REF_NAME"
+        elif [[ -n "$INPUT_RELEASE_TAG" ]]; then
+          TAG="$INPUT_RELEASE_TAG"
+        else
+          TAG="manual-${INPUT_PLATFORM}-${GITHUB_RUN_ID}"
+        fi
+        echo "Release tag: $TAG"
+        if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+          NOTES="${INPUT_NOTES:-$TAG 构建产物。}"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" \
+            --title "$TAG" --notes "$NOTES"
+        fi
+        gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber $INPUT_ARTIFACTS
+        echo "Attached: $INPUT_ARTIFACTS -> $TAG"

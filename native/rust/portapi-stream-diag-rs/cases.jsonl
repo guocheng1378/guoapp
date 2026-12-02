@@ -1,0 +1,401 @@
+{"args":["key_name-1﻿bom"],"fn":"PortStreamID","ok":"78f6270b1d12"}
+{"args":["tab\tseparated:"],"fn":"PortStreamID","ok":"8dc6e1c9933a"}
+{"args":["./x/**/*.jsonhello world"],"fn":"PortStreamID","ok":"70fd61a8af54"}
+{"args":["hello world日本語のテキスト"],"fn":"PortStreamID","ok":"3ed05c5d43c3"}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"PortStreamID","ok":"cef94ba7d9d4"}
+{"args":["trailing.é"],"fn":"PortStreamID","ok":"32d940a8a7a6"}
+{"args":["  padded  ﻿bom"],"fn":"PortStreamID","ok":"2d7d5bd492d5"}
+{"args":["日本語のテキストtab\tseparated"],"fn":"PortStreamID","ok":"398fb66995d6"}
+{"args":["Hello Worldtab\tseparated"],"fn":"PortStreamID","ok":"60cf65e68333"}
+{"args":["key_name-1日本語のテキスト"],"fn":"PortStreamID","ok":"3845444d13ed"}
+{"args":["a😀b😀cünïcödé"],"fn":"PortStreamID","ok":"dc0f6aa5e709"}
+{"args":["😀a😀b😀c"],"fn":"PortStreamID","ok":"9ff95947fc25"}
+{"args":["  padded  HELLO"],"fn":"PortStreamID","ok":"469053c8eb9c"}
+{"args":["./x/**/*.jsonab"],"fn":"PortStreamID","ok":"fdd055dde4df"}
+{"args":["{name} has {count} itemsa"],"fn":"PortStreamID","ok":"ac4e4997f1ea"}
+{"args":["Hello Worldline1\nline2"],"fn":"PortStreamID","ok":"aa218990b385"}
+{"args":["ans:key.path"],"fn":"PortStreamID","ok":"b00e51e382c1"}
+{"args":["a.b.ca.b.c"],"fn":"PortStreamID","ok":"50b5b1980605"}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortStreamID","ok":"a1c47701fc33"}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortStreamID","ok":"7a07c1e52243"}
+{"args":["é.leading"],"fn":"PortStreamID","ok":"85f3b5950c64"}
+{"args":["hello world:"],"fn":"PortStreamID","ok":"b428736be48e"}
+{"args":["😀Hello World"],"fn":"PortStreamID","ok":"3fa73e986571"}
+{"args":["a.b.cünïcödé"],"fn":"PortStreamID","ok":"a3e7df80956d"}
+{"args":[".leadingHELLO"],"fn":"PortStreamID","ok":"3031e38cd25c"}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"PortStreamID","ok":"25926874147d"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortStreamID","ok":"2c172ca5e352"}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortStreamID","ok":"ad1e2cb02998"}
+{"args":["a😀b😀cns:key.path"],"fn":"PortStreamID","ok":"f44e156d18e3"}
+{"args":["aHello World"],"fn":"PortStreamID","ok":"2d4401087fa3"}
+{"args":["a..babc"],"fn":"PortStreamID","ok":"802792af2331"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortStreamID","ok":"814dc8e2be99"}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"PortStreamID","ok":"b74c2dfc5447"}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortStreamID","ok":"2f277fd60537"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortStreamID","ok":"bd24d84eb4d9"}
+{"args":["src/a/b.tsHELLO"],"fn":"PortStreamID","ok":"4cf2244ea209"}
+{"args":["ns:key.patha😀b😀c"],"fn":"PortStreamID","ok":"693bfa99e605"}
+{"args":["a😀b😀cab"],"fn":"PortStreamID","ok":"92c4d1a160fd"}
+{"args":["ab.leading"],"fn":"PortStreamID","ok":"d81a6faac2dc"}
+{"args":["HELLOa"],"fn":"PortStreamID","ok":"1bf560f2ddb4"}
+{"args":["a:b:chello world"],"fn":"PortStreamID","ok":"5f393fb27173"}
+{"args":["helloa.b.c"],"fn":"PortStreamID","ok":"82a92ff06a85"}
+{"args":["helloa..b"],"fn":"PortStreamID","ok":"6a270c34a2f6"}
+{"args":["ünïcödéhello world"],"fn":"PortStreamID","ok":"aa699099b5f4"}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortStreamID","ok":"31d6b7ce4dc1"}
+{"args":["helloa:b:c"],"fn":"PortStreamID","ok":"c3fd1775d443"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortStreamID","ok":"ef5f5dbac6cc"}
+{"args":["trailing.straße"],"fn":"PortStreamID","ok":"85716306ff45"}
+{"args":["tab\tseparateda.b.c"],"fn":"PortStreamID","ok":"c4b238a5d2e2"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortStreamID","ok":"f11bfedc62fe"}
+{"args":["src/a/b.tsünïcödé"],"fn":"PortStreamID","ok":"ee9dc12cb82e"}
+{"args":["src/a/b.tsa"],"fn":"PortStreamID","ok":"37acd32db6b4"}
+{"args":["straßeabc"],"fn":"PortStreamID","ok":"4833916c4041"}
+{"args":["a:b:chello"],"fn":"PortStreamID","ok":"f847f22a9967"}
+{"args":["hellotab\tseparated"],"fn":"PortStreamID","ok":"995aa635ed82"}
+{"args":["ns:key.patha"],"fn":"PortStreamID","ok":"063a24cb6241"}
+{"args":["key_name-1src/a/b.ts"],"fn":"PortStreamID","ok":"148ec1e1f87e"}
+{"args":["﻿bomns:key.path"],"fn":"PortStreamID","ok":"857073b913c1"}
+{"args":["abckey_name-1"],"fn":"PortStreamID","ok":"c022f35b6d83"}
+{"args":["aa:b:c"],"fn":"PortStreamID","ok":"ce7177f753ac"}
+{"args":["İstanbulab"],"fn":"PortStreamID","ok":"1013f08db2ff"}
+{"args":["a😀b😀cHello World"],"fn":"PortStreamID","ok":"55a3f85d63f3"}
+{"args":["straße:"],"fn":"PortStreamID","ok":"7ab1d98af03c"}
+{"args":["éa..b"],"fn":"PortStreamID","ok":"6794c9ad7e6b"}
+{"args":["😀ünïcödé"],"fn":"PortStreamID","ok":"1c9e412647ff"}
+{"args":["hello world﻿bom"],"fn":"PortStreamID","ok":"6b4b5dd3d942"}
+{"args":["a..ba😀b😀c"],"fn":"PortStreamID","ok":"181a9374a8a1"}
+{"args":["😀😀"],"fn":"PortStreamID","ok":"91ad485bf369"}
+{"args":["{name} has {count} itemsabc"],"fn":"PortStreamID","ok":"fc804b63b5c1"}
+{"args":["tab\tseparated日本語のテキスト"],"fn":"PortStreamID","ok":"992cbab908b0"}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortStreamID","ok":"e2e80bc18347"}
+{"args":["a{name} has {count} items"],"fn":"PortStreamID","ok":"004dd3754056"}
+{"args":["a.b.cé"],"fn":"PortStreamID","ok":"909bf1cc1882"}
+{"args":["a..bns:key.path"],"fn":"PortStreamID","ok":"7c4cadf94178"}
+{"args":["key_name-1key_name-1"],"fn":"PortStreamID","ok":"23948bb646d4"}
+{"args":["abcünïcödé"],"fn":"PortStreamID","ok":"d8b38d5ca8ce"}
+{"args":["HELLO﻿bom"],"fn":"PortStreamID","ok":"ff15152b0697"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortStreamID","ok":"e39e2fd09790"}
+{"args":["a:b:csrc/a/b.ts"],"fn":"PortStreamID","ok":"093af506f26e"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortStreamID","ok":"f0d42a6b3ee7"}
+{"args":["İstanbulhello"],"fn":"PortStreamID","ok":"2d2a0f1d01db"}
+{"args":["abcstraße"],"fn":"PortStreamID","ok":"51da8770f428"}
+{"args":[".leadinga.b.c"],"fn":"PortStreamID","ok":"280f9f219f4a"}
+{"args":["  padded    padded  "],"fn":"PortStreamID","ok":"f257fa199b2f"}
+{"args":["straßetab\tseparated"],"fn":"PortStreamID","ok":"81073c686bb4"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortStreamID","ok":"f2aa7b91624a"}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortStreamID","ok":"5019a9b9e938"}
+{"args":["a😀b😀c﻿bom"],"fn":"PortStreamID","ok":"440e3820ca1b"}
+{"args":["HELLOİstanbul"],"fn":"PortStreamID","ok":"e5471a986d24"}
+{"args":["ünïcödéΣΊΣΥΦΟΣ"],"fn":"PortStreamID","ok":"18f12e74cd9d"}
+{"args":["trailing.hello world"],"fn":"PortStreamID","ok":"2c9722f9075b"}
+{"args":["a:b:c﻿bom"],"fn":"PortStreamID","ok":"1466d66dbc52"}
+{"args":["a..b﻿bom"],"fn":"PortStreamID","ok":"fbc180422c8c"}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortStreamID","ok":"b4ee32534f60"}
+{"args":["abcns:key.path"],"fn":"PortStreamID","ok":"3020dea77a7f"}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortStreamID","ok":"673dac1c2f2d"}
+{"args":["é./x/**/*.json"],"fn":"PortStreamID","ok":"3f326b2f05f6"}
+{"args":["a﻿bom"],"fn":"PortStreamID","ok":"68ebaf8f1db6"}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"PortStreamID","ok":"027c2debc7ff"}
+{"args":["{name} has {count} items  padded  "],"fn":"PortStreamID","ok":"19812f67f349"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortStreamID","ok":"11601e24c0b4"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortStreamID","ok":"2eb73afa969b"}
+{"args":["tab\tseparated😀"],"fn":"PortStreamID","ok":"1c29dc5a07c5"}
+{"args":["HELLO./x/**/*.json"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"HELLO./x/**/*.json\"}"}
+{"args":["ünïcödéhello world"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%C3%BCn%C3%AFc%C3%B6d%C3%A9hello%20world\"}"}
+{"args":["ns:key.path﻿bom"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["日本語のテキストa😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-92a6ba842747]\"}"}
+{"args":["日本語のテキスト😀"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-d583341ddd66]\"}"}
+{"args":["a.b.c.leading"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.c.leading\"}"}
+{"args":["hello  padded  "],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"hello%20%20padded%20%20\"}"}
+{"args":["{name} has {count} itemsa"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%7Bname%7D%20has%20%7Bcount%7D%20itemsa\"}"}
+{"args":["hello worlda😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"hello%20worlda%F0%9F%98%80b%F0%9F%98%80c\"}"}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"src/a/b.ts%C4%B0stanbul\"}"}
+{"args":["a😀b😀ckey_name-1"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a%F0%9F%98%80b%F0%9F%98%80ckey_name-1\"}"}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["ünïcödétab\tseparated"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["a:b:ca..b"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["ünïcödéline1\nline2"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.ca%F0%9F%98%80b%F0%9F%98%80c\"}"}
+{"args":["src/a/b.ts😀"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"src/a/b.ts%F0%9F%98%80\"}"}
+{"args":["éa.b.c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"e%CC%81a.b.c\"}"}
+{"args":["a..bsrc/a/b.ts"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a..bsrc/a/b.ts\"}"}
+{"args":["a.b.ca"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.ca\"}"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-314caf942a29]\"}"}
+{"args":["trailing.a..b"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"trailing.a..b\"}"}
+{"args":["HELLO  padded  "],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"HELLO%20%20padded%20%20\"}"}
+{"args":["abé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abe%CC%81\"}"}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abcemoji%20%F0%9F%91%8D%F0%9F%8F%BD%20mix\"}"}
+{"args":["é.leading"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"e%CC%81.leading\"}"}
+{"args":["abhello"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abhello\"}"}
+{"args":["😀hello"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%F0%9F%98%80hello\"}"}
+{"args":["Hello Worldns:key.path"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":[".leading.leading"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\".leading.leading\"}"}
+{"args":["éhello"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"e%CC%81hello\"}"}
+{"args":["a:b:c{name} has {count} items"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["src/a/b.tsabc"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"src/a/b.tsabc\"}"}
+{"args":["  padded  ünïcödé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%20%20padded%20%20%C3%BCn%C3%AFc%C3%B6d%C3%A9\"}"}
+{"args":["hellotab\tseparated"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["src/a/b.tsstraße"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"src/a/b.tsstra%C3%9Fe\"}"}
+{"args":["key_name-1trailing."],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"key_name-1trailing.\"}"}
+{"args":[".leading{name} has {count} items"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\".leading%7Bname%7D%20has%20%7Bcount%7D%20items\"}"}
+{"args":["a:b:c﻿bom"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["hello worlda.b.c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"hello%20worlda.b.c\"}"}
+{"args":[".leadingtrailing."],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\".leadingtrailing.\"}"}
+{"args":["asrc/a/b.ts"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"asrc/a/b.ts\"}"}
+{"args":["emoji 👍🏽 mixa"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"emoji%20%F0%9F%91%8D%F0%9F%8F%BD%20mixa\"}"}
+{"args":["a😀b😀ca:b:c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["abc./x/**/*.json"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abc./x/**/*.json\"}"}
+{"args":["abkey_name-1"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abkey_name-1\"}"}
+{"args":["hellokey_name-1"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"hellokey_name-1\"}"}
+{"args":["line1\nline2a"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["HELLO😀"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"HELLO%F0%9F%98%80\"}"}
+{"args":["key_name-1a..b"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"key_name-1a..b\"}"}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abemoji%20%F0%9F%91%8D%F0%9F%8F%BD%20mix\"}"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.c%CE%A3%CE%8A%CE%A3%CE%A5%CE%A6%CE%9F%CE%A3\"}"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["ns:key.pathé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["İstanbulHELLO"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%C4%B0stanbulHELLO\"}"}
+{"args":[".leading  padded  "],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\".leading%20%20padded%20%20\"}"}
+{"args":["ünïcödéa"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%C3%BCn%C3%AFc%C3%B6d%C3%A9a\"}"}
+{"args":["a.leading"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.leading\"}"}
+{"args":["abc:"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":[".leadingHello World"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\".leadingHello%20World\"}"}
+{"args":["a😀b😀chello"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a%F0%9F%98%80b%F0%9F%98%80chello\"}"}
+{"args":["helloé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"helloe%CC%81\"}"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["ns:key.pathabc"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["line1\nline2  padded  "],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["abckey_name-1"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abckey_name-1\"}"}
+{"args":[".leading:"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["日本語のテキスト  padded  "],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-5329572884db]\"}"}
+{"args":["ünïcödéünïcödé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-22120460f08e]\"}"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-c2872a765b64]\"}"}
+{"args":["./x/**/*.jsona"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"./x/**/*.jsona\"}"}
+{"args":["abc﻿bom"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abc%EF%BB%BFbom\"}"}
+{"args":["a.b.ctrailing."],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.ctrailing.\"}"}
+{"args":["key_name-1a:b:c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["emoji 👍🏽 mixa:b:c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["😀HELLO"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%F0%9F%98%80HELLO\"}"}
+{"args":["ns:key.patha:b:c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["😀ünïcödé"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%F0%9F%98%80%C3%BCn%C3%AFc%C3%B6d%C3%A9\"}"}
+{"args":["Hello Worlda..b"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"Hello%20Worlda..b\"}"}
+{"args":["  padded  src/a/b.ts"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%20%20padded%20%20src/a/b.ts\"}"}
+{"args":["abca😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abca%F0%9F%98%80b%F0%9F%98%80c\"}"}
+{"args":["a..ba"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a..ba\"}"}
+{"args":["tab\tseparated./x/**/*.json"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%CE%A3%CE%8A%CE%A3%CE%A5%CE%A6%CE%9F%CE%A3./x/%2A%2A/%2A.json\"}"}
+{"args":["line1\nline2trailing."],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["﻿bomemoji 👍🏽 mix"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"[redacted-a3a67ee7a0b0]\"}"}
+{"args":["﻿bom:"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["ahello world"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"ahello%20world\"}"}
+{"args":[":﻿bom"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["  padded  ns:key.path"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["aba😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"aba%F0%9F%98%80b%F0%9F%98%80c\"}"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"src/a/b.tsa%F0%9F%98%80b%F0%9F%98%80c\"}"}
+{"args":["﻿bomabc"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"%EF%BB%BFbomabc\"}"}
+{"args":["abHELLO"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"abHELLO\"}"}
+{"args":["  padded  line1\nline2"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["Hello Worlda.b.c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"Hello%20Worlda.b.c\"}"}
+{"args":["abcns:key.path"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["éHELLO"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"e%CC%81HELLO\"}"}
+{"args":["a😀b😀cns:key.path"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"invalid\"}"}
+{"args":["a.b.ca.b.c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"a.b.ca.b.c\"}"}
+{"args":["a..ba:b:c"],"fn":"PortStreamTarget","ok":"{\"Host\":\"\",\"Path\":\"\"}"}
+{"args":["hello worldhello world"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["abhello"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["aba..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ns:key.pathhello world"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a:b:ca:b:c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.tsstraße"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["éline1\nline2"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["straßea..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a😀b😀ca"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ünïcödéhello world"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["::"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["./x/**/*.json.leading"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["İstanbula😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["Hello Worldstraße"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["﻿bom  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a😀"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["  padded  {name} has {count} items"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ns:key.patha..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.tsHello World"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a😀b😀csrc/a/b.ts"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a.b.ctrailing."],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ünïcödé  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.tsünïcödé"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a:b:csrc/a/b.ts"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["hello  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["日本語のテキスト.leading"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ünïcödéé"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ns:key.pathstraße"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["helloé"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a:b:cns:key.path"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["hello world  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["hello{name} has {count} items"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["﻿bomns:key.path"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣabc"],"fn":"PortStreamError","ok":"io_error"}
+{"args":[".leading日本語のテキスト"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["line1\nline2日本語のテキスト"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["tab\tseparatedHello World"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ünïcödé﻿bom"],"fn":"PortStreamError","ok":"io_error"}
+{"args":[":./x/**/*.json"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["  padded  a😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["helloa.b.c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["İstanbulHello World"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a.b.ca..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["Hello Worldhello world"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.tsa..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["éab"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ab😀"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["😀  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":[".leadingline1\nline2"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ns:key.path  padded  "],"fn":"PortStreamError","ok":"io_error"}
+{"args":["abcns:key.path"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["src/a/b.ts😀"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["key_name-1hello world"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["aba:b:c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["./x/**/*.jsonab"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["hello worlda😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["😀a😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["straßetab\tseparated"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortStreamError","ok":"io_error"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["﻿boma..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["日本語のテキストé"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ns:key.pathabc"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["﻿bomline1\nline2"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["éİstanbul"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a..bstraße"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["HELLOline1\nline2"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["İstanbulkey_name-1"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["helloa..b"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["HELLOHELLO"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a😀b😀ckey_name-1"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["abc﻿bom"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["  padded  :"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a..bünïcödé"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["ΣΊΣΥΦΟΣHello World"],"fn":"PortStreamError","ok":"io_error"}
+{"args":[".leading😀"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["a.b.ca.b.c"],"fn":"PortStreamError","ok":"io_error"}
+{"args":["Hello World😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["abcünïcödé"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a.b.ca..b"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.patha.b.c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} itemsabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.pathabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["straße😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[":ns:key.path"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ünïcödé:"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["éHELLO"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["line1\nline2﻿bom"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["key_name-1ns:key.path"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["helloa😀b😀c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} itemsa..b"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["key_name-1a😀b😀c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[".leadingHello World"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[":a😀b😀c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[".leadingkey_name-1"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["日本語のテキストabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["HELLO😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a.b.c﻿bom"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["straßehello"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["::"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["HELLO.leading"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.pathHello World"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["src/a/b.tsab"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[":😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["trailing../x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["Hello Worldline1\nline2"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["HELLOa.b.c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["straßestraße"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["abcns:key.path"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["key_name-1a..b"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[":hello world"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a:b:ckey_name-1"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["﻿bomİstanbul"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["  padded  日本語のテキスト"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["abctrailing."],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["abHello World"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["😀﻿bom"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["  padded  tab\tseparated"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["é😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["trailing.😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[".leading.leading"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["tab\tseparatedhello world"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["😀:"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ΣΊΣΥΦΟΣHello World"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["aba..b"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ünïcödéünïcödé"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.pathİstanbul"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ünïcödétrailing."],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["straßeline1\nline2"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} itemsİstanbul"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a..bab"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["src/a/b.ts  padded  "],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a:b:chello world"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":[".leadingünïcödé"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ns:key.pathhello"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["😀Hello World"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["Hello World:"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["  padded  trailing."],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ΣΊΣΥΦΟΣabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["日本語のテキスト:"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["line1\nline2HELLO"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["a😀b😀chello world"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["  padded  a:b:c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["key_name-1HELLO"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["hello world😀"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["hello./x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["trailing.straße"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["😀src/a/b.ts"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["Hello World.leading"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["Hello World./x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["ünïcödéİstanbul"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["./x/**/*.jsonabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["hello worldabc"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["HELLOstraße"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["trailing.ünïcödé"],"fn":"PortPlaylistKind","ok":"media_playlist"}
+{"args":["hello world./x/**/*.json"],"fn":"PortPlaylistKind","ok":"media_playlist"}

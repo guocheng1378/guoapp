@@ -1,6 +1,9 @@
 package core
 
 import (
+	rustLAN "rust-anything.local/portapi_lan_rs"
+	rustLan "rust-anything.local/portapi_lan_rs"
+
 	"context"
 	"crypto/ecdsa"
 	"crypto/elliptic"
@@ -171,26 +174,26 @@ func nativeLANCertificate(directory string) (nativeLANIdentity, tls.Certificate,
 	return identity, cert, err
 }
 
-func nativeLANPrivate(host string) bool {
-	host, _, _ = strings.Cut(strings.Trim(host, "[]"), "%")
-	ip := net.ParseIP(host)
-	return ip != nil && (ip.IsPrivate() || ip.IsLinkLocalUnicast() || ip.IsLoopback())
+func nativeLANPrivate(host string) bool{
+	// 已切 Rust（portapi-lan-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustLan.PortLANPrivate(host)
 }
 
 // nativeLANShareableAddress 判断地址能否放入提供给对端的连接列表：
 // IPv6 链路本地地址必须携带本机 zone（网卡名/索引），zone 跨设备无效，
 // 对端拨号会得到无效 scope（connect: invalid argument），因此不能共享。
 func nativeLANShareableAddress(host net.IP) bool {
-	return host.To4() != nil || !host.IsLinkLocalUnicast()
+	// 已切 Rust（portapi-lan-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustLAN.PortLANShareableAddress(host.String())
 }
 
 func nativeLANAddress(address string) (string, error) {
-	host, port, err := net.SplitHostPort(address)
-	number, parseErr := strconv.Atoi(port)
-	if err != nil || parseErr != nil || number < 1 || number > 65535 || !nativeLANPrivate(host) {
-		return "", errors.New("请输入局域网 IP 与端口，例如 192.168.1.8:53120")
+	// 已切 Rust（portapi-lan-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	out := rustLAN.PortLANAddress(address)
+	if out == "请输入局域网 IP 与端口，例如 192.168.1.8:53120" {
+		return "", errors.New(out)
 	}
-	return net.JoinHostPort(host, port), nil
+	return out, nil
 }
 
 func nativeLANFingerprint(cert *x509.Certificate) string {
@@ -199,20 +202,19 @@ func nativeLANFingerprint(cert *x509.Certificate) string {
 }
 
 func nativeLANValidateConfig(config nativeLANConfig) error {
-	if strings.TrimSpace(config.Name) == "" || len(config.Name) > 240 ||
-		len(config.User) > 240 || !nativeLANID.MatchString(config.Account) ||
-		len(config.Sources) > 128 ||
-		(config.Kind != "phone" && config.Kind != "computer" && config.Kind != "tv") {
+	// 已切 Rust（portapi-lan-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	configJSON, err := json.Marshal(config)
+	if err != nil {
 		return errors.New("设备互联配置无效")
 	}
-	seen := map[string]bool{}
-	for _, source := range config.Sources {
-		if !nativeSourceAvailable(source) || seen[source] {
-			return errNativeBuildSource
-		}
-		seen[source] = true
+	out := rustLAN.PortLANValidateConfig(string(configJSON))
+	if out == "OK" {
+		return nil
 	}
-	return nil
+	if strings.HasPrefix(out, "ERR:") {
+		return errors.New(strings.TrimPrefix(out, "ERR:"))
+	}
+	return errors.New(out)
 }
 
 func newNativeLANServer(directory string, config nativeLANConfig) (*nativeLANServer, error) {

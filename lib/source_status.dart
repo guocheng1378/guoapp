@@ -64,11 +64,15 @@ class SourceStatus {
           ? SourceHealth.fromJson(
               Map<String, dynamic>.from(json['health'] as Map),
             )
-          : null;
+          : null,
+      // stale：站点连续多次目录失败被标记失联，列表沉底但不隐藏。
+      stale = json['stale'] == true;
 
   final String source, operation, stage, error, storageError;
   final int count, page, completed, total, added, unknownVip;
   final bool hasMore, running;
+  // stale 为 true 表示该站源已被惰性降权标记为失联。
+  final bool stale;
   final DateTime? updatedAt, startedAt, finishedAt, retryAt;
   final SourceHealth? health;
 

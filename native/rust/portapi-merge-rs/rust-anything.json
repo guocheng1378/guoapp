@@ -1,0 +1,271 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_huangguo.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-merge-rs",
+  "exports": [
+    {
+      "name": "PortMergeDramaMetadata",
+      "file": "core/provider_huangguo.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "baseJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "extraJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMergeDramaMetadata(baseJSON, extraJSON string) string"
+    },
+    {
+      "name": "PortValueEmpty",
+      "file": "core/provider_huangguo.go",
+      "line": 34,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValueEmpty(vJSON string) bool"
+    },
+    {
+      "name": "PortDramaProvider",
+      "file": "core/provider_huangguo.go",
+      "line": 43,
+      "params": [
+        {
+          "name": "dramaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDramaProvider(dramaJSON string) string"
+    },
+    {
+      "name": "PortFirstHuangguoTitle",
+      "file": "core/provider_huangguo.go",
+      "line": 52,
+      "params": [
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "valuesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFirstHuangguoTitle(sourceID, valuesJSON string) string"
+    },
+    {
+      "name": "PortMergeHongguoSearchDramas",
+      "file": "core/provider_huangguo.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "dramasJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "batchJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMergeHongguoSearchDramas(dramasJSON, batchJSON string) string"
+    },
+    {
+      "name": "PortProviderCanonical",
+      "file": "core/provider_huangguo.go",
+      "line": 72,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderCanonical(source string) string"
+    },
+    {
+      "name": "PortProviderKnownSource",
+      "file": "core/provider_huangguo.go",
+      "line": 77,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortProviderKnownSource(source string) bool"
+    },
+    {
+      "name": "PortProviderSplitDramaID",
+      "file": "core/provider_huangguo.go",
+      "line": 83,
+      "params": [
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderSplitDramaID(id string) string"
+    },
+    {
+      "name": "PortHongguoSearchKeyword",
+      "file": "core/provider_huangguo.go",
+      "line": 94,
+      "params": [
+        {
+          "name": "keyword",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHongguoSearchKeyword(keyword string) (string, error)"
+    },
+    {
+      "name": "PortHongguoSearchText",
+      "file": "core/provider_huangguo.go",
+      "line": 99,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoSearchText(text string) string"
+    },
+    {
+      "name": "PortHongguoTitleSearchRank",
+      "file": "core/provider_huangguo.go",
+      "line": 104,
+      "params": [
+        {
+          "name": "title",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortHongguoTitleSearchRank(title, query string) int"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

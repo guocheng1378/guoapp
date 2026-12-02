@@ -1,0 +1,116 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_rankings.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-rankings-core-rs",
+  "exports": [
+    {
+      "name": "PortRankingBoards",
+      "file": "core/portapi_rankings_core.go",
+      "line": 60,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRankingBoards() string"
+    },
+    {
+      "name": "PortFindRankingBoard",
+      "file": "core/portapi_rankings_core.go",
+      "line": 73,
+      "params": [
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFindRankingBoard(id string) string"
+    },
+    {
+      "name": "PortSinglePageRankingBoard",
+      "file": "core/portapi_rankings_core.go",
+      "line": 86,
+      "params": [
+        {
+          "name": "boardJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSinglePageRankingBoard(boardJSON string) string"
+    },
+    {
+      "name": "PortRankingDramaWithoutImages",
+      "file": "core/portapi_rankings_core.go",
+      "line": 98,
+      "params": [
+        {
+          "name": "dramaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRankingDramaWithoutImages(dramaJSON string) string"
+    },
+    {
+      "name": "PortProviderRankingPageFrom",
+      "file": "core/portapi_rankings_core.go",
+      "line": 111,
+      "params": [
+        {
+          "name": "itemsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderRankingPageFrom(itemsJSON string, page int) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -2,12 +2,15 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import 'app_layout.dart';
 import 'core_bridge.dart';
 import 'follow_state.dart';
+import 'floating_card.dart';
 import 'glass.dart';
 import 'local_store.dart';
 import 'models.dart';
 import 'player_screen.dart';
+import 'text_input_dismiss.dart';
 import 'widgets.dart';
 import 'app_icons.dart';
 import 'motion_tokens.dart';
@@ -22,12 +25,19 @@ Future<void> openPlaybackDirectly(
   required AppRepository repository,
   required LocalStore store,
 }) {
+  // 兜底：搜索建议直达 / 追剧卡 / 以后新增的入口都不经过搜索框的
+  // onTapOutside，起播前统一释放文本焦点并硬断编辑连接——否则键盘会
+  // 跟着 opaque:false 浮层一路弹进播放器。电视模式不动遥控焦点。
+  // 不 await 平台消息：点按后推路由必须当帧发生，收键盘与转场并行即可。
+  unawaited(
+    dismissPlaybackTextInput(television: AppLayout.isTelevision(context)),
+  );
   return Navigator.of(context).push(
     PageRouteBuilder<void>(
       // opaque:false：转场与加载期间底下页面不被遮挡，浮层只是叠加。
       opaque: false,
-      transitionDuration: const Duration(milliseconds: 180),
-      reverseTransitionDuration: const Duration(milliseconds: 150),
+      transitionDuration: MotionDurations.dialog,
+      reverseTransitionDuration: MotionDurations.quick,
       pageBuilder: (_, __, ___) => PlaybackLaunchScreen(
         drama: drama,
         repository: repository,
@@ -60,6 +70,9 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
   int _generation = 0;
   String? _error;
   bool _awaitingVip = false;
+  /// 站源偶发返回 0 集时自动重取一次，别把「暂时没有可播放的集数」
+  /// 直接甩给用户（追剧/最近里点老剧最常见的「没有视频」）。
+  bool _retriedEmpty = false;
 
   @override
   void initState() {
@@ -78,7 +91,11 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
     final generation = ++_generation;
     setState(() => _error = null);
     try {
-      final detail = await widget.repository.detail(widget.drama);
+      // 超时兜底：解析链挂起时不再无限转圈，20s 后浮错误卡可重试
+      // （底层请求不取消，重试期间原请求若完成也只作废）。
+      final detail = await widget.repository
+          .detail(widget.drama)
+          .timeout(const Duration(seconds: 20));
       if (!mounted ||
           generation != _generation ||
           _profileEpoch != widget.store.profileEpoch) {
@@ -101,6 +118,13 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
         return;
       }
       if (merged.episodes.isEmpty) {
+        if (!_retriedEmpty) {
+          _retriedEmpty = true;
+          // 绕开详情页内存缓存（可能就是上一次的空结果）再取一次。
+          widget.repository.invalidateDetail(widget.drama);
+          unawaited(_load());
+          return;
+        }
         setState(() => _error = '暂时没有可播放的集数');
         return;
       }
@@ -112,24 +136,21 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
         // VIP 确认期间停掉底下的转圈：对话框盖着转圈是纯噪音，
         // 且测试环境的 pumpAndSettle 会因这个永续动画永远等不到收敛。
         setState(() => _awaitingVip = true);
-        final accepted = await showDialog<bool>(
+        final accepted = await showFloatingDialog<bool>(
           context: context,
-          builder: (context) => GlassDialogShell(
-            child: AlertDialog(
-              title: const Text('这是一集 VIP 内容'),
-              content: const Text('站源可能只提供试看或限制播放。'),
-              actions: [
-                TextButton(
-                  onPressed: () => Navigator.pop(context, false),
-                  child: const Text('取消'),
-                ),
-                FilledButton(
-                  onPressed: () => Navigator.pop(context, true),
-                  child: const Text('尝试播放'),
-                ),
-              ],
+          barrierLabel: 'VIP 内容',
+          title: const Text('这是一集 VIP 内容'),
+          content: const Text('站源可能只提供试看或限制播放。'),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text('取消'),
             ),
-          ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const Text('尝试播放'),
+            ),
+          ],
         );
         if (accepted != true) {
           if (mounted) {
@@ -143,13 +164,36 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
         }
         setState(() => _awaitingVip = false);
       }
-      final position =
-          watched?.episode == episode.number && watched?.finished == false
-          ? watched!.position
-          : 0.0;
+      // 取流解析与播放页构建并行：详情一到就知道要播哪集，立刻在后台
+      // 发起解析（画质按当前偏好，与播放页初始值同源）；播放页建好后
+      // 接手结果，省一次串行网络等待。失败由播放页退回完整解析。
+      final preferences = widget.store.playbackPreferences;
+      final warmup = widget.repository.preload(
+        drama,
+        episode,
+        quality: preferences.quality,
+        online: false,
+      );
+      // 续播位置按（剧, 集）读取（watched 只用于定位默认进哪一集）。
+      final saved = widget.store.episodeWatched(drama.id, episode.number);
+      final position = saved != null && !saved.finished ? saved.position : 0.0;
       if (!mounted ||
           generation != _generation ||
           _profileEpoch != widget.store.profileEpoch) {
+        // 没送到播放页的预热会话要自己释放，避免槽位泄漏。
+        unawaited(_releaseWarmup(warmup));
+        return;
+      }
+      // 真正进播放页前再收一次：薄壳被 pop 时 FocusScope 会把焦点还给
+      // 栈底仍 autofocus 的搜索框，2257 只在「打开薄壳」时收过一次，
+      // 正是「搜索后进播放还弹输入法」的漏网点。
+      await dismissPlaybackTextInput(
+        television: AppLayout.isTelevision(context),
+      );
+      if (!mounted ||
+          generation != _generation ||
+          _profileEpoch != widget.store.profileEpoch) {
+        unawaited(_releaseWarmup(warmup));
         return;
       }
       Navigator.of(context).pushReplacement(
@@ -160,12 +204,13 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
             initialPosition: position,
             repository: widget.repository,
             store: widget.store,
+            warmup: warmup,
           ),
         ),
       );
     } catch (error) {
       if (!mounted || generation != _generation) return;
-      setState(() => _error = error.toString());
+      setState(() => _error = friendlyError(error));
       widget.repository.catalogUpdates.publish(
         widget.repository.catalogUpdates.current(widget.drama),
         retryCover: true,
@@ -173,9 +218,52 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
     }
   }
 
+  /// 释放没送到播放页的预热会话（用户在薄壳阶段退出/换档时兜底）。
+  Future<void> _releaseWarmup(Future<PlaybackPlan?> warmup) async {
+    try {
+      final plan = await warmup;
+      if (plan != null) {
+        await widget.repository.release(plan.session);
+      }
+    } on Object {
+      // 解析本身失败就没有会话可释放。
+    }
+  }
+
+  /// 加载中的白瓷圆片 + 来源名标注。
+  Widget _buildLoadingCard() {
+    final sourceName =
+        SourceSite.byId(widget.drama.source)?.name ??
+        (widget.drama.source.isEmpty ? null : widget.drama.source);
+    return GlassSurface(
+      radius: 28,
+      tint: GlassTint.pill,
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const SizedBox(
+            width: 30,
+            height: 30,
+            child: CircularProgressIndicator(strokeWidth: 3),
+          ),
+          if (sourceName != null) ...[
+            const SizedBox(height: 10),
+            Text(
+              '正在加载 · $sourceName',
+              style: TextStyle(
+                fontSize: 12,
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
-    final dark = Theme.of(context).brightness == Brightness.dark;
     final error = _error;
     return Scaffold(
       // 透明背景浮层：底下首页可见，只有中央小圆片/错误卡叠加。
@@ -189,18 +277,8 @@ class _PlaybackLaunchScreenState extends State<PlaybackLaunchScreen> {
                   ? const SizedBox.shrink()
                   : Center(
                       // 白瓷面小圆片：亮色海报上转圈仍可辨，无整页底色。
-                      child: GlassSurface(
-                        radius: 999,
-                        // 统一滑动栏瓷面档：微透白瓷+白描边。
-                        child: const Padding(
-                          padding: EdgeInsets.all(16),
-                          child: SizedBox(
-                            width: 30,
-                            height: 30,
-                            child: CircularProgressIndicator(strokeWidth: 3),
-                          ),
-                        ),
-                      ),
+                      // 下方标注加载中的来源，用户知道在等谁。
+                      child: _buildLoadingCard(),
                     ))
             : Center(
                 // 错误卡：连续文字面用实底档，保证可读；可返回可重试。

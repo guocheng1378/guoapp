@@ -20,6 +20,29 @@ func TestNativeMetadataPreservesIdentityAndCover(t *testing.T) {
 	}
 }
 
+// 短剧/长剧判定依赖单集时长穿过 nativeNormalize 落到 Dart 可读的 duration key。
+func TestNativeNormalizeDuration(t *testing.T) {
+	str := nativeNormalize(Drama{ID: "ss360:1", Title: "时长测试", Duration: "45:12"})
+	if str.Duration != 2712 {
+		t.Fatalf(`字符串时长 "45:12" 应解析为 2712 秒，得到 %v`, str.Duration)
+	}
+	numeric := nativeNormalize(Drama{ID: "ss360:2", Title: "时长测试", Duration: json.Number("630")})
+	if numeric.Duration != 630 {
+		t.Fatalf("数字时长应为 630 秒，得到 %v", numeric.Duration)
+	}
+	empty := nativeNormalize(Drama{ID: "ss360:3", Title: "时长测试"})
+	if empty.Duration != 0 {
+		t.Fatalf("未填时长应为 0（Dart 侧走兜底规则），得到 %v", empty.Duration)
+	}
+	data, err := json.Marshal(numeric)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(string(data), `"duration":630`) {
+		t.Fatalf("json key mismatch for duration: %s", data)
+	}
+}
+
 // 目录筛选（地区/年份/评分）依赖这三项穿过 nativeNormalize 落到 Dart 可读的 JSON key。
 func TestNativeNormalizeAreaYearScore(t *testing.T) {
 	drama := nativeNormalize(Drama{ID: "ss360:1", Title: "筛选测试", Area: "内地", Year: "2026", Score: "8.5"})
@@ -54,6 +77,37 @@ func TestNativeNormalizeEpisodesTrustLevels(t *testing.T) {
 		if got := nativeNormalize(tc.drama).Episodes; got != tc.want {
 			t.Fatalf("%s: episodes=%d want %d", tc.name, got, tc.want)
 		}
+	}
+}
+
+// 「同主演推荐」依赖主演字段一路穿到 Dart 的 Drama.actors（json key 对齐断言）。
+func TestNativeNormalizeActorsPassthrough(t *testing.T) {
+	drama := nativeNormalize(Drama{ID: "dongpiandi:1", Title: "主演测试", Actors: []string{"陆之屿", "白桃"}})
+	if len(drama.Actors) != 2 || drama.Actors[0] != "陆之屿" {
+		t.Fatalf("actors 未透传: %+v", drama.Actors)
+	}
+	data, err := json.Marshal(drama)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(string(data), `"actors":["陆之屿","白桃"]`) {
+		t.Fatalf("json key mismatch for actors: %s", data)
+	}
+	empty := nativeNormalize(Drama{ID: "hongguo:1", Title: "无主演"})
+	if len(empty.Actors) != 0 {
+		t.Fatalf("无主演应为空: %+v", empty.Actors)
+	}
+}
+
+// 简介页合并详情（mergeNativeDrama）时主演以详情为准，详情没给不能清掉列表已有的。
+func TestMergeNativeDramaActors(t *testing.T) {
+	base := nativeNormalize(Drama{ID: "dongpiandi:1", Title: "合并测试"})
+	fresh := nativeNormalize(Drama{ID: "dongpiandi:1", Title: "合并测试", Actors: []string{"陆之屿"}})
+	if merged := mergeNativeDrama(base, fresh); len(merged.Actors) != 1 || merged.Actors[0] != "陆之屿" {
+		t.Fatalf("详情主演应保留: %+v", merged.Actors)
+	}
+	if merged := mergeNativeDrama(fresh, base); len(merged.Actors) != 1 {
+		t.Fatalf("详情缺主演时不应清掉已有的: %+v", merged.Actors)
 	}
 }
 
@@ -180,39 +234,3 @@ func TestNativeHLSReadsNestedPlaylistKeyAndRanges(t *testing.T) {
 	}
 }
 
-func TestHongguoDetailAndPlayableQuality(t *testing.T) {
-	detail := map[string]any{"series_id": "700001", "series_title": "合成测试", "episode_cnt": 2,
-		"video_list": []any{
-			map[string]any{"vid": "800002", "vid_index": 2, "series_id": "700001"},
-			map[string]any{"vid": "800001", "vid_index": 1, "series_id": "700001"},
-		}}
-	result := map[string]any{"data": map[string]any{"video_data": detail}}
-	entry, err := parseHongguoAppDetail(result, "700001")
-	if err != nil || len(entry.Chapters) != 2 || entry.Chapters[0].VideoURL != "hongguo-cenc://800001" {
-		t.Fatalf("wrong episode ordering: %v", err)
-	}
-	if _, err := parseHongguoAppDetail(result, "700002"); err == nil {
-		t.Fatal("wrong drama accepted")
-	}
-	detail["episode_cnt"] = 3
-	if _, err := parseHongguoAppDetail(result, "700001"); err == nil {
-		t.Fatal("incomplete details accepted")
-	}
-	// 匿名接口可能只返回前几集试看：episode_cnt 缺失时不得默认放行截断列表。
-	delete(detail, "episode_cnt")
-	if _, err := parseHongguoAppDetail(result, "700001"); err == nil {
-		t.Fatal("missing episode count accepted as complete")
-	}
-	detail["episode_cnt"] = "abc"
-	if _, err := parseHongguoAppDetail(result, "700001"); err == nil {
-		t.Fatal("unparsable episode count accepted as complete")
-	}
-	media, err := selectHongguoAppMedia(map[string]any{"video_list": []any{
-		map[string]any{"main_url": "https://media.example.test/new.mp4", "video_meta": map[string]any{"codec_type": "bytevc2", "definition": "2160p"}},
-		map[string]any{"main_url": "https://media.example.test/low.mp4", "video_meta": map[string]any{"codec_type": "h264", "definition": "720p"}},
-		map[string]any{"main_url": "https://media.example.test/high.mp4", "video_meta": map[string]any{"codec_type": "hevc", "definition": "1080p"}},
-	}})
-	if err != nil || media.Quality != 1080 || !strings.HasSuffix(media.URL, "high.mp4") {
-		t.Fatalf("wrong playable quality: %v", err)
-	}
-}

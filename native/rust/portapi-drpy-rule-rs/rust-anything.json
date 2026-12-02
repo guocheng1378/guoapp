@@ -1,0 +1,236 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_drpy_rule.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-drpy-rule-rs",
+  "exports": [
+    {
+      "name": "PortDrpyIsRuleStyleScript",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "script",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDrpyIsRuleStyleScript(script string) bool"
+    },
+    {
+      "name": "PortDrpyCleanText",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 18,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyCleanText(text string) string"
+    },
+    {
+      "name": "PortDrpyRegexGroup",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 20,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyRegexGroup(pattern, value string) string"
+    },
+    {
+      "name": "PortDrpyRuleVodsToDramas",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 24,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "itemsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyRuleVodsToDramas(source, itemsJSON string) string"
+    },
+    {
+      "name": "PortDrpySplitDetailID",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySplitDetailID(sourceID string) string"
+    },
+    {
+      "name": "PortDrpyIsDirectMedia",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 46,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDrpyIsDirectMedia(address string) bool"
+    },
+    {
+      "name": "PortDrpySniffMedia",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 48,
+      "params": [
+        {
+          "name": "pageHTML",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySniffMedia(pageHTML string) string"
+    },
+    {
+      "name": "PortDrpyBuildPageURL",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 54,
+      "params": [
+        {
+          "name": "template",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyBuildPageURL(template, category string, page int) string"
+    },
+    {
+      "name": "PortDrpyExpandPage",
+      "file": "core/portapi_drpy_rule.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyExpandPage(address string, page int) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -28,6 +28,10 @@ class LanController extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   static LanController? current;
+  /// current 的变化通知：profile 切换会重建实例，已打开的播放页
+  /// 靠它感知重建（直接读 current 的 build 不会因此刷新）。
+  static final ValueNotifier<LanController?> currentLink =
+      ValueNotifier(null);
   static const serviceType = '_zgj-link._tcp';
   final AppRepository repository;
   final LocalStore store;
@@ -46,6 +50,9 @@ class LanController extends ChangeNotifier with WidgetsBindingObserver {
   bool _connecting = false;
   Object? _pairing;
   bool _pinging = false;
+  /// 入站事件串行链：pair/play/sync 共用一条队列，避免并发派发导致
+  /// respond 乱序（对端只会接受每个 eventId 的第一条 respond）。
+  Future<void> _inboundEvents = Future<void>.value();
   bool _manual = false;
   bool _syncing = false;
   bool _pushing = false;
@@ -723,7 +730,10 @@ class LanController extends ChangeNotifier with WidgetsBindingObserver {
         final data = await repository.lan('poll', {'generation': generation});
         if (run != _run || _disposed) return;
         if (data['event'] != null) {
-          unawaited(_event(lanMap(data['event']), run, generation));
+          final event = lanMap(data['event']);
+          _inboundEvents = _inboundEvents
+              .catchError((Object _) {})
+              .then((_) => _event(event, run, generation));
         }
       } catch (failure) {
         if (_disposed || run != _run) return;
@@ -941,6 +951,8 @@ class LanController extends ChangeNotifier with WidgetsBindingObserver {
     _disposed = true;
     _run++;
     _syncTicket++;
+    if (identical(currentLink.value, this)) currentLink.value = null;
+    if (identical(current, this)) current = null;
     store.removeListener(_storeChanged);
     WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();

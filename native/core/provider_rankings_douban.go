@@ -9,6 +9,8 @@ package core
 //   - 解析按条目降级：脏行跳过不拖垮整页；瞬时 403/429/5xx 退避重试一次。
 
 import (
+	rustRankingsDouban "rust-anything.local/portapi_rankings_douban_rs"
+
 	"context"
 	"encoding/json"
 	"errors"
@@ -54,6 +56,11 @@ type doubanCollectionItem struct {
 		Large  string `json:"large"`
 		Normal string `json:"normal"`
 	} `json:"pic"`
+	// cover 是部分电影合集（如 movie_showing / movie_latest）的封面字段
+	//（单 url + 尺寸元数据）；rexxar 各合集响应形态不一，三种都要收。
+	Cover *struct {
+		URL string `json:"url"`
+	} `json:"cover"`
 	Rating *struct {
 		Value float64 `json:"value"`
 		Count int     `json:"count"`
@@ -124,8 +131,9 @@ func (d *Downloader) fetchDoubanRankingPageOnce(ctx context.Context, board ranki
 }
 
 // doubanStatusRetryable：反爬 403、限流 429、服务端 5xx 值得退避重试一次。
-func doubanStatusRetryable(code int) bool {
-	return code == http.StatusForbidden || code == http.StatusTooManyRequests || code >= 500
+func doubanStatusRetryable(code int) bool{
+	// 已切 Rust（portapi-rankings-douban-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustRankingsDouban.PortDoubanStatusRetryable(code)
 }
 
 func parseDoubanRanking(body []byte, board rankingBoard, page int) (rankingPage, error) {
@@ -155,7 +163,13 @@ func parseDoubanRanking(body []byte, board rankingBoard, page int) (rankingPage,
 			rank = (page-1)*doubanPageSize + index + 1
 		}
 		if rank <= previous {
-			continue
+			// 只有「新页从 1 重新开始」才重置基准（否则第 2 页会被整页丢掉）；
+			// 同一页内的非递增脏行仍旧跳过，保持去重与序稳定。
+			if rank == 1 && previous > 1 {
+				previous = 0
+			} else {
+				continue
+			}
 		}
 		previous = rank
 		drama := Drama{
@@ -169,6 +183,9 @@ func parseDoubanRanking(body []byte, board rankingBoard, page int) (rankingPage,
 			ChannelName: "豆瓣",
 		}
 		coverURL := row.CoverURL
+		if coverURL == "" && row.Cover != nil {
+			coverURL = row.Cover.URL
+		}
 		if coverURL == "" && row.Pic != nil {
 			if row.Pic.Large != "" {
 				coverURL = row.Pic.Large
@@ -213,32 +230,13 @@ func parseDoubanRanking(body []byte, board rankingBoard, page int) (rankingPage,
 
 // doubanCardSubtitleYear 从 card_subtitle（如 "2026 / 德国 法国 / 科幻 惊悚"）
 // 首段取 4 位年份；格式不符返回空串。
-func doubanCardSubtitleYear(subtitle string) string {
-	fields := strings.SplitN(subtitle, "/", 2)
-	if len(fields) == 0 {
-		return ""
-	}
-	first := strings.TrimSpace(fields[0])
-	if len(first) < 4 {
-		return ""
-	}
-	year := first[:4]
-	for i := 0; i < len(year); i++ {
-		if year[i] < '0' || year[i] > '9' {
-			return ""
-		}
-	}
-	return year
+func doubanCardSubtitleYear(subtitle string) string{
+	// 已切 Rust（portapi-rankings-douban-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustRankingsDouban.PortDoubanCardSubtitleYear(subtitle)
 }
 
 // doubanCountLabel 把豆瓣评价人数压成"X.X万"样式，避免 metric 过长。
-func doubanCountLabel(count int) string {
-	switch {
-	case count >= 100000000:
-		return strconv.FormatFloat(float64(count)/100000000, 'f', 1, 64) + "亿"
-	case count >= 10000:
-		return strconv.FormatFloat(float64(count)/10000, 'f', 1, 64) + "万"
-	default:
-		return strconv.Itoa(count)
-	}
+func doubanCountLabel(count int) string{
+	// 已切 Rust（portapi-rankings-douban-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustRankingsDouban.PortDoubanCountLabel(count)
 }

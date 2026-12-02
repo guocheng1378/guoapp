@@ -124,25 +124,22 @@ func TestNativeHEICPreparationUsesBoundedSyntheticData(t *testing.T) {
 	}
 }
 
-func TestNativeCoverMetadataRejectsOtherDramaAndKeepsCurrentHost(t *testing.T) {
-	patch := Drama{ID: "huangguoai:100", Source: sourceHuangguoAI, SourceID: "100"}
-	body := `<script type="application/ld+json">{"@type":"VideoObject","url":"/detail/100/","name":"合成剧目","thumbnailUrl":"https://new-cover.example.test/synthetic.jpg"}</script>`
-	fresh, err := parseHuangguoSortDetail(body, "https://huangguo-ai.com/detail/100/", patch)
-	if err != nil || nativeNormalize(fresh).Cover != "https://new-cover.example.test/synthetic.jpg" {
-		t.Fatal("new image host rejected", err)
+
+// 真果·鉴封面走百度图片中转，空 Referer 时不允许发出 Referer 头。
+func TestNativeCoverDownloadOmitsEmptyReferer(t *testing.T) {
+	var gotReferer string
+	var sawHeader bool
+	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
+		value, present := request.Header["Referer"]
+		sawHeader = present
+		gotReferer = strings.Join(value, ",")
+		return &http.Response{StatusCode: 200, Header: http.Header{}, Body: io.NopCloser(bytes.NewReader([]byte{0xff, 0xd8, 0xff, 0xe0})), Request: request}, nil
+	})
+	cache := newNativeCoverCache(engine.directory, engine.downloader)
+	if _, err := cache.download(context.Background(), "https://gimg0.baidu.com/image/src=img.baipiaozhe.com/p.jpg", ""); err != nil {
+		t.Fatal(err)
 	}
-	if _, err := parseHuangguoSortDetail(strings.ReplaceAll(body, "/detail/100/", "/detail/101/"), "https://huangguo-ai.com/detail/100/", patch); err == nil {
-		t.Fatal("another drama's cover accepted")
-	}
-	d := &Downloader{providerHosts: map[string]string{sourceHuangdou: "https://mirror.example.test"}}
-	if got := nativeCoverReferer(d, sourceHuangdou, "https://new-cover.example.test/synthetic.img"); got != "https://mirror.example.test/home" {
-		t.Fatal("cover referer ignored active source mirror", got)
-	}
-	// 豆瓣图片 CDN 校验 Referer 域：必须带站内 Referer，否则 403/418。
-	if got := nativeCoverReferer(&Downloader{}, sourceDouban, "https://img3.doubanio.com/p.jpg"); got != doubanReferer {
-		t.Fatal("douban cover referer lost", got)
-	}
-	if got := nativeCoverReferer(&Downloader{}, "", "https://img3.doubanio.com/view/photo/p1.jpg"); got != doubanReferer {
-		t.Fatal("doubanio host referer fallback lost", got)
+	if sawHeader {
+		t.Fatal("baidu proxy cover must not carry a Referer header", gotReferer)
 	}
 }

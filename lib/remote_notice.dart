@@ -1,10 +1,12 @@
 // 启动远程公告 / 版本更新提示。
 //
-// 配置文件即公开仓库 main 分支根目录的 `app_config.json`——在 GitHub
-// 网页编辑提交后，对全部装机下次启动生效，无需自有服务器、无需发版：
+// 配置文件即 `app_config.json`——在仓库 main 分支网页编辑提交后，对全部
+// 装机下次启动生效，无需发版：
 //
-// - 拉取按 remoteNoticeUrls 顺序回退：raw 优先（改文件即时生效），
-//   jsdelivr 为国内可达性兜底（分支引用可能有最长约 12h 缓存延迟）。
+// - 拉取并发请求 effectiveRemoteNoticeUrls 全部源，取 update.build 最大的
+//   正文（同 build 取链序靠前，自建源优先）——避免先返回 200 的过期源
+//   （如自建站未同步）挡住镜像源的新配置。sourceConfig.appConfigUrl 可把
+//   自建源置顶换域，下发后本地持久化，下次启动即用新地址（换源不发版）。
 // - 全链路静默容错：任何网络/解析失败都不弹、不报错、不卡启动。
 // - 会话内只尝试一次（顶层守卫），profile 切换不会重复弹。
 // - FLUTTER_TEST 环境默认直通不拉网（与 activation_flow 同款守卫），
@@ -12,23 +14,97 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'app_build.dart';
 import 'app_icons.dart';
+import 'core_bridge.dart';
 import 'folme.dart';
 import 'glass.dart';
+import 'motion_tokens.dart';
 
-/// 回退拉取地址：raw.githubusercontent 改文件即时生效，优先；
-/// jsdelivr 双域名仅在国内 raw 不可达时兜底。
+/// 默认拉取地址（顺序即同 build 时的优先级，全部并发请求）：
+/// 1) 自建源：国内直连稳定，配置改完立即生效；
+/// 2) GitHub 文件代理 / 镜像（ghproxy 系、kkgithub）：绕墙兜底；
+/// 3) jsdelivr 多域名：国内一般可达，但分支引用最长约 12h 缓存延迟；
+/// 4) raw.githubusercontent：改文件即时生效，但国内常被墙。
+/// 各源并发拉取后取 update.build 最大的正文；任一源返回非 200 / 非 JSON
+/// 都按失败处理，全失败才静默。
 const List<String> remoteNoticeUrls = <String>[
-  'https://raw.githubusercontent.com/guocheng1378/guoapp/main/app_config.json',
+  // 旧域已迁出 Cloudflare 由自家服务器应答（实测 200），恢复为首选；
+  // guocheng1378 仍被 Cloudflare 整域拦截，不再作为候选。
+  'https://guoapp.dpdns.org/zhenguojian/app_config.json',
+  'https://ghproxy.net/https://raw.githubusercontent.com/guocheng1378/guoapp/main/app_config.json',
+  'https://mirror.ghproxy.com/https://raw.githubusercontent.com/guocheng1378/guoapp/main/app_config.json',
+  'https://raw.kkgithub.com/guocheng1378/guoapp/main/app_config.json',
   'https://fastly.jsdelivr.net/gh/guocheng1378/guoapp@main/app_config.json',
   'https://cdn.jsdelivr.net/gh/guocheng1378/guoapp@main/app_config.json',
+  'https://gcore.jsdelivr.net/gh/guocheng1378/guoapp@main/app_config.json',
+  'https://testingcf.jsdelivr.net/gh/guocheng1378/guoapp@main/app_config.json',
+  'https://raw.githubusercontent.com/guocheng1378/guoapp/main/app_config.json',
 ];
+
+/// 配置源自建地址覆盖（sourceConfig.appConfigUrl）：拉到的配置若带该字段，
+/// 持久化到本地，下次启动置顶使用，实现「换源不发版」。合法性由这里与 Go
+/// 核心双向校验（仅 http/https），非法值静默忽略、不影响默认链。
+/// 仅有 [_store] 已由 main 注入时才写盘，测试环境天然不污染真实偏好。
+abstract final class RemoteConfigSourceStore {
+  static const String storageKey = 'remote_config_source.app_config_url.v1';
+  static SharedPreferences? _store;
+  static String _override = '';
+
+  static String get override => _override;
+
+  static Future<void> load(SharedPreferences prefs) async {
+    _store = prefs;
+    _override = _sanitize(prefs.getString(storageKey) ?? '');
+  }
+
+  /// 拉取链：覆盖置顶，其后默认自建源 → GitHub 镜像 → raw；同域去重。
+  static List<String> effectiveUrls() {
+    if (_override.isEmpty) return remoteNoticeUrls;
+    return <String>[
+      _override,
+      ...remoteNoticeUrls.where((url) => url != _override),
+    ];
+  }
+
+  /// 配置解析后调用：合法则立即置顶并落盘。返回是否接受。
+  static Future<bool> applyFromConfig(Map<String, dynamic> sourceConfig) async {
+    final raw = sourceConfig['appConfigUrl'];
+    if (raw is! String) return false;
+    final clean = _sanitize(raw);
+    if (clean.isEmpty || clean == _override) return clean.isNotEmpty;
+    _override = clean;
+    final store = _store;
+    if (store != null) {
+      try {
+        await store.setString(storageKey, clean);
+      } on Object {
+        // 落盘失败不影响本次会话的置顶生效。
+      }
+    }
+    return true;
+  }
+
+  static String _sanitize(String raw) {
+    final text = raw.trim();
+    if (text.isEmpty) return '';
+    final uri = Uri.tryParse(text);
+    if (uri == null || (uri.scheme != 'https' && uri.scheme != 'http')) {
+      return '';
+    }
+    return text;
+  }
+
+  /// 仅测试用：复位内存覆盖（不触盘）。
+  static void resetForTest() => _override = '';
+}
 
 /// 配置未提供 update.url 时的默认下载页。
 const String defaultReleasesUrl =
@@ -70,10 +146,19 @@ class RemoteNoticeUpdate {
 
 /// 远程配置模型：防御性解析，任何结构性错误只丢弃对应段而非整体失败。
 class RemoteNoticeConfig {
-  const RemoteNoticeConfig({this.announcement, this.update});
+  const RemoteNoticeConfig({
+    this.announcement,
+    this.update,
+    this.sourceConfig,
+  });
 
   final RemoteNoticeAnnouncement? announcement;
   final RemoteNoticeUpdate? update;
+
+  /// 站源配置段（sourceConfig）：原样转发核心热更（黄果AI 镜像表 / 真果·鉴
+  /// 根地址）。字段级校验（scheme、去重、上限）由核心 config.source 权威执行，
+  /// 非法段会被整体拒绝并保持当前生效值；此处仅做结构防御。
+  final Map<String, dynamic>? sourceConfig;
 
   /// 解析失败（坏 JSON / 根不是对象）返回 null；未知键（如 `_说明`）忽略。
   static RemoteNoticeConfig? tryParse(String body) {
@@ -87,6 +172,7 @@ class RemoteNoticeConfig {
     return RemoteNoticeConfig(
       announcement: _parseAnnouncement(decoded['announcement']),
       update: _parseUpdate(decoded['update']),
+      sourceConfig: _parseSourceConfig(decoded['sourceConfig']),
     );
   }
 
@@ -134,6 +220,14 @@ class RemoteNoticeConfig {
       url: raw['url']?.toString() ?? '',
     );
   }
+
+  /// sourceConfig 段防御解析：仅要求是 Map 且非空，原样透传（值保持
+  /// jsonDecode 出来的原生类型）。字段级合法性由核心侧权威校验，此处不重复
+  /// 规则，避免两端规则漂移。
+  static Map<String, dynamic>? _parseSourceConfig(Object? raw) {
+    if (raw is! Map || raw.isEmpty) return null;
+    return Map<String, dynamic>.from(raw);
+  }
 }
 
 /// 从版本串（`0.2.96+2129`）解析构建号；无 `+N` 段时返回 null。
@@ -146,33 +240,80 @@ int? parseBuildNumber(String version) {
 /// 测试注入口：返回配置原文（null=拉取失败）。
 typedef RemoteConfigFetcher = Future<String?> Function();
 
-/// 逐个尝试 [remoteNoticeUrls]，全部失败返回 null（静默）。
+/// 从配置原文提取 update.build；缺失 / 非法 / 解析失败返回 -1（与
+/// [RemoteNoticeConfig._parseUpdate] 的 build<=0 丢弃语义对齐，-1 恒为
+/// 择优中的最小值，不会胜出）。
+int _configBuild(String body) {
+  try {
+    final decoded = jsonDecode(body);
+    if (decoded is! Map) return -1;
+    final update = decoded['update'];
+    if (update is! Map) return -1;
+    final rawBuild = update['build'];
+    final build =
+        rawBuild is int ? rawBuild : int.tryParse('${rawBuild ?? ''}');
+    return build ?? -1;
+  } on Object {
+    return -1;
+  }
+}
+
+/// 在并发拉回的各源配置原文中择优：update.build 最大者胜出；同 build 取
+/// 链序靠前（严格 `>` 保留最早的最大者，保持自建源优先）。无 update 段的
+/// 有效正文（如纯公告配置）build 记为 -1，仍可占位——全部源都无 update 段
+/// 时取链序第一个，避免纯公告配置被整体丢弃。null（拉取失败）直接跳过；
+/// 全失败返回 null。纯函数，便于单测。
+String? pickRemoteNoticeBody(List<String?> bodies) {
+  String? best;
+  var bestBuild = -1;
+  for (final body in bodies) {
+    if (body == null) continue;
+    final build = _configBuild(body);
+    // 首个有效正文先占位（保证纯公告配置可用），其后仅更大 build 替换。
+    if (best == null || build > bestBuild) {
+      best = body;
+      bestBuild = build;
+    }
+  }
+  return best;
+}
+
+/// 单源拉取：非 200 / 非 JSON（CDN 防爬挑战页 / HTML）/ 超时一律返回 null，
+/// 不向上抛错（与整条链路的静默容错哲学一致）。
+Future<String?> _fetchConfigBody(HttpClient client, String url) async {
+  try {
+    final request = await client
+        .getUrl(Uri.parse(url))
+        .timeout(const Duration(seconds: 3));
+    final response =
+        await request.close().timeout(const Duration(seconds: 5));
+    if (response.statusCode != 200) return null;
+    final body = await response
+        .transform(utf8.decoder)
+        .join()
+        .timeout(const Duration(seconds: 5));
+    if (!body.trimLeft().startsWith('{')) return null;
+    return body;
+  } on Object {
+    return null;
+  }
+}
+
+/// 并发请求 [RemoteConfigSourceStore.effectiveUrls]（含 appConfigUrl 覆盖
+/// 置顶）全部源，取 update.build 最大的正文（同 build 取链序靠前），全部
+/// 失败返回 null（静默）。
 ///
-/// 200 但内容不以 `{` 开头（CDN 防爬挑战页/HTML）同样视为失败，
-/// 交由下一地址兜底。
+/// 旧逻辑「首个 200 即停」会被先返回的过期源挡住新配置（如自建站未同步
+/// 时 build 停在旧值，镜像源已是新值也不生效），故改为并发拉取后择优。
 Future<String?> fetchRemoteNoticeConfig() async {
   final client = HttpClient()..connectionTimeout = const Duration(seconds: 3);
   try {
-    for (final url in remoteNoticeUrls) {
-      try {
-        final request = await client
-            .getUrl(Uri.parse(url))
-            .timeout(const Duration(seconds: 3));
-        final response = await request
-            .close()
-            .timeout(const Duration(seconds: 5));
-        if (response.statusCode != 200) continue;
-        final body = await response
-            .transform(utf8.decoder)
-            .join()
-            .timeout(const Duration(seconds: 5));
-        if (!body.trimLeft().startsWith('{')) continue;
-        return body;
-      } on Object {
-        continue;
-      }
-    }
-    return null;
+    // _fetchConfigBody 内部吞掉全部异常，Future.wait 不会因单源失败中断。
+    final bodies = await Future.wait(
+      RemoteConfigSourceStore.effectiveUrls()
+          .map((url) => _fetchConfigBody(client, url)),
+    );
+    return pickRemoteNoticeBody(bodies);
   } on Object {
     return null;
   } finally {
@@ -188,13 +329,15 @@ void resetRemoteNoticeSessionForTest() => _noticeAttempted = false;
 /// 启动弹窗入口：拉取配置并按内容弹一次玻璃卡（更新段优先级与公告段
 /// 同卡展示）；配置不可用 / 无可弹内容时静默返回。
 ///
-/// [debugConfig] / [debugFetcher] 仅测试注入用；注入时跳过 FLUTTER_TEST
-/// 直通守卫。
+/// [debugConfig] / [debugFetcher] / [debugApplySourceConfig] 仅测试注入用；
+/// 注入前两者时跳过 FLUTTER_TEST 直通守卫，注入 [debugApplySourceConfig]
+/// 时以桩替代核心桥转发（避免测试真调 FFI）。
 Future<void> maybeShowRemoteNotice(
   BuildContext context, {
   required String currentVersion,
   RemoteNoticeConfig? debugConfig,
   RemoteConfigFetcher? debugFetcher,
+  Future<void> Function(Map<String, dynamic> config)? debugApplySourceConfig,
 }) async {
   if (_noticeAttempted) return;
   _noticeAttempted = true;
@@ -218,7 +361,21 @@ Future<void> maybeShowRemoteNotice(
       return;
     }
   }
-  if (config == null || !context.mounted) return;
+  if (config == null) return;
+
+  // sourceConfig 段与弹窗内容无关：无论是否弹卡都先转发核心热更；失败
+  // 静默（核心校验拒绝 / 桥不可用都保持当前生效值），不阻塞弹窗链路。
+  // appConfigUrl 同时置顶下次启动的配置源（本地持久化），与核心转发互不依赖。
+  final sourceConfig = config.sourceConfig;
+  if (sourceConfig != null && sourceConfig.isNotEmpty) {
+    unawaited(RemoteConfigSourceStore.applyFromConfig(sourceConfig));
+    try {
+      await (debugApplySourceConfig ?? applyNativeSourceConfig)(sourceConfig);
+    } on Object {
+      // 尽力而为。
+    }
+  }
+  if (!context.mounted) return;
 
   final update = config.update;
   final localBuild = parseBuildNumber(currentVersion);
@@ -262,11 +419,11 @@ Future<void> showRemoteNoticeCard(
     barrierDismissible: false,
     barrierLabel: '关于$appName',
     barrierColor: Colors.black.withValues(alpha: 0.32),
-    transitionDuration: const Duration(milliseconds: 200),
+    transitionDuration: MotionDurations.dialog,
     transitionBuilder: (context, animation, secondaryAnimation, child) {
       final curved = CurvedAnimation(
         parent: animation,
-        curve: Curves.easeOutCubic,
+        curve: MotionCurves.standard,
       );
       return FadeTransition(
         opacity: curved,
@@ -279,6 +436,13 @@ Future<void> showRemoteNoticeCard(
     pageBuilder: (dialogContext, animation, secondaryAnimation) {
       final scheme = Theme.of(dialogContext).colorScheme;
       final textTheme = Theme.of(dialogContext).textTheme;
+      // 长更新说明（notes 多行）必须能上下滚动：给整卡一个高度上限，
+      // 内容区用 Flexible + SingleChildScrollView 吃掉可滚动空间，按钮
+      // 固定在底部始终可见。无上限时 Column 会把弹窗撑出屏幕。
+      final maxHeight = math.max(
+        200.0,
+        MediaQuery.sizeOf(dialogContext).height - 48,
+      );
       var linkFallback = '';
 
       Widget sectionHeader(String icon, String text) => Row(
@@ -330,7 +494,7 @@ Future<void> showRemoteNoticeCard(
 
       return Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 320),
+          constraints: BoxConstraints(maxWidth: 320, maxHeight: maxHeight),
           child: GlassSurface(
             radius: 20,
             topHighlight: true,
@@ -380,23 +544,15 @@ Future<void> showRemoteNoticeCard(
                       if (announcement.title.isNotEmpty) {
                         sections.add(const SizedBox(height: 10));
                       }
-                      sections.add(
-                        Flexible(
-                          child: SingleChildScrollView(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                if (announcement.message.isNotEmpty)
-                                  bodyText(announcement.message),
-                                if (announcement.message.isNotEmpty && hasImage)
-                                  const SizedBox(height: 12),
-                                if (hasImage)
-                                  announcementImage(announcement.image),
-                              ],
-                            ),
-                          ),
-                        ),
-                      );
+                      if (announcement.message.isNotEmpty) {
+                        sections.add(bodyText(announcement.message));
+                      }
+                      if (announcement.message.isNotEmpty && hasImage) {
+                        sections.add(const SizedBox(height: 12));
+                      }
+                      if (hasImage) {
+                        sections.add(announcementImage(announcement.image));
+                      }
                     }
                   }
                   if (update != null) {
@@ -420,13 +576,7 @@ Future<void> showRemoteNoticeCard(
                     );
                     if (update.notes.isNotEmpty) {
                       sections.add(const SizedBox(height: 10));
-                      sections.add(
-                        Flexible(
-                          child: SingleChildScrollView(
-                            child: bodyText(update.notes),
-                          ),
-                        ),
-                      );
+                      sections.add(bodyText(update.notes));
                     }
                   }
 
@@ -476,37 +626,35 @@ Future<void> showRemoteNoticeCard(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Padding(
-                        padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: sections,
-                        ),
-                      ),
-                      if (linkFallback.isNotEmpty)
-                        Padding(
-                          padding:
-                              const EdgeInsets.fromLTRB(20, 14, 20, 0),
+                      // 内容区可滚动：长 notes 时上下滑动阅读，按钮固定底部。
+                      Flexible(
+                        child: SingleChildScrollView(
+                          padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
                           child: Column(
+                            mainAxisSize: MainAxisSize.min,
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(
-                                '无法打开浏览器，链接已复制，可手动粘贴：',
-                                style: textTheme.bodySmall?.copyWith(
-                                  color: scheme.onSurfaceVariant,
+                              ...sections,
+                              if (linkFallback.isNotEmpty) ...[
+                                const SizedBox(height: 14),
+                                Text(
+                                  '无法打开浏览器，链接已复制，可手动粘贴：',
+                                  style: textTheme.bodySmall?.copyWith(
+                                    color: scheme.onSurfaceVariant,
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(height: 4),
-                              SelectableText(
-                                linkFallback,
-                                style: textTheme.bodySmall?.copyWith(
-                                  color: scheme.primary,
+                                const SizedBox(height: 4),
+                                SelectableText(
+                                  linkFallback,
+                                  style: textTheme.bodySmall?.copyWith(
+                                    color: scheme.primary,
+                                  ),
                                 ),
-                              ),
+                              ],
                             ],
                           ),
                         ),
+                      ),
                       Padding(
                         padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
                         child: Row(children: actions),
@@ -533,6 +681,7 @@ class RemoteNoticeTrigger extends StatefulWidget {
     required this.child,
     this.debugConfig,
     this.debugFetcher,
+    this.debugApplySourceConfig,
   });
 
   /// 当前安装版本串（AppDevice channel 提供，格式 `0.2.96+2129`）。
@@ -541,16 +690,22 @@ class RemoteNoticeTrigger extends StatefulWidget {
   final RemoteNoticeConfig? debugConfig;
   final RemoteConfigFetcher? debugFetcher;
 
+  /// sourceConfig 转发桩（仅测试注入，避免真调核心桥）。
+  final Future<void> Function(Map<String, dynamic> config)?
+      debugApplySourceConfig;
+
   @override
   State<RemoteNoticeTrigger> createState() => _RemoteNoticeTriggerState();
 }
 
 class _RemoteNoticeTriggerState extends State<RemoteNoticeTrigger> {
+  Timer? _pending;
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      Future<void>.delayed(const Duration(milliseconds: 1500), () {
+      _pending = Timer(const Duration(milliseconds: 1500), () {
         if (!mounted) return;
         unawaited(
           maybeShowRemoteNotice(
@@ -558,10 +713,17 @@ class _RemoteNoticeTriggerState extends State<RemoteNoticeTrigger> {
             currentVersion: widget.version,
             debugConfig: widget.debugConfig,
             debugFetcher: widget.debugFetcher,
+            debugApplySourceConfig: widget.debugApplySourceConfig,
           ),
         );
       });
     });
+  }
+
+  @override
+  void dispose() {
+    _pending?.cancel();
+    super.dispose();
   }
 
   @override

@@ -21,7 +21,6 @@ func TestManualSourceHealth(t *testing.T) {
 	if os.Getenv("GUOAPP_HEALTH_CHECK") != "1" {
 		t.Skip("设置 GUOAPP_HEALTH_CHECK=1 以启用手动全源健康检测")
 	}
-	provider.Configure(provider.Config{AllSources: true})
 	engine, err := newNativeEngine(t.TempDir())
 	if err != nil {
 		t.Fatalf("初始化检测引擎失败: %v", err)

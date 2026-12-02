@@ -1,0 +1,586 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_jsmodule.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-jsmodule-rs",
+  "exports": [
+    {
+      "name": "PortJsModuleNew",
+      "file": "core/portapi_jsmodule.go",
+      "line": 67,
+      "params": [
+        {
+          "name": "manifestJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "script",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsModuleNew(manifestJSON, script string) string"
+    },
+    {
+      "name": "PortJsModuleFree",
+      "file": "core/portapi_jsmodule.go",
+      "line": 88,
+      "params": [
+        {
+          "name": "handle",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsModuleFree(handle string) string"
+    },
+    {
+      "name": "PortJsModuleCall",
+      "file": "core/portapi_jsmodule.go",
+      "line": 100,
+      "params": [
+        {
+          "name": "handle",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fn",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "argsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsModuleCall(handle, fn, argsJSON string) string"
+    },
+    {
+      "name": "PortJsModuleHasExport",
+      "file": "core/portapi_jsmodule.go",
+      "line": 123,
+      "params": [
+        {
+          "name": "handle",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsModuleHasExport(handle, name string) string"
+    },
+    {
+      "name": "PortJsHostEval",
+      "file": "core/portapi_jsmodule.go",
+      "line": 133,
+      "params": [
+        {
+          "name": "handle",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "expr",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsHostEval(handle, expr string) string"
+    },
+    {
+      "name": "PortJsMd5",
+      "file": "core/portapi_jsmodule.go",
+      "line": 153,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]byte)",
+      "prototype": "func PortJsMd5(data []byte) []byte"
+    },
+    {
+      "name": "PortJsSha256",
+      "file": "core/portapi_jsmodule.go",
+      "line": 158,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]byte)",
+      "prototype": "func PortJsSha256(data []byte) []byte"
+    },
+    {
+      "name": "PortJsSha512",
+      "file": "core/portapi_jsmodule.go",
+      "line": 164,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]byte)",
+      "prototype": "func PortJsSha512(data []byte) []byte"
+    },
+    {
+      "name": "PortJsHmacSha256",
+      "file": "core/portapi_jsmodule.go",
+      "line": 170,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]byte)",
+      "prototype": "func PortJsHmacSha256(key, data []byte) []byte"
+    },
+    {
+      "name": "PortJsGzipDecompress",
+      "file": "core/portapi_jsmodule.go",
+      "line": 180,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsGzipDecompress(data []byte) []byte"
+    },
+    {
+      "name": "PortJsGzipRoundtrip",
+      "file": "core/portapi_jsmodule.go",
+      "line": 185,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsGzipRoundtrip(data []byte) []byte"
+    },
+    {
+      "name": "PortJsAesGcmSeal",
+      "file": "core/portapi_jsmodule.go",
+      "line": 194,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "nonce",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "plain",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "aad",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsAesGcmSeal(key, nonce, plain, aad []byte) []byte"
+    },
+    {
+      "name": "PortJsAesGcmOpen",
+      "file": "core/portapi_jsmodule.go",
+      "line": 199,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "nonce",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "sealed",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "aad",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsAesGcmOpen(key, nonce, sealed, aad []byte) []byte"
+    },
+    {
+      "name": "PortJsEcdhP256",
+      "file": "core/portapi_jsmodule.go",
+      "line": 204,
+      "params": [
+        {
+          "name": "private",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "peerPublic",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsEcdhP256(private, peerPublic []byte) []byte"
+    },
+    {
+      "name": "PortJsHkdf",
+      "file": "core/portapi_jsmodule.go",
+      "line": 209,
+      "params": [
+        {
+          "name": "ikm",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "salt",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "info",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "length",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int[]",
+      "prototype": "func PortJsHkdf(ikm, salt []byte, info []byte, length int64) []byte"
+    },
+    {
+      "name": "PortJsChapterId",
+      "file": "core/portapi_jsmodule.go",
+      "line": 214,
+      "params": [
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "argsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsChapterId(sourceID, argsJSON string) string"
+    },
+    {
+      "name": "PortJsDramaId",
+      "file": "core/portapi_jsmodule.go",
+      "line": 225,
+      "params": [
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsDramaId(sourceID, id string) string"
+    },
+    {
+      "name": "PortJsParseUrl",
+      "file": "core/portapi_jsmodule.go",
+      "line": 230,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsParseUrl(raw string) string"
+    },
+    {
+      "name": "PortJsResolveUrl",
+      "file": "core/portapi_jsmodule.go",
+      "line": 235,
+      "params": [
+        {
+          "name": "baseURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ref",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsResolveUrl(baseURL, ref string) string"
+    },
+    {
+      "name": "PortJsParseHtml",
+      "file": "core/portapi_jsmodule.go",
+      "line": 240,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsParseHtml(text string) string"
+    },
+    {
+      "name": "PortJsMediaMap",
+      "file": "core/portapi_jsmodule.go",
+      "line": 245,
+      "params": [
+        {
+          "name": "mediaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "func PortJsMediaMap(mediaJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

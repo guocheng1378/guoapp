@@ -1,0 +1,253 @@
+{"args":["hongguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["huangju"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["huangguoai"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["heitao"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["hanxiaoquan"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["jinguoduanju"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["beabox"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["cloudfront"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["yeguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["yaguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["maoguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["fanguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["heguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["xingguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["huaguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["wangguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["faguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["wuguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["yingshigongchang"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["360zy"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["modu"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["dytt"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["shandian"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["hongniu"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["niuniuzy"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["wsyzy"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["yunzhui"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["zy155"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["yutu"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["fanhao"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["lsbzy"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["hsck"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["danaizi"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["jkun"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["lebo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["senlin"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["doudou"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["didi"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["heiliao"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["taohua"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["souav"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["ckzy"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["aosika"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["douban"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["huangdou"],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["dongpiandi"],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["unknown"],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":[""],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["HONGGUO"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["Hongguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":[" hongguo "],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["hongguoduanju.com"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["河马"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["heguo"],"fn":"PortNativeSourceAvailable","ok":true}
+{"args":["Douban"],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["DOUBAN"],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["douban "],"fn":"PortNativeSourceAvailable","ok":false}
+{"args":["hongguo:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:abc","douban"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:"," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: ",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: ","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: ","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: "," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: ","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo: ","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo: ","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[" hongguo:abc ",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[" hongguo:abc ","hongguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[" hongguo:abc ","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[" hongguo:abc "," hongguo "],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[" hongguo:abc ","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[" hongguo:abc ","douban"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[" hongguo:abc ","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["HONGGUO:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["HONGGUO:abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["HONGGUO:abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["HONGGUO:abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["HONGGUO:abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["HONGGUO:abc","douban"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["HONGGUO:abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguoduanju.com:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguoduanju.com:abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguoduanju.com:abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguoduanju.com:abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguoduanju.com:abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguoduanju.com:abc","douban"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguoduanju.com:abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["unknown:abc","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["unknown:abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["abc","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":"," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[":","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc",""],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc"," hongguo "],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":[":abc","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":[":abc","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:a:b",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:a:b","hongguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:a:b","HONGGUO"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:a:b"," hongguo "],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:a:b","huangdou"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:a:b","douban"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["hongguo:a:b","unknown"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["douban-x","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["x","douban"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc","heitao"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["heitao:abc","hongguo"],"fn":"PortNativeDramaAvailable","ok":false}
+{"args":["huangju:abc","huangju"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["huangju:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["heitao:abc","heitao"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["heitao:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["modu:abc","modu"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["modu:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["yeguo:abc","yeguo"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["yeguo:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["huangguoai:abc","huangguoai"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["huangguoai:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["cloudfront:abc","cloudfront"],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["cloudfront:abc",""],"fn":"PortNativeDramaAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","hongguo:ep1",""],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeChapterAvailable","ok":false}
+{"args":["hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeChapterAvailable","ok":false}
+{"args":["hongguo:abc","hongguo","ep1","hongguo"],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","ep1",""],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","",""],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["hongguo:abc","hongguo","hongguo:","hongguo"],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["heitao:abc","heitao","heitao:ep1","heitao"],"fn":"PortNativeChapterAvailable","ok":true}
+{"args":["unknown:abc","","ep1",""],"fn":"PortNativeChapterAvailable","ok":false}
+{"args":["","douban","","douban"],"fn":"PortNativeChapterAvailable","ok":false}
+{"args":["","douban","x","douban"],"fn":"PortNativeChapterAvailable","ok":false}
+{"args":["recommendations","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["recommendations","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cachedRecommendations","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cachedRecommendations","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["suggestions","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["suggestions","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["danmaku","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["danmaku","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["rankings","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["homeFeed","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["homeFeed","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["homeSection","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["homeSection","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["homeCalendar","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["homeCalendar","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["catalog","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["catalog","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cached","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cached","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["categories","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["categories","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceStatus","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceStatus","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["cancelSourceJob","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cancelSourceJob","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareCover","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareCover","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["metadata","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["metadata","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["resolve","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["resolve","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["preload","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["preload","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareHandoff","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareHandoff","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["enqueueDownloads","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["enqueueDownloads","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["localPlayback","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["localPlayback","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["unknownAction","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["unknownAction","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","douban-realtime","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","douban-top250","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","hongguo-hot","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","hongguo-ai","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","huangdou-all","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["rankings","huangguo-hot","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["rankings","unknown-board","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["rankings","","","","","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","hongguo","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","heitao","hongguo:abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","hongguo","hongguo:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","heitao","hongguo:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","heitao","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","hongguo","","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","heitao","","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","hongguo","abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","heitao","abc","hongguo","",""],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["sourceJob","","hongguo","","douban","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["sourceJob","","heitao","","douban","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["resolve","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["resolve","","hongguo","hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["resolve","","hongguo","hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["resolve","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["preload","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["preload","","hongguo","hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["preload","","hongguo","hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["preload","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareHandoff","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["prepareHandoff","","hongguo","hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["prepareHandoff","","hongguo","hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"当前版本不包含此站源"}
+{"args":["prepareHandoff","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","hongguo","hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","hongguo","hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["cover","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","hongguo","hongguo:abc","hongguo","hongguo:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","hongguo","hongguo:abc","hongguo","hongguo:ep1","heitao"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","hongguo","hongguo:abc","hongguo","heitao:ep1","hongguo"],"fn":"PortNativeAuthorizeInput","ok":"OK"}
+{"args":["detail","","hongguo","heitao:abc","heitao","",""],"fn":"PortNativeAuthorizeInput","ok":"OK"}

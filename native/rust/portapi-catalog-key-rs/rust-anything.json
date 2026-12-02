@@ -1,0 +1,215 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_categories.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-catalog-key-rs",
+  "exports": [
+    {
+      "name": "PortNormalizeNativeSort",
+      "file": "core/portapi_catalog_key.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "sort",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNormalizeNativeSort(sort string) string"
+    },
+    {
+      "name": "PortNativeCatalogKey",
+      "file": "core/portapi_catalog_key.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sort",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeCatalogKey(source, category, sort string) string"
+    },
+    {
+      "name": "PortValidNativeCategory",
+      "file": "core/portapi_catalog_key.go",
+      "line": 23,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "duanjuFamily",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "moduleCatalog",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidNativeCategory(source, category string, duanjuFamily, moduleCatalog bool) bool"
+    },
+    {
+      "name": "PortValidHuangjuID",
+      "file": "core/portapi_catalog_key.go",
+      "line": 31,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidHuangjuID(value string) bool"
+    },
+    {
+      "name": "PortValidYeguoCategory",
+      "file": "core/portapi_catalog_key.go",
+      "line": 34,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidYeguoCategory(category string) bool"
+    },
+    {
+      "name": "PortValidHeitaoCategory",
+      "file": "core/portapi_catalog_key.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidHeitaoCategory(category string) bool"
+    },
+    {
+      "name": "PortValidJinguoDuanjuCategory",
+      "file": "core/portapi_catalog_key.go",
+      "line": 40,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidJinguoDuanjuCategory(category string) bool"
+    },
+    {
+      "name": "PortValidBeaboxCategory",
+      "file": "core/portapi_catalog_key.go",
+      "line": 43,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidBeaboxCategory(category string) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

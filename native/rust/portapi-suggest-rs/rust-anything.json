@@ -1,0 +1,33 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_suggestions.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-suggest-rs",
+  "exports": [
+    {
+      "name": "PortNativeParseSuggestions",
+      "file": "core/portapi_suggest.go",
+      "line": 7,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]string, error)",
+      "prototype": "func PortNativeParseSuggestions(body []byte) ([]string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

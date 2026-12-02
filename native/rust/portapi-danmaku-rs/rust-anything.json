@@ -1,0 +1,61 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/danmaku_emoji.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-danmaku-rs",
+  "exports": [
+    {
+      "name": "PortExpandDanmakuEmoji",
+      "file": "core/portapi_danmaku.go",
+      "line": 7,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortExpandDanmakuEmoji(text string) string"
+    },
+    {
+      "name": "PortTrimDanmakuText",
+      "file": "core/portapi_danmaku.go",
+      "line": 10,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "limit",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortTrimDanmakuText(text string, limit int) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

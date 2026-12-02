@@ -1,0 +1,383 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_misc_small.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-misc-small-rs",
+  "exports": [
+    {
+      "name": "PortCencRequestRange",
+      "file": "core/portapi_misc_small.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "header",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCencRequestRange(header string, total int64) string"
+    },
+    {
+      "name": "PortLanURLHost",
+      "file": "core/portapi_misc_small.go",
+      "line": 44,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLanURLHost(address string) string"
+    },
+    {
+      "name": "PortNativeLANPath",
+      "file": "core/portapi_misc_small.go",
+      "line": 47,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeLANPath(path string) string"
+    },
+    {
+      "name": "PortProtectedCDNHost",
+      "file": "core/portapi_misc_small.go",
+      "line": 55,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProtectedCDNHost(host string) string"
+    },
+    {
+      "name": "PortValidateCDNAddresses",
+      "file": "core/portapi_misc_small.go",
+      "line": 64,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortValidateCDNAddresses(raw string) string"
+    },
+    {
+      "name": "PortValidLegacyToken",
+      "file": "core/portapi_misc_small.go",
+      "line": 76,
+      "params": [
+        {
+          "name": "token",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortValidLegacyToken(token string) string"
+    },
+    {
+      "name": "PortParseLegacyProtocol",
+      "file": "core/portapi_misc_small.go",
+      "line": 85,
+      "params": [
+        {
+          "name": "script",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseLegacyProtocol(script string) string"
+    },
+    {
+      "name": "PortValidNativeRead",
+      "file": "core/portapi_misc_small.go",
+      "line": 105,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortValidNativeRead(raw string) string"
+    },
+    {
+      "name": "PortJoinNativeWarnings",
+      "file": "core/portapi_misc_small.go",
+      "line": 117,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJoinNativeWarnings(raw string) string"
+    },
+    {
+      "name": "PortModuleDecrypt",
+      "file": "core/portapi_misc_small.go",
+      "line": 126,
+      "params": [
+        {
+          "name": "dataB64",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortModuleDecrypt(dataB64 string) string"
+    },
+    {
+      "name": "PortDuanjuEpisodeNumber",
+      "file": "core/portapi_misc_small.go",
+      "line": 139,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fallback",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDuanjuEpisodeNumber(raw string, fallback int) int"
+    },
+    {
+      "name": "PortDuanjuChapter",
+      "file": "core/portapi_misc_small.go",
+      "line": 144,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "number",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "title",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "videoURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "referer",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuChapter(source, sourceID string, number int, title, videoURL, pageURL, referer string) string"
+    },
+    {
+      "name": "PortDuanjuChapterKey",
+      "file": "core/portapi_misc_small.go",
+      "line": 151,
+      "params": [
+        {
+          "name": "number",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuChapterKey(number int) string"
+    },
+    {
+      "name": "PortDuanjuHostOf",
+      "file": "core/portapi_misc_small.go",
+      "line": 154,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuHostOf(address string) string"
+    },
+    {
+      "name": "PortNativeDownloadLocation",
+      "file": "core/portapi_misc_small.go",
+      "line": 157,
+      "params": [
+        {
+          "name": "directory",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDownloadLocation(directory string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

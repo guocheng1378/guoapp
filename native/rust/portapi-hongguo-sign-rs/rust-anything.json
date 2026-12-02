@@ -1,0 +1,271 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_hongguo_comment_sign.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-hongguo-sign-rs",
+  "exports": [
+    {
+      "name": "PortHongguoSM3",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoSM3(s string) string"
+    },
+    {
+      "name": "PortHongguoGorgon",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "hasBody",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "stamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoGorgon(query string, body string, hasBody bool, stamp uint32) string"
+    },
+    {
+      "name": "PortHongguoCommentGorgon",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 32,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nonceHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoCommentGorgon(query string, nonceHex string, stamp uint32) string"
+    },
+    {
+      "name": "PortHongguoPlayerArgus",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 41,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "hasBody",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "timestamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "deviceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nonceHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoPlayerArgus(query string, body string, hasBody bool, timestamp uint32, deviceID string, nonceHex string) string"
+    },
+    {
+      "name": "PortHongguoPlayerLadon",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 53,
+      "params": [
+        {
+          "name": "aid",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "timestamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "prefixHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoPlayerLadon(aid string, timestamp uint32, prefixHex string) string"
+    },
+    {
+      "name": "PortHongguoCommentArgus",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "timestamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "nonceHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoCommentArgus(query string, timestamp uint32, nonceHex string) string"
+    },
+    {
+      "name": "PortHongguoCommentLadon",
+      "file": "core/portapi_hongguo_sign.go",
+      "line": 67,
+      "params": [
+        {
+          "name": "aid",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "timestamp",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "prefixHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoCommentLadon(aid string, timestamp uint32, prefixHex string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

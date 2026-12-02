@@ -1,0 +1,143 @@
+{"fn": "PortMaccmsDetailCandidates", "args": ["faguo", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["wuguo", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["wangguo", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["huaguo", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["hongguo", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["", "https://example.com", "12345"]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["faguo", "", ""]}
+{"fn": "PortMaccmsDetailCandidates", "args": ["huaguo", "http://a\"b<c>", "1"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名 - 短剧网"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名_全集"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名|在线观看"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名-4K"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名_蓝光高清"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名 - 短剧网 - 在线观看"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名在线观看免费观看高清完整版"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名全集"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["  -_|·— "]}
+{"fn": "PortMaccmsCleanTitle", "args": [""]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名·"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["A-B 短剧"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["A-4K"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名_剧场"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名|影院"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名高清"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名完整版"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["-剧名-"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名 - "]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名__"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名|网"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["第1集-短剧剧场"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名 - 4K"]}
+{"fn": "PortMaccmsCleanTitle", "args": ["剧名_在线播放"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": [""]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["短剧"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["全集"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["在线观看"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["免费"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["高清"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["完整版"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["视频"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["剧场"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["影院"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["网"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["4K"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["蓝光"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["  短剧  "]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["正剧"]}
+{"fn": "PortMaccmsTitleTailIsSeo", "args": ["电影网"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<html><head><title>站名 - SEO</title></head><body><h1 class=\"module-info-heading\">剧名 - 短剧网</h1></body></html>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<div class=\"detail-title\">剧名A</div><div class=\"video-info-title\">剧名B</div>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<div class=\"detail-title\"></div><div class=\"video-info-title\">剧名B</div>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<html><head><title>  纯标题站 - 免费观看 </title></head></html>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<html><head><title>  </title></head></html>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<script>if(a<b){title=\"x\"}</script><div class=\"page-title\">剧名C</div>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<div class=\"module-info-heading\">  </div>"]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<p>title</p>"]}
+{"fn": "PortMaccmsDetailTitle", "args": [""]}
+{"fn": "PortMaccmsDetailTitle", "args": ["<div class=\"video-info-title\">剧名<span>续</span>集</div>"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<div class=\"detail-content\">简介内容</div><meta name=\"description\" content=\"meta简介\">"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<meta name=\"Description\" content=\"  大写meta  \">"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<meta name=\"keywords\" content=\"不该命中\">"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<meta name=\"description\" content=\"\">"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<div class=\"introduction_introEllipsis\">长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长</div>"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<div class=\"detail-content\">  短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短短  </div>"]}
+{"fn": "PortMaccmsDetailIntro", "args": ["<script>简介不该出现</script><style>.x{}</style><div class=\"detail-content\">可见<span>拼接</span>文本</div>"]}
+{"fn": "PortMaccmsDetailIntro", "args": [""]}
+{"fn": "PortMaccmsStyleCover", "args": ["background: url(/img/cover.jpg)", "https://s.com/page.html"]}
+{"fn": "PortMaccmsStyleCover", "args": ["background-image: url('https://cdn.s.com/x.png')", "https://s.com/"]}
+{"fn": "PortMaccmsStyleCover", "args": ["background: url( \"a b.png\" )", "https://s.com/"]}
+{"fn": "PortMaccmsStyleCover", "args": ["color: red", "https://s.com/"]}
+{"fn": "PortMaccmsStyleCover", "args": ["", "https://s.com/"]}
+{"fn": "PortMaccmsStyleCover", "args": ["background:url(/x/y.png?v=1)", "https://s.com/a/b/"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><img src=\"/s.jpg\" data-src=\"/lazy.jpg\" data-original=\"/orig.jpg\"></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><img data-src=\"/lazy.jpg\" src=\"/s.jpg\"></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><img style=\"background: url(/bg.png)\"></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><a data-original=\"/a.jpg\"></a></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><a style=\"background-image:url(/ab.png)\"></a></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><span>无图</span></div>", "https://s.com/p/1.html"]}
+{"fn": "PortMaccmsCardCover", "args": ["<div><img src=\"data:image/png;base64,AAAA\"></div>", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCover", "args": ["<div class=\"module-item-pic\"><img src=\"/first.jpg\"></div><img src=\"/later.jpg\">", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCover", "args": ["<img src=\"/only.jpg\">", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCover", "args": ["<img data-original=\"/lazy.jpg\"><img src=\"/direct.jpg\">", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCover", "args": ["<div class=\"pic\"><img style=\"background:url(/style.jpg)\"></div>", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCover", "args": ["", "https://s.com/"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<div class=\"module-info-tag-link\"><a>都市</a><a>言情</a><a>短剧</a></div>"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<div class=\"detail-tag\"><a>  </a><a>冒险</a></div>"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<div class=\"detail-tag\"><span>无锚点</span></div><div class=\"video-info-actor\"><a> fallback</a></div>"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<div class=\"video-info-actor\"><a>单分类</a></div>"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<p>没有分类</p>"]}
+{"fn": "PortMaccmsDetailCategory", "args": ["<div class=\"module-info-tag-link\"><a>a<b>内嵌</b>c</a></div>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"https://cdn.com/v.m3u8\",\"encrypt\":0}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"aHR0cHM6Ly9jZG4uY29tL3YubTN1OA==\",\"encrypt\":2}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"https%3A%2F%2Fcdn.com%2Fv.m3u8\",\"encrypt\":1}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_data={\"url\":\"https://m.com/v.mp4\",\"encrypt\":0}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["$.url=\"https://js.com/v.m3u8\";"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["{\"url\":\"https://json.com/v.m3u8\"}"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["play https://bare.com/v.m3u8 now"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<iframe src=\"/play?url=aHR0cHM6Ly9pLmNvbS92Lm0zdTg=\"></iframe>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"not-http\",\"encrypt\":0}</script> https://fallback.com/v.m3u8"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"aHR0cA\",\"encrypt\":2}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": [""]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"\\/escaped\\/path.m3u8\",\"encrypt\":0}</script>"]}
+{"fn": "PortMaccmsPlayerURL", "args": ["<script>player_aaaa={\"url\":\"https%3A%2F%2Fx.com%2F%25u7B2C%25E4%25B8%2580%25E9%259B%2586%2Findex.m3u8\",\"encrypt\":1}</script>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["<iframe src=\"/p?url=aHR0cHM6Ly9hLmNvbS92Lm0zdTg=\"></iframe>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["<iframe src=\"/p?url=aHR0cHM6Ly9hLmNvbS92Lm0zdTg\"></iframe>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["<iframe src=\"/p?url=aHR0cHM6Ly9hLmNvbS92Lm0zdTgsaHR0cDovL2IuY29tL3gubTN1OA==\"></iframe>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["<iframe src=\"/p?url=!!!notbase64!!!\"></iframe>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["<iframe src=\"/p?url=short\"></iframe>"]}
+{"fn": "PortMaccmsIframeBase64URL", "args": ["no iframe here"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["<script>player_aaaa={\"url\":\"https:\\/\\/a.com\\/v.m3u8\",\"encrypt\":1,\"from\":\"mgmg\"}</script>"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":\"x\",\"encrypt\":\"2\"};player_aaaa={\"url\":\"y\"}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":123,\"from\":true}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"encrypt\": 2}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"u\":\"x\"} \"url\":\"fallback.m3u8\""]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":\"a\",\"encrypt\":1e400}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":\"a\",\"encrypt\":1e308}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":\"  spaced  \"}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"encrypt\": 3.9}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"encrypt\": -2}"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa=not json"]}
+{"fn": "PortMaccmsPlayerFields", "args": ["player_aaaa={\"url\":\"x\"} trailing;"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["https://a.com/v.m3u8", "0"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["https%3A%2F%2Fa.com%2F%E7%AC%AC%E4%B8%80%E9%9B%86%2Findex.m3u8", "1"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["aHR0cHM6Ly9hLmNvbS92Lm0zdTg=", "2"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["aHR0cHM6Ly9hLmNvbS92Lm0zdTg", "2"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["https%3A%2F%2FaHR0cHM6Ly9hLmNvbS92Lm0zdTg%3D%3D", "2"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["https%3A%2F%2FaHR0cHM6Ly9hLmNvbS92Lm0zdTg%3D%3D%25", "2"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["!!!", "2"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["x", ""]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["x", "9"]}
+{"fn": "PortMaccmsDecryptPlayerURL", "args": ["https%3A%2F%2Fx.com%2F%u7B2C01%u96C6%2Findex.m3u8", "1"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/%u7B2C01%u96C6/index.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/%E7%AC%AC%E4%B8%80%E9%9B%86/index.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/a+b/index.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/%ZZ/index.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/trailing%"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/%uD800/surrogate.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["https://x.com/%u0041%2FB.m3u8"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["no percent here"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["%u7B2C%2B%E4%BA%8C"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["%U7B2C uppercase marker"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["100% valid"]}
+{"fn": "PortMaccmsUnescapeJS", "args": ["%u%u7B2C"]}

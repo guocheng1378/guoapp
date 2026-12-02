@@ -23,6 +23,12 @@ class ItfRepository extends InterfaceRepository {
 }
 
 void main() {
+  // 黄豆已改为 JS 模块分发（内置核心只剩红果）：测试环境模拟「模块已装」，
+  // 否则受限源开关打开后站源仍不可见，VIP 过滤用例无从考察。
+  SourceSite.registerModuleSites([
+    if (SourceSite.byId('huangdou') != null) SourceSite.byId('huangdou')!,
+  ]);
+  tearDownAll(() => SourceSite.registerModuleSites(const []));
   Future<LocalStore> localStore() async {
     SharedPreferences.setMockInitialValues({});
     final store = LocalStore(await SharedPreferences.getInstance());
@@ -80,8 +86,8 @@ void main() {
   testWidgets(
     'Huangdou exposes the persistent VIP filter and applies it',
     (tester) async {
-      // 黄豆是受限源且只存在于全源变体。
-      if (!allSourcesEnabled) return;
+      // 黄豆是受限源且只在全源变体考察（模块由上方模拟安装）。
+      
       viewport(tester, const Size(390, 844));
       final repository = ItfRepository();
       final store = await localStore();

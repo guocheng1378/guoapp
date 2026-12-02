@@ -1,0 +1,72 @@
+{"fn": "PortParseLiveExtinf", "args": ["tvg-id=\"cctv1\" tvg-logo=\"http://l/1.png\" group-title=\"央卫\",CCTV-1 综合"]}
+{"fn": "PortParseLiveExtinf", "args": ["-1 tvg-name=\"测试\" group-title='华语',名称, 带逗号"]}
+{"fn": "PortParseLiveExtinf", "args": ["0 ,标题"]}
+{"fn": "PortParseLiveExtinf", "args": [""]}
+{"fn": "PortParseLiveExtinf", "args": ["a=\"x,y\",标题"]}
+{"fn": "PortParseLiveExtinf", "args": ["a=\"x\",标\"题"]}
+{"fn": "PortParseLiveExtinf", "args": ["tvg-id=\"a\" tvg-id=\"b\",名"]}
+{"fn": "PortParseLiveExtinf", "args": ["TVG-ID=\"up\" ,名"]}
+{"fn": "PortParseLiveExtinf", "args": ["tvg-logo = 'http://x/l.png' ,名"]}
+{"fn": "PortParseLiveExtinf", "args": ["  tvg-name=\"  空格  \" ,  名  "]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/live/cctv1.m3u8"]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/live/cctv1.m3u"]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/live/cctv1.m3u8/"]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/"]}
+{"fn": "PortLiveNameFromURL", "args": ["cctv1"]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/a.m3u8.m3u8"]}
+{"fn": "PortLiveNameFromURL", "args": ["http://h/中央台.m3u8"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTM3U\n#EXTINF:-1 tvg-id=\"a\" group-title=\"新闻\",CCTV-1\nhttp://h/1.m3u8\n#EXTINF:-1,CCTV-2\nhttp://h/2.m3u8"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,只头不尾"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,名\nnot-a-url"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,名\nhttp://h/a.m3u8\nhttp://h/b.m3u8"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,名\n  http://h/a.m3u8  \n"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,名\r\nhttp://h/a.m3u8\r\n"]}
+{"fn": "PortParseLiveM3U", "args": ["#EXTINF:-1,名\nhttp://h/a.m3u8\n#注释\n#EXTINF:-1,名2\nrtmp://h/b"]}
+{"fn": "PortParseLiveTXT", "args": ["央卫,#genre#\nCCTV-1,http://h/1.m3u8\nCCTV-2,http://h/2.m3u8#http://h/2b.m3u8"]}
+{"fn": "PortParseLiveTXT", "args": ["分组,#genre#\n名,not-url"]}
+{"fn": "PortParseLiveTXT", "args": [",http://h/a.m3u8"]}
+{"fn": "PortParseLiveTXT", "args": ["名,url"]}
+{"fn": "PortParseLiveTXT", "args": ["#注释\n名,http://h/a.m3u8"]}
+{"fn": "PortParseLiveJSON", "args": ["[{\"name\":\"CCTV-1\",\"urls\":[\"http://h/1.m3u8\"],\"group\":\"新闻\"}]"]}
+{"fn": "PortParseLiveJSON", "args": ["{\"lives\":[{\"name\":\"订阅\",\"url\":\"http://sub/x.m3u\"}]}"]}
+{"fn": "PortParseLiveJSON", "args": ["{\"lives\":[{\"name\":\"台\",\"urls\":\"http://h/1.m3u8#http://h/2.m3u8\"}]}"]}
+{"fn": "PortParseLiveJSON", "args": ["{\"channels\":[{\"name\":\"台\",\"lines\":[\"http://h/1.m3u8\"]}]}"]}
+{"fn": "PortParseLiveJSON", "args": ["{\"data\":[{\"name\":\"台\",\"url\":\"http://h/1.m3u8\"}]}"]}
+{"fn": "PortParseLiveJSON", "args": ["[{\"name\":\"台\",\"channels\":[{\"name\":\"子台\",\"urls\":[\"http://h/1.m3u8\"]}]}]"]}
+{"fn": "PortParseLiveJSON", "args": ["[{\"title\":\"名\",\"url\":\"http://h/1.m3u8\",\"logo\":\"http://l/x.png\",\"tvg-id\":\"id1\"}]"]}
+{"fn": "PortParseLiveJSON", "args": ["[{}]"]}
+{"fn": "PortParseLiveJSON", "args": ["[{\"name\":\"名\"}]"]}
+{"fn": "PortParseLiveJSON", "args": ["not json"]}
+{"fn": "PortParseLiveJSON", "args": ["null"]}
+{"fn": "PortParseLiveJSON", "args": ["123"]}
+{"fn": "PortParseLiveJSON", "args": ["[{\"name\":\"a\",\"urls\":[\"http://h/1.m3u8\"]},{\"name\":\"a\",\"urls\":[\"http://h/2.m3u8\"]}]"]}
+{"fn": "PortParseLivePlaylist", "args": ["#EXTM3U\n#EXTINF:-1,CCTV-1\nhttp://h/1.m3u8"]}
+{"fn": "PortParseLivePlaylist", "args": ["央卫,#genre#\nCCTV-1,http://h/1.m3u8"]}
+{"fn": "PortParseLivePlaylist", "args": ["{\"lives\":[{\"name\":\"台\",\"urls\":[\"http://h/1.m3u8\"]}]}"]}
+{"fn": "PortParseLivePlaylist", "args": ["{\"lives\":[]}"]}
+{"fn": "PortParseLivePlaylist", "args": ["\ufeff#EXTM3U\n#EXTINF:-1,名\nhttp://h/a.m3u8"]}
+{"fn": "PortParseLivePlaylist", "args": [""]}
+{"fn": "PortParseLivePlaylist", "args": ["   "]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"CCTV-1 购物\",\"group\":\"央卫\",\"urls\":[\"http://h/1.m3u8\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"CCTV-1\",\"group\":\"购物频道\",\"urls\":[\"http://h/1.m3u8\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"CCTV-1\",\"urls\":[\"http://h/1.m3u8\",\"http://txmov2.a.kwimgs.com/x.mp4\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"春晚回放\",\"urls\":[\"http://txmov2.a.kwimgs.com/x.mp4\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"CCTV-1\",\"urls\":[\"http://metshop.top/x.mp4\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"CCTV-1\",\"urls\":null}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"回放\",\"urls\":null}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["null"]}
+{"fn": "PortFilterLiveChannels", "args": ["[]"]}
+{"fn": "PortFilterLiveChannels", "args": ["{}"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":123}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"urls\":[123]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"urls\":\"http://h/a.m3u8\"}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[123]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"a\",\"urls\":[\"http://h/1.m3u8\"]},{\"name\":\"b 购物\",\"urls\":[\"http://h/2.m3u8\"]}]"]}
+{"fn": "PortFilterLiveChannels", "args": ["[{\"name\":\"a<b&c\",\"urls\":[\"http://h/1.m3u8\"]}]"]}
+{"fn": "PortMergeLiveChannels", "args": ["[{\"name\":\"CCTV-1\",\"group\":\"央卫\",\"urls\":[\"http://h/1.m3u8\"]},{\"name\":\"CCTV-1\",\"group\":\"央卫\",\"tvgId\":\"t1\",\"urls\":[\"http://h/1.m3u8\",\"http://h/2.m3u8\"]}]"]}
+{"fn": "PortMergeLiveChannels", "args": ["[{\"name\":\"a\",\"group\":\"g\",\"urls\":[\"\"]}]"]}
+{"fn": "PortMergeLiveChannels", "args": ["[{\"name\":\"a\",\"group\":\"g\",\"urls\":[\"http://h/1.m3u8\"]},{\"name\":\"a\",\"group\":\"g2\",\"urls\":[\"http://h/1.m3u8\"]}]"]}
+{"fn": "PortMergeLiveChannels", "args": ["[{\"name\":\"a\",\"urls\":null},{\"name\":\"a\",\"urls\":[\"http://h/1.m3u8\"]}]"]}
+{"fn": "PortMergeLiveChannels", "args": ["null"]}
+{"fn": "PortMergeLiveChannels", "args": ["[]"]}
+{"fn": "PortMergeLiveChannels", "args": ["[{\"name\":\"a\",\"group\":\"g\",\"logo\":\"http://l/1.png\",\"urls\":[\"http://h/1.m3u8\"]},{\"name\":\"a\",\"group\":\"g\",\"logo\":\"http://l/2.png\",\"urls\":[\"http://h/2.m3u8\"]}]"]}

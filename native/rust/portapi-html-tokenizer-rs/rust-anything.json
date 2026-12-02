@@ -1,0 +1,75 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "xnet-html-mirror/token.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-html-tokenizer-rs",
+  "exports": [
+    {
+      "name": "PortHtmlTokenizeAll",
+      "file": "xnet-html-mirror/portapi_html_tokenizer.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "contextTag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "allowCDATA",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "maxBuf",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlTokenizeAll(s string, contextTag string, allowCDATA bool, maxBuf int) string"
+    },
+    {
+      "name": "PortHtmlParseDoctype",
+      "file": "xnet-html-mirror/portapi_html_tokenizer.go",
+      "line": 62,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlParseDoctype(s string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

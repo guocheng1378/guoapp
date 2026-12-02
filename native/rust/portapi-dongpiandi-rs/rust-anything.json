@@ -1,0 +1,614 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_dongpiandi.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-dongpiandi-rs",
+  "exports": [
+    {
+      "name": "PortDongpiandiKeepOfficialOnly",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 109,
+      "params": [
+        {
+          "name": "linesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "officialOnly",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiKeepOfficialOnly(linesJSON string, officialOnly bool) string"
+    },
+    {
+      "name": "PortDongpiandiDramaFromCard",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 119,
+      "params": [
+        {
+          "name": "cardJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiDramaFromCard(cardJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiCardEpisodes",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 132,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "groupEpisodes",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "remark",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiCardEpisodes(kind string, groupEpisodes int, remark string) int"
+    },
+    {
+      "name": "PortDongpiandiScore",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 137,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiScore(valueJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiHeat",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 146,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiHeat(valueJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiKindLabel",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 155,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiKindLabel(kind string) string"
+    },
+    {
+      "name": "PortDongpiandiContentKind",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 158,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiContentKind(kind string) string"
+    },
+    {
+      "name": "PortDongpiandiEpisodeIsExtra",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 161,
+      "params": [
+        {
+          "name": "epJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDongpiandiEpisodeIsExtra(epJSON string) bool"
+    },
+    {
+      "name": "PortDongpiandiExtraEpisodeCount",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 170,
+      "params": [
+        {
+          "name": "episodesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiExtraEpisodeCount(episodesJSON string) int"
+    },
+    {
+      "name": "PortDongpiandiTrimExtras",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 179,
+      "params": [
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "episodesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiTrimExtras(total int, episodesJSON string) int"
+    },
+    {
+      "name": "PortDongpiandiDisplayEpisodes",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 188,
+      "params": [
+        {
+          "name": "batch",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "epCount",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "status",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiDisplayEpisodes(batch, total, epCount int, status string) int"
+    },
+    {
+      "name": "PortDongpiandiReleaseStatus",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 193,
+      "params": [
+        {
+          "name": "status",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "completed",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "progress",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiReleaseStatus(status string, completed bool, progress string) string"
+    },
+    {
+      "name": "PortDongpiandiPickM3U8",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 198,
+      "params": [
+        {
+          "name": "linesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiPickM3U8(linesJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiLineScore",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 207,
+      "params": [
+        {
+          "name": "lineJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiLineScore(lineJSON string) int"
+    },
+    {
+      "name": "PortDongpiandiEpisodeNumber",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 216,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fallback",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiEpisodeNumber(valueJSON string, fallback int) int"
+    },
+    {
+      "name": "PortDongpiandiBatchTotal",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 225,
+      "params": [
+        {
+          "name": "episodesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiBatchTotal(episodesJSON string) int"
+    },
+    {
+      "name": "PortDongpiandiDirectMediaLine",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 234,
+      "params": [
+        {
+          "name": "lineJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDongpiandiDirectMediaLine(lineJSON string) bool"
+    },
+    {
+      "name": "PortDongpiandiLineMedia",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 244,
+      "params": [
+        {
+          "name": "lineJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiLineMedia(lineJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiLineQuality",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 257,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiLineQuality(label string) int"
+    },
+    {
+      "name": "PortDongpiandiSpeedKey",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 260,
+      "params": [
+        {
+          "name": "lineJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiSpeedKey(lineJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiSkipPresetValid",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 269,
+      "params": [
+        {
+          "name": "presetJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDongpiandiSkipPresetValid(presetJSON string) bool"
+    },
+    {
+      "name": "PortDongpiandiCalendarEpisode",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 278,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortDongpiandiCalendarEpisode(label string) int"
+    },
+    {
+      "name": "PortDongpiandiWeekdayLabel",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 281,
+      "params": [
+        {
+          "name": "date",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiWeekdayLabel(date string) string"
+    },
+    {
+      "name": "PortDongpiandiDramaFromCalendarItem",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 285,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "kindLabel",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiDramaFromCalendarItem(itemJSON, kindLabel string) string"
+    },
+    {
+      "name": "PortDongpiandiCalendarDays",
+      "file": "core/portapi_dongpiandi.go",
+      "line": 299,
+      "params": [
+        {
+          "name": "respJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiCalendarDays(respJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

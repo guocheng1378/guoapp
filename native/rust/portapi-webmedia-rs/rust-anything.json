@@ -1,0 +1,152 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "provider/webmedia.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-webmedia-rs",
+  "exports": [
+    {
+      "name": "PortPlayerURL",
+      "file": "provider/portapi_webmedia.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortPlayerURL(body string) string"
+    },
+    {
+      "name": "PortNormalizePlaybackURL",
+      "file": "provider/portapi_webmedia.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNormalizePlaybackURL(raw string) string"
+    },
+    {
+      "name": "PortDecodeUnicode",
+      "file": "provider/portapi_webmedia.go",
+      "line": 19,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDecodeUnicode(value string) string"
+    },
+    {
+      "name": "PortM3U8Duration",
+      "file": "provider/portapi_webmedia.go",
+      "line": 22,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortM3U8Duration(raw string) int64"
+    },
+    {
+      "name": "PortAbsolute",
+      "file": "provider/portapi_webmedia.go",
+      "line": 25,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "reference",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortAbsolute(base, reference string) string"
+    },
+    {
+      "name": "PortEpisodeNumber",
+      "file": "provider/portapi_webmedia.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fallback",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortEpisodeNumber(raw string, fallback int) int"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

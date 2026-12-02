@@ -12,6 +12,7 @@ import (
 	"regexp"
 	"strconv"
 	"strings"
+	rustMiscSmall "rust-anything.local/portapi_misc_small_rs"
 	"sync"
 	"time"
 )
@@ -209,19 +210,20 @@ func validLegacyProtocol(protocol legacyProtocol) bool {
 }
 
 func parseLegacyProtocol(script string) (legacyProtocol, error) {
-	value := func(name string) string {
-		pattern := `["']` + regexp.QuoteMeta(name) + `["']\s*[:,]\s*["']([^"'\\\r\n]+)["']`
-		match := regexp.MustCompile(pattern).FindStringSubmatch(script)
-		if len(match) == 2 {
-			return match[1]
-		}
-		return ""
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	out := rustMiscSmall.PortParseLegacyProtocol(script)
+	if strings.HasPrefix(out, "ERR:") {
+		return legacyProtocol{}, errors.New(strings.TrimPrefix(out, "ERR:"))
 	}
-	protocol := legacyProtocol{InterfaceKey: value("interfaceKey"), ParamKey: value("parameterKey"), ParamIV: value("parameterIv")}
-	if !validLegacyProtocol(protocol) {
+	var parsed struct {
+		InterfaceKey string `json:"interfaceKey"`
+		ParamKey     string `json:"parameterKey"`
+		ParamIV      string `json:"parameterIv"`
+	}
+	if err := json.Unmarshal([]byte(out), &parsed); err != nil {
 		return legacyProtocol{}, errors.New("黄果官网协议已变化，无法识别当前接口参数")
 	}
-	return protocol, nil
+	return legacyProtocol{InterfaceKey: parsed.InterfaceKey, ParamKey: parsed.ParamKey, ParamIV: parsed.ParamIV}, nil
 }
 
 func (d *Downloader) invalidateLegacyToken(access legacyAccess) {

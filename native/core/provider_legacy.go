@@ -3,9 +3,7 @@ package core
 import (
 	"bytes"
 	"context"
-	"crypto/aes"
-	"crypto/cipher"
-	"crypto/sha256"
+	rustLegacy "rust-anything.local/portapi_legacy_rs"
 	"encoding/base64"
 	"encoding/json"
 	"errors"
@@ -47,19 +45,8 @@ type apiEnvelope struct {
 }
 
 func apiHashEnabled(raw json.RawMessage) bool {
-	if len(raw) == 0 || string(raw) == "null" {
-		return false
-	}
-	var b bool
-	if err := json.Unmarshal(raw, &b); err == nil {
-		return b
-	}
-	var s string
-	if err := json.Unmarshal(raw, &s); err == nil {
-		s = strings.TrimSpace(strings.ToLower(s))
-		return s != "" && s != "false" && s != "0" && s != "null"
-	}
-	return true
+	// 已切 Rust（portapi-legacy-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustLegacy.PortLegacyAPIHashEnabled(string(raw))
 }
 
 type listResponse struct {
@@ -119,71 +106,73 @@ func pkcs7Pad(src []byte, blockSize int) []byte {
 	return append(src, bytes.Repeat([]byte{byte(pad)}, pad)...)
 }
 
-func pkcs7Unpad(src []byte, blockSize int) ([]byte, error) {
-	if len(src) == 0 || len(src)%blockSize != 0 {
-		return nil, errors.New("invalid pkcs7 length")
+func pkcs7Unpad(src []byte, blockSize int) (plain []byte, err error) {
+	// 已切 Rust（portapi-legacy-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	// Rust 端错误路径可能以 panic（ERR: 文案）传出，这里恢复成原实现的 error 语义。
+	defer func() {
+		if r := recover(); r != nil {
+			if msg, ok := r.(string); ok && strings.HasPrefix(msg, "ERR:") {
+				plain, err = nil, errors.New(strings.TrimPrefix(msg, "ERR:"))
+				return
+			}
+			panic(r)
+		}
+	}()
+	out := rustLegacy.PortLegacyPkcs7Unpad(base64.StdEncoding.EncodeToString(src), blockSize)
+	if strings.HasPrefix(out, "ERR:") {
+		return nil, errors.New(strings.TrimPrefix(out, "ERR:"))
 	}
-	pad := int(src[len(src)-1])
-	if pad == 0 || pad > blockSize || pad > len(src) {
+	decoded, derr := base64.StdEncoding.DecodeString(out)
+	if derr != nil {
 		return nil, errors.New("invalid pkcs7 padding")
 	}
-	for _, v := range src[len(src)-pad:] {
-		if int(v) != pad {
-			return nil, errors.New("invalid pkcs7 padding bytes")
+	return decoded, nil
+}
+
+func encryptParam(obj any, key, iv []byte) (enc string, err error) {
+	// 已切 Rust（portapi-legacy-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	// Rust 端错误路径可能以 panic（ERR: 文案）传出，这里恢复成原实现的 error 语义。
+	defer func() {
+		if r := recover(); r != nil {
+			if msg, ok := r.(string); ok && strings.HasPrefix(msg, "ERR:") {
+				enc, err = "", errors.New(strings.TrimPrefix(msg, "ERR:"))
+				return
+			}
+			panic(r)
 		}
+	}()
+	objJSON, merr := json.Marshal(obj)
+	if merr != nil {
+		return "", merr
 	}
-	return src[:len(src)-pad], nil
+	out := rustLegacy.PortLegacyEncryptParam(string(objJSON), string(key), string(iv))
+	if strings.HasPrefix(out, "ERR:") {
+		return "", errors.New(strings.TrimPrefix(out, "ERR:"))
+	}
+	return out, nil
 }
 
-func encryptParam(obj any, key, iv []byte) (string, error) {
-	plain, err := json.Marshal(obj)
-	if err != nil {
-		return "", err
+func decryptResponse(dataStr string, interfaceKey []byte) (plain []byte, err error) {
+	// 已切 Rust（portapi-legacy-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	// Rust 端错误路径可能以 panic（ERR: 文案）传出，这里恢复成原实现的 error 语义。
+	defer func() {
+		if r := recover(); r != nil {
+			if msg, ok := r.(string); ok && strings.HasPrefix(msg, "ERR:") {
+				plain, err = nil, errors.New(strings.TrimPrefix(msg, "ERR:"))
+				return
+			}
+			panic(r)
+		}
+	}()
+	out := rustLegacy.PortLegacyDecryptResponse(dataStr, string(interfaceKey))
+	if strings.HasPrefix(out, "ERR:") {
+		return nil, errors.New(strings.TrimPrefix(out, "ERR:"))
 	}
-	block, err := aes.NewCipher(key)
-	if err != nil {
-		return "", err
+	decoded, derr := base64.StdEncoding.DecodeString(out)
+	if derr != nil {
+		return nil, errors.New("解密响应解码失败")
 	}
-	padded := pkcs7Pad(plain, block.BlockSize())
-	out := make([]byte, len(padded))
-	cipher.NewCBCEncrypter(block, iv).CryptBlocks(out, padded)
-	return base64.StdEncoding.EncodeToString(out), nil
-}
-
-func sha256Bytes(b []byte) []byte {
-	h := sha256.Sum256(b)
-	return h[:]
-}
-
-func decryptResponse(dataStr string, interfaceKey []byte) ([]byte, error) {
-	o, err := base64.StdEncoding.DecodeString(strings.TrimSpace(dataStr))
-	if err != nil {
-		return nil, err
-	}
-	if len(o) < 12 {
-		return nil, errors.New("encrypted payload too short")
-	}
-	i := o[:12]
-	r := append(append([]byte{}, interfaceKey...), i...)
-	l := len(r) >> 1
-	s := sha256Bytes(r)[8:24]
-	c := append(append([]byte{}, s...), r[:l]...)
-	a := append(append([]byte{}, r[l:]...), s...)
-	d := sha256Bytes(c)
-	f := sha256Bytes(a)
-	m := append(append(append([]byte{}, d[:8]...), f[8:24]...), d[24:]...)
-	p := append(append(append([]byte{}, f[:4]...), d[12:20]...), f[28:]...)
-	g := o[12:]
-	block, err := aes.NewCipher(m)
-	if err != nil {
-		return nil, err
-	}
-	if len(g)%block.BlockSize() != 0 {
-		return nil, errors.New("ciphertext is not block aligned")
-	}
-	plain := make([]byte, len(g))
-	cipher.NewCBCDecrypter(block, p).CryptBlocks(plain, g)
-	return pkcs7Unpad(plain, block.BlockSize())
+	return decoded, nil
 }
 
 func (d *Downloader) fetchAPI(ctx context.Context, apiPath string, params any, out any) error {

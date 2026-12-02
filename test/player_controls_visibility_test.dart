@@ -87,12 +87,12 @@ void main() {
     await tester.pump(const Duration(milliseconds: 400));
   }
 
-  testWidgets('控制栏只在主动唤出时出现，2.5 秒后自动收起（播放中）', (tester) async {
+  testWidgets('控制栏只在主动唤出时出现，3.5 秒后自动收起（播放中）', (tester) async {
     final player = await mount(tester);
     expect(controlsVisible(tester), isTrue, reason: '进入播放器先亮一次');
 
     await tester.pump(const Duration(seconds: 5));
-    expect(controlsVisible(tester), isFalse, reason: '播放中 2.5 秒后自动收起');
+    expect(controlsVisible(tester), isFalse, reason: '播放中 3.5 秒后自动收起');
 
     await tapScreen(tester, gestureArea(tester).center);
     expect(controlsVisible(tester), isTrue, reason: '点画面能唤出');
@@ -100,7 +100,7 @@ void main() {
     await unmount(tester, player);
   });
 
-  testWidgets('暂停后中央按钮不再常驻，2.5 秒后收起', (tester) async {
+  testWidgets('暂停后中央按钮不再常驻，3.5 秒后收起', (tester) async {
     final player = await mount(tester);
     await tester.pump(const Duration(seconds: 5));
     expect(controlsVisible(tester), isFalse);
@@ -123,7 +123,8 @@ void main() {
 
   testWidgets('中央不再挂常驻播放键：控制栏收起后画面上没有播放按钮', (tester) async {
     final player = await mount(tester);
-    await tester.pump(const Duration(seconds: 3));
+    // 移动端无操作阈值 3500ms，pump 4s 保证跨过收起点
+    await tester.pump(const Duration(seconds: 4));
     expect(controlsVisible(tester), isFalse);
     expect(
       find.byTooltip('暂停播放'),
@@ -139,8 +140,8 @@ void main() {
     );
     expect(find.byTooltip('暂停播放'), findsOneWidget);
 
-    await tester.pump(const Duration(seconds: 3));
-    expect(controlsVisible(tester), isFalse, reason: '2.5 秒后整条控制栏收起');
+    await tester.pump(const Duration(seconds: 4));
+    expect(controlsVisible(tester), isFalse, reason: '3.5 秒后整条控制栏收起');
     expect(find.byTooltip('暂停播放'), findsNothing);
     await unmount(tester, player);
   });
@@ -149,13 +150,14 @@ void main() {
     final player = await mount(tester);
     final area = gestureArea(tester);
     final spot = Offset(area.center.dx, area.top + area.height * .25);
-    await tester.pump(const Duration(seconds: 3));
+    // 移动端无操作阈值 3500ms，pump 4s 保证跨过收起点
+    await tester.pump(const Duration(seconds: 4));
     expect(controlsVisible(tester), isFalse);
 
-    // 长按 600ms（超过 350ms 判定阈值）进入 2 倍速
+    // 长按 600ms（超过 350ms 判定阈值）进入 3 倍速
     final gesture = await tester.startGesture(spot);
     await tester.pump(const Duration(milliseconds: 600));
-    expect(player.rates, contains(2.0), reason: '长按进入倍速');
+    expect(player.rates, contains(3.0), reason: '长按进入倍速');
     expect(
       controlsVisible(tester),
       isFalse,

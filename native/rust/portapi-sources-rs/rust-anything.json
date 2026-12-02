@@ -1,0 +1,125 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_sources.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-sources-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortSourceRecordRestore",
+      "file": "core/portapi_sources.go",
+      "line": 43,
+      "params": [
+        {"name": "recordsJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceRecordRestore(recordsJSON string) string"
+    },
+    {
+      "name": "PortSourceStatus",
+      "file": "core/portapi_sources.go",
+      "line": 71,
+      "params": [
+        {"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "recordJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "stateJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "vipFlagsJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "warning", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "count", "ts_type": "number", "optional": false, "rest": false, "native_type": "int"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceStatus(source, recordJSON, stateJSON, vipFlagsJSON, warning string, count int) string"
+    },
+    {
+      "name": "PortSourceStartGate",
+      "file": "core/portapi_sources.go",
+      "line": 114,
+      "params": [
+        {"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "operation", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "dramaID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "dramaSource", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "retryAtJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "nowJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceStartGate(source, operation, dramaID, dramaSource, retryAtJSON, nowJSON string) string"
+    },
+    {
+      "name": "PortSourceTaskFinish",
+      "file": "core/portapi_sources.go",
+      "line": 142,
+      "params": [
+        {"name": "recordJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "kind", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "errMsg", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "nowJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "backoffUntilJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "persistenceNeedsSave", "ts_type": "boolean", "optional": false, "rest": false, "native_type": "bool"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceTaskFinish(recordJSON, kind, errMsg, nowJSON, backoffUntilJSON string, persistenceNeedsSave bool) string"
+    },
+    {
+      "name": "PortSourcePendingMetadata",
+      "file": "core/portapi_sources.go",
+      "line": 196,
+      "params": [
+        {"name": "itemsJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "cursor", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "checkedJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "retryAtJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "operation", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "nowJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourcePendingMetadata(itemsJSON, cursor, checkedJSON, retryAtJSON, operation, source, nowJSON string) string"
+    },
+    {
+      "name": "PortSourceNextPage",
+      "file": "core/portapi_sources.go",
+      "line": 243,
+      "params": [
+        {"name": "page", "ts_type": "number", "optional": false, "rest": false, "native_type": "int"},
+        {"name": "hasMore", "ts_type": "boolean", "optional": false, "rest": false, "native_type": "bool"},
+        {"name": "itemCount", "ts_type": "number", "optional": false, "rest": false, "native_type": "int"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceNextPage(page int, hasMore bool, itemCount int) string"
+    }
+  ]
+}

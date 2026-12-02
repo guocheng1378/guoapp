@@ -1,14 +1,14 @@
 package core
 
 import (
+	rustStreamCache "rust-anything.local/portapi_stream_cache_rs"
+
 	"context"
 	"errors"
 	"fmt"
 	"io"
 	"net/http"
-	"net/url"
 	"os"
-	"path"
 	"strconv"
 	"strings"
 	"sync"
@@ -225,15 +225,10 @@ func (cache *nativeStreamCache) copyGrowing(ctx context.Context, writer io.Write
 // nativeCacheableAsset 判断资产是否适合做整集预读：只有直链 mp4 才行，
 // HLS 清单、分片、密钥都太小，预读没有意义。
 func nativeCacheableAsset(asset nativeStreamAsset) bool {
-	if len(asset.data) > 0 || strings.Contains(asset.contentType, "mpegurl") {
-		return false
-	}
-	parsed, err := url.Parse(asset.address)
-	if err != nil {
-		return false
-	}
-	return strings.EqualFold(path.Ext(parsed.Path), ".mp4")
+	// 已切 Rust（portapi-stream-cache-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustStreamCache.PortNativeCacheableAsset(asset.data, asset.contentType, asset.address)
 }
+
 
 // nativeStartPrefetch 为直链资产启动后台预读（每个资产只开一条上游连接）。
 //
@@ -314,7 +309,7 @@ func (stream *nativeStreamServer) nativePrefetchLoop(session *nativeStreamSessio
 			stream.dropCache(session, id, cache)
 			return
 		}
-		request.Header.Set("User-Agent", hongguoWebMediaUserAgent(asset.address))
+		request.Header.Set("User-Agent", webMediaUserAgent(asset.address))
 		request.Header.Set("Referer", session.referer)
 		// 用 bytes=0- 拿整集：即使上游用分块传输，也能从 Content-Range
 		// 里拿到总长度（播放器需要它来算 Content-Length）。
@@ -380,14 +375,10 @@ func (stream *nativeStreamServer) nativePrefetchLoop(session *nativeStreamSessio
 
 // nativeCacheTotal 从上游响应里取整集总长度。
 func nativeCacheTotal(response *http.Response) int64 {
-	if start, end, total, ok := nativeContentRange(response.Header.Get("Content-Range")); ok && end >= start {
-		return total
-	}
-	if response.ContentLength > 0 {
-		return response.ContentLength
-	}
-	return 0
+	// 已切 Rust（portapi-stream-cache-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustStreamCache.PortNativeCacheTotal(response.Header.Get("Content-Range"), response.ContentLength)
 }
+
 
 // dropCache 把失败的缓存从会话里摘掉，让下一次请求可以重新预读。
 func (stream *nativeStreamServer) dropCache(session *nativeStreamSession, id string, cache *nativeStreamCache) {
@@ -445,44 +436,19 @@ func (stream *nativeStreamServer) nativeServeCached(ctx context.Context, writer 
 		return true
 	}
 	// 预读还在继续时边下边发，播放器不必等整集下完。
-	_ = cache.copyGrowing(ctx, writer, start, length)
+	// 头已按 length 声明过，这里出错会直接导致播放器收到短 body（卡死/花屏），
+	// 必须留痕，不能静默丢弃。
+	if err := cache.copyGrowing(ctx, writer, start, length); err != nil &&
+		ctx.Err() == nil {
+		// 缓存层没有 engine 引用，这里直接写 stderr（与其它底层诊断同口径）。
+		fmt.Fprintf(os.Stderr, "[DBG] stream short body: %v\n", err)
+	}
 	return true
 }
 
 // parseNativeRange 解析 Range 头。返回 start、end（-1 表示到末尾）、
 // 是否带 Range、是否合法。
-func parseNativeRange(header string) (int64, int64, bool, bool) {
-	header = strings.TrimSpace(header)
-	if header == "" {
-		return 0, -1, false, true
-	}
-	if !strings.HasPrefix(header, "bytes=") {
-		return 0, 0, false, false
-	}
-	spec := strings.TrimSpace(strings.TrimPrefix(header, "bytes="))
-	if strings.IndexByte(spec, ',') >= 0 {
-		// 多段 Range 本地缓存不处理，交给回源路径。
-		return 0, 0, false, false
-	}
-	parts := strings.SplitN(spec, "-", 2)
-	if len(parts) != 2 {
-		return 0, 0, false, false
-	}
-	if strings.TrimSpace(parts[0]) == "" {
-		// 后缀 Range（bytes=-N）：取文件末尾 N 字节，交给回源路径。
-		return 0, 0, false, false
-	}
-	start, err := strconv.ParseInt(strings.TrimSpace(parts[0]), 10, 64)
-	if err != nil || start < 0 {
-		return 0, 0, false, false
-	}
-	end := int64(-1)
-	if trimmed := strings.TrimSpace(parts[1]); trimmed != "" {
-		parsed, err := strconv.ParseInt(trimmed, 10, 64)
-		if err != nil || parsed < start {
-			return 0, 0, false, false
-		}
-		end = parsed
-	}
-	return start, end, true, true
+func parseNativeRange(header string) (int64, int64, bool, bool){
+	// 已切 Rust（portapi-stream-cache-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustStreamCache.PortParseNativeRange(header)
 }

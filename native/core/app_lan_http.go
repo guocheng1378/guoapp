@@ -1,6 +1,8 @@
 package core
 
 import (
+	rustMiscSmall "rust-anything.local/portapi_misc_small_rs"
+
 	"bytes"
 	"context"
 	"crypto/subtle"
@@ -20,28 +22,9 @@ import (
 // url.URL{Host}.String() 会把它们再转义成 %E4%BB…，而 url.Parse 的 encodeZone
 // 规则恰恰拒绝 zone 里转义的非 ASCII 字节（报 invalid URL escape "%E4"）——
 // 标准库的构造与解析不对称，所以调用方要用手工拼接的端点串，不能走 URL{}.String()。
-func lanURLHost(address string) string {
-	if !strings.Contains(address, "%") {
-		return address
-	}
-	var builder strings.Builder
-	builder.Grow(len(address) + 8)
-	for i := 0; i < len(address); {
-		switch c := address[i]; {
-		case c == ' ':
-			// zone 里的空格（Windows 网卡名如「本地连接 2」）必须转义，
-			// url.Parse 的 host 检查拒绝裸空格；encodeZone 对 %20 有豁免。
-			builder.WriteString("%20")
-			i++
-		case c == '%' && !(i+2 < len(address) && address[i+1] == '2' && address[i+2] == '5'):
-			builder.WriteString("%25")
-			i++
-		default:
-			builder.WriteByte(c)
-			i++
-		}
-	}
-	return builder.String()
+func lanURLHost(address string) string{
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall.PortLanURLHost(address)
 }
 
 func (link *nativeLANServer) request(parent context.Context, input nativeLANInput, probe bool) (any, error) {

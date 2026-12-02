@@ -1,19 +1,56 @@
 package core
 
+// 红果榜单抓取：从第 64 单元 Rust 迁移前的 provider_rankings_hongguo.go 恢复。
+// 解析主路径（loader/merge/延迟脚本）已切 Rust（portapi-rankings-hongguo-rs），
+// 经 PortParseHongguoRankingData 桥接调用；桥接返回 found:false 时回落
+// Go 侧 HTML 文档解析（该回退依赖 html.Parse，未迁移）。
+
 import (
 	"context"
 	"encoding/json"
 	"errors"
+	"html"
 	"net/url"
 	"regexp"
 	"strconv"
 	"strings"
+	"sync"
 	"time"
 
-	"golang.org/x/net/html"
+	nethtml "golang.org/x/net/html"
+
+	rustRankings "rust-anything.local/portapi_rankings_hongguo_rs"
 )
 
 var hongguoRankingMetric = regexp.MustCompile(`^[0-9]+(?:\.[0-9]+)?[万亿]?热度$`)
+
+// hongguoNumericID 红果剧集 ID 全为纯数字（原定义在已删的 provider_hongguo_playback.go）。
+var hongguoNumericID = regexp.MustCompile(`^[0-9]{1,32}$`)
+
+var rankingScriptTags = regexp.MustCompile(`(?is)<script\b[^>]*>`)
+
+// 动态拼出来的正则数量有界，用缓存避免反复编译（原定义在已删的 provider_huangguo.go）。
+var dynamicRegexCache sync.Map
+
+func cachedPattern(pattern string) *regexp.Regexp {
+	if value, ok := dynamicRegexCache.Load(pattern); ok {
+		return value.(*regexp.Regexp)
+	}
+	re := regexp.MustCompile(pattern)
+	dynamicRegexCache.Store(pattern, re)
+	return re
+}
+
+// extractAttr 从 HTML 片段里取第一个命中的属性值（原定义在已删的 provider_huangguo.go）。
+func extractAttr(block string, names ...string) string {
+	for _, name := range names {
+		re := cachedPattern(`(?is)\b` + regexp.QuoteMeta(name) + `\s*=\s*["']([^"']+)["']`)
+		if m := re.FindStringSubmatch(block); len(m) > 1 {
+			return strings.TrimSpace(html.UnescapeString(m[1]))
+		}
+	}
+	return ""
+}
 
 func (d *Downloader) fetchHongguoRankingPage(ctx context.Context, board rankingBoard, page int) (rankingPage, error) {
 	ctx, cancel := context.WithTimeout(ctx, 18*time.Second)
@@ -54,6 +91,29 @@ func (d *Downloader) fetchHongguoRankingPage(ctx context.Context, board rankingB
 	return rankingPage{}, lastErr
 }
 
+// parseHongguoRanking 先走 Rust 桥接（loader/merge/延迟脚本三条路径），
+// 桥接报 found:false 时回落 HTML 文档解析。
+func parseHongguoRanking(body string, board rankingBoard, page int) (rankingPage, error) {
+	out := rustRankings.PortParseHongguoRankingData(body, board.path, board.upstreamKey, page)
+	var bridge struct {
+		Found bool        `json:"found"`
+		Error string      `json:"error"`
+		Page  rankingPage `json:"page"`
+	}
+	if err := json.Unmarshal([]byte(out), &bridge); err == nil && bridge.Found {
+		if bridge.Error != "" {
+			return rankingPage{}, errHongguoRankingFormat
+		}
+		result := bridge.Page
+		result.Page = page
+		return result, nil
+	}
+	// found:false：站内数据没走脚本注入，回落 HTML 文档解析。
+	loaderKey := "rank_" + board.path + "/page"
+	loader := nestedMap(parseRouterData(body), "loaderData", loaderKey)
+	return parseHongguoRankingDocument(body, board, page, loader)
+}
+
 func hongguoRankingURLPage(address string, board rankingBoard) (int, bool) {
 	parsed, err := url.Parse(address)
 	if err != nil || parsed.User != nil || strings.TrimRight(parsed.Path, "/") != "/rank/"+board.path {
@@ -89,12 +149,12 @@ func parseHongguoRankingDocument(body string, board rankingBoard, page int, load
 	if len(body) > 4<<20 {
 		return rankingPage{}, errHongguoRankingFormat
 	}
-	document, err := html.Parse(strings.NewReader(body))
+	document, err := nethtml.Parse(strings.NewReader(body))
 	if err != nil {
 		return rankingPage{}, errHongguoRankingIncomplete
 	}
 	identified := len(loader) > 0
-	for _, node := range providerHTMLNodes(document, func(node *html.Node) bool {
+	for _, node := range providerHTMLNodes(document, func(node *nethtml.Node) bool {
 		return node.Data == "link" && providerHTMLAttr(node, "rel") == "canonical"
 	}) {
 		actual, valid := hongguoRankingURLPage(providerHTMLAttr(node, "href"), board)
@@ -106,13 +166,13 @@ func parseHongguoRankingDocument(body string, board rankingBoard, page int, load
 	if !identified {
 		return rankingPage{}, errHongguoRankingIncomplete
 	}
-	pagination := providerHTMLNodes(document, func(node *html.Node) bool {
+	pagination := providerHTMLNodes(document, func(node *nethtml.Node) bool {
 		return node.Data == "nav" && providerHTMLAttr(node, "aria-label") == "榜单分页"
 	})
 	if len(pagination) != 1 {
 		return rankingPage{}, errHongguoRankingIncomplete
 	}
-	current := providerHTMLNodes(pagination[0], func(node *html.Node) bool {
+	current := providerHTMLNodes(pagination[0], func(node *nethtml.Node) bool {
 		return providerHTMLAttr(node, "aria-current") == "page"
 	})
 	if len(current) != 1 || providerHTMLText(current[0]) != strconv.Itoa(page) {
@@ -120,7 +180,7 @@ func parseHongguoRankingDocument(body string, board rankingBoard, page int, load
 	}
 	result := rankingPage{Items: []rankingItem{}, UpdatedText: mapString(loader, "updatedText")}
 	maximumPage := page
-	for _, link := range providerHTMLNodes(pagination[0], func(node *html.Node) bool { return node.Data == "a" }) {
+	for _, link := range providerHTMLNodes(pagination[0], func(node *nethtml.Node) bool { return node.Data == "a" }) {
 		actual, valid := hongguoRankingURLPage(providerHTMLAttr(link, "href"), board)
 		if !valid {
 			return rankingPage{}, errHongguoRankingFormat
@@ -144,10 +204,10 @@ func parseHongguoRankingDocument(body string, board rankingBoard, page int, load
 	if items, found := parseHongguoRankingJSONLD(body, board, page); found {
 		result.Items = items
 	} else {
-		for _, list := range providerHTMLNodes(document, func(node *html.Node) bool {
+		for _, list := range providerHTMLNodes(document, func(node *nethtml.Node) bool {
 			return node.Data == "ol" && providerHTMLAttr(node, "aria-label") != ""
 		}) {
-			articles := providerHTMLNodes(list, func(node *html.Node) bool {
+			articles := providerHTMLNodes(list, func(node *nethtml.Node) bool {
 				return node.Data == "article" && strings.HasPrefix(providerHTMLAttr(node, "aria-labelledby"), "rank-title-")
 			})
 			if len(articles) == 0 {
@@ -213,13 +273,13 @@ func parseHongguoRankingJSONLD(body string, board rankingBoard, page int) ([]ran
 	return nil, false
 }
 
-func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
+func parseHongguoRankingArticle(article *nethtml.Node) (rankingItem, bool) {
 	label := providerHTMLAttr(article, "aria-labelledby")
 	id := strings.TrimPrefix(label, "rank-title-")
 	if !hongguoNumericID.MatchString(id) {
 		return rankingItem{}, false
 	}
-	headings := providerHTMLNodes(article, func(node *html.Node) bool {
+	headings := providerHTMLNodes(article, func(node *nethtml.Node) bool {
 		return (node.Data == "h2" || node.Data == "h3") && providerHTMLAttr(node, "id") == label
 	})
 	if len(headings) != 1 || headings[0].Parent == nil || hongguoRankingDramaID(providerHTMLAttr(headings[0].Parent, "href")) != id {
@@ -231,7 +291,7 @@ func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
 	}
 	drama := Drama{ID: providerDramaID(sourceHongguo, id), Source: sourceHongguo, SourceID: id, Title: title, Name: title, ChannelName: "红果"}
 	rank := 0
-	for _, link := range providerHTMLNodes(article, func(node *html.Node) bool {
+	for _, link := range providerHTMLNodes(article, func(node *nethtml.Node) bool {
 		return node.Data == "a" && strings.HasPrefix(providerHTMLAttr(node, "aria-label"), "查看")
 	}) {
 		if hongguoRankingDramaID(providerHTMLAttr(link, "href")) != id {
@@ -241,7 +301,7 @@ func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
 		if err == nil && value > 0 && (rank == 0 || rank == value) {
 			rank = value
 		}
-		for _, image := range providerHTMLNodes(link, func(node *html.Node) bool { return node.Data == "img" }) {
+		for _, image := range providerHTMLNodes(link, func(node *nethtml.Node) bool { return node.Data == "img" }) {
 			cover := hongguoCoverAddress(providerHTMLAttr(image, "src"))
 			if cover != "" {
 				drama.Cover, drama.CoverURL = cover, cover
@@ -249,7 +309,7 @@ func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
 			}
 		}
 	}
-	for _, node := range providerHTMLNodes(article, func(node *html.Node) bool { return node.Type == html.TextNode }) {
+	for _, node := range providerHTMLNodes(article, func(node *nethtml.Node) bool { return node.Type == nethtml.TextNode }) {
 		text := strings.TrimSpace(node.Data)
 		if hongguoRankingMetric.MatchString(text) {
 			drama.Heat = text
@@ -258,10 +318,10 @@ func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
 			drama.Score = strings.TrimSpace(strings.TrimPrefix(text, "评分"))
 		}
 	}
-	for _, paragraph := range providerHTMLNodes(article, func(node *html.Node) bool { return node.Data == "p" }) {
+	for _, paragraph := range providerHTMLNodes(article, func(node *nethtml.Node) bool { return node.Data == "p" }) {
 		var tags []string
 		for child := paragraph.FirstChild; child != nil; child = child.NextSibling {
-			if child.Data == "span" && child.FirstChild != nil && child.FirstChild == child.LastChild && child.FirstChild.Type == html.TextNode {
+			if child.Data == "span" && child.FirstChild != nil && child.FirstChild == child.LastChild && child.FirstChild.Type == nethtml.TextNode {
 				value := providerHTMLText(child)
 				if value != "" && len([]rune(value)) <= 20 && !strings.Contains(value, "热度") {
 					tags = append(tags, value)
@@ -270,7 +330,7 @@ func parseHongguoRankingArticle(article *html.Node) (rankingItem, bool) {
 		}
 		if len(tags) > 0 {
 			drama.Tags, drama.CategoryName = tags, tags[0]
-		} else if paragraph.FirstChild != nil && paragraph.FirstChild == paragraph.LastChild && paragraph.FirstChild.Type == html.TextNode {
+		} else if paragraph.FirstChild != nil && paragraph.FirstChild == paragraph.LastChild && paragraph.FirstChild.Type == nethtml.TextNode {
 			drama.Desc = providerHTMLText(paragraph)
 			drama.Intro = drama.Desc
 		}

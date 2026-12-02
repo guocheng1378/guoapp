@@ -1,0 +1,134 @@
+{"fn": "PortSanitizeCustomSourceName", "args": ["  我的源  "]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["a\u0001b\u007fc"] }
+{"fn": "PortSanitizeCustomSourceName", "args": ["\u0000\u001f\u007f"]}
+{"fn": "PortSanitizeCustomSourceName", "args": [" \t\n\r\u000b\u000c x "]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["名称 含 空格"]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["中文\u00a0空白"]}
+{"fn": "PortSanitizeCustomSourceName", "args": [""]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["   "]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["😀emoji源"]}
+{"fn": "PortSanitizeCustomSourceName", "args": ["a\u0001b\u007fc"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/api.php/provide/vod/?ac=videolist"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/api.php/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/provide/vod?ac=videolist"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/maccms/api.php/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/maccms"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["  https://host/api.php  "]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["HTTPS://HOST/API.PHP/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["http://host:8080/api.php/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["ftp://host/api.php"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["not a url"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["//host/api.php"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["/api.php/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/api.phpx/provide/vod"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/provide/vod/extra"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/api.php?x=1"]}
+{"fn": "PortNormalizeCustomSourceBase", "args": [""]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["   "]}
+{"fn": "PortNormalizeCustomSourceBase", "args": ["https://host/api.php#frag"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["null"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"User-Agent\":\"x\",\"Accept\":\"y\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"  A-B  \":\"  v  \"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":\"1\",\" a \":\"2\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"host\":\"x\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"HOST\":\"x\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"content-length\":\"1\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"Content-Length\":\"1\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":\"v\\r\\nX: y\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\\r\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a-b-c\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a_b\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a b\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":\"\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":1}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":null}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["123"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["\"str\""]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["[]"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["bad json"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"k1\":\"v\",\"k2\":\"v\",\"k3\":\"v\",\"k4\":\"v\",\"k5\":\"v\",\"k6\":\"v\",\"k7\":\"v\",\"k8\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"k1\":\"v\",\"k2\":\"v\",\"k3\":\"v\",\"k4\":\"v\",\"k5\":\"v\",\"k6\":\"v\",\"k7\":\"v\",\"k8\":\"v\",\"k9\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\":\"v\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":\"v\",\"A\":\"w\"}"]}
+{"fn": "PortParseCustomSourceHeaders", "args": ["{\"a\":\"v\",\"a \":\"w\"}"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":\"video\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":\"adult\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":\"  video  \"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":\"movie\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":null}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":123}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"typeId\":\"12_3-x\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"typeId\":\"a b\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"typeId\":null}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\" custom-ABCD \",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abc\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcde\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcdefghijklmnopqrstuvwxyz012345\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcdefghijklmnopqrstuvwxyz0123456\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"   \",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"\\u0001\\u0002ok\\u0003\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com/api.php/provide/vod\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"  https://h.com  \"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"ftp://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"builtin-x\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[\"custom-abcd\"]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}", "[\"other\"，\"custom-abcd\"]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"headers\":{\"A\":\"b\"}}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"headers\":{\"host\":\"b\"}}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"headers\":null}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":\"{\\\"主页url\\\":\\\"x\\\"}\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":\"not json\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":\"   \"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":null}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":123}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"function f(){}\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"function f(){}\"}", "[]", "false"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"function f(){}\"}", "[]", "TRUE"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"function f(){}\"}", "[]", ""]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"  \"}", "[]", "false"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":\"{\\\"主页url\\\":\\\"x\\\"}\",\"script\":\"f()\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":null}", "[]", "false"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["[]", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["\"str\"", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["123", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["null", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["bad json", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":123,\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":123,\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":123}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"id\":\"custom-abcd\",\"name\":\"源\"}", "[]", "true"]}
+{"fn": "PortParseCustomSourceSpec", "args": ["{\"name\":\"源\",\"url\":\"https://h.com\"}", "[]", "true"]}
+{"fn": "PortApplyCustomSources", "args": ["[]", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["[]", "[\"custom-old\"]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[\"custom-abcd\",\"custom-old\"]", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"},{\"id\":\"custom-efgh\",\"name\":\"源2\",\"url\":\"https://h2.com\"}]", "[]", "[]", "[true,true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"},{\"id\":\"custom-abcd\",\"name\":\"源2\",\"url\":\"https://h2.com\"}]", "[]", "[]", "[true,true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"坏\",\"url\":\"bad\"}]", "[]", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"f()\"}]", "[]", "[]", "[false]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"script\":\"f()\"}]", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"},{\"id\":\"custom-efgh\",\"name\":\"源2\",\"url\":\"https://h2.com\"}]", "[]", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["bad json", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["123", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["\"str\"", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["null", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["{}", "[]", "[]", "[]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "bad", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[]", "bad", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[]", "[]", "bad"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[]", "[]", "[true,\"x\"]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[]", "[]", "[1,2]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"rule\":\"{\\\"主页url\\\":\\\"x\\\"}\"}]", "[]", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"builtin-x\",\"name\":\"源\",\"url\":\"https://h.com\"}]", "[]", "[\"builtin-x\"]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\"},{\"id\":\"custom-efgh\",\"name\":\"源2\",\"url\":\"https://h2.com\"},{\"id\":\"custom-ijkl\",\"name\":\"源3\",\"url\":\"https://h3.com\"}]", "[\"custom-efgh\",\"custom-zzz\"]", "[]", "[true,true,true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"headers\":{\"X-A\":\"1\"}}]", "[]", "[]", "[true]"]}
+{"fn": "PortApplyCustomSources", "args": ["[{\"id\":\"custom-abcd\",\"name\":\"源\",\"url\":\"https://h.com\",\"category\":\"video\",\"typeId\":\"t1\"}]", "[]", "[]", "[true]"]}

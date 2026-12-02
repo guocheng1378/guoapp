@@ -1,6 +1,8 @@
 package core
 
 import (
+	rustMiscSmall "rust-anything.local/portapi_misc_small_rs"
+
 	"context"
 	"encoding/json"
 	"errors"
@@ -45,15 +47,9 @@ func (engine *nativeEngine) storage() (nativeStorageInfo, error) {
 	return info, nil
 }
 
-func nativeDownloadLocation(directory string) string {
-	var value struct {
-		Directory string `json:"directory"`
-	}
-	body, _ := os.ReadFile(filepath.Join(directory, "download-location.json"))
-	if json.Unmarshal(body, &value) == nil && filepath.IsAbs(value.Directory) {
-		return filepath.Clean(value.Directory)
-	}
-	return filepath.Join(directory, "downloads")
+func nativeDownloadLocation(directory string) string{
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall.PortNativeDownloadLocation(directory)
 }
 
 func nativeCopyTree(ctx context.Context, source, target string) error {
@@ -189,7 +185,14 @@ func (engine *nativeEngine) moveDownloads(ctx context.Context, parent string) er
 		return errors.New("保存下载目录失败，原文件已保留")
 	}
 	manager.root = target
-	_ = os.RemoveAll(source)
+	// 旧目录删不干净（Windows 上文件被占用很常见）时记下残留位置，
+	// 由 downloadDirectory / moveDownloads 回传界面提示用户手动清理，
+	// 不再静默忽略——否则用户看不到空间被旧文件继续占着。
+	if err := os.RemoveAll(source); err != nil {
+		manager.migrationLeftover = source
+	} else {
+		manager.migrationLeftover = ""
+	}
 	return nil
 }
 

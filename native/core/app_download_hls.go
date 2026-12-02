@@ -1,15 +1,17 @@
 package core
 
 import (
+	"encoding/json"
+	rustDownloadHls "rust-anything.local/portapi_download_hls_rs"
+
 	"context"
-	"crypto/sha256"
+
 	"encoding/base64"
-	"encoding/hex"
+
 	"errors"
 	"net/url"
 	"path"
 	"regexp"
-	"strconv"
 	"strings"
 )
 
@@ -24,79 +26,26 @@ func nativeHLSAttributes(line string) map[string]string {
 }
 
 func nativeHLSSelect(lines []string, quality int) ([]string, int, bool) {
-	type variant struct {
-		line, uri, height, bandwidth int
-		attributes                   map[string]string
+	// 已切 Rust（portapi-download-hls-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	out := rustDownloadHls.PortNativeHLSSelect(lines, quality)
+	if out == "null" || strings.HasPrefix(out, "ERR:") {
+		return nil, 0, false
 	}
-	var variants []variant
-	excluded := map[int]bool{}
-	for index, line := range lines {
-		if !strings.HasPrefix(strings.TrimSpace(line), "#EXT-X-STREAM-INF:") {
-			continue
-		}
-		attributes := nativeHLSAttributes(line)
-		height := 0
-		if resolution := strings.Split(attributes["RESOLUTION"], "x"); len(resolution) == 2 {
-			height, _ = strconv.Atoi(resolution[1])
-		}
-		bandwidth, _ := strconv.Atoi(attributes["BANDWIDTH"])
-		for next := index + 1; next < len(lines); next++ {
-			text := strings.TrimSpace(lines[next])
-			if text == "" || strings.HasPrefix(text, "#") {
-				continue
-			}
-			variants = append(variants, variant{index, next, height, bandwidth, attributes})
-			excluded[index], excluded[next] = true, true
-			break
-		}
+	var parsed struct {
+		Lines  []string `json:"lines"`
+		Height int      `json:"height"`
+		OK     bool     `json:"ok"`
 	}
-	if len(variants) == 0 {
-		return lines, 0, false
+	if err := json.Unmarshal([]byte(out), &parsed); err != nil {
+		return nil, 0, false
 	}
-	best := variants[0]
-	for _, candidate := range variants[1:] {
-		exact, bestExact := quality > 0 && candidate.height == quality, quality > 0 && best.height == quality
-		if (exact && !bestExact) || (exact == bestExact && (candidate.height > best.height ||
-			(candidate.height == best.height && candidate.bandwidth > best.bandwidth))) {
-			best = candidate
-		}
-	}
-	delete(excluded, best.line)
-	delete(excluded, best.uri)
-	groups := map[string]int{}
-	for index, line := range lines {
-		if !strings.HasPrefix(strings.TrimSpace(line), "#EXT-X-MEDIA:") {
-			continue
-		}
-		attributes := nativeHLSAttributes(line)
-		kind := attributes["TYPE"]
-		if attributes["GROUP-ID"] != best.attributes[kind] {
-			continue
-		}
-		if _, exists := groups[kind]; !exists || attributes["DEFAULT"] == "YES" {
-			groups[kind] = index
-		}
-	}
-	var output []string
-	for index, line := range lines {
-		text := strings.TrimSpace(line)
-		if excluded[index] || strings.HasPrefix(text, "#EXT-X-I-FRAME-STREAM-INF:") ||
-			strings.HasPrefix(text, "#EXT-X-SESSION-DATA:") {
-			continue
-		}
-		if strings.HasPrefix(text, "#EXT-X-MEDIA:") {
-			if selected, exists := groups[nativeHLSAttributes(line)["TYPE"]]; !exists || selected != index {
-				continue
-			}
-		}
-		output = append(output, line)
-	}
-	return output, best.height, true
+	return parsed.Lines, parsed.Height, parsed.OK
 }
 
-func nativeDownloadAssetName(address, extension string) string {
-	digest := sha256.Sum256([]byte(address))
-	return hex.EncodeToString(digest[:16]) + extension
+
+func nativeDownloadAssetName(address, extension string) string{
+	// 已切 Rust（portapi-download-hls-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDownloadHls.PortNativeDownloadAssetName(address, extension)
 }
 
 func (manager *nativeDownloads) downloadBundle(ctx context.Context, media providerMedia, quality int) (nativeDownloadBundle, error) {

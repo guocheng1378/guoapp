@@ -1,0 +1,173 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_rankings_parse.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-rankings-hongguo-rs",
+  "exports": [
+    {
+      "name": "PortParseRouterData",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 40,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseRouterData(body string) string"
+    },
+    {
+      "name": "PortParseHongguoRankingData",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "upstreamKey",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseHongguoRankingData(body, path, upstreamKey string, page int) string"
+    },
+    {
+      "name": "PortMapString",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 65,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keysJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMapString(itemJSON, keysJSON string) string"
+    },
+    {
+      "name": "PortMapStringSlice",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 71,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keysJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMapStringSlice(itemJSON, keysJSON string) string"
+    },
+    {
+      "name": "PortCoverPathFromAny",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 81,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCoverPathFromAny(valueJSON string) string"
+    },
+    {
+      "name": "PortHongguoCoverAddress",
+      "file": "core/portapi_rankings_hongguo.go",
+      "line": 92,
+      "params": [
+        {
+          "name": "valuesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoCoverAddress(valuesJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,48 @@
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/x.m3u8\", \"Quality\": 0}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"https://a.com/x.m3u8\", \"Label\": \"官方\", \"Official\": true, \"Quality\": 720}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"ftp://a.com/x\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://user:pass@a.com/x\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"   \"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/x\", \"Variants\": [{\"URL\": \"http://a.com/x\"}, {\"URL\": \"http://a.com/x\", \"Referer\": \"http://r.com\"}]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/x\", \"Variants\": [{\"URL\": \"http://a.com/x\", \"CENCKey\": \"AAECAw==\"}, {\"URL\": \"http://a.com/x\", \"HLSKey\": \"AAECAw==\"}]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Quality\": 480, \"Variants\": [{\"URL\": \"http://b.com/2\", \"Quality\": 1080}, {\"URL\": \"http://c.com/3\", \"Quality\": 720, \"Official\": true}, {\"URL\": \"http://d.com/4\", \"Quality\": 1080}]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Quality\": 480, \"Variants\": [{\"URL\": \"http://b.com/2\", \"Quality\": 1080}, {\"URL\": \"http://c.com/3\", \"Quality\": 720, \"Official\": true}]}", 1080]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Quality\": 480, \"Variants\": [{\"URL\": \"http://b.com/2\", \"Quality\": 1080}]}", 360]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Variants\": [{\"URL\": \"http://b.com/2\"}]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Variants\": []}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Quality\": 720}", -1]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\": \"http://a.com/1\", \"Quality\": 720}", 999999]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"url\":\"http://a.com/1\",\"URL\":\"http://b.com/2\",\"QUALITY\":480,\"quality\":720}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["null", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["[]", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["\"str\"", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\":5}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Official\":\"x\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"HLSKey\":\"!!!\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"CENCKey\":5}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Duration\":\"x\"}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Duration\":1.5}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Duration\":1e400}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Variants\":[5]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Variants\":{\"a\":1}}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Variants\":[{\"URL\":5}]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"Variants\":[null]}", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["", 0]}
+{"fn": "PortNativePlaybackChoices", "args": ["{\"URL\":\"http://a.com/1\"", 0]}
+{"fn": "PortNativeRouteLabels", "args": ["null"]}
+{"fn": "PortNativeRouteLabels", "args": ["[]"]}
+{"fn": "PortNativeRouteLabels", "args": ["{\"URL\": \"http://a.com/1\"}"]}
+{"fn": "PortNativeRouteLabels", "args": ["[{\"URL\": \"http://a.com/1\", \"Label\": \" 线路一 \"}, {\"URL\": \"http://b.com/2\", \"Label\": \"\"}, {\"URL\": \"http://c.com/3\"}]"]}
+{"fn": "PortNativeRouteLabels", "args": ["[{\"URL\": \"http://a.com/1\", \"Label\": 5}]"]}
+{"fn": "PortNativeRouteLabels", "args": ["{\"URL\":5}"]}
+{"fn": "PortNativeRouteLabels", "args": ["[{\"Label\":\"<b>&x</b>\"},{\"Label\":\"d\"}]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["null"]}
+{"fn": "PortNativeRouteOfficial", "args": ["[]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["{\"URL\": \"http://a.com/1\"}"]}
+{"fn": "PortNativeRouteOfficial", "args": ["[{\"URL\": \"http://a.com/1\", \"Official\": true}, {\"URL\": \"http://b.com/2\", \"Official\": false}]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["[{\"URL\": \"http://a.com/1\", \"Official\": false}, {\"URL\": \"http://b.com/2\", \"Official\": false}]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["[{\"URL\": \"http://a.com/1\"}, {\"URL\": \"http://b.com/2\"}]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["[{\"Official\":5}]"]}
+{"fn": "PortNativeRouteOfficial", "args": ["{\"URL\":5}"]}

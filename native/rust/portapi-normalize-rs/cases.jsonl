@@ -1,0 +1,1085 @@
+{"args":[":"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["line1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["a😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abc./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["hello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["ns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[""],"fn":"PortNativeNormalize","ok":"ERR:unexpected end of JSON input"}
+{"args":["﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["key_name-1İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["abc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["Hello Worldtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["src/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["é"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["İstanbulHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.pathHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["ünïcödé😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["HELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["é.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["line1\nline2é"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["line1\nline2İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["ns:key.pathhello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["a..b﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.cab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a😀b😀cemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a😀b😀ctab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["aa😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["a.b.cHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["a.b.ckey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straßeİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["  padded  😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["tab\tseparatedünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["  padded  HELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[".leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["{name} has {count} items😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["İstanbul:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["trailing.line1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":[":İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["日本語のテキストtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOa"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straßeab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["{name} has {count} itemsa..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":[".leadingline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["😀日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:cns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[":./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["İstanbula😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[".leadingsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["日本語のテキストHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a😀b😀c:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":ünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["key_name-1  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":[".leadingab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["key_name-1trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":[":a.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["key_name-1line1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["İstanbulHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["abcline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello World{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["  padded  Hello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["aa..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ahello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éhello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["hello worldhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ns:key.patha:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["Hello Worldtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["straßeé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["éline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a:b:cΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßetrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ünïcödé{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["  padded  ns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["key_name-1😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["straßetab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abca"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["  padded  {name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["İstanbultrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["Hello Worldünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abcünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..bline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..bHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["{name} has {count} itemsa"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["line1\nline2a.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a.b.ca:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.c😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀straße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.cHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abca.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["key_name-1a:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["src/a/b.tstab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[":key_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[":ΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["trailing.trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["{name} has {count} itemsHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["hello worldtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["é日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["  padded  src/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["src/a/b.tsa"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["hello:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["hello.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["hello worldstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["éhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straßea😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["İstanbul./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["trailing.﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["éa:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello WorldHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["src/a/b.ts  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worlda.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..bns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.é"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a:b:cline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a:b:c./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀c.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.hello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["  padded  :"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[".leading./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["src/a/b.ts.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straßeabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ns:key.pathünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["Hello World😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["日本語のテキスト😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["HELLOab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a.b.chello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ns:key.pathtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["😀key_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":[":trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["key_name-1ünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ünïcödéhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ékey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["日本語のテキストstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["helloünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["tab\tseparatedHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["a./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbulab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["trailing.:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["key_name-1﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["a😀b😀c  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ns:key.pathHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["hellotrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["﻿bomab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["hello worldkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["éé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["  padded  trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["HELLO日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["日本語のテキスト{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["trailing.😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["é😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["HELLOsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a:b:chello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["aba..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["absrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["helloİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ünïcödéΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["aab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["akey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéhello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["😀a..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["straßeemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["HELLOa:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ns:key.path{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["a.b.c.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["😀src/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀ca:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worlda:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["İstanbulkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["key_name-1{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["é./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straßeHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["HELLOhello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["./x/**/*.json😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a..b./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["{name} has {count} items:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["  padded  é"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀abc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["astraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["atrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿bom:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["İstanbul😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["HELLOline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿boma..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["straße  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a.b.cé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbula:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["  padded  a.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["Hello World  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ünïcödéHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a:b:ctrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingtab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["Hello WorldHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["😀.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["﻿boma.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["  padded  hello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["./x/**/*.jsonhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[":日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["日本語のテキストtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a😀b😀ckey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéa:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["İstanbula.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["./x/**/*.jsona.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[":HELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[".leadinghello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["tab\tseparatedhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["hello world  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["helloa"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["helloemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["helloabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abc😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a..ba"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["hello worldHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["éünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a:b:ca"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:cünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["HELLO:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["Hello Worldé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["line1\nline2a..b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["straßens:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[":a"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["é﻿bom"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["tab\tseparated😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ab./x/**/*.json"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["src/a/b.tsHELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["abcHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["éab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a😀b😀cabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..b日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßea"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["😀trailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀cstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["helloa.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["日本語のテキストabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":[":a:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a..bstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.pathé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["trailing.HELLO"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["﻿bom😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["HELLOkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a😀b😀cns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["src/a/b.tsstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a😀b😀cİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  İstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["src/a/b.ts日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["éns:key.path"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straße{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["trailing.ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["straßestraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["src/a/b.ts:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abcsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab.leading"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a:b:ca.b.c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..bab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["ab😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["src/a/b.tshello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["./x/**/*.jsonabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["trailing.tab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["tab\tseparatedline1\nline2"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["emoji 👍🏽 mix😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["éİstanbul"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a.b.ca"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2Hello World"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello Worldkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[":{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["src/a/b.tsab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["{name} has {count} itemshello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["abca😀b😀c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßea:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["😀hello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["src/a/b.tsé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["﻿boma:b:c"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a😀b😀chello world"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.日本語のテキスト"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["key_name-1:"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["tab\tseparatedab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["tab\tseparated{name} has {count} items"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["﻿bomtrailing."],"fn":"PortNativeNormalize","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a..btab\tseparated"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2a"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello Worldabc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["line1\nline2ab"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["trailing.  padded  "],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["日本語のテキストé"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["héllo wörld"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👍🏽 thumbs"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '👍' looking for beginning of value"}
+{"args":["日本語"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ılık ırmak"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'ı' looking for beginning of value"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortNativeNormalize","ok":"ERR:invalid character '👨' looking for beginning of value"}
+{"args":["a b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a²b x½ y①"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aⅠb Ⅻ"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["कि ٣٤"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'क' looking for beginning of value"}
+{"args":["HELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["Hello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["src/a/b.ts"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["hello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":[":"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[""],"fn":"PortNativeDramaCategory","ok":"ERR:unexpected end of JSON input"}
+{"args":["abab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ab😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["HELLO.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ns:key.path  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["ünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["key_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["trailing.hello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["é"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[":Hello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["ünïcödékey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["İstanbulkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a😀b😀ca"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["ns:key.path:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["日本語のテキスト  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.patha..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["helloa😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿boma😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["abhello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["tab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["straßens:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["Hello Worldé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..bHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["line1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["tab\tseparateda"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["abtrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":[".leading./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbulİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["straßetab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["HELLOtrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["éabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["abc{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  .leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["hello worldab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ünïcödéΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["./x/**/*.jsona.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["tab\tseparatedHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["é😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[":a..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["aa..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:cé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödé./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a:b:chello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:ctrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bomünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["atrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["日本語のテキスト:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["é{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["😀tab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ünïcödétab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello Worldhello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["./x/**/*.jsonHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a..bkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":é"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["hellotab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[".leading:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["aünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..ba😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["helloünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a.b.ctrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["HELLOa..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.ab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["straßetrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2trailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["éns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["hello world😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ns:key.patha.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["  padded  {name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["astraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["HELLOline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["  padded  hello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀hello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["ünïcödéa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["İstanbula..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["﻿bomkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["a..b:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingtrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["aé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["./x/**/*.jsonhello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hello日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["Hello Worldab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello worldİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["helloabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["{name} has {count} items  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["trailing.abc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["helloa..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a..bns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldhello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["key_name-1hello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["a😀b😀c.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["日本語のテキストns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["İstanbul:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["abca..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀İstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["helloab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["😀straße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀c﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀cHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["./x/**/*.jsona..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hello worlda😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["helloa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbul😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["😀é"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["hello{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["ékey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2Hello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["a..ba..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["::"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["./x/**/*.jsoné"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbultrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a.b.chello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀trailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["abc:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bomstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["😀日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["ns:key.patha:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["straßeabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["{name} has {count} itemsa:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["a.b.c.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:ca.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aba😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.ts日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["日本語のテキスト😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["src/a/b.ts  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["aa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.cünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello World./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["helloline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["İstanbulhello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["./x/**/*.jsonhello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["Hello World日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[".leadinga.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["a😀b😀cé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsona"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßekey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2ns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["a:b:c./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello WorldHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worlda"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["İstanbula.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["éa😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["日本語のテキスト.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["./x/**/*.json.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hellohello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ünïcödéünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["éa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worldabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":[".leading日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[":  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["hello worlda..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a:b:ca😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["Hello Worldünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[":abc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["日本語のテキストstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["trailing.é"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["İstanbula:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[".leading😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["﻿bomab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":[":HELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["helloHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["trailing.Hello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["日本語のテキスト{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["ünïcödéHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":[":İstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[":src/a/b.ts"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["src/a/b.tsabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a..bab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..babc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":ünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["hello worldstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["src/a/b.tsHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["HELLOa.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["HELLOhello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["aba..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straßea:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["İstanbulab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a😀b😀cstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a..b  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..b😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingtab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbulabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["HELLOab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["trailing.HELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abcline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..b{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["éünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worlda.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["İstanbulHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixhello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.tab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["straße  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tab\tseparated﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["hello worldünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["Hello World:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["aHello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.tssrc/a/b.ts"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[".leadingİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["éé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["helloa.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["line1\nline2hello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["src/a/b.ts:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["﻿boma..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["﻿boma"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["straßea..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["HELLOkey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a.b.c{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.hello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["aab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leading.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.cİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀cemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbultab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["abc./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparateda..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["straße:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":[":straße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["straße﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a😀b😀chello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["İstanbulΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a.b.cabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["trailing.😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["ns:key.path﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["src/a/b.tshello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ab  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  Hello World"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["{name} has {count} items😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":[":line1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["abns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..bİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀cünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldtrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a..bé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["İstanbulünïcödé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a:b:cabc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["hello world.leading"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["{name} has {count} itemshello world"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["a:b:cΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストé"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ünïcödéa..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["Hello Worlda..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["  padded  ﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a:b:ca"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bomİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["  padded  İstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["  padded  a😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[".leadingline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.ca..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a:b:c  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["HELLOns:key.path"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.path./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["Hello World﻿bom"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["line1\nline2tab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["helloİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["{name} has {count} itemstrailing."],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello World  padded  "],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a.b.ca.b.c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadinga..b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a..bsrc/a/b.ts"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a./x/**/*.json"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:cab"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparatedline1\nline2"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["hello worldHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["é:"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["HELLO😀"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["straßehello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["abca:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿boma:b:c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["  padded  hello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["hello worldhello"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a.b.cstraße"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":a😀b😀c"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["Hello Worldİstanbul"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abcHELLO"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["akey_name-1"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  :"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["héllo wörld"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👍🏽 thumbs"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '👍' looking for beginning of value"}
+{"args":["日本語"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ılık ırmak"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'ı' looking for beginning of value"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character '👨' looking for beginning of value"}
+{"args":["a b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a²b x½ y①"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aⅠb Ⅻ"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["कि ٣٤"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'क' looking for beginning of value"}
+{"args":["{}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["null"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["true"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal bool into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["123"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["\"abc\""],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal string into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["{bad"],"fn":"PortNativeNormalize","ok":"ERR:invalid character 'b' looking for beginning of object key string"}
+{"args":["[]"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal array into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["{}"],"fn":"PortNativeDramaCategory","ok":""}
+{"args":["null"],"fn":"PortNativeDramaCategory","ok":""}
+{"args":["\"x\""],"fn":"PortNativeDramaCategory","ok":"ERR:json: cannot unmarshal string into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["{bad"],"fn":"PortNativeDramaCategory","ok":"ERR:invalid character 'b' looking for beginning of object key string"}
+{"args":["{\"categoryName\":\"都市\"}"],"fn":"PortNativeDramaCategory","ok":"都市"}
+{"args":["{\"category_name\":\"古装\"}"],"fn":"PortNativeDramaCategory","ok":"古装"}
+{"args":["{\"typeName\":\"甜宠\"}"],"fn":"PortNativeDramaCategory","ok":"甜宠"}
+{"args":["{\"type_name\":\"逆袭\"}"],"fn":"PortNativeDramaCategory","ok":"逆袭"}
+{"args":["{\"sortName\":\"热血\"}"],"fn":"PortNativeDramaCategory","ok":"热血"}
+{"args":["{\"sort_name\":\"悬疑\"}"],"fn":"PortNativeDramaCategory","ok":"悬疑"}
+{"args":["{\"category\":\"言情\"}"],"fn":"PortNativeDramaCategory","ok":"言情"}
+{"args":["{\"category\":\"\",\"channelName\":\"短剧\"}"],"fn":"PortNativeDramaCategory","ok":"短剧"}
+{"args":["{\"channelName\":\"真人剧\"}"],"fn":"PortNativeDramaCategory","ok":"真人剧"}
+{"args":["{\"channelName\":\"漫剧\"}"],"fn":"PortNativeDramaCategory","ok":"漫剧"}
+{"args":["{\"channelName\":\"AI 剧\"}"],"fn":"PortNativeDramaCategory","ok":"AI 剧"}
+{"args":["{\"channelName\":\"AI剧\"}"],"fn":"PortNativeDramaCategory","ok":"AI剧"}
+{"args":["{\"channelName\":\"AI 短剧\"}"],"fn":"PortNativeDramaCategory","ok":"AI 短剧"}
+{"args":["{\"channelName\":\"AI 漫剧\"}"],"fn":"PortNativeDramaCategory","ok":"AI 漫剧"}
+{"args":["{\"channelName\":\"AI 换脸\"}"],"fn":"PortNativeDramaCategory","ok":"AI 换脸"}
+{"args":["{\"channelName\":\"AI 魔改\"}"],"fn":"PortNativeDramaCategory","ok":"AI 魔改"}
+{"args":["{\"channelName\":\"纪录片\"}"],"fn":"PortNativeDramaCategory","ok":""}
+{"args":["{\"categoryName\":\"都市\",\"channelName\":\"短剧\"}"],"fn":"PortNativeDramaCategory","ok":"都市"}
+{"args":["{\"id\":\"hongguo:123\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:123\",\"source\":\"hongguo\",\"sourceId\":\"123\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:123\",\"source\":\"hongguo\",\"sourceId\":\"123\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:123\",\"source\":\"hongguo\",\"sourceId\":\"123\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"HONGGUO:123\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"HONGGUO:123\",\"source\":\"hongguo\",\"sourceId\":\"123\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"  hongguo : 123  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"  hongguo : 123  \",\"source\":\"hongguo\",\"sourceId\":\"123\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\":123\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\":123\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"unknown:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"unknown:1\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"unknown:1\",\"source\":\"douban\",\"sourceId\":\"9\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"unknown:1\",\"source\":\"douban\",\"sourceId\":\"9\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"unknown:1\",\"source\":\"douban\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"unknown:1\",\"source\":\"douban\",\"sourceId\":\"unknown:1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"unknown:1\",\"source\":\"douban\",\"sourceId\":\"\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"unknown:1\",\"source\":\"douban\",\"sourceId\":\"unknown:1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"红果:123\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"红果:123\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"yeguo:abc\",\"source\":\"yeguo\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yeguo:abc\",\"source\":\"yeguo\",\"sourceId\":\"abc\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https://a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"//a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"//a.com/c.jpg\",\"coverUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"http://a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"http://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"ftp://a.com/c.jpg\",\"coverUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https://a.com/c.jpg\",\"coverUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"coverUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover_url\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"image\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"imageUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"image_url\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"img\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"pic\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"picture\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"poster\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"thumb\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"thumbnail\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https://user:pass@a.com/c.jpg\",\"coverUrl\":\"https://b.com/d.png\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://b.com/d.png\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https://a.com/c.jpg?x=1#f\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg?x=1#f\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"  https://a.com/c.jpg  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":{\"url\":\"https://a.com/c.jpg\"}}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":[\"https://a.com/c.jpg\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":123}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"//a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"///a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https://a.com\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"cover\":\"https:///c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":12}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"total_episode\":12}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"episodeCount\":34}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":34,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"episode_count\":34}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":34,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"episodes\":56}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":56,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":100001}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":100000}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":100000,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":0,\"episodes\":7}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":7,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":3,\"episodes\":7}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":7,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":-5,\"episodes\":7}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":7,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"12\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":12.9}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"12.9\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"1e3\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"  12  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"+12\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":12,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"-12\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"abc\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"99999999999999999999\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":\"-99999999999999999999\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"totalEpisode\":1e21}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":5}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapter_count\":5}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"total\":8}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":8,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":5,\"total\":8}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":8,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":1000}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":999}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":999,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":5,\"episodes\":0}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":5,\"totalEpisode\":0}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":1000,\"total\":8}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":8,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":500,\"total\":8}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":500,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"chapterCount\":\"7\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":7,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"title\":\"  霸总  \",\"name\":\"备胎\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"霸总\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"name\":\"备胎\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"备胎\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"title\":\"   \",\"name\":\"  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"desc\":\"\u003cb\u003e简介\u003c/b\u003e\u0026nbsp;文本\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"简介 文本\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"intro\":\"第二优先简介\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"第二优先简介\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"desc\":\"一\",\"intro\":\"二\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"一\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"tags\":[\"\u003ci\u003e都市\u003c/i\u003e\",\"甜宠\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"tags\":[\"都市\",\"甜宠\"]}"}
+{"args":["{\"tags\":[]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"tags\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"tags\":\"x\"}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal string into Go struct field .tags of type []string"}
+{"args":["{\"actors\":[{\"name\":\"张三\"},{\"actor\":\"李四\"}]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"actors\":[\"张三\",\"李四\"]}"}
+{"args":["{\"actors\":[\"张三\",\"李四\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"actors\":[\"张三\",\"李四\"]}"}
+{"args":["{\"actors\":[{\"nickName\":\"王五\"}]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"actors\":[\"王五\"]}"}
+{"args":["{\"actors\":[{\"title\":\"赵六\"}]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"actors\":[\"赵六\"]}"}
+{"args":["{\"actors\":[{\"x\":1}]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"actors\":[{}]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"actors\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"actors\":123}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"vip\":true}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":true}"}
+{"args":["{\"vip\":false}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":false}"}
+{"args":["{\"vip\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"vip\":\"yes\"}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal string into Go struct field .vip of type bool"}
+{"args":["{\"heat\":\"100万\",\"views\":\"2.3亿\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"heat\":\"100万\",\"views\":\"2.3亿\"}"}
+{"args":["{\"heat\":\"\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"onlineDate\":\"2026-11-20T10:00:00+08:00\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"onlineDate\":\"2026-11-20\"}"}
+{"args":["{\"onlineDate\":\"2026-11-20\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"onlineDate\":\"2026-11-20\"}"}
+{"args":["{\"onlineDate\":\"1999-01-01\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"onlineDate\":\"2101-01-01\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"onlineDate\":\"  2026-11-20  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"onlineDate\":\"2026-11-20\"}"}
+{"args":["{\"area\":\"大陆\",\"year\":\"2026\",\"score\":\"8.5\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"area\":\"大陆\",\"year\":\"2026\",\"score\":\"8.5\"}"}
+{"args":["{\"duration\":90}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":90}"}
+{"args":["{\"duration\":\"1:05:30\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":3930}"}
+{"args":["{\"duration\":\"45:12\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":2712}"}
+{"args":["{\"duration\":\"90\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":90}"}
+{"args":["{\"duration\":\"abc\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"duration\":0}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"duration\":-5}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":-5}"}
+{"args":["{\"duration\":\"1e400\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"duration\":\"Inf\"}"],"fn":"PortNativeNormalize","ok":"ERR:json: unsupported value: +Inf"}
+{"args":["{\"duration\":1e400}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number 1e400 into Go struct field .duration of type float64"}
+{"args":["{\"releaseStatus\":\"\u003cem\u003e连载中\u003c/em\u003e\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"releaseStatus\":\"连载中\"}"}
+{"args":["{\"contentKind\":\"short\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"contentKind\":\"short\"}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"//a.com/c.jpg\",\"totalEpisode\":20,\"title\":\"\u003cb\u003e剧\u003c/b\u003e\",\"vip\":true,\"heat\":\"9\",\"duration\":\"30\",\"tags\":[\"都市\"],\"actors\":[\"张三\"],\"categoryName\":\"都市\",\"onlineDate\":\"2026-11-20T00:00:00Z\",\"releaseStatus\":\"完结\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":20,\"category\":\"都市\",\"vip\":true,\"heat\":\"9\",\"onlineDate\":\"2026-11-20\",\"duration\":30,\"tags\":[\"都市\"],\"actors\":[\"张三\"],\"releaseStatus\":\"完结\"}"}
+{"args":["{\"id\":\"douban:2501\",\"source\":\"douban\",\"sourceId\":\"2501\",\"title\":\"豆瓣榜剧\",\"episodes\":0,\"chapterCount\":40}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"douban:2501\",\"source\":\"douban\",\"sourceId\":\"2501\",\"title\":\"豆瓣榜剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":40,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"vip\":true,\"id\":\"maoguo:q7\",\"cover\":{\"url\":\"//img.qmplaylet.com/x.webp\"},\"totalEpisode\":99999,\"title\":\"猫果剧\",\"channelName\":\"短剧\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"maoguo:q7\",\"source\":\"maoguo\",\"sourceId\":\"q7\",\"title\":\"猫果剧\",\"description\":\"\",\"cover\":\"https://img.qmplaylet.com/x.webp\",\"episodes\":99999,\"category\":\"短剧\",\"vip\":true}"}
+{"args":["{\"id\":\"yaguo:星\",\"totalEpisode\":\"1e2\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yaguo:星\",\"source\":\"yaguo\",\"sourceId\":\"星\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"faguo:168:extra\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"faguo:168:extra\",\"source\":\"faguo\",\"sourceId\":\"168:extra\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"faguo: 168 \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"faguo: 168 \",\"source\":\"faguo\",\"sourceId\":\"168\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"faguo:168\",\"source\":\"faguo\",\"sourceId\":\"other\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"faguo:168\",\"source\":\"faguo\",\"sourceId\":\"168\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"360:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"360:1\",\"source\":\"360zy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"155:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"155:1\",\"source\":\"zy155\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"168:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"168:1\",\"source\":\"faguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"qimao:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"qimao:1\",\"source\":\"maoguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"xingya:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"xingya:1\",\"source\":\"yaguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hema:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hema:1\",\"source\":\"heguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"huasheng:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"huasheng:1\",\"source\":\"huaguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"wuwu:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"wuwu:1\",\"source\":\"wuguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"xifan:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"xifan:1\",\"source\":\"fanguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"xingxing:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"xingxing:1\",\"source\":\"xingguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"duanjuwangzhan:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"duanjuwangzhan:1\",\"source\":\"wangguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"xzyx168:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"xzyx168:1\",\"source\":\"faguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"yingshigongchang:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yingshigongchang:1\",\"source\":\"yingshigongchang\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"modu:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"modu:1\",\"source\":\"modu\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"dytt:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"dytt:1\",\"source\":\"dytt\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"shandian:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"shandian:1\",\"source\":\"shandian\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongniu:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongniu:1\",\"source\":\"hongniu\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"niuniuzy:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"niuniuzy:1\",\"source\":\"niuniuzy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"wsyzy:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"wsyzy:1\",\"source\":\"wsyzy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"yunzhui:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yunzhui:1\",\"source\":\"yunzhui\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"zy155:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"zy155:1\",\"source\":\"zy155\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"yutu:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yutu:1\",\"source\":\"yutu\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"fanhao:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"fanhao:1\",\"source\":\"fanhao\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"lsbzy:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"lsbzy:1\",\"source\":\"lsbzy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hsck:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hsck:1\",\"source\":\"hsck\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"danaizi:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"danaizi:1\",\"source\":\"danaizi\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"jkun:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"jkun:1\",\"source\":\"jkun\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"lebo:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"lebo:1\",\"source\":\"lebo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"senlin:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"senlin:1\",\"source\":\"senlin\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"doudou:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"doudou:1\",\"source\":\"doudou\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"didi:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"didi:1\",\"source\":\"didi\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"heiliao:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"heiliao:1\",\"source\":\"heiliao\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"taohua:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"taohua:1\",\"source\":\"taohua\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"souav:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"souav:1\",\"source\":\"souav\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"ckzy:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"ckzy:1\",\"source\":\"ckzy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"aosika:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"aosika:1\",\"source\":\"aosika\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"heitao:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"heitao:1\",\"source\":\"heitao\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hanxiaoquan:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hanxiaoquan:1\",\"source\":\"hanxiaoquan\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"jinguoduanju:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"jinguoduanju:1\",\"source\":\"jinguoduanju\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"beabox:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"beabox:1\",\"source\":\"beabox\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"cloudfront:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"cloudfront:1\",\"source\":\"cloudfront\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"huangju:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"huangju:1\",\"source\":\"huangju\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"huangguoai:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"huangguoai:1\",\"source\":\"huangguoai\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"yeguo:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"yeguo:1\",\"source\":\"yeguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"huangguo:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"huangguo:1\",\"source\":\"huangguoai\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguoduanju.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguoduanju.com:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"heitaodj.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"heitaodj.com:1\",\"source\":\"heitao\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"jgdj.app:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"jgdj.app:1\",\"source\":\"jinguoduanju\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"bihe198.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"bihe198.com:1\",\"source\":\"beabox\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"u.gslock.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"u.gslock.com:1\",\"source\":\"yunzhui\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"app.whjzjx.cn:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"app.whjzjx.cn:1\",\"source\":\"yaguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"api-store.qmplaylet.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"api-store.qmplaylet.com:1\",\"source\":\"maoguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"cj.lziapi.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"cj.lziapi.com:1\",\"source\":\"yingshigongchang\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"caiji.dyttzyapi.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"caiji.dyttzyapi.com:1\",\"source\":\"dytt\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"155api.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"155api.com:1\",\"source\":\"zy155\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"thzy8.me:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"thzy8.me:1\",\"source\":\"taohua\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"ckzy.me:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"ckzy.me:1\",\"source\":\"ckzy\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"aosikazy.com:1\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"aosikazy.com:1\",\"source\":\"aosika\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"vip\":true,\"duration\":\"1:00\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":true,\"duration\":60}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"https://a.com/c.jpg\",\"coverUrl\":\"https://b.com/d.png\",\"image\":\"https://c.com/e.gif\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":5,\"chapterCount\":50,\"total\":500}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"episodes\":100000,\"chapterCount\":999}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":100000,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"episodes\":100001,\"chapterCount\":999}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":999,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":\"0x10\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":\"1_0\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":true}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":[\"5\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":5,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"totalEpisode\":{\"a\":5}}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"//a.com/c.jpg\",\"coverUrl\":\"//b.com/d.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"//\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"//user:pass@a.com/c.jpg\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"https://a.com/c.jpg/\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg/\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"HTTPS://A.COM/C.JPG\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"HTTPS://A.COM/C.JPG\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"cover\":\"//a.com/c.jpg\",\"coverUrl\":\"not a url\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"https://a.com/c.jpg\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"title\":\"\u003cp\u003e标题\u003c/p\u003e\",\"desc\":\"\u0026nbsp;\u0026amp;nbsp;\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"标题\",\"description\":\"\\u0026nbsp;\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"tags\":[\"  x  \",\"\u003cb\u003ey\u003c/b\u003e\",\"\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"tags\":[\"x\",\"y\",\"\"]}"}
+{"args":["{\"id\":\"hongguo:1\",\"actors\":[\"\u003cscript\u003ex\u003c/script\u003e张三\"]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"actors\":[\"x张三\"]}"}
+{"args":["{\"id\":\"hongguo:1\",\"onlineDate\":\"2026-13-45\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"onlineDate\":\"2026-11-20T10:00:00.123456789+08:00\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"onlineDate\":\"2026-11-20\"}"}
+{"args":["{\"id\":\"hongguo:1\",\"onlineDate\":\"2026-11-20t10:00:00z\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"onlineDate\":\"2026-11-20\"}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"1:60\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":120}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"1:2:3:4\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"::\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"1:-2\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"  1:05:30  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":3930}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":1.5}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":1.5}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":-0.0}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":1e308}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":1e+308}"}
+{"args":["{\"id\":\"hongguo:1\",\"duration\":\"1e308\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"duration\":1e+308}"}
+{"args":["{\"id\":\"hongguo:1\",\"categoryName\":\"\u003cb\u003e都市\u003c/b\u003e\",\"channelName\":\"短剧\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"都市\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"sortName\":\"  热血  \"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"热血\",\"vip\":null}"}
+{"args":["{\"id\":\"hongguo:1\",\"releaseStatus\":\"完结\",\"contentKind\":\"long\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"releaseStatus\":\"完结\",\"contentKind\":\"long\"}"}
+{"args":["{\"id\":\"hongguo:1\",\"heat\":\"x\",\"views\":\"y\",\"area\":\"z\",\"year\":\"w\",\"score\":\"v\"}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null,\"heat\":\"x\",\"views\":\"y\",\"area\":\"z\",\"year\":\"w\",\"score\":\"v\"}"}
+{"args":["{\"id\":\"hongguo:1\",\"unknownField\":123}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"hongguo:1\",\"source\":\"hongguo\",\"sourceId\":\"1\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":123}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go struct field .id of type string"}
+{"args":["{\"id\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"id\":[\"x\"]}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal array into Go struct field .id of type string"}
+{"args":["{\"vip\":1}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go struct field .vip of type bool"}
+{"args":["{\"title\":5}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go struct field .title of type string"}
+{"args":["{\"tags\":[1,2]}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into .tags.0 of type string"}
+{"args":["{\"actors\":[1]}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"duration\":true}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"duration\":null}"],"fn":"PortNativeNormalize","ok":"{\"metadataSchema\":2,\"id\":\"\",\"source\":\"\",\"sourceId\":\"\",\"title\":\"短剧\",\"description\":\"\",\"cover\":\"\",\"episodes\":0,\"category\":\"\",\"vip\":null}"}
+{"args":["{\"onlineDate\":5}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go struct field .onlineDate of type string"}
+{"args":["{\"categoryName\":5}"],"fn":"PortNativeNormalize","ok":"ERR:json: cannot unmarshal number into Go struct field .categoryName of type string"}
+{"args":["{\"categoryName\":\"  \"}"],"fn":"PortNativeDramaCategory","ok":"  "}
+{"args":["{\"category\":\"x\",\"categoryName\":\"y\"}"],"fn":"PortNativeDramaCategory","ok":"y"}
+{"args":["{\"sortName\":\"s\",\"category\":\"c\"}"],"fn":"PortNativeDramaCategory","ok":"s"}
+{"args":["{\"channelName\":\"ai 剧\"}"],"fn":"PortNativeDramaCategory","ok":""}
+{"args":["{\"channelName\":\" 短剧 \"}"],"fn":"PortNativeDramaCategory","ok":""}
+{"args":["{\"channelName\":\"AI  剧\"}"],"fn":"PortNativeDramaCategory","ok":""}

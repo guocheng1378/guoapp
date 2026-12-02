@@ -1,0 +1,140 @@
+{"fn": "PortLegacyCoverURL", "args": ["\"null\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"  \""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"//x.com/y.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"/api/ui/image?url=https%3A%2F%2Fa.com%2Fb.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"/api/ui/image?url=\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"/api/ui/image\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"https://a.com/b.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"http://a.com/b.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"https://u:p@a.com/b.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"upload/abc.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"upload_01/x/y.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"other/path.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"a/../b.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"://bad\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"ftp://a.com/x\""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"https://a.com/b.jpg?w=1#f\""]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"url\": \"https://a.com/1.jpg\"}"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"src\": \"//b.com/2.jpg\"}"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"cover\": {\"path\": \"c.jpg\"}}"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"url\": \"\", \"pic\": \"p.jpg\"}"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"image\": [\"x.jpg\", \"y.jpg\"]}"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"poster\": null, \"cover\": \"k.jpg\"}"]}
+{"fn": "PortLegacyCoverURL", "args": ["[{\"url\": \"arr.jpg\"}]"]}
+{"fn": "PortLegacyCoverURL", "args": ["123"]}
+{"fn": "PortLegacyCoverURL", "args": ["true"]}
+{"fn": "PortLegacyCoverURL", "args": ["{\"url\": 123}"]}
+{"fn": "PortLegacyCoverURL", "args": ["\"https://a.com/b.jpg \""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"  //n.com/z.jpg  \""]}
+{"fn": "PortLegacyCoverURL", "args": ["\"/lead/in.jpg\""]}
+{"fn": "PortLegacyCoverURL", "args": ["not json"]}
+{"fn": "PortLegacyCoverURL", "args": ["{bad"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:123\", \"source\": \"\", \"cover\": \"https://sjljsla.lkkwip.cn/a.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:123\", \"source\": \"huangguo\", \"cover\": \"https://SJLJSLA.lkkwip.cn/a.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:123\", \"source\": \"huangguo\", \"cover\": \"https://other.cn/a.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"hongguo:1\", \"source\": \"hongguo\", \"cover\": \"keep.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"\", \"source\": \"huangguo\", \"cover\": \"x.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:1\", \"cover\": \"//cdn.lkkwip.cn/b.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:1\", \"cover\": \"\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:1\", \"source\": \"huangguo\", \"cover\": \"upload/u.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["{\"id\": \"huangguo:1\", \"source\": \"huangguo\", \"cover\": \"https://sjljsla.lkkwip.cn/upload_01/v.jpg\"}"]}
+{"fn": "PortRepairLegacyCoverURL", "args": ["not json"]}
+{"fn": "PortNativeCoverReferer", "args": ["douban", "https://img1.doubanio.com/a.jpg", "", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["douban", "https://other.com/a.jpg", "", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "https://img2.doubanio.com/a.jpg", "", "", "https://hongguo.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "https://gimg1.baidu.com/x?src=abc", "", "", "https://hongguo.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "https://BAIDU.com/a.jpg", "", "", "https://hongguo.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "https://sub.doubanio.com/a.jpg", "", "", "https://hongguo.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["huangguoai", "https://pic.zdmhyg.cn/a.jpg", "https://ai.base", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["huangguoai", "https://PIC.TUAFJZ.CN/a.jpg", "https://ai.base", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["huangguoai", "https://pic.tuafjz.cn.evil.com/a.jpg", "https://ai.base", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["huangguoai", "https://other.cn/a.jpg", "https://ai.base", "", ""]}
+{"fn": "PortNativeCoverReferer", "args": ["huangdou", "https://tideember.cc/a.jpg", "", "", "https://hd.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["huangdou", "https://XQJURGEK.TOP/a.jpg", "", "", "https://hd.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["huangdou", "https://other.cn/a.jpg", "", "learned.host", "https://hd.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["huangdou", "https://other.cn/a.jpg", "", "", "https://hd.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "https://plain.cn/a.jpg", "", "", "https://hongguo.base"]}
+{"fn": "PortNativeCoverReferer", "args": ["hongguo", "not a url", "", "", "https://hongguo.base"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.3", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.2", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.3", "1.2.4"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.3", "1.2.3"]}
+{"fn": "PortNewerModuleVersion", "args": [" 1.2.3 ", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.3.4", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["a.b.c", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["0.0.1", "0.0.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["-1.2.3", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["1. 2.3", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["01.02.03", "1.2.2"]}
+{"fn": "PortNewerModuleVersion", "args": ["10.0.0", "9.9.9"]}
+{"fn": "PortNewerModuleVersion", "args": ["1.2.3", ""]}
+{"fn": "PortNewerModuleVersion", "args": ["", "1.2.3"]}
+{"fn": "PortNewerModuleVersion", "args": ["", ""]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "a/b"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", ""]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "  "]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "\\/escaped"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "//cdn.com/x"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "http://abs.com/y"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "https://abs.com/y"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "ftp://abs.com/z"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "../up"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "&amp;q=1"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "a?x=1#f"]}
+{"fn": "PortResolveProviderURL", "args": ["not a base", "rel"]}
+{"fn": "PortResolveProviderURL", "args": ["https://base.com/p", "\\\\\\\\back"]}
+{"fn": "PortRehostProviderURL", "args": ["https://orig.com/a?b=1", "https://mirror.net"]}
+{"fn": "PortRehostProviderURL", "args": ["http://orig.com/a", "https://m.p:8443/x/y"]}
+{"fn": "PortRehostProviderURL", "args": ["https://orig.com/a", "not url"]}
+{"fn": "PortRehostProviderURL", "args": ["https://orig.com/a", "ftp://x"]}
+{"fn": "PortRehostProviderURL", "args": ["https://orig.com/a", ""]}
+{"fn": "PortRehostProviderURL", "args": ["bad url", "https://m.p"]}
+{"fn": "PortUniqueChapters", "args": ["null"]}
+{"fn": "PortUniqueChapters", "args": ["[]"]}
+{"fn": "PortUniqueChapters", "args": ["[{\"id\": \"a\"}, {\"id\": \"a\"}, {\"id\": \"b\"}]"]}
+{"fn": "PortUniqueChapters", "args": ["[{\"id\": \"\", \"videoUrl\": \"v1\"}, {\"id\": \"\", \"videoUrl\": \"v1\"}, {\"id\": \"\", \"videoUrl\": \"v2\"}]"]}
+{"fn": "PortUniqueChapters", "args": ["[{\"id\": \"\", \"videoUrl\": \"\"}, {\"id\": \"x\", \"videoUrl\": \"\"}, {\"id\": \"\", \"videoUrl\": \"\"}]"]}
+{"fn": "PortUniqueChapters", "args": ["[{\"id\": \"a\", \"title\": \"t1\"}, {\"id\": \"A\", \"title\": \"t2\"}]"]}
+{"fn": "PortUniqueChapters", "args": ["not json"]}
+{"fn": "PortUniqueChapters", "args": ["[{\"id\": 1}]"]}
+{"fn": "PortSortProviderChapters", "args": ["null"]}
+{"fn": "PortSortProviderChapters", "args": ["[]"]}
+{"fn": "PortSortProviderChapters", "args": ["[{\"id\": \"c\", \"title\": \"\\u7b2c3\\u96c6\"}, {\"id\": \"a\", \"title\": \"\\u7b2c1\\u96c6\"}, {\"id\": \"b\", \"title\": \"\\u7b2c2\\u96c6\"}, {\"id\": \"d\", \"title\": \"\\u7b2c1\\u96c6\"}, {\"id\": \"e\", \"title\": \"no ep\"}, {\"id\": \"f\", \"title\": \"\\u7b2c10\\u96c6\"}]"]}
+{"fn": "PortSortProviderChapters", "args": ["[{\"id\": \"x\", \"currentEpisode\": \"5\"}, {\"id\": \"y\", \"currentEpisode\": \"2\"}, {\"id\": \"z\", \"currentEpisode\": \"null\"}, {\"id\": \"w\", \"currentEpisode\": \"0\"}]"]}
+{"fn": "PortSortProviderChapters", "args": ["[{\"id\": \"m\", \"currentEpisode\": 3}, {\"id\": \"n\", \"currentEpisode\": 1}]"]}
+{"fn": "PortSortProviderChapters", "args": ["not json"]}
+{"fn": "PortRedactConfiguredString", "args": ["secret and key here", "secret", "", "", "", ""]}
+{"fn": "PortRedactConfiguredString", "args": ["a token b token c", "token", "token", "", "", ""]}
+{"fn": "PortRedactConfiguredString", "args": ["multi", "s1", "s2", "s3", "s4", "s5"]}
+{"fn": "PortRedactConfiguredString", "args": ["no secrets", "", "", "", "", ""]}
+{"fn": "PortRedactConfiguredString", "args": ["visit https://user@host.com/x?q=1", "k", "", "", "", ""]}
+{"fn": "PortRedactConfiguredString", "args": ["  spaced secret  ", "spaced secret", "", "", "", ""]}
+{"fn": "PortRedactConfiguredString", "args": ["overlap s1s2 here", "s1", "s2", "", "", ""]}
+{"fn": "PortSourcesParseTime", "args": [""]}
+{"fn": "PortSourcesParseTime", "args": ["2026-11-24T05:00:00Z"]}
+{"fn": "PortSourcesParseTime", "args": ["2026-11-24T05:00:00.123456789Z"]}
+{"fn": "PortSourcesParseTime", "args": ["2026-11-24T05:00:00+08:00"]}
+{"fn": "PortSourcesParseTime", "args": ["2026-11-24T05:00:00.5Z"]}
+{"fn": "PortSourcesParseTime", "args": ["invalid"]}
+{"fn": "PortSourcesParseTime", "args": ["2026-13-01T00:00:00Z"]}
+{"fn": "PortSourcesParseTime", "args": ["0001-01-01T00:00:00Z"]}
+{"fn": "PortNativeDNSSuspect", "args": [""]}
+{"fn": "PortNativeDNSSuspect", "args": ["No Such Host"]}
+{"fn": "PortNativeDNSSuspect", "args": ["connection refused"]}
+{"fn": "PortNativeDNSSuspect", "args": ["Server misbehaving"]}
+{"fn": "PortNativeDNSSuspect", "args": ["network is unreachable"]}
+{"fn": "PortNativeDNSSuspect", "args": ["no route to host"]}
+{"fn": "PortNativeDNSSuspect", "args": ["cannot assign requested address"]}
+{"fn": "PortNativeDNSSuspect", "args": ["context deadline exceeded"]}
+{"fn": "PortNativeDNSSuspect", "args": ["EOF"]}
+{"fn": "PortNativeDNSSuspect", "args": ["dial tcp: lookup host: no such host"]}
+{"fn": "PortEffectiveJSModuleIndexAddresses", "args": [""]}
+{"fn": "PortEffectiveJSModuleFileAddresses", "args": [""]}
+{"fn": "PortEffectiveJSModuleIndexAddresses", "args": ["https://x.com/p/index.json"]}
+{"fn": "PortEffectiveJSModuleFileAddresses", "args": ["https://x.com/p/index.json"]}
+{"fn": "PortEffectiveJSModuleIndexAddresses", "args": ["https://guocheng1378.dpdns.org/modules/index.json"]}
+{"fn": "PortEffectiveJSModuleFileAddresses", "args": ["https://guocheng1378.dpdns.org/modules/index.json"]}
+{"fn": "PortEffectiveJSModuleIndexAddresses", "args": ["  "]}
+{"fn": "PortEffectiveJSModuleFileAddresses", "args": ["  "]}

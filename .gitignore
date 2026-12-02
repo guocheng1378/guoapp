@@ -47,3 +47,6 @@ ios/DuanjuCore/*.xcframework/
 /分析报告-*.md
 # 本机排查临时目录（探针脚本、真机截图、日志转储）
 /.tools/
+native/rust/*/target/
+native/rust/*/.rust-anything/
+.nfs*

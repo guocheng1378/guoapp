@@ -5,27 +5,17 @@ import (
 	"errors"
 )
 
-var buildAllSources = "false"
+// 红果鉴（单源）构建变体已删除：应用只有真果鉴（全源）一个变体，
+// 站源可用性只看注册表，不再有构建期开关。
 
 var errNativeBuildSource = errors.New("当前版本不包含此站源")
 
-func init() {
-	provider.Configure(provider.Config{AllSources: buildAllSources == "true"})
-}
-
 func nativeSourceAvailable(source string) bool {
-	syncBuildVariant()
 	if source == sourceDouban {
-		// 豆瓣是榜单专用源（不注册 provider，无目录/详情/播放），任何变体均可用。
+		// 豆瓣是榜单专用源（不注册 provider，无目录/详情/播放），恒可用。
 		return true
 	}
 	return provider.Available(source)
-}
-
-func syncBuildVariant() {
-	if provider.AllSourcesEnabled() != (buildAllSources == "true") {
-		provider.Configure(provider.Config{AllSources: buildAllSources == "true"})
-	}
 }
 
 func nativeDramaAvailable(drama nativeDrama) bool {
@@ -66,6 +56,11 @@ func nativeAuthorizeInput(input nativeInput) error {
 	case "rankings":
 		board, found := findRankingBoard(input.Board)
 		if !found || !nativeSourceAvailable(board.Source) {
+			return errNativeBuildSource
+		}
+	// 首页板块取自远端主页：requested source 必须可用，否则核心会拿不到数据。
+	case "homeFeed", "homeSection", "homeCalendar":
+		if !nativeSourceAvailable(input.Source) {
 			return errNativeBuildSource
 		}
 	case "catalog", "cached", "categories", "sourceStatus", "sourceJob", "cancelSourceJob":

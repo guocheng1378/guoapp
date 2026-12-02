@@ -12,9 +12,10 @@ import (
 	"errors"
 	"fmt"
 	"strconv"
-	"strings"
 	"sync"
 	"time"
+
+	"duanjuapp/native/provider"
 )
 
 const rankingCacheTTL = 5 * time.Minute
@@ -75,6 +76,15 @@ var rankingBoards = []rankingBoard{
 	{ID: "dongpiandi-anime", Source: sourceDongpiandi, Name: "动画榜", Description: "真果·鉴动画热门，按源站返回顺序展示。", path: "anime"},
 	{ID: "dongpiandi-variety", Source: sourceDongpiandi, Name: "综艺榜", Description: "真果·鉴综艺热门，按源站返回顺序展示。", path: "variety"},
 	{ID: "yingshigongchang-new", Source: sourceYingshigongchang, Name: "最近更新榜", Description: "影视工厂最新收录与更新，按源站返回顺序展示。"},
+	// —— 云追视频（yunzhui）：日榜/总榜，path 为 type_id|area|sort，复用目录接口 ——
+	{ID: "yunzhui-daily-drama", Source: provider.SourceYunzhui, Name: "国产剧日榜", Description: "云追国产剧每日热度。", path: "2|内地|日榜", ttl: time.Hour},
+	{ID: "yunzhui-daily-movie", Source: provider.SourceYunzhui, Name: "电影日榜", Description: "云追电影每日热度。", path: "1||日榜", ttl: time.Hour},
+	{ID: "yunzhui-daily-variety", Source: provider.SourceYunzhui, Name: "综艺日榜", Description: "云追综艺每日热度。", path: "3||日榜", ttl: time.Hour},
+	{ID: "yunzhui-daily-short", Source: provider.SourceYunzhui, Name: "短剧日榜", Description: "云追短剧每日热度。", path: "31||日榜", ttl: time.Hour},
+	{ID: "yunzhui-total-drama", Source: provider.SourceYunzhui, Name: "国产剧总榜", Description: "云追国产剧总热度。", path: "2|内地|最热", ttl: 12 * time.Hour},
+	{ID: "yunzhui-total-movie", Source: provider.SourceYunzhui, Name: "电影总榜", Description: "云追电影总热度。", path: "1||最热", ttl: 12 * time.Hour},
+	{ID: "yunzhui-total-variety", Source: provider.SourceYunzhui, Name: "综艺总榜", Description: "云追综艺总热度。", path: "3||最热", ttl: 12 * time.Hour},
+	{ID: "yunzhui-total-short", Source: provider.SourceYunzhui, Name: "短剧总榜", Description: "云追短剧总热度。", path: "31||最热", ttl: 12 * time.Hour},
 }
 
 func findRankingBoard(id string) (rankingBoard, bool) {
@@ -224,15 +234,33 @@ func (d *Downloader) loadRankingPage(ctx context.Context, board rankingBoard, pa
 
 // fetchRankingPage：按榜单站源分发。豆瓣走官方合集抓取，站源榜各有链路。
 func (d *Downloader) fetchRankingPage(ctx context.Context, board rankingBoard, page int) (rankingPage, error) {
+	// 模块站源：由模块提供榜单（模块没提供则回退内置链路）。
+	if ranker, ok := moduleCapabilityProvider(board.Source).(moduleRankingProvider); ok {
+		items, err := ranker.ModuleRankingPage(ctx, d.host(), board.ID, page)
+		if !errors.Is(err, errModuleCapabilityUnsupported) {
+			if err != nil {
+				return rankingPage{}, err
+			}
+			result := rankingPage{BoardID: board.ID, Page: page}
+			for index, drama := range items {
+				result.Items = append(result.Items, rankingItem{Rank: index + 1, Drama: drama})
+			}
+			result.HasMore = false
+			return result, nil
+		}
+	}
 	switch board.Source {
 	case sourceDouban:
 		return d.fetchDoubanRankingPage(ctx, board, page)
 	case sourceHongguo:
+		// 红果榜单优先走模块 rankingPage 导出（上方 moduleRankingProvider 分支）；
+		// 模块未安装时回落内置网页抓取（第 64 单元迁移误删，这里恢复）。
 		return d.fetchHongguoRankingPage(ctx, board, page)
 	case sourceHuangdou:
+		// 黄豆榜单走加密 API /drama/rank（客户端子集从第 64 单元迁移前的
+		// provider_huangdou.go 恢复；解析纯函数已切 Rust，经桥接调用）。
 		var decoded any
-		err := newHuangdouAPIClient(d).call(ctx, "/drama/rank", map[string]any{"tab": board.upstreamKey, "page": strconv.Itoa(page)}, &decoded)
-		if err != nil {
+		if err := newHuangdouAPIClient(d).call(ctx, "/drama/rank", map[string]any{"tab": board.upstreamKey, "page": strconv.Itoa(page)}, &decoded); err != nil {
 			return rankingPage{}, err
 		}
 		return parseHuangdouRanking(decoded, page)
@@ -240,15 +268,25 @@ func (d *Downloader) fetchRankingPage(ctx context.Context, board rankingBoard, p
 		if page != 1 {
 			return rankingPage{}, errors.New("该榜单只有一页")
 		}
-		pageURL := d.providerBaseURL(sourceHuangguoAI) + "/" + strings.Trim(board.path, "/") + "/"
-		body, err := d.fetchProviderText(ctx, pageURL, d.providerBaseURL(sourceHuangguoAI)+"/")
-		if err != nil {
+		var ranking struct {
+			Items []map[string]any `json:"items"`
+		}
+		if err := d.huangguoAIAPI(ctx, "/api/ranks/"+huangguoRankingAPIPath(board.path), &ranking); err != nil {
 			return rankingPage{}, err
 		}
-		return parseHuangguoRanking(body, board)
+		result, err := parseHuangguoAIAPIRanking(ranking.Items, d.providerBaseURL(sourceHuangguoAI)+"/")
+		if err != nil {
+			return rankingPage{}, fmt.Errorf("%s: %w", board.Name, err)
+		}
+		return result, nil
 	case sourceHuangju, sourceYeguo, sourceYingshigongchang, sourceDongpiandi:
 		return d.fetchCatalogRankingPage(ctx, board, page)
 	default:
+		if p, ok := provider.Get(board.Source); ok {
+			if ranker, ok := p.(provider.Ranker); ok {
+				return d.fetchProviderRankingPage(ctx, board, page, ranker)
+			}
+		}
 		return rankingPage{}, fmt.Errorf("不支持的榜单站源 %s", board.Source)
 	}
 }
@@ -258,31 +296,18 @@ func (d *Downloader) fetchCatalogRankingPage(ctx context.Context, board rankingB
 	if singlePageRankingBoard(board) && page != 1 {
 		return rankingPage{}, errors.New("该榜单只有一页")
 	}
-	category := board.path
-	if board.Source == sourceYeguo && category == "recommend" {
-		category = ""
-		categories, err := d.fetchYeguoCategories(ctx)
-		if err == nil {
-			for _, item := range categories {
-				if strings.HasPrefix(item.ID, "recommend:") {
-					category = item.ID
-					break
-				}
-			}
-		}
-	}
 	var items []Drama
 	var more bool
 	var err error
+	// 第 64 单元迁移把 fetchHuangjuCatalogPage / fetchYeguoCatalogPage /
+	// fetchDongpiandiCatalogPage 等专用目录函数连同站源实现一起删了，漏了这条
+	// switch 就只剩影视工厂一个 case，其余源静默返回空榜单（表现：榜单大片消失）。
+	// 目录型站源统一走注册表分派（装了模块走模块，没装走内置适配器）。
+	// 野果 recommend 分类特例依赖已删的 fetchYeguoCategories，且当前榜单表
+	// 没有带该 path 的野果榜，先不保留。
 	switch board.Source {
-	case sourceHuangju:
-		items, more, err = d.fetchHuangjuCatalogPage(ctx, page, category, "")
-	case sourceYeguo:
-		items, more, err = d.fetchYeguoCatalogPage(ctx, page, category, "")
-	case sourceYingshigongchang:
-		items, more, err = d.fetchDuanjuCatalogPage(ctx, sourceYingshigongchang, page, "", "")
-	case sourceDongpiandi:
-		items, more, err = d.fetchDongpiandiCatalogPage(ctx, page, category, "")
+	case sourceHuangju, sourceYeguo, sourceYingshigongchang, sourceDongpiandi:
+		items, more, err = d.fetchDuanjuCatalogPage(ctx, board.Source, page, board.path, "")
 	}
 	if err != nil {
 		return rankingPage{}, err

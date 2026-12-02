@@ -1,0 +1,155 @@
+{"fn":"PortVodTimeOnlineDate","args":["1700000000"]}
+{"fn":"PortVodTimeOnlineDate","args":["\"1700000000\""]}
+{"fn":"PortVodTimeOnlineDate","args":["\"2024-05-01 12:00:00\""]}
+{"fn":"PortVodTimeOnlineDate","args":["\"2024-05-01\""]}
+{"fn":"PortVodTimeOnlineDate","args":["null"]}
+{"fn":"PortVodTimeOnlineDate","args":["999999999"]}
+{"fn":"PortVodTimeOnlineDate","args":["0"]}
+{"fn":"PortVodTimeOnlineDate","args":["-5"]}
+{"fn":"PortVodTimeOnlineDate","args":["\"garbage\""]}
+{"fn":"PortVodTimeOnlineDate","args":["\"2024-13-99 00:00:00\""]}
+{"fn":"PortVodTimeOnlineDate","args":["\"  1700000000  \""]}
+{"fn":"PortVodTimeOnlineDate","args":["\"2024/05/01\""]}
+{"fn":"PortVodDurationSeconds","args":["2712"]}
+{"fn":"PortVodDurationSeconds","args":["\"2712\""]}
+{"fn":"PortVodDurationSeconds","args":["\"45:12\""]}
+{"fn":"PortVodDurationSeconds","args":["\"1:05:30\""]}
+{"fn":"PortVodDurationSeconds","args":["\"1:2:3:4\""]}
+{"fn":"PortVodDurationSeconds","args":["\"abc\""]}
+{"fn":"PortVodDurationSeconds","args":["null"]}
+{"fn":"PortVodDurationSeconds","args":["\"-1\""]}
+{"fn":"PortVodDurationSeconds","args":["\"1:-5\""]}
+{"fn":"PortVodDurationSeconds","args":["\"  45 : 12  \""]}
+{"fn":"PortVodDurationSeconds","args":["1.5"]}
+{"fn":"PortVodDurationSeconds","args":["\"1e2\""]}
+{"fn":"PortVodText","args":["\"  hello  \""]}
+{"fn":"PortVodText","args":["2024"]}
+{"fn":"PortVodText","args":["8.5"]}
+{"fn":"PortVodText","args":["null"]}
+{"fn":"PortVodText","args":["true"]}
+{"fn":"PortVodText","args":["{\"a\":1}"]}
+{"fn":"PortVodText","args":["1e21"]}
+{"fn":"PortVodText","args":["0.1"]}
+{"fn":"PortVodIDString","args":["123"]}
+{"fn":"PortVodIDString","args":["\"abc\""]}
+{"fn":"PortVodIDString","args":["null"]}
+{"fn":"PortVodIDString","args":["true"]}
+{"fn":"PortVodIDString","args":["1.5"]}
+{"fn":"PortVodIDString","args":["[1]"]}
+{"fn":"PortVodIDString","args":["{\"x\":1}"]}
+{"fn":"PortVodActors","args":["张三,李四,王五"]}
+{"fn":"PortVodActors","args":["张三，李四、王五/赵六|孙七"]}
+{"fn":"PortVodActors","args":["  张三 ,  李四  "]}
+{"fn":"PortVodActors","args":["a,b,c,d,e,f,g,h,i,j"]}
+{"fn":"PortVodActors","args":[""]}
+{"fn":"PortVodActors","args":["   "]}
+{"fn":"PortVodActors","args":["，，，"]}
+{"fn":"PortStripHTMLTags","args":["<p>hello</p>"]}
+{"fn":"PortStripHTMLTags","args":["a&nbsp;b&amp;c&#39;d"]}
+{"fn":"PortStripHTMLTags","args":["<div><span>x</span></div>"]}
+{"fn":"PortStripHTMLTags","args":["no tags"]}
+{"fn":"PortStripHTMLTags","args":["<"]}
+{"fn":"PortStripHTMLTags","args":["a < b > c"]}
+{"fn":"PortFirstMediaURL","args":["第01集$https://x.com/1.m3u8#第02集$https://x.com/2.mp4"]}
+{"fn":"PortFirstMediaURL","args":["$https://x.com/1.m3u8"]}
+{"fn":"PortFirstMediaURL","args":["name$url"]}
+{"fn":"PortFirstMediaURL","args":[""]}
+{"fn":"PortFirstMediaURL","args":["onlyname"]}
+{"fn":"PortSearchURL","args":["https://example.com","搜索词",1]}
+{"fn":"PortSearchURL","args":["https://example.com","a&b c",0]}
+{"fn":"PortSearchURL","args":["https://example.com","x?y=z",-5]}
+{"fn":"PortSearchURL","args":["https://example.com/","日本語",999]}
+{"fn":"PortCatalogURL","args":["https://example.com","",1]}
+{"fn":"PortCatalogURL","args":["https://example.com","46",2]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"list\":[]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":1,\"list\":[{\"vod_id\":123,\"vod_name\":\"测试\",\"vod_time\":1700000000,\"vod_duration\":\"45:12\",\"vod_actor\":\"张三,李四\",\"vod_content\":\"<p>简介</p>\",\"vod_remarks\":\"已完结\",\"vod_area\":\"大陆\",\"vod_year\":2024,\"vod_score\":8.5,\"type_name\":\"言情\"}]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"list\":[{\"vod_id\":\"\",\"vod_name\":\"无ID\"}]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"list\":[{\"vod_id\":null,\"vod_name\":\"空ID\"}]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["not json","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"page\":\"2\",\"pagecount\":\"10\",\"total\":\"99\",\"list\":[{\"vod_id\":\"a1\"}]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"list\":[{\"vod_id\":\"x\",\"vod_content\":\"a&nbsp;b\"}]}","360zy","360影视"]}
+{"fn":"PortDramas","args":["{\"code\":\"1\",\"list\":[{\"vod_id\":\"x\",\"vod_time\":\"2024-05-01 10:00:00\"}]}","360zy","360影视"]}
+{"fn": "PortVodTimeOnlineDate", "args": ["9223372036854775807"]}
+{"fn": "PortVodTimeOnlineDate", "args": ["253402300799"]}
+{"fn": "PortVodTimeOnlineDate", "args": ["10000000000"]}
+{"fn": "PortVodTimeOnlineDate", "args": ["1000000000"]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2023-02-30\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"0000-01-01\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2024-1-01\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2024-02-29\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2023-02-29\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2024-00-01\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2024-01-00\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"+1700000000\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"1700000000abc\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"2024-05-01T10:00:00\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"0000-00-00\""]}
+{"fn": "PortVodTimeOnlineDate", "args": ["\"9999-12-31\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"0x10\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"NaN\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"Inf\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"-Inf\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"1e400\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"1:\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\":1\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"1:2:\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"005\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"1:05:30.5\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"1:60\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"0x1p4\""]}
+{"fn": "PortVodDurationSeconds", "args": ["\"  1 :  2  : 3  \""]}
+{"fn": "PortVodText", "args": ["1e400"]}
+{"fn": "PortVodText", "args": ["-1e400"]}
+{"fn": "PortVodText", "args": ["1e-400"]}
+{"fn": "PortVodText", "args": ["1e21"]}
+{"fn": "PortVodText", "args": ["-0"]}
+{"fn": "PortVodText", "args": ["0.30000000000000004"]}
+{"fn": "PortVodText", "args": ["\"  x  \""]}
+{"fn": "PortVodIDString", "args": ["1e400"]}
+{"fn": "PortVodIDString", "args": ["1e21"]}
+{"fn": "PortVodIDString", "args": ["-0"]}
+{"fn": "PortVodIDString", "args": ["9223372036854775807"]}
+{"fn": "PortVodIDString", "args": ["[]"]}
+{"fn": "PortVodIDString", "args": ["{}"]}
+{"fn": "PortVodIDString", "args": ["[1.5,\"a\",null,true,[2]]"]}
+{"fn": "PortVodIDString", "args": ["{\"b\":2,\"a\":[1]}"]}
+{"fn": "PortVodIDString", "args": ["{\"x\":1,\"x\":2}"]}
+{"fn": "PortVodIDString", "args": ["100000"]}
+{"fn": "PortVodIDString", "args": ["1000000"]}
+{"fn": "PortVodIDString", "args": ["9999999"]}
+{"fn": "PortVodIDString", "args": ["0.0001"]}
+{"fn": "PortVodIDString", "args": ["1e-5"]}
+{"fn": "PortStripHTMLTags", "args": ["&copy;"]}
+{"fn": "PortStripHTMLTags", "args": ["&notin;"]}
+{"fn": "PortStripHTMLTags", "args": ["&amp"]}
+{"fn": "PortStripHTMLTags", "args": ["&copy"]}
+{"fn": "PortStripHTMLTags", "args": ["&nbsp"]}
+{"fn": "PortStripHTMLTags", "args": ["&AMP;"]}
+{"fn": "PortStripHTMLTags", "args": ["&ampamp;"]}
+{"fn": "PortStripHTMLTags", "args": ["&lt3"]}
+{"fn": "PortStripHTMLTags", "args": ["&&&"]}
+{"fn": "PortStripHTMLTags", "args": ["&#x;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#x41;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#0;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#1114112;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#128;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#x10000;"]}
+{"fn": "PortStripHTMLTags", "args": ["&#xD800;"]}
+{"fn": "PortStripHTMLTags", "args": ["&NotEqualTilde;"]}
+{"fn": "PortStripHTMLTags", "args": ["<>a"]}
+{"fn": "PortStripHTMLTags", "args": ["a<>b"]}
+{"fn": "PortStripHTMLTags", "args": ["<b> <i>x</i> </b>"]}
+{"fn": "PortStripHTMLTags", "args": ["&#99999999999;"]}
+{"fn": "PortVodActors", "args": ["a|b|c"]}
+{"fn": "PortVodActors", "args": ["a , ,b"]}
+{"fn": "PortFirstMediaURL", "args": ["a$b#c$d#e"]}
+{"fn": "PortFirstMediaURL", "args": ["  a  $  b  "]}
+{"fn": "PortFirstMediaURL", "args": ["$$a$$b"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":[null]}", "s", "ch"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":5}", "s", "ch"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":[{\"vod_name\":5}]}", "s", "ch"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":[{\"vod_id\":1,\"vod_time\":1000000000,\"vod_duration\":2712,\"vod_area\":{\"a\":1},\"vod_year\":[1],\"vod_score\":true,\"type_name\":\" 言情 \",\"vod_remarks\":\" 连载中 \",\"vod_actor\":\"a,b,c,d,e,f,g,h,i,j\",\"vod_content\":\"<p>a&nbsp;&amp;&copy;</p>\"}]}", "s", "ch"]}
+{"fn": "PortDramas", "args": ["null", "s", "ch"]}
+{"fn": "PortDramas", "args": ["[]", "s", "ch"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":[{\"vod_id\":\"  x  \",\"vod_name\":\"  名  \"}]}", "s", "ch"]}
+{"fn": "PortDramas", "args": ["{\"code\":\"1\",\"list\":[{\"vod_id\":\"a\",\"vod_time\":\"\\u00e9\"}]}", "s", "ch"]}

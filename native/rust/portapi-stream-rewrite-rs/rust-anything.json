@@ -1,0 +1,166 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_stream.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-stream-rewrite-rs",
+  "exports": [
+    {
+      "name": "PortNativeManifestValidator",
+      "file": "core/portapi_stream_rewrite.go",
+      "line": 58,
+      "params": [
+        {
+          "name": "headersJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeManifestValidator(headersJSON string) string"
+    },
+    {
+      "name": "PortNativeManifestVOD",
+      "file": "core/portapi_stream_rewrite.go",
+      "line": 67,
+      "params": [
+        {
+          "name": "manifest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeManifestVOD(manifest string) bool"
+    },
+    {
+      "name": "PortNativeRewrite",
+      "file": "core/portapi_stream_rewrite.go",
+      "line": 73,
+      "params": [
+        {
+          "name": "viewJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeRewrite(viewJSON string, body string, base string) string"
+    },
+    {
+      "name": "PortNativeManifestStore",
+      "file": "core/portapi_stream_rewrite.go",
+      "line": 106,
+      "params": [
+        {
+          "name": "stateJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "validator",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rewritten",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeManifestStore(stateJSON string, base string, validator string, rewritten string) string"
+    },
+    {
+      "name": "PortNativeManifestCached",
+      "file": "core/portapi_stream_rewrite.go",
+      "line": 120,
+      "params": [
+        {
+          "name": "stateJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "validator",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeManifestCached(stateJSON string, base string, validator string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

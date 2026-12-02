@@ -1,13 +1,13 @@
 package core
 
 import (
+	rustMiscSmall3 "rust-anything.local/portapi_misc_small3_rs"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"os"
 	"path/filepath"
 	"strconv"
-	"strings"
 	"sync"
 	"time"
 )
@@ -105,12 +105,8 @@ func (log *diagnosticLog) rotate() error {
 }
 
 func redactConfiguredString(cfg *Config, value string) string {
-	for _, secret := range []string{cfg.Token, cfg.AESKeyHex, cfg.InterfaceKey, cfg.ParamKey, cfg.ParamIV} {
-		if secret = strings.TrimSpace(secret); secret != "" {
-			value = strings.ReplaceAll(value, secret, "[redacted]")
-		}
-	}
-	return redactErrorString(value)
+	// 已切 Rust（portapi-misc-small3-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall3.PortRedactConfiguredString(value, cfg.Token, cfg.AESKeyHex, cfg.InterfaceKey, cfg.ParamKey, cfg.ParamIV)
 }
 
 func (downloader *Downloader) recordDiagnostic(event diagnosticEvent) {

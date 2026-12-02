@@ -1,0 +1,8 @@
+#include "ephemeral/Flutter-Generated.xcconfig"
+
+// Go 核心（c-archive 静态库）链接：与 iOS/Android/Windows 同一套 DuanjuRequest/
+// DuanjuFree 入口。build_macos.py 先把 Go 核心编到 native/build/macos/universal。
+// -u 强制保留两个 FFI 符号，force_load 保证静态库整体链入，export_dynamic
+// 让 DynamicLibrary.process() 能在进程符号表里查到它们。
+LIBRARY_SEARCH_PATHS = $(inherited) "$(SRCROOT)/../native/build/macos/universal"
+OTHER_LDFLAGS = $(inherited) -lDuanjuCore -lresolv -Wl,-force_load,"$(SRCROOT)/../native/build/macos/universal/libDuanjuCore.a" -Wl,-u,_DuanjuRequest -Wl,-u,_DuanjuFree -Wl,-export_dynamic

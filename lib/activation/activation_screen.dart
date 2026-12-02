@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../app_build.dart';
+import '../bug_report.dart' show kFeedbackSiteUrl;
+import '../glass.dart';
+import '../remote_notice.dart' show openRemoteNoticeLink;
 import 'license.dart';
 import 'license_codec.dart';
 import 'qq_launch.dart';
@@ -9,8 +12,8 @@ import 'qq_launch.dart';
 /// 卖家联系方式：显示在激活页，供买家购买授权码 / 续费 / 换机时联系。
 /// 点卡片拉起 QQ 加好友（识别文本中的 QQ 号），拉不起来自动复制；
 /// 右侧复制按钮直接复制。留空字符串则整块不显示。
-const String kSellerContact = 'QQ：963484350';
-const String kSellerContactHint = '购买授权码 / 续费 / 换机，点此加 QQ 联系卖家';
+const String kSellerContact = '';
+const String kSellerContactHint = '购买授权码 / 续费 / 换机，请访问网页反馈区';
 
 /// 激活页：未激活时输入授权码；已激活时展示授权信息。
 class ActivationScreen extends StatefulWidget {
@@ -21,10 +24,14 @@ class ActivationScreen extends StatefulWidget {
     this.record,
     this.verifier,
     this.sellerContact = kSellerContact,
+    this.acceptedDeviceCodes,
   });
 
   /// 本机设备码（10 位）。
   final String deviceCode;
+
+  /// 可接受的码候选集（[新码, 旧码]），兼容老卡绑旧码；缺省仅 [deviceCode]。
+  final List<String>? acceptedDeviceCodes;
 
   /// 激活成功回调（门禁模式下传入以切换到主界面；设置页入口可不传）。
   final ValueChanged<ActivationRecord>? onActivated;
@@ -95,6 +102,7 @@ class _ActivationScreenState extends State<ActivationScreen> {
       currentDevice: widget.deviceCode,
       now: DateTime.now(),
       verifier: widget.verifier,
+      acceptedDevices: widget.acceptedDeviceCodes,
     );
   }
 
@@ -139,7 +147,10 @@ class _ActivationScreenState extends State<ActivationScreen> {
     final theme = Theme.of(context);
     final record = widget.record ?? _activatedRecord;
     return Scaffold(
-      appBar: AppBar(title: Text('激活 $appName')),
+      appBar: AppBar(
+        flexibleSpace: const TopFog(),
+        title: Text('激活 $appName'),
+      ),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -177,9 +188,39 @@ class _ActivationScreenState extends State<ActivationScreen> {
     );
   }
 
-  /// 卖家联系方式卡片（[kSellerContact] 为空时不占位）。
+  /// 打开网页反馈区；无浏览器时降级为复制链接。
+  Future<void> _openFeedbackSite() async {
+    if (await openRemoteNoticeLink(kFeedbackSiteUrl)) return;
+    await Clipboard.setData(const ClipboardData(text: kFeedbackSiteUrl));
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('已复制反馈区链接，可粘贴到浏览器打开')),
+    );
+  }
+
+  /// 卖家联系方式 / 网页反馈区卡片。
+  /// 联系方式为空时仍显示反馈网页入口：购码、续费、换机都在那里办。
   Widget _buildContactCard(ThemeData theme) {
-    if (widget.sellerContact.isEmpty) return const SizedBox.shrink();
+    if (widget.sellerContact.isEmpty) {
+      return Card(
+        child: ListTile(
+          key: const ValueKey('activation-feedback-site'),
+          onTap: _openFeedbackSite,
+          leading: Icon(
+            Icons.forum_outlined,
+            color: theme.colorScheme.primary,
+          ),
+          title: const Text('网页反馈区'),
+          subtitle: Text(
+            kSellerContactHint,
+            style: theme.textTheme.bodySmall?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
+          ),
+          trailing: const Icon(Icons.open_in_new, size: 18),
+        ),
+      );
+    }
     return Card(
       child: ListTile(
         onTap: _openOrCopyContact,

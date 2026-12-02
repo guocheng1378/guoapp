@@ -1,0 +1,348 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_xbpq_maccms.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-xbpq-maccms-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortMaccmsDetailCandidates",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 25,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDetailCandidates(source, base, sourceID string) string"
+    },
+    {
+      "name": "PortMaccmsDetailTitle",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 31,
+      "params": [
+        {
+          "name": "page",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDetailTitle(page string) string"
+    },
+    {
+      "name": "PortMaccmsCleanTitle",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 40,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsCleanTitle(raw string) string"
+    },
+    {
+      "name": "PortMaccmsTitleTailIsSeo",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 45,
+      "params": [
+        {
+          "name": "tail",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortMaccmsTitleTailIsSeo(tail string) bool"
+    },
+    {
+      "name": "PortMaccmsDetailIntro",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "page",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDetailIntro(page string) string"
+    },
+    {
+      "name": "PortMaccmsDetailCover",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "page",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDetailCover(page, pageURL string) string"
+    },
+    {
+      "name": "PortMaccmsCardCover",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 68,
+      "params": [
+        {
+          "name": "page",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsCardCover(page, pageURL string) string"
+    },
+    {
+      "name": "PortMaccmsStyleCover",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 77,
+      "params": [
+        {
+          "name": "style",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsStyleCover(style, pageURL string) string"
+    },
+    {
+      "name": "PortMaccmsDetailCategory",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 82,
+      "params": [
+        {
+          "name": "page",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDetailCategory(page string) string"
+    },
+    {
+      "name": "PortMaccmsPlayerURL",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 91,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsPlayerURL(body string) string"
+    },
+    {
+      "name": "PortMaccmsIframeBase64URL",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 96,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsIframeBase64URL(body string) string"
+    },
+    {
+      "name": "PortMaccmsPlayerFields",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 101,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsPlayerFields(body string) string"
+    },
+    {
+      "name": "PortMaccmsDecryptPlayerURL",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 107,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "encrypt",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDecryptPlayerURL(raw, encrypt string) string"
+    },
+    {
+      "name": "PortMaccmsUnescapeJS",
+      "file": "core/portapi_xbpq_maccms.go",
+      "line": 112,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsUnescapeJS(value string) string"
+    }
+  ]
+}

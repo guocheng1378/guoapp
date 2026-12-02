@@ -1,0 +1,54 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_runtime.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-normalize-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortNativeNormalize",
+      "file": "core/portapi_runtime_normalize.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "dramaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeNormalize(dramaJSON string) string"
+    },
+    {
+      "name": "PortNativeDramaCategory",
+      "file": "core/portapi_runtime_normalize.go",
+      "line": 27,
+      "params": [
+        {
+          "name": "dramaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDramaCategory(dramaJSON string) string"
+    }
+  ]
+}

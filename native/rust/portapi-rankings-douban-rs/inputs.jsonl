@@ -1,0 +1,101 @@
+{"fn": "PortDoubanCardSubtitleYear", "args": ["2026 / 德国 法国 / 科幻 惊悚"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["2026/德国"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["2026"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": [" 2026 x"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["202"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": [""]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["abcd"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["科幻 / 惊悚"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["20/26"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["9999 /"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["20260"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["１２３４ / 日剧"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["2026-05 / 美国"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["abc / def"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["  "]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["20 6 / x"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["0000 / x"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["12.3 / x"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["剧情 / 2026"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["2026 / / /"]}
+{"fn": "PortDoubanCardSubtitleYear", "args": ["中文字幕"]}
+{"fn": "PortDoubanCountLabel", "args": [0]}
+{"fn": "PortDoubanCountLabel", "args": [1]}
+{"fn": "PortDoubanCountLabel", "args": [42]}
+{"fn": "PortDoubanCountLabel", "args": [9999]}
+{"fn": "PortDoubanCountLabel", "args": [10000]}
+{"fn": "PortDoubanCountLabel", "args": [10001]}
+{"fn": "PortDoubanCountLabel", "args": [12345]}
+{"fn": "PortDoubanCountLabel", "args": [99999]}
+{"fn": "PortDoubanCountLabel", "args": [100000]}
+{"fn": "PortDoubanCountLabel", "args": [9999999]}
+{"fn": "PortDoubanCountLabel", "args": [99999999]}
+{"fn": "PortDoubanCountLabel", "args": [100000000]}
+{"fn": "PortDoubanCountLabel", "args": [100000001]}
+{"fn": "PortDoubanCountLabel", "args": [123456789]}
+{"fn": "PortDoubanCountLabel", "args": [999999999]}
+{"fn": "PortDoubanCountLabel", "args": [9876543210]}
+{"fn": "PortDoubanCountLabel", "args": [-1]}
+{"fn": "PortDoubanCountLabel", "args": [-20000]}
+{"fn": "PortDoubanCountLabel", "args": [1500000000]}
+{"fn": "PortDoubanStatusRetryable", "args": [200]}
+{"fn": "PortDoubanStatusRetryable", "args": [301]}
+{"fn": "PortDoubanStatusRetryable", "args": [400]}
+{"fn": "PortDoubanStatusRetryable", "args": [401]}
+{"fn": "PortDoubanStatusRetryable", "args": [402]}
+{"fn": "PortDoubanStatusRetryable", "args": [403]}
+{"fn": "PortDoubanStatusRetryable", "args": [404]}
+{"fn": "PortDoubanStatusRetryable", "args": [418]}
+{"fn": "PortDoubanStatusRetryable", "args": [429]}
+{"fn": "PortDoubanStatusRetryable", "args": [430]}
+{"fn": "PortDoubanStatusRetryable", "args": [499]}
+{"fn": "PortDoubanStatusRetryable", "args": [500]}
+{"fn": "PortDoubanStatusRetryable", "args": [502]}
+{"fn": "PortDoubanStatusRetryable", "args": [599]}
+{"fn": "PortDoubanStatusRetryable", "args": [600]}
+{"fn": "PortDoubanStatusRetryable", "args": [-1]}
+{"fn": "PortDoubanStatusRetryable", "args": [0]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"https://img1.doubanio.com/view/photo/a.jpg\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"rating\": {\"value\": 9.7, \"count\": 1234567}, \"tags\": [{\"name\": \"剧情\", \"type\": \"0\"}, {\"name\": \"犯罪\", \"type\": \"0\"}]}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 20, \"total\": 40, \"subject_collection_items\": [{\"id\": \"8\", \"title\": \"第二页\", \"rank_value\": 21, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"rating\": {\"value\": 8.5, \"count\": 99999}}]}", 2]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"cover\": {\"url\": \"https://img.doubanio.com/cover.jpg\"}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"pic\": {\"large\": \"https://img.doubanio.com/large.jpg\", \"normal\": \"https://img.doubanio.com/normal.jpg\"}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"pic\": {\"large\": \"\", \"normal\": \"https://img.doubanio.com/normal.jpg\"}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"pic\": {\"large\": \"\", \"normal\": \"\"}, \"cover\": {\"url\": \"\"}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"rating\": {\"value\": 8.0, \"count\": 0}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"\", \"description\": \"简介文字\", \"rating\": {\"value\": 0, \"count\": 100}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"rating\": {\"value\": -3.5, \"count\": 5}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"2026 / 美国\", \"description\": \"简介文字\", \"rating\": {\"value\": 9.99, \"count\": 100000}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"2026 / 美国\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"tags\": [{\"name\": \"\", \"type\": \"0\"}, {\"name\": \"剧情\", \"type\": \"0\"}]}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"tags\": []}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"  \", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"\", \"title\": \"x\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"9\", \"title\": \"有效\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"9\", \"title\": \"甲\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"9\", \"title\": \"乙\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"title\": \"甲\", \"rank_value\": -5, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"2\", \"title\": \"乙\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"title\": \"甲\", \"rank_value\": 3, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"2\", \"title\": \"乙\", \"rank_value\": 2, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"title\": \"甲\", \"rank_value\": 5, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}, {\"id\": \"2\", \"title\": \"乙\", \"rank_value\": 1, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 40, \"subject_collection_items\": []}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 0, \"subject_collection_items\": []}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["null", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["[1,2]", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["\"str\"", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["42", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\":0,\"total\":0} trailing", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": []}", 2]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 40, \"total\": 20, \"subject_collection_items\": []}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": -1, \"subject_collection_items\": []}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\":\"0\",\"total\":0}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"rank_value\": 1.5}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"rating\": {\"value\": \"8.5\"}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"tags\": [\"剧情\"]}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"pic\": \"x\"}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"cover\": 5}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\":99999999999999999999,\"total\":0}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"rank_value\": 1e+30}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"rating\": {\"value\": Infinity}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"rank_value\": 9223372036854775807}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"7123456\", \"title\": \"肖申克的救赎\", \"rank_value\": 0, \"cover_url\": \"\", \"card_subtitle\": \"1994 / 美国 / 剧情 犯罪\", \"description\": \"简介文字\", \"rating\": {\"value\": 9.0, \"count\": 987654321}}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\":9223372036854775807,\"total\":9223372036854775807,\"subject_collection_items\":[]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"START\":0,\"TOTAL\":0,\"Subject_Collection_Items\":[{\"ID\":\"1\",\"Title\":\"甲\",\"Rank_Value\":1}]}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["{\"start\": 0, \"total\": 20, \"subject_collection_items\": [{\"id\": \"1\", \"title\": \"甲\", \"unknown_field\": \"x\"}], \"unknown\": 1}", 1]}
+{"fn": "PortParseDoubanRanking", "args": ["", 1]}

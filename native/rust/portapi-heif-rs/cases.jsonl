@@ -1,0 +1,440 @@
+{"args":[".leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["é"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["Hello World./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["src/a/b.ts"],"fn":"PortHeicIsImage","ok":false}
+{"args":["tab\tseparateda..b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["Hello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2HELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":[":"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mix"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストhello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straßetrailing."],"fn":"PortHeicIsImage","ok":false}
+{"args":["  padded  "],"fn":"PortHeicIsImage","ok":false}
+{"args":["tab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1abc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀a😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLO:"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing."],"fn":"PortHeicIsImage","ok":false}
+{"args":["abc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straße"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello worldtab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":[":a"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.path"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":[""],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:cns:key.path"],"fn":"PortHeicIsImage","ok":false}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2İstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ans:key.path"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abcns:key.path"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abchello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straßeHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2a"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOabc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbula😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀é"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOhello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.pathstraße"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキスト:"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.line1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["Hello WorldHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.chello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["aba:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀straße"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.pathHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straßestraße"],"fn":"PortHeicIsImage","ok":false}
+{"args":["éa"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀HELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["  padded  😀"],"fn":"PortHeicIsImage","ok":false}
+{"args":[":trailing."],"fn":"PortHeicIsImage","ok":false}
+{"args":["a😀b😀c.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} itemsab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOkey_name-1"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..bHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leadinga.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbulHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.json😀"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["Hello Worldline1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["src/a/b.tstab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1İstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:ca.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["é  padded  "],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀line1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.a.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ab日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1a:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["﻿boma.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.cline1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..btab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.hello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":["  padded  ab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.path.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsonhello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストa:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["{name} has {count} itemsa:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbulHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloline1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["aünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["﻿boma..b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.patha"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.a"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.İstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbulé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストabc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello worldhello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.é"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leadingab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leadingHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["tab\tseparateda.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOa:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ünïcödéΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straße日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:c:"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straßeé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀a:b:c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキスト.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["éab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..btrailing."],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello worldHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ab﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abc{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOa..b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.ctab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..b:"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloa.b.c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["straßeab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["aa😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1line1\nline2"],"fn":"PortHeicIsImage","ok":false}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leading./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀ünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leading{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["  padded  ünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsonhello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:cé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a.b.cstraße"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abcHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀hello"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abca😀b😀c"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a:b:c{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["😀İstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["İstanbul  padded  "],"fn":"PortHeicIsImage","ok":false}
+{"args":["straße.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["helloemoji 👍🏽 mix"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストhello world"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leadingé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣHello World"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ünïcödéİstanbul"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ns:key.path./x/**/*.json"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortHeicIsImage","ok":false}
+{"args":["﻿bomhello"],"fn":"PortHeicIsImage","ok":false}
+{"args":[".leading﻿bom"],"fn":"PortHeicIsImage","ok":false}
+{"args":["éünïcödé"],"fn":"PortHeicIsImage","ok":false}
+{"args":["trailing.ab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["key_name-1{name} has {count} items"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語のテキストHELLO"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ababc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ünïcödé.leading"],"fn":"PortHeicIsImage","ok":false}
+{"args":["HELLOsrc/a/b.ts"],"fn":"PortHeicIsImage","ok":false}
+{"args":["./x/**/*.jsonab"],"fn":"PortHeicIsImage","ok":false}
+{"args":["abkey_name-1"],"fn":"PortHeicIsImage","ok":false}
+{"args":["héllo wörld"],"fn":"PortHeicIsImage","ok":false}
+{"args":["👍🏽 thumbs"],"fn":"PortHeicIsImage","ok":false}
+{"args":["日本語"],"fn":"PortHeicIsImage","ok":false}
+{"args":["ılık ırmak"],"fn":"PortHeicIsImage","ok":false}
+{"args":["👨‍👩‍👧 family"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a😀b"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a²b x½ y①"],"fn":"PortHeicIsImage","ok":false}
+{"args":["aⅠb Ⅻ"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortHeicIsImage","ok":false}
+{"args":["कि ٣٤"],"fn":"PortHeicIsImage","ok":false}
+{"args":["a..b"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[":"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} items.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abc{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[""],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["HELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello world"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abc"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["Hello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["line1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.b.c.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing."],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.json"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["key_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straße"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ünïcödé:"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["é"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:c😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:c日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbul"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbulİstanbul"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["emoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abctab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.hello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["éHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["HELLO😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["  padded  hello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキスト﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparateda..b"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.b.cline1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["Hello Worldhello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.a.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.path😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀ca😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbulline1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello world😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.jsonünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparatedHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparatedHello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["é{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello worlda..b"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキスト./x/**/*.json"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[":  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.ns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} itemsa.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀a"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abhello world"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["HELLOa.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.jsontab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:chello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparatedline1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀ca:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..ba"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abcHello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ab./x/**/*.json"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..ba:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["key_name-1tab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.tsa.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀cns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straße  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.jsonabc"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..ba😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["key_name-1é"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abcemoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["line1\nline2src/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["line1\nline2ünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["HELLOns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.Hello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} itemsHello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.ünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキストünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abcé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.pathtab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["helloa😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bomkey_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leading./x/**/*.json"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["Hello Worlda:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} itemsHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["helloHello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["  padded  line1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abc😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..b.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbul﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abc.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ünïcödéstraße"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abcab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abcline1\nline2"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straße﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bomemoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀Hello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["aa"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ünïcödéa:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ΣΊΣΥΦΟΣé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["aba:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["  padded  a"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿boma:b:c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.b.csrc/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbul  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["é日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.tsabc"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀hello"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparateda.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキストİstanbul"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[":Hello World"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["line1\nline2ab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadinga"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語のテキストkey_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abtab\tseparated"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straßea.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀cé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bom:"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["::"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["key_name-1ab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.emoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparatedhello world"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[":é"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.pathHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straßea😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:c  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀cstraße"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["hello日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..b日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.tsa"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts./x/**/*.json"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["éünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀ünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["emoji 👍🏽 mixHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["abünïcödé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparateda"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.patha"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:ca"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bomabc"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.b.c:"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b😀c日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["İstanbulé"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["tab\tseparated😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["straßekey_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingsrc/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a:b:c﻿bom"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀a.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["{name} has {count} itemsab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.key_name-1"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀src/a/b.ts"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["Hello World  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bomns:key.path"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts.leading"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leading日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["Hello World日本語のテキスト"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["key_name-1😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["src/a/b.ts  padded  "],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.json😀"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ab:"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":[".leadingstraße"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["  padded  emoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ns:key.patha.b.c"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["helloemoji 👍🏽 mix"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["﻿bom{name} has {count} items"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["😀é"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a..bHELLO"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["trailing.ab"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["héllo wörld"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["👍🏽 thumbs"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["日本語"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["ılık ırmak"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["👨‍👩‍👧 family"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a b"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a😀b"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a²b x½ y①"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["aⅠb Ⅻ"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["a𐐀b 𝐀bc"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["कि ٣٤"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"error":"HEIC 主图片标识无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00000014667479706d6966316d69663168656963000000cd6d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e66650200000000010000687663310000006069707270000000466970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000280000001e00000000969726f74010000001269706d610000000000010301020300000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"error":"HEIC 主图片标识无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000cd6d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e66650200000000010000687663310000006069707270000000466970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000280000001e00000000969726f74010000001269706d610000000000010301020300000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["00"],"fn":"PortHeicIsImage","ok":false}
+{"args":["0000001466747970"],"error":"不是支持的 HEIC 封面","fn":"PortHeicExtract"}
+{"args":["0000001466747970"],"fn":"PortHeicIsImage","ok":false}
+{"args":["00000014667479706d6966316d69663168656963"],"error":"HEIC 缺少图片元数据","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f00000025687663430100"],"error":"HEIC 容器长度无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f00000025687663430100"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbe"],"error":"HEIC 容器长度无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbe"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000000000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"error":"HEIC 主图片标识无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000000000004380000001169706d6100000000000102010200000020696c6f63010000004400000100010001000000010000000000000000000000106964617400000004deadbeef"],"fn":"PortHeicIsImage","ok":true}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f6301000000440000010001000100000001000000000000000000000010"],"error":"HEIC 容器长度无效","fn":"PortHeicExtract"}
+{"args":["00000014667479706d6966316d69663168656963000000c36d65746100000000000000000e7069746d0000000000010000002269696e6600000000000100000014696e666502000000000100006876633100000056697072700000003d6970636f0000002568766343010000000000000000000000000000000000000000030000010002aabb000000106973706500000780000004380000001169706d6100000000000102010200000020696c6f6301000000440000010001000100000001000000000000000000000010"],"fn":"PortHeicIsImage","ok":true}

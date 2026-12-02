@@ -1,0 +1,152 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_beabox.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-beabox-rs",
+  "exports": [
+    {
+      "name": "PortBeaboxXorDecode",
+      "file": "core/portapi_beabox.go",
+      "line": 14,
+      "params": [
+        {
+          "name": "encoded",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortBeaboxXorDecode(encoded, key string) (string, error)"
+    },
+    {
+      "name": "PortBeaboxDecrypt",
+      "file": "core/portapi_beabox.go",
+      "line": 24,
+      "params": [
+        {
+          "name": "hexPayload",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortBeaboxDecrypt(hexPayload string) (string, error)"
+    },
+    {
+      "name": "PortBeaboxDramaFromRow",
+      "file": "core/portapi_beabox.go",
+      "line": 34,
+      "params": [
+        {
+          "name": "rowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "site",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortBeaboxDramaFromRow(rowJSON, site string) (string, error)"
+    },
+    {
+      "name": "PortBeaboxRows",
+      "file": "core/portapi_beabox.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "decodedJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortBeaboxRows(decodedJSON string) string"
+    },
+    {
+      "name": "PortBeaboxPlayURL",
+      "file": "core/portapi_beabox.go",
+      "line": 65,
+      "params": [
+        {
+          "name": "rowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortBeaboxPlayURL(rowJSON string) string"
+    },
+    {
+      "name": "PortBeaboxValidCategory",
+      "file": "core/portapi_beabox.go",
+      "line": 74,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortBeaboxValidCategory(category string) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

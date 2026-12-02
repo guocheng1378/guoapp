@@ -6,15 +6,12 @@ import (
 	"crypto/aes"
 	"crypto/cipher"
 	"encoding/json"
-	"fmt"
 	"image"
 	"image/png"
 	"net/http"
 	"net/http/httptest"
 	"os"
 	"path/filepath"
-	"strconv"
-	"strings"
 	"sync"
 	"sync/atomic"
 	"testing"
@@ -43,7 +40,7 @@ func TestNativeCoverDecryptsAndPersistsAcrossRestart(t *testing.T) {
 	var calls atomic.Int32
 	upstream := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		calls.Add(1)
-		if r.URL.RawQuery != "signature=%2F%2b%3D&auth_key=fixture" || r.Header.Get("Referer") != "https://huangguoai.com/" || r.Header.Get("User-Agent") == "" {
+		if r.URL.RawQuery != "signature=%2F%2b%3D&auth_key=fixture" || r.Header.Get("Referer") != "https://www.agdkczeyx.cc/" || r.Header.Get("User-Agent") == "" {
 			t.Error("cover request changed its signed URL or lost source headers")
 		}
 		w.Write(encrypted)
@@ -125,7 +122,13 @@ func TestNativeCoverFormatsFailuresAndOfflineFallback(t *testing.T) {
 	if _, err := engine.covers.load(context.Background(), drama, false); err == nil || len(engine.covers.entries) != 0 {
 		t.Fatal("invalid cover was cached")
 	}
-	path, err := engine.covers.load(context.Background(), drama, false)
+	// 失败冷却：同一 URL 的非强制重试在冷却期内直接回报失败——列表反复重建
+	// 时会重跑注定失败的下载（重试风暴），把 12 个并发槽全占住，正常封面永远
+	// 排在队尾。用户点「重试海报」走 force，立即绕过冷却。
+	if _, err := engine.covers.load(context.Background(), drama, false); err == nil {
+		t.Fatal("failure cooldown did not suppress the immediate retry")
+	}
+	path, err := engine.covers.load(context.Background(), drama, true)
 	if err != nil {
 		t.Fatal("cover failure could not be retried", err)
 	}
@@ -150,7 +153,7 @@ func TestNativeCoverRedirectAndBoundedDiskCache(t *testing.T) {
 	var calls atomic.Int32
 	upstream := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		calls.Add(1)
-		if r.Header.Get("Referer") != "https://huangguoai.com/" {
+		if r.Header.Get("Referer") != "https://www.agdkczeyx.cc/" {
 			t.Error("redirect lost the source referer")
 		}
 		if r.URL.Path == "/redirect" {
@@ -180,76 +183,6 @@ func TestNativeCoverRedirectAndBoundedDiskCache(t *testing.T) {
 	}
 }
 
-func TestNativeCatalogCacheFreshnessPagingAndRefresh(t *testing.T) {
-	var calls atomic.Int32
-	upstream := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		calls.Add(1)
-		if !strings.HasPrefix(r.URL.Path, "/ai-") && !strings.HasPrefix(r.URL.Path, "/chigua/") {
-			t.Error("unexpected path", r.URL.Path)
-			w.WriteHeader(http.StatusNotFound)
-			return
-		}
-		page := 1
-		if trimmed := strings.Trim(r.URL.Path, "/"); strings.Contains(trimmed, "/") {
-			if n, err := strconv.Atoi(trimmed[strings.LastIndex(trimmed, "/")+1:]); err == nil && n > 1 {
-				page = n
-			}
-		}
-		count := 35
-		if page > 1 {
-			count = 1
-		}
-		var cards []string
-		for index := 0; index < count; index++ {
-			id := strconv.Itoa(page*100 + index)
-			title := fmt.Sprintf("合成剧集%d", page*100+index)
-			cards = append(cards, fmt.Sprintf(`<article class="o5-card"><a href="https://huangguoai.com/d/%s/" class="o5-card__poster"><img src="https://example.test/cover-%s.jpg"/></a><div class="o5-card__body"><h3><a href="https://huangguoai.com/d/%s/" class="o5-card__title">%s</a></h3><span class="o5-card__ep">全</span></div></article>`, id, id, id, title))
-		}
-		fmt.Fprintf(w, "<html><body><div class='o5-grid'>%s</div></body></html>", strings.Join(cards, ""))
-	}))
-	defer upstream.Close()
-	directory := t.TempDir()
-	open := func() *nativeEngine {
-		engine, err := newNativeEngine(directory)
-		if err != nil {
-			t.Fatal(err)
-		}
-		engine.downloader.cfg.HuangguoAIURL = upstream.URL
-		engine.downloader.limiter = newRequestLimiter(3, 0)
-		return engine
-	}
-	engine := open()
-	first, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 1})
-	if err != nil || len(first.Items) != 35 || !first.Fresh || !first.HasMore {
-		t.Fatal("first catalog request failed", err, first)
-	}
-	if _, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 1}); err != nil || calls.Load() != 5 {
-		t.Fatal("fresh catalog caused another request", err, calls.Load())
-	}
-	if _, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 2}); err != nil {
-		t.Fatal(err)
-	}
-	engine = open()
-	cached := engine.nativeCached(sourceHuangguoAI)
-	if len(cached.Items) != 36 || cached.Page != 2 || cached.HasMore || !cached.Fresh {
-		t.Fatal("cached pagination state did not survive a restart", cached)
-	}
-	if _, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 1}); err != nil || calls.Load() != 10 {
-		t.Fatal("restart bypassed fresh disk cache", err, calls.Load())
-	}
-	if _, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 1, Force: true}); err != nil || calls.Load() != 15 {
-		t.Fatal("manual refresh reused old data", err, calls.Load())
-	}
-	state := engine.catalogStates[sourceHuangguoAI]
-	state.UpdatedAt = time.Now().Add(-nativeCatalogTTL - time.Second)
-	engine.catalogStates[sourceHuangguoAI] = state
-	if engine.nativeCached(sourceHuangguoAI).Fresh {
-		t.Fatal("expired catalog is marked fresh")
-	}
-	if _, err := engine.nativeCatalog(context.Background(), nativeInput{Source: sourceHuangguoAI, Page: 1}); err != nil || calls.Load() != 20 {
-		t.Fatal("expired catalog was not updated", err, calls.Load())
-	}
-}
 
 func TestNativeCatalogCacheMigratesAndKeepsHongguoCursorItems(t *testing.T) {
 	directory := t.TempDir()

@@ -1,0 +1,57 @@
+# Windows 桌面版：全源变体（真果鉴），产物为解压即用的 zip。
+# media_kit 的 mpv/ANGLE 7z 已 vendored 在仓库内，CI 无需下载。
+# 约束见 .github/RELEASE-GUIDE.md；lock 必须镜像源（见下方 Verify step）。
+name: build-windows
+
+on:
+  workflow_call:
+    inputs:
+      release_tag:
+        description: '产物要挂到的 Release tag'
+        required: false
+        type: string
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: '手动构建要挂到的 Release tag（留空=manual-windows-<run_id>）'
+        required: false
+        type: string
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    env:
+      PUB_HOSTED_URL: https://pub.flutter-io.cn
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 1.27.2
+          cache-dependency-path: native/go.sum
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.4
+          channel: stable
+          cache: true
+      - name: Verify lockfile mirror
+        shell: bash
+        run: |
+          if grep -q 'https://pub.dev' pubspec.lock; then
+            echo '::error::pubspec.lock 仍是 pub.dev 源，enforce-lockfile 会失败；请提交镜像源 lock。'
+            exit 1
+          fi
+      - name: Build Windows release
+        run: python scripts/build_windows.py --all-sources
+        shell: bash
+      - uses: ./.github/actions/attach-release
+        with:
+          platform: windows
+          release_tag: ${{ inputs.release_tag }}
+          artifacts: 'dist/windows/*.zip'
+          notes: 'Windows 桌面版 zip（解压即用）。'

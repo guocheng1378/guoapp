@@ -1,0 +1,119 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_core_misc.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-core-misc-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortM3u8Duration",
+      "file": "core/portapi_core_misc.go",
+      "line": 28,
+      "params": [
+        { "name": "raw", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortM3u8Duration(raw string) int64"
+    },
+    {
+      "name": "PortNestedMap",
+      "file": "core/portapi_core_misc.go",
+      "line": 33,
+      "params": [
+        { "name": "v", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "keys", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNestedMap(v, keys string) string"
+    },
+    {
+      "name": "PortRouterLoaderMap",
+      "file": "core/portapi_core_misc.go",
+      "line": 51,
+      "params": [
+        { "name": "data", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "names", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRouterLoaderMap(data, names string) string"
+    },
+    {
+      "name": "PortParseRouterData",
+      "file": "core/portapi_core_misc.go",
+      "line": 84,
+      "params": [
+        { "name": "raw", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseRouterData(raw string) string"
+    },
+    {
+      "name": "PortAnyList",
+      "file": "core/portapi_core_misc.go",
+      "line": 94,
+      "params": [
+        { "name": "v", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortAnyList(v string) string"
+    },
+    {
+      "name": "PortRecommendationValidate",
+      "file": "core/portapi_core_misc.go",
+      "line": 106,
+      "params": [
+        { "name": "genre", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRecommendationValidate(genre string) string"
+    },
+    {
+      "name": "PortWebMediaUserAgent",
+      "file": "core/portapi_core_misc.go",
+      "line": 114,
+      "params": [
+        { "name": "address", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortWebMediaUserAgent(address string) string"
+    }
+  ]
+}

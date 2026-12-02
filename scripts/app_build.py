@@ -1,43 +1,31 @@
-import base64
-from dataclasses import dataclass
+"""应用构建常量：红果鉴（单源）变体已删除，只有真果鉴（全源）一个变体。"""
+
+import re
+from pathlib import Path
+
+APP_NAME = '真果鉴'
+APP_SLUG = 'zhenguojian'
 
 
-@dataclass(frozen=True)
-class BuildVariant:
-    all_sources: bool = False
-
-    @property
-    def name(self):
-        return '真果鉴' if self.all_sources else '红果鉴'
-
-    @property
-    def slug(self):
-        return 'zhenguojian' if self.all_sources else 'hongguojian'
-
-    @property
-    def arguments(self):
-        return ['--all-sources'] if self.all_sources else []
-
-    @property
-    def flutter_arguments(self):
-        return ['--dart-define=ALL_SOURCES=' + str(self.all_sources).lower()]
-
-    @property
-    def linker_flags(self):
-        return '-s -w -X duanjuapp/native/core.buildAllSources=' + str(self.all_sources).lower()
-
-    @classmethod
-    def from_dart_defines(cls, encoded):
-        values = {}
-        for item in encoded.split(','):
-            if not item:
-                continue
-            key, separator, value = base64.b64decode(item, validate=True).decode('utf-8').partition('=')
-            if separator:
-                values[key] = value
-        return cls(values.get('ALL_SOURCES') == 'true')
+def pubspec_version():
+    """读取 pubspec.yaml 的 version（如 0.2.96+2331），失败返回空串。"""
+    try:
+        text = (Path(__file__).resolve().parents[1] / 'pubspec.yaml').read_text(encoding='utf-8')
+        match = re.search(r'^version:\s*(\S+)', text, re.MULTILINE)
+        return match.group(1) if match else ''
+    except OSError:
+        return ''
 
 
-def add_variant_argument(parser):
-    parser.add_argument('--all-sources', action='store_true',
-                        help='构建包含全部站源的真果鉴；默认构建仅红果的红果鉴')
+def flutter_arguments():
+    """传给 flutter build 的 dart-define：版本号注入（变体开关已删除）。"""
+    arguments = []
+    version = pubspec_version()
+    if version:
+        arguments.append('--dart-define=APP_VERSION=' + version)
+    return arguments
+
+
+def linker_flags():
+    """Go 原生链接参数：仅裁剪符号，不再注入变体开关。"""
+    return '-s -w'

@@ -28,9 +28,9 @@ for entry in contents['images']:
              'ios/Runner/Assets.xcassets/AppIcon.appiconset/' + entry['filename'])
 save(icon.resize((256, 256), Image.Resampling.LANCZOS), 'windows/runner/resources/app_icon.ico')
 font = ImageFont.truetype(str(options.font), 76)
-for name, resource in [('红果鉴', 'tv_banner'), ('真果鉴', 'tv_banner_all_sources')]:
-    banner = Image.new('RGB', (640, 360), '#101114')
-    banner.paste(icon.resize((180, 180), Image.Resampling.LANCZOS), (44, 90))
-    draw = ImageDraw.Draw(banner)
-    draw.text((255, 128), name, font=font, fill='white')
-    save(banner, f'android/app/src/main/res/drawable-xhdpi/{resource}.png')
+# 只有真果鉴一个变体：TV 横幅只出一份。
+banner = Image.new('RGB', (640, 360), '#101114')
+banner.paste(icon.resize((180, 180), Image.Resampling.LANCZOS), (44, 90))
+draw = ImageDraw.Draw(banner)
+draw.text((255, 128), '真果鉴', font=font, fill='white')
+save(banner, 'android/app/src/main/res/drawable-xhdpi/tv_banner.png')

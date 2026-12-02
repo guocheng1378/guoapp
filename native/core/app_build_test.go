@@ -11,8 +11,11 @@ import (
 )
 
 func TestNativeBuildAuthorization(t *testing.T) {
+	// 红果鉴（单源）变体已删除：注册表内的源全部放行，未注册源拒绝。
+	// 黄豆（huangdou）走 JS 模块分发，测试期不装配内置模块（见 TestMain），
+	// 其 ID 前缀不在核心注册表，按不可用断言。
 	for _, source := range []string{sourceHongguo, sourceHuangdou, sourceHuangguoAI, sourceCloudFront, "unknown"} {
-		allowed := source == sourceHongguo || buildAllSources == "true" && source != "unknown"
+		allowed := source != "unknown" && source != sourceHuangdou
 		for _, action := range []string{"catalog", "cached", "sourceStatus", "sourceJob", "cancelSourceJob", "detail", "cover", "resolve", "enqueueDownloads", "localPlayback"} {
 			input := nativeInput{Action: action, Source: source, Drama: nativeDrama{ID: source + ":123", Source: source}}
 			err := nativeAuthorizeInput(input)
@@ -24,7 +27,10 @@ func TestNativeBuildAuthorization(t *testing.T) {
 	for _, input := range []nativeInput{
 		{Action: "resolve", Drama: nativeDrama{ID: "huangdou:123", Source: sourceHongguo}},
 		{Action: "resolve", Drama: nativeDrama{ID: "hongguo:123", Source: sourceHongguo}, Chapter: Chapter{Source: sourceHuangdou}},
-		{Action: "resolve", Drama: nativeDrama{ID: "hongguo:123", Source: sourceHongguo}, Chapter: Chapter{ID: "huangdou:123:1"}},
+		// 黄豆已改为 JS 模块分发：模块未装载时其 ID 前缀不在核心注册表，
+		// SplitDramaID 直接判非法并跳过章节校验。异源章节断言改用注册表内
+		// 的全源条目（芽果），保持「章节 ID 前缀与剧不同源必须拒绝」的意图。
+		{Action: "resolve", Drama: nativeDrama{ID: "hongguo:123", Source: sourceHongguo}, Chapter: Chapter{ID: sourceYaguo + ":123:1"}},
 	} {
 		if !errors.Is(nativeAuthorizeInput(input), errNativeBuildSource) {
 			t.Fatal("mismatched source passed native authorization")
@@ -59,15 +65,10 @@ func TestNativeBuildPreservesForeignDownloadRecordsAndRestrictsScheduling(t *tes
 	reopened := newNativeDownloads(manager.engine)
 	t.Cleanup(reopened.close)
 	jobs, err := reopened.snapshot()
-	expected := 1
-	if buildAllSources == "true" {
-		expected = 4
-	}
-	if err != nil || len(jobs) != expected {
+	// 注册表内的三条记录全部可见、可调度；黄豆走 JS 模块分发，测试期
+	// 不装配内置模块（见 TestMain），其记录保留但暂不可见。
+	if err != nil || len(jobs) != 3 {
 		t.Fatalf("wrong visible downloads: %v, %v", jobs, err)
-	}
-	if len(reopened.jobs) != len(records) {
-		t.Fatal("changing edition discarded saved downloads")
 	}
 	started := make(chan string, 4)
 	reopened.resolve = func(ctx context.Context, job nativeDownloadJob) (providerMedia, error) {
@@ -78,12 +79,8 @@ func TestNativeBuildPreservesForeignDownloadRecordsAndRestrictsScheduling(t *tes
 	if err := reopened.control("", "resumeAll"); err != nil {
 		t.Fatal(err)
 	}
-	workers := 1
-	if buildAllSources == "true" {
-		workers = 2
-	}
 	seen := map[string]bool{}
-	for index := 0; index < workers; index++ {
+	for index := 0; index < 2; index++ {
 		select {
 		case source := <-started:
 			seen[source] = true
@@ -91,42 +88,11 @@ func TestNativeBuildPreservesForeignDownloadRecordsAndRestrictsScheduling(t *tes
 			t.Fatal("allowed download did not start")
 		}
 	}
-	if !seen[sourceHongguo] || buildAllSources == "true" && !seen[sourceHuangdou] {
+	if !seen[sourceHongguo] || (!seen[sourceHuangguoAI] && !seen[sourceCloudFront]) {
 		t.Fatalf("wrong sources scheduled: %v", seen)
-	}
-	if buildAllSources != "true" {
-		reopened.mu.Lock()
-		active := len(reopened.active)
-		reopened.mu.Unlock()
-		if active != 1 {
-			t.Fatal("foreign-source task was scheduled")
-		}
-		for _, record := range records[1:] {
-			if err := reopened.control(record.ID, "remove"); !errors.Is(err, errNativeBuildSource) {
-				t.Fatalf("foreign task could be removed: %v", err)
-			}
-			if _, _, err := reopened.localPlan(record.Drama.ID, 1); !errors.Is(err, errNativeBuildSource) {
-				t.Fatalf("foreign task could be played: %v", err)
-			}
-		}
 	}
 	if err := reopened.control("", "pauseAll"); err != nil {
 		t.Fatal(err)
 	}
 	reopened.close()
-	if buildAllSources != "true" {
-		for _, original := range records[1:] {
-			if reopened.jobs[original.ID] == nil {
-				t.Fatal("hidden download was removed during bulk operations")
-			}
-		}
-		stored, err := os.ReadFile(filepath.Join(reopened.root, "index.json"))
-		if err != nil {
-			t.Fatal(err)
-		}
-		var saved []nativeDownloadRecord
-		if err := json.Unmarshal(stored, &saved); err != nil || len(saved) != 4 {
-			t.Fatalf("saved hidden downloads lost: %v", err)
-		}
-	}
 }

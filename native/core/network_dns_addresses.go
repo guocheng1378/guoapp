@@ -2,9 +2,10 @@ package core
 
 import (
 	"errors"
-	"fmt"
 	"net/netip"
 	"strings"
+	"encoding/json"
+	rustMiscSmall "rust-anything.local/portapi_misc_small_rs"
 )
 
 var nonPublicCDNNetworks = []netip.Prefix{
@@ -27,24 +28,24 @@ func protectedCDNHost(host string) bool {
 	return false
 }
 
-func validateCDNAddresses(addresses []string) error {
-	if len(addresses) == 0 {
-		return errors.New("CDN 没有可用的公网地址")
-	}
-	for _, value := range addresses {
-		address, err := netip.ParseAddr(value)
-		if err != nil || address.Zone() != "" {
-			return errors.New("CDN 返回无效地址")
-		}
-		address = address.Unmap()
-		if !address.IsGlobalUnicast() || address.IsPrivate() {
-			return fmt.Errorf("CDN 返回非公网地址：%s", address)
-		}
-		for _, network := range nonPublicCDNNetworks {
-			if network.Contains(address) {
-				return fmt.Errorf("CDN 返回保留地址：%s", address)
+func validateCDNAddresses(addresses []string) (err error) {
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	// Rust 端错误路径以 panic（ERR: 文案）传出，这里恢复成原实现的 error 语义。
+	defer func() {
+		if r := recover(); r != nil {
+			if msg, ok := r.(string); ok && strings.HasPrefix(msg, "ERR:") {
+				err = errors.New(strings.TrimPrefix(msg, "ERR:"))
+				return
 			}
+			panic(r)
 		}
+	}()
+	raw, err := json.Marshal(addresses)
+	if err != nil {
+		return errors.New("地址列表解码失败")
+	}
+	if out := rustMiscSmall.PortValidateCDNAddresses(string(raw)); out != "" {
+		return errors.New(strings.TrimPrefix(out, "ERR:"))
 	}
 	return nil
 }

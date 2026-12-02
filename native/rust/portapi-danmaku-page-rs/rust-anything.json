@@ -1,0 +1,64 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/ui_playback_danmaku.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-danmaku-page-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortDanmakuPlaybackIDs",
+      "file": "core/portapi_danmaku_page.go",
+      "line": 27,
+      "params": [
+        { "name": "dramaID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "chapterSource", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "chapterID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDanmakuPlaybackIDs(dramaID, chapterSource, chapterID string) string"
+    },
+    {
+      "name": "PortDongpiandiPlaybackIDs",
+      "file": "core/portapi_danmaku_page.go",
+      "line": 35,
+      "params": [
+        { "name": "dramaID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "chapterSource", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "chapterID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDongpiandiPlaybackIDs(dramaID, chapterSource, chapterID string) string"
+    },
+    {
+      "name": "PortParseHongguoDanmaku",
+      "file": "core/portapi_danmaku_page.go",
+      "line": 45,
+      "params": [
+        { "name": "result", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "videoID", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "start", "ts_type": "number", "optional": false, "rest": false, "native_type": "int64" },
+        { "name": "duration", "ts_type": "number", "optional": false, "rest": false, "native_type": "int64" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseHongguoDanmaku(result, videoID string, start, duration int64) string"
+    }
+  ]
+}

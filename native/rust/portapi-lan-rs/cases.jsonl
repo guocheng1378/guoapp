@@ -1,0 +1,2210 @@
+{"args":["a"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["abc"],"fn":"PortLANPrivate","ok":false}
+{"args":[":"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":[""],"fn":"PortLANPrivate","ok":false}
+{"args":["a..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀cab"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":[":  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ca.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["éHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbula.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["ab"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["é"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["abkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["a..btab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["ahello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  a.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ctab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1abc"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2hello"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..bns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["abHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2a.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbulé"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["abca:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀cünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéab"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello World😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..bHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["aba:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello World﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello WorldHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ca"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomé"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worldsrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..bline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["aünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.chello"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.tab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixab"],"fn":"PortLANPrivate","ok":false}
+{"args":["éhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bom./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["astraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["abca😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.cHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀ctrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsé"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  İstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparated😀"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["akey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  ﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["ahello"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":[":﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßesrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2straße"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worldİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":[":{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["::"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing..leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worlda..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbul.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストé"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":["aa:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLO😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello world😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödétab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["ab.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  line1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparated.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["éünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello world日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.hello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.a:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonab"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["abcΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキスト.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:c.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.c:"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2trailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["😀abc"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.hello"],"fn":"PortLANPrivate","ok":false}
+{"args":["ab./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  hello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀a:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ab﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  key_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßekey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["abstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["abcstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leading{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing../x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":[":é"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.cab"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßeemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..ba😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.ns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomab"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldtab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparateda"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  tab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tstrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["éns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéa"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..b  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":[":😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["asrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2hello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["abcabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀csrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbulİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1tab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  ünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["éa..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödé日本語のテキスト"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["atrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leading./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀ns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingab"],"fn":"PortLANPrivate","ok":false}
+{"args":["ababc"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.c.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["abc﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsa"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worldtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["abckey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ctrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOa.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadinghello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["hellokey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worldhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsa..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["aabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödé.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2ünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀chello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["a./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["aa"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..ba:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["abcİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßestraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1Hello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀ctab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tstab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2HELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキスト:"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} items😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadinga.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["hellons:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["abcHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßeİstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.cé"],"fn":"PortLANPrivate","ok":false}
+{"args":["abca..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  a"],"fn":"PortLANPrivate","ok":false}
+{"args":[":tab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bomline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["éa😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbula"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2ab"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ca..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀HELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixa"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cé"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worlda:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathkey_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["abé"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["ab😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödé:"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀ca"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.c{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.Hello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:ca.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worldstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["hellohello world"],"fn":"PortLANPrivate","ok":false}
+{"args":[":ünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":[":a..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["abctrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["abca.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":[":hello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} items  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.a"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  a😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßeünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["abc.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:cline1\nline2"],"fn":"PortLANPrivate","ok":false}
+{"args":["abns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparated  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbulhello"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2a:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["straße./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßens:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLOstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["aa😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello worlda:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["é{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":["éé"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.src/a/b.ts"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..b😀"],"fn":"PortLANPrivate","ok":false}
+{"args":[":HELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["straßea:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemsé"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.key_name-1"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀é"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:chello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldns:key.path"],"fn":"PortLANPrivate","ok":false}
+{"args":["tab\tseparatedé"],"fn":"PortLANPrivate","ok":false}
+{"args":["İstanbula:b:c"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストa"],"fn":"PortLANPrivate","ok":false}
+{"args":["a﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:ca😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.İstanbul"],"fn":"PortLANPrivate","ok":false}
+{"args":[":a😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀a"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leading  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["abcHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:c  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.json😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["key_name-1ünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello Worldabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿boma.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["a:b:c﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語のテキストstraße"],"fn":"PortLANPrivate","ok":false}
+{"args":["helloHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["aba..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀hello"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀a.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["ünïcödéa..b"],"fn":"PortLANPrivate","ok":false}
+{"args":["helloa😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.ca😀b😀c"],"fn":"PortLANPrivate","ok":false}
+{"args":["Hello World.leading"],"fn":"PortLANPrivate","ok":false}
+{"args":["HELLO{name} has {count} items"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortLANPrivate","ok":false}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leadingtrailing."],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  abc"],"fn":"PortLANPrivate","ok":false}
+{"args":["  padded  hello"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..b﻿bom"],"fn":"PortLANPrivate","ok":false}
+{"args":["a.b.cHELLO"],"fn":"PortLANPrivate","ok":false}
+{"args":["﻿bom  padded  "],"fn":"PortLANPrivate","ok":false}
+{"args":["trailing.é"],"fn":"PortLANPrivate","ok":false}
+{"args":["{name} has {count} itemshello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortLANPrivate","ok":false}
+{"args":[".leading😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["a..bünïcödé"],"fn":"PortLANPrivate","ok":false}
+{"args":["éhello world"],"fn":"PortLANPrivate","ok":false}
+{"args":["line1\nline2é"],"fn":"PortLANPrivate","ok":false}
+{"args":[":a.b.c"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["src/a/b.tsHello World"],"fn":"PortLANPrivate","ok":false}
+{"args":["hello😀"],"fn":"PortLANPrivate","ok":false}
+{"args":["😀./x/**/*.json"],"fn":"PortLANPrivate","ok":false}
+{"args":["héllo wörld"],"fn":"PortLANPrivate","ok":false}
+{"args":["👍🏽 thumbs"],"fn":"PortLANPrivate","ok":false}
+{"args":["日本語"],"fn":"PortLANPrivate","ok":false}
+{"args":["ılık ırmak"],"fn":"PortLANPrivate","ok":false}
+{"args":["👨‍👩‍👧 family"],"fn":"PortLANPrivate","ok":false}
+{"args":["a b"],"fn":"PortLANPrivate","ok":false}
+{"args":["a😀b"],"fn":"PortLANPrivate","ok":false}
+{"args":["a²b x½ y①"],"fn":"PortLANPrivate","ok":false}
+{"args":["aⅠb Ⅻ"],"fn":"PortLANPrivate","ok":false}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortLANPrivate","ok":false}
+{"args":["कि ٣٤"],"fn":"PortLANPrivate","ok":false}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éa.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leading😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["é.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worlda..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀key_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿boma"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["é"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aa.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[""],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbulstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abcns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aa:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿boma😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ahello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿boma.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straße﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.ca😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2HELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.ctrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tshello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} items:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödé日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello World./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["helloHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worlda..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.tab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbulünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ahello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":abc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  a.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödétrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀cİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abcline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straße日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.path.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbul😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ans:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.pathabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbultab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbulHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.hello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsona.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßens:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éa..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:c:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.json:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worlda:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßeline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello world:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  hello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOtab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomtrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1é"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1tab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀abc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["atrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:c﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödéa"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:ca:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.path./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tsns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tstrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1ns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparateda"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abtab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedhello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hellohello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:chello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worldé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.path﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["é./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straße  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2ns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  key_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOtrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hellokey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  a:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1a:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello world﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":tab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abca:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  src/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..b:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello WorldHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀ns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ab{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödéa:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["::"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bkey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadinga:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.ab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.c  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worldünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.pathhello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1Hello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tsstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":ünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["helloünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀İstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödéé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßestraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀a:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1trailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2ünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worldline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abc  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀chello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldtab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßekey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  ab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLO./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["é{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":trailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded    padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:cns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worldHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.ts.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.trailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.c😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.c﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1a"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedtrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worlda.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hellons:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1line1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tsHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bhello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:ca😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aba..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éa"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éa😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストa"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["é:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straße./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2straße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.ctab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} items  padded  "],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßea.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadinghello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2abc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödéünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:c.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2a..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hellostraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":Hello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":a..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2a.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":a😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello worlda.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bhello world"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..ba.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":ΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsa😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2src/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":ns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.a..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":ab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.c:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödé﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abc.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀src/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["  padded  ﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbula:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..b﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.hello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.patha😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomtab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:ca"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leading.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbulabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing..leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingtrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣ:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["İstanbula"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["helloa.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..b{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.pathHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["./x/**/*.jsona..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀a"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1ab"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worlda"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mixa..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.key_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["hello world{name} has {count} items"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.src/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":straße"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödé.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["étab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["HELLOHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ünïcödé./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingkey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.ts日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["line1\nline2é"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c:"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.chello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀cHello World"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["emoji 👍🏽 mix😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..ba"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leading﻿bom"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":line1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a:b:ckey_name-1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[":a"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cns:key.path"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cHELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abchello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["abİstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["😀HELLO"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ab日本語のテキスト"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bomé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.ca:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語のテキストa..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparated.leading"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["Hello Worldabc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["étrailing."],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadingtab\tseparated"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀c😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["tab\tseparateda:b:c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leadinga.b.c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["src/a/b.tsemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom😀"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a..bline1\nline2"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1a😀b😀c"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["key_name-1a..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["straßea..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["trailing.İstanbul"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[".leading./x/**/*.json"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["éünïcödé"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b😀ca..b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["héllo wörld"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["👍🏽 thumbs"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["日本語"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ılık ırmak"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["👨‍👩‍👧 family"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a😀b"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a²b x½ y①"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["aⅠb Ⅻ"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["कि ٣٤"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.tab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.c﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[""],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.line1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéa..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.a:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["akey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded    padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparated  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedtrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.trailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀cHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aa.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} itemsa..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello world.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello world😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOa"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éa:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bom  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1straße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abcabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.c:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparated:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":ns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["helloa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1Hello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bomünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aba:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ab:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aba..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.patha😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.path  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadinghello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldtab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bom.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..b.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abckey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tshello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀chello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀hello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéa"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.path{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparateda.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  abc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abc.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello world﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello worlda😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀a.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello worldHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbul  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tstrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leading  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing../x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["::"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bomab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßestraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparated./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":İstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abctrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.cstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadingline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀é"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLO./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  straße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.ab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀cİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1a"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödé😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.pathhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:ctab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2key_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ékey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worlda..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2ns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  a.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéhello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  line1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2a"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿boma:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadinga😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßehello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparateda"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödétrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  ünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aba.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abca😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.a😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀abc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOa..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  a"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀HELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straße.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldtrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abcstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abcΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aa..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparated😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":hello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2tab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキスト:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀cab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":a..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aba"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straße:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.ca"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿boma.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  trailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.HELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀src/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.cHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["étab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀hello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.path﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:cé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1a.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadingstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2a😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストa"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:cünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßeİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":trailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello WorldHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßea"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.src/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOtab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.c{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.pathab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bom😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.ts  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.c日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadingab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:ca"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbul😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:csrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1key_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLOé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.patha.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßeHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.ca..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mix😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1trailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキストline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéa:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worlda.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.a..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["asrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2a:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ab  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀ctab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:ca:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldsrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello worlda"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.pathhello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":tab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing..leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキスト日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["trailing.:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparatedhello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abctab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello worldHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abca:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.cabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbula😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.ts.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀ca"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀cHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["helloline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["helloa"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.json:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.pathns:key.path"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:cstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello World./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ns:key.patha"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßeünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bom{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hellotab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":a.b.c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bomhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["atrailing."],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["helloHello World"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abc﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":a😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} itemsHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":abc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["﻿bomé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßesrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödé{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":ab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  a:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["é./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldhello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello World{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1a..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["absrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abcline1\nline2"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ünïcödéİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["İstanbulünïcödé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straßea..b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b😀c😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["helloabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..ba"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abcé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:b:c﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leading😀"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":é"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀key_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hello日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.csrc/a/b.ts"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leading{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..b{name} has {count} items"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["atab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abİstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  İstanbul"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[".leading日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a.b.ckey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.ts:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tshello"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["line1\nline2abc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["HELLO  padded  "],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["straße﻿bom"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsHELLO"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["src/a/b.tsstraße"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["abhello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["Hello Worldé"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["key_name-1日本語のテキスト"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["éabc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["😀ab"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["hellohello world"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a..ba😀b😀c"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["  padded  tab\tseparated"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["héllo wörld"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["👍🏽 thumbs"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["日本語"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["ılık ırmak"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a😀b"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a²b x½ y①"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["aⅠb Ⅻ"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["कि ٣٤"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.trailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["é"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["src/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1key_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:cabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[""],"fn":"PortLANFingerprint","ok":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"args":["ünïcödéİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキスト.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["é  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  line1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1straße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßea..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ab"],"fn":"PortLANFingerprint","ok":"087d80f7f182dd44f184aa86ca34488853ebcc04f0c60d5294919a466b463831"}
+{"args":["hello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  src/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  ns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1a"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worlda"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hellohello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparatedHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straße{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldkey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparateda"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":hello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadinga.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbultab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2a.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ab日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  a.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.line1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀csrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀a..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abcab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿boma"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadingHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1line1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worlda.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ahello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbula😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["helloa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["src/a/b.tsstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ab./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:csrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparateda..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2a..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキスト  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1ünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} items  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.path  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..btab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.c:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hellokey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  ab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀ns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hellotrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  hello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aabc"],"fn":"PortLANFingerprint","ok":"0c077be1d9066f3ac5536745c2a27dc97d644584530d892595ec7e0a99712a2c"}
+{"args":["src/a/b.tsHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abcünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abtrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsona..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldsrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.pathhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1hello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.cstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} items.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straße😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["atrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparatedhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  a😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":straße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  a..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparated  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["::"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2İstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello WorldHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éa..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ca"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.patha"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello Worldabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello Worldsrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemstrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキスト日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abchello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["helloab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2key_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abab"],"fn":"PortLANFingerprint","ok":"ecacf5859190e0affec654c09e7ba28152622793e09901731aecd2d500df551d"}
+{"args":["﻿bom﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadingline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abcline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  a"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsona"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing../x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aba"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2ns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello Worldns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":İstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing..leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["src/a/b.tsab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aa..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ckey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éa😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..ba😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1é"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ab﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  abc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abcHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsonhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["asrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödékey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.hello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  é"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀ca😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödé.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2hello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.path😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..btrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldtrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßesrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:cHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":src/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":a..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLO  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ca:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparateda.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello WorldHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.cé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  .leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿boma.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["helloHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßens:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abca..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worlda😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abc  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.chello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bomstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abca😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:cé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  trailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ctab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödé﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.src/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straße:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello Worldhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.chello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.ab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straße./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ékey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  hello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..b{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀ab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ca..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abcabc"],"fn":"PortLANFingerprint","ok":"cf0496589fe70e2c0e9952912bcd61658f108cce2a3247a171999903391d08f3"}
+{"args":["﻿bomkey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßestraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2hello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿boma..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadinga..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  ﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:ca😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.cline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.cabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:c日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀ca..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀hello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aba..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ab  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOhello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":a"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.ctrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀ca:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a:b:chello world"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1HELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..babc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadinga"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["src/a/b.tsé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["line1\nline2ünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéabc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["trailing.abc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparatedab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":a:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bstraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.c  padded  "],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello{name} has {count} items"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1ns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abca:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":Hello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["éa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b😀cHello World"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparated﻿bom"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ns:key.pathns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["Hello World😀"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparated.leading"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["  padded  key_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hellostraße"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["{name} has {count} itemsa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀HELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["helloa:b:c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1trailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[":line1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀日本語のテキスト"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hellons:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worlda..b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀abc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßeab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbula"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aba😀b😀c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":[".leadingtab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["tab\tseparatedİstanbul"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["key_name-1tab\tseparated"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["./x/**/*.json:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["src/a/b.ts:"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["HELLOHELLO"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a..bé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéa.b.c"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ünïcödéhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["straßetrailing."],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["é./x/**/*.json"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストa"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語のテキストünïcödé"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["abns:key.path"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldhello"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["hello worldline1\nline2"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["héllo wörld"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["👍🏽 thumbs"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["日本語"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["ılık ırmak"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a😀b"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a²b x½ y①"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["aⅠb Ⅻ"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["कि ٣٤"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} items😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[""],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:b:ctab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストa..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abckey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["é"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aa😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  trailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leading.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.ns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straße:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straße日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.cns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.a.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsa..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worlda"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2key_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.straße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀a"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀abc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.src/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2hello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.é"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["absrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödéa..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLO  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bkey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worldhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1a.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hellostraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀chello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["é日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abctab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßeabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  :"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödéa"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOa..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:b:ca"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  src/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["é.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  ünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixa"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbula😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  ﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.cstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀cemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.ca"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2a:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":hello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloa😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparated  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["étab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":HELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßekey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1İstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ab:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ab./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLO日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  a.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀cab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":hello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbula:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparateda"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["éabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.a:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßeİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.c{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀key_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello world{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":é"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀İstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worldline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.c😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1a😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ab  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abcé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["éhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßeline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abchello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":ünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadinga.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abc﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßehello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abcline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tshello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.chello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödé  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀ns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloa"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀line1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:b:c  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödé./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadinga"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀c﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödé:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["é😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparated﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathkey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worldsrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["étrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀ca"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  key_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödéhello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßehello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abcünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2a.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.c:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1tab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worldé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀ünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀cstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abcabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aa:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßeünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLO.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["éé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello world日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello world﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1hello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsa"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leading  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1hello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストtrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aba:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.trailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a:b:ca😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  tab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.ünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀ab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b😀chello world"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  line1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixa:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bom﻿bom"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.cünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.cHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.ts:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingkey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.ckey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.json😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abcab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストa.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.path:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2ab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worldns:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödéab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomab"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worlda.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.jsoné"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hellons:key.path"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worlda..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingtrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straßea"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abc./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿boma😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello world./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.path{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["straße  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödéline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["﻿bomtrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキスト  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.a😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.HELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldsrc/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":😀"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["hello worldtrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキストünïcödé"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.c.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOa😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ünïcödékey_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["line1\nline2abc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["  padded  a..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{name} has {count} items.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["éHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[".leadingİstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.Hello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["é  padded  "],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a..bHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["éHELLO"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":a😀b😀c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀hello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキスト:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1é"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul:"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello Worlda..b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["Hello World{name} has {count} items"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["HELLOa.b.c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.key_name-1"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["trailing.abc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀src/a/b.ts"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ns:key.pathHello World"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a.b.cline1\nline2"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["key_name-1trailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["İstanbula"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[":İstanbul"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["abctrailing."],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["😀é"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["héllo wörld"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["👍🏽 thumbs"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["日本語"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["ılık ırmak"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a😀b"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a²b x½ y①"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["aⅠb Ⅻ"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["कि ٣٤"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["192.168.1.8"],"fn":"PortLANPrivate","ok":true}
+{"args":["10.0.0.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["172.16.0.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["172.31.255.255"],"fn":"PortLANPrivate","ok":true}
+{"args":["172.32.0.1"],"fn":"PortLANPrivate","ok":false}
+{"args":["169.254.1.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["127.0.0.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["127.255.255.254"],"fn":"PortLANPrivate","ok":true}
+{"args":["8.8.8.8"],"fn":"PortLANPrivate","ok":false}
+{"args":["0.0.0.0"],"fn":"PortLANPrivate","ok":false}
+{"args":["255.255.255.255"],"fn":"PortLANPrivate","ok":false}
+{"args":["fe80::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["febf::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["fec0::1"],"fn":"PortLANPrivate","ok":false}
+{"args":["::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["::"],"fn":"PortLANPrivate","ok":false}
+{"args":["fc00::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["fdff::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["fd00::1"],"fn":"PortLANPrivate","ok":true}
+{"args":["fe80::"],"fn":"PortLANPrivate","ok":true}
+{"args":["::ffff:192.168.1.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["::ffff:127.0.0.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["::ffff:8.8.8.8"],"fn":"PortLANPrivate","ok":false}
+{"args":["::ffff:169.254.1.1"],"fn":"PortLANPrivate","ok":true}
+{"args":["::192.168.1.1"],"fn":"PortLANPrivate","ok":false}
+{"args":["::0.0.0.0"],"fn":"PortLANPrivate","ok":false}
+{"args":["[::1]"],"fn":"PortLANPrivate","ok":true}
+{"args":["[fe80::1]"],"fn":"PortLANPrivate","ok":true}
+{"args":["[fe80::1%eth0]"],"fn":"PortLANPrivate","ok":true}
+{"args":["fe80::1%eth0"],"fn":"PortLANPrivate","ok":true}
+{"args":["fe80::1%"],"fn":"PortLANPrivate","ok":true}
+{"args":["%eth0"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.8%"],"fn":"PortLANPrivate","ok":true}
+{"args":[" 192.168.1.8"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.8 "],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.01.8"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.8.9"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.256"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.-8"],"fn":"PortLANPrivate","ok":false}
+{"args":["0x7f.0.0.1"],"fn":"PortLANPrivate","ok":false}
+{"args":["localhost"],"fn":"PortLANPrivate","ok":false}
+{"args":[""],"fn":"PortLANPrivate","ok":false}
+{"args":["[[]]"],"fn":"PortLANPrivate","ok":false}
+{"args":["[]"],"fn":"PortLANPrivate","ok":false}
+{"args":["[192.168.1.8]"],"fn":"PortLANPrivate","ok":true}
+{"args":["::ffff:0:0"],"fn":"PortLANPrivate","ok":false}
+{"args":["::ffff:0.0.0.0"],"fn":"PortLANPrivate","ok":false}
+{"args":["1:2:3:4:5:6:7:8"],"fn":"PortLANPrivate","ok":false}
+{"args":["1::"],"fn":"PortLANPrivate","ok":false}
+{"args":["::ffff:257.1.2.3"],"fn":"PortLANPrivate","ok":false}
+{"args":["::ffff:1.2.3.4.5"],"fn":"PortLANPrivate","ok":false}
+{"args":["1:2:3:4:5:6:7"],"fn":"PortLANPrivate","ok":false}
+{"args":["1:2:3:4:5:6:7:8:9"],"fn":"PortLANPrivate","ok":false}
+{"args":["::::"],"fn":"PortLANPrivate","ok":false}
+{"args":["1::2::3"],"fn":"PortLANPrivate","ok":false}
+{"args":["12345::"],"fn":"PortLANPrivate","ok":false}
+{"args":["2001:db8::68"],"fn":"PortLANPrivate","ok":false}
+{"args":["192.168.1.8"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["169.254.1.1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["fe80::1"],"fn":"PortLANShareableAddress","ok":false}
+{"args":["fe80::"],"fn":"PortLANShareableAddress","ok":false}
+{"args":["fec0::1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["::1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["::"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["::ffff:169.254.1.1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["::169.254.1.1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["2001:db8::1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["not-an-ip"],"fn":"PortLANShareableAddress","ok":true}
+{"args":[""],"fn":"PortLANShareableAddress","ok":true}
+{"args":["0.0.0.0"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["ff02::1"],"fn":"PortLANShareableAddress","ok":true}
+{"args":["192.168.1.8:53120"],"fn":"PortLANAddress","ok":"192.168.1.8:53120"}
+{"args":["192.168.1.8:0"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["192.168.1.8:65535"],"fn":"PortLANAddress","ok":"192.168.1.8:65535"}
+{"args":["192.168.1.8:65536"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["192.168.1.8:-1"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["192.168.1.8:+80"],"fn":"PortLANAddress","ok":"192.168.1.8:+80"}
+{"args":["192.168.1.8:080"],"fn":"PortLANAddress","ok":"192.168.1.8:080"}
+{"args":["192.168.1.8: 80"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["192.168.1.8:"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[":53120"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["[::1]:80"],"fn":"PortLANAddress","ok":"[::1]:80"}
+{"args":["[fe80::1]:53120"],"fn":"PortLANAddress","ok":"[fe80::1]:53120"}
+{"args":["[::1]"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["[::1]:80:90"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["::1:80"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["1:2:3"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["8.8.8.8:80"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["127.0.0.1:8080"],"fn":"PortLANAddress","ok":"127.0.0.1:8080"}
+{"args":["fe80::1%eth0]:80"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["example.com:80"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":[""],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["192.168.1.8:99999999999999999999"],"fn":"PortLANAddress","ok":"请输入局域网 IP 与端口，例如 192.168.1.8:53120"}
+{"args":["[fe80::1%eth0]:80"],"fn":"PortLANAddress","ok":"[fe80::1%eth0]:80"}
+{"args":["169.254.1.1:80"],"fn":"PortLANAddress","ok":"169.254.1.1:80"}
+{"args":["10.0.0.1:1"],"fn":"PortLANAddress","ok":"10.0.0.1:1"}
+{"args":["[::ffff:192.168.1.1]:80"],"fn":"PortLANAddress","ok":"[::ffff:192.168.1.1]:80"}
+{"args":["172.20.1.1:443"],"fn":"PortLANAddress","ok":"172.20.1.1:443"}
+{"args":[""],"fn":"PortLANFingerprint","ok":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"args":["616263"],"fn":"PortLANFingerprint","ok":"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"}
+{"args":["ABCDEF"],"fn":"PortLANFingerprint","ok":"995da3cf545787d65f9ced52674e92ee8171c87c7a4008aa4349ec47d21609a7"}
+{"args":["61626"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["zz"],"fn":"PortLANFingerprint","ok":"ERR:hex"}
+{"args":["00"],"fn":"PortLANFingerprint","ok":"6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"}
+{"args":["ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"],"fn":"PortLANFingerprint","ok":"af9613760f72635fbdb44a5a0a63c39f12af30f950a6ee5c971be188e89c4051"}
+{"args":["null"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"客厅电视\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"user\":\"张三\",\"sources\":[\"hongguo\"],\"autoSync\":true}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"手机\",\"kind\":\"phone\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[]}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"电脑\",\"kind\":\"computer\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"   \",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"\\t\\n 设备\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"\\u00a0\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcde\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789ABCDEF0123456789ABCDEF\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"g023456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"watch\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"TV\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\",\"hongguo\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\",\"HONGGUO\"]}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"not-exist-source\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"douban\",\"douban\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":null}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[null]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":\"hongguo\"}"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"autoSync\":1}"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"autoSync\":\"true\"}"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"autoSync\":null}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":123}"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":123}"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"NAME\":\"x\",\"KIND\":\"tv\",\"ACCOUNT\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"Name\":\"x\",\"Kind\":\"tv\",\"Account\":\"0123456789abcdef0123456789abcdef\",\"AutoSync\":true}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"autosync\":true,\"autoSync\":false}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"a\",\"name\":\"b\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"unknown\":1,\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"user\":null,\"sources\":null}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\",\"hongguo\",\"hongguo\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"\",\"\\u00e9\\u00e8\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"HongGuo\"]}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\" hongguo \"]}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"红果\"]}"],"fn":"PortLANValidateConfig","ok":"当前版本不包含此站源"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\"],\"user\":\"\\u00e9\\u00e8\\u4e2d\\u6587\"}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"user\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\"}"],"fn":"PortLANValidateConfig","ok":"设备互联配置无效"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\"],\"autoSync\":false}"],"fn":"PortLANValidateConfig","ok":"OK"}
+{"args":["[]"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["5"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["\"str\""],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["true"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":[""],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\""],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\"]}extra"],"fn":"PortLANValidateConfig","ok":"ERR:json"}
+{"args":["{\"name\":\"x\",\"kind\":\"tv\",\"account\":\"0123456789abcdef0123456789abcdef\",\"sources\":[\"hongguo\"],\"autoSync\":true,\"name\":\"y\"}"],"fn":"PortLANValidateConfig","ok":"OK"}

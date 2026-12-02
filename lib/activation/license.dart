@@ -152,16 +152,35 @@ ActivationStatus evaluateActivation({
   required LicensePayload? verified,
   required String currentDevice,
   required DateTime now,
+  /// 该设备可接受的所有码（[新码, 旧码]）。缺省 = 仅当前码，保持调用方/测试兼容。
+  /// 老卡绑旧码、升级到 v2 后当前码变新码，靠这个候选集兼容，老卡不失效。
+  List<String>? acceptedDevices,
 }) {
   if (record == null) return ActivationStatus.notActivated;
   if (verified == null) return ActivationStatus.tampered;
-  if (verified.device != currentDevice) return ActivationStatus.deviceMismatch;
-  if (record.device != verified.device ||
+  final devices = acceptedDevices ?? <String>[currentDevice];
+  if (!devices.contains(verified.device)) return ActivationStatus.deviceMismatch;
+  if (!devices.contains(record.device) ||
       record.durationDays != verified.durationDays) {
     return ActivationStatus.tampered;
   }
   if (verified.isPermanent) return ActivationStatus.active;
-  final expiresAtMs = record.expiresAtMs;
+  // V2：到期以码内签发日期重算为准，不信任本地记录的 expiresAtMs——
+  // 改记录翻不动；记录与码内计算不符即视为篡改。
+  // V1：老码无签发日期，沿用记录里的到期时刻，但补一道公式一致性校验
+  // （到期 = 激活时刻 + 天数），改大记录同样拦下。
+  final int expiresAtMs;
+  if (verified.issuedAtMs != null) {
+    expiresAtMs = verified.expiresAtMs!;
+    if (record.expiresAtMs != expiresAtMs) return ActivationStatus.tampered;
+  } else {
+    if (record.expiresAtMs !=
+        record.activatedAtMs +
+            record.durationDays * Duration.millisecondsPerDay) {
+      return ActivationStatus.tampered;
+    }
+    expiresAtMs = record.expiresAtMs;
+  }
   if (expiresAtMs <= 0) return ActivationStatus.tampered;
   final nowMs = now.millisecondsSinceEpoch;
   if (nowMs < record.activatedAtMs - clockRollbackTolerance.inMilliseconds) {
@@ -185,22 +204,32 @@ Future<ActivationAttempt> activateWithCode({
   required String currentDevice,
   required DateTime now,
   LicenseVerifier? verifier,
+  /// 该设备可接受的所有码；缺省 = 仅当前码。老卡绑旧码时靠候选集兼容。
+  List<String>? acceptedDevices,
 }) async {
   final payload = await (verifier ?? LicenseVerifier()).verify(code);
   if (payload == null) {
     return const ActivationAttempt(error: '授权码无效，请核对后重试');
   }
-  if (payload.device != currentDevice) {
+  final devices = acceptedDevices ?? <String>[currentDevice];
+  if (!devices.contains(payload.device)) {
     return const ActivationAttempt(error: '该授权码绑定的是其他设备');
   }
   final activatedAtMs = now.millisecondsSinceEpoch;
+  // V2：到期 = 签发日期 + 天数，与激活时刻脱钩——买家晚激活照样到期，
+  // 重放同码得到相同到期时间。V1 老码无签发日期，维持原判定（激活时刻起算）。
   final expiresAtMs = payload.isPermanent
       ? 0
-      : activatedAtMs + payload.durationDays * Duration.millisecondsPerDay;
+      : (payload.issuedAtMs != null
+          ? payload.issuedAtMs! +
+              payload.durationDays * Duration.millisecondsPerDay
+          : activatedAtMs + payload.durationDays * Duration.millisecondsPerDay);
   return ActivationAttempt(
     record: ActivationRecord(
       code: code,
-      device: currentDevice,
+      // 用卡上实际绑定的码（可能是老卡的旧码），
+      // 保证后续 evaluateActivation 的 record.device == verified.device 成立。
+      device: payload.device,
       durationDays: payload.durationDays,
       activatedAtMs: activatedAtMs,
       expiresAtMs: expiresAtMs,

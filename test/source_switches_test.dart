@@ -6,6 +6,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  // 真果·鉴已改为 JS 模块分发（内置核心只剩红果）：测试环境模拟「模块
+  // 已安装」，保持「默认启用红果 + 真果·鉴」的产品语义可考察。
+  SourceSite.registerModuleSites([SourceSite.dongpiandi]);
+  tearDownAll(() => SourceSite.registerModuleSites(const []));
 
   test('bulk source switches open every permitted source in one commit',
       () async {
@@ -13,8 +17,9 @@ void main() {
     final store = LocalStore(await SharedPreferences.getInstance());
     addTearDown(store.dispose);
     final ids = [for (final site in SourceSite.values) site.id];
-    // 受限站源（黄果类）默认关闭，因此初始可见数量少于全部站源。
-    expect(store.sources.length, allSourcesEnabled ? 20 : 1);
+    // 默认只启用红果 + 真果·鉴（真果·鉴由模块提供，上方已模拟安装），
+    // 两个变体默认可见数均为 2。
+    expect(store.sources.length, 2);
 
     await store.setSourceSwitches({
       for (final id in ids) id: true,

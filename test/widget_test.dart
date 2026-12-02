@@ -1,7 +1,6 @@
 import 'package:duanju_app/local_store.dart';
 import 'package:duanju_app/main.dart';
 import 'package:duanju_app/models.dart';
-import 'package:duanju_app/app_build.dart';
 import 'package:duanju_app/detail_screen.dart';
 import 'package:duanju_app/remote_widgets.dart';
 import 'package:flutter/material.dart';
@@ -24,6 +23,16 @@ void main() {
       addTearDown(tester.view.resetDevicePixelRatio);
       final repository = FixtureRepository();
       final local = await store();
+      // 黄豆/真果·鉴已改为模块在线分发（内置核心源只剩红果）：all 变体下
+      // 模拟「模块已安装」，否则长按分类菜单只有短剧类可选。默认变体
+      // 不注册，保持单源受限集的原有断言。
+      
+        SourceSite.registerModuleSites([
+          SourceSite.huangdou,
+          SourceSite.dongpiandi,
+        ]);
+        addTearDown(() => SourceSite.registerModuleSites(const []));
+      
       // 站源菜单按三分类组织：只开红果与黄豆，让两类都进入菜单且菜单简短。
       // 黄果类/成人类默认整组隐藏（关于卡彩蛋解锁），本用例验证分组与
       // VIP 过滤逻辑，先解锁再断言。
@@ -37,7 +46,7 @@ void main() {
       expect(find.byTooltip('VIP：隐藏'), findsNothing);
       // 轮播大卡与网格 tile 各渲染一份剧名。
       expect(find.text('测试短剧'), findsWidgets);
-      if (allSourcesEnabled) {
+      
         // 点按菜单只列当前类源；跨类切源走长按三分类菜单。
         await tester.longPress(find.byKey(const ValueKey('source-switch')));
         await tester.pumpAndSettle();
@@ -51,9 +60,7 @@ void main() {
         expect(find.text('会员测试剧'), findsOneWidget);
         await tester.tap(find.byTooltip('VIP：显示'));
         await tester.pumpAndSettle();
-      } else {
-        expect(find.text('黄豆'), findsNothing);
-      }
+
       expect(find.text('会员测试剧'), findsNothing);
       expect(tester.takeException(), isNull);
     });
@@ -90,6 +97,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(local.isFavorite(FixtureRepository.free.id), isTrue);
     for (final episode in [1, 2]) {
+      // 周期保存默认静默（notify=false）；这里模拟「离开播放页」的刷新时机。
       await local.saveWatch(
         WatchEntry(
           drama: FixtureRepository.free,
@@ -98,6 +106,7 @@ void main() {
           duration: 90,
           updatedAt: DateTime.now(),
         ),
+        notify: true,
       );
       await tester.pumpAndSettle();
       expect(find.text('继续播放 · 第 $episode 集'), findsOneWidget);
@@ -210,7 +219,7 @@ void main() {
       ),
     );
     await local.toggleFavorite(FixtureRepository.free);
-    final restored = LocalStore(local.preferences);
+    final restored = LocalStore(local.preferences, files: local.files);
     expect(restored.watched(FixtureRepository.free.id)?.position, 18.5);
     expect(restored.watched(FixtureRepository.free.id)?.episode, 2);
     expect(restored.isFavorite(FixtureRepository.free.id), isTrue);
@@ -221,6 +230,16 @@ void main() {
   ) async {
     final repository = FixtureRepository();
     final local = await store();
+    // 黄豆/真果·鉴已改为模块在线分发（内置核心源只剩红果）：all 变体下
+    // 不装模块就只有 1 个源，分类选择器与站源菜单都不会出现。测试环境
+    // 模拟「模块已安装」，与站源菜单/分类选择器的多源假设对齐。
+    
+      SourceSite.registerModuleSites([
+        SourceSite.huangdou,
+        SourceSite.dongpiandi,
+      ]);
+      addTearDown(() => SourceSite.registerModuleSites(const []));
+    
     // 全开源让三类都非空（默认变体受限源集只有短剧类，无类可选不弹菜单）。
     await local.setSourceSwitches({
       for (final site in SourceSite.values) site.id: true,
@@ -230,7 +249,7 @@ void main() {
     expect(find.text('短剧类'), findsNothing);
     await tester.longPress(find.byKey(const ValueKey('source-switch')));
     await tester.pumpAndSettle();
-    if (allSourcesEnabled) {
+    
       // 未解锁：黄果类/成人类整组隐藏（关于卡连点 5 次才显示）。
       expect(find.text('黄果类'), findsNothing);
       expect(find.text('成人类'), findsNothing);
@@ -249,11 +268,7 @@ void main() {
       await tester.tap(find.text('黄果类'));
       await tester.pumpAndSettle();
       expect(find.byTooltip('VIP：隐藏'), findsOneWidget);
-    } else {
-      // 默认变体单类：长按不弹类选择菜单。
-      expect(find.text('短剧类'), findsNothing);
-      expect(find.text('黄果类'), findsNothing);
-    }
+
   });
 
   testWidgets('tap source island lists only the current category sources', (
@@ -261,6 +276,14 @@ void main() {
   ) async {
     final repository = FixtureRepository();
     final local = await store();
+    // 同上：all 变体下模拟「模块已安装」，否则只有红果一个源，菜单不弹。
+    
+      SourceSite.registerModuleSites([
+        SourceSite.huangdou,
+        SourceSite.dongpiandi,
+      ]);
+      addTearDown(() => SourceSite.registerModuleSites(const []));
+    
     // 全开源：当前源红果属短剧类，点按菜单只列该类源。
     await local.setSourceSwitches({
       for (final site in SourceSite.values) site.id: true,
@@ -269,16 +292,13 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('source-switch')));
     await tester.pumpAndSettle();
-    if (allSourcesEnabled) {
+    
       // 菜单只含当前类：header「短剧类」出现，其他类名与黄果类源不出现。
       expect(find.text('短剧类'), findsOneWidget);
       expect(find.text('视频类'), findsNothing);
       expect(find.text('黄果类'), findsNothing);
       expect(find.text('黄豆'), findsNothing);
-    } else {
-      // 默认变体单源：不弹站源菜单。
-      expect(find.text('短剧类'), findsNothing);
-    }
+
     expect(tester.takeException(), isNull);
   });
 }

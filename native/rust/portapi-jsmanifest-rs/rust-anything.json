@@ -1,0 +1,215 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_jsmanifest.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-jsmanifest-rs",
+  "exports": [
+    {
+      "name": "PortParseJSModule",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "manifest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseJSModule(manifest string) string"
+    },
+    {
+      "name": "PortModuleInfoOf",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "manifest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortModuleInfoOf(manifest string) string"
+    },
+    {
+      "name": "PortJsModuleHostClaimed",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 63,
+      "params": [
+        {
+          "name": "manifest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsModuleHostClaimed(manifest string, host string) string"
+    },
+    {
+      "name": "PortParseModuleAddress",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 80,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseModuleAddress(address string) string"
+    },
+    {
+      "name": "PortParseModuleIndex",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 89,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseModuleIndex(raw string) string"
+    },
+    {
+      "name": "PortJsModulePrepend",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 102,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "override",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsModulePrepend(base string, override string) string"
+    },
+    {
+      "name": "PortPreserveIntegers",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 115,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortPreserveIntegers(text string) string"
+    },
+    {
+      "name": "PortJsModuleLaneOf",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 120,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsModuleLaneOf(address string) string"
+    },
+    {
+      "name": "PortJsModuleSourceOverride",
+      "file": "core/portapi_jsmanifest.go",
+      "line": 126,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsModuleSourceOverride(raw string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

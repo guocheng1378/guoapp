@@ -1,0 +1,100 @@
+{"fn": "PortCatalogResponseBlockReason", "args": ["", ""]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "aGVsbG8gd29ybGQ="]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "Q2xvdWRmbGFyZSBzb3JyeSwgeW91IGhhdmUgYmVlbiBibG9ja2Vk"]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "Y2xvdWRmbGFyZSBZb3UgQXJlIFVuYWJsZSBUbyBBY2Nlc3M="]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "Y2xvdWRmbGFyZSBvbmx5"]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["challenge", ""]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["CHALLENGE", "aGVsbG8="]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["Challenge", ""]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["challeng", ""]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "X2NmX2NobF9vcHQgcGFnZQ=="]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "PHRpdGxlPkp1c3QgYSBtb21lbnQ8L3RpdGxlPiBjbG91ZGZsYXJl"]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "PHRpdGxlPkp1c3QgYSBtb21lbnQ8L3RpdGxlPiBvbmx5"]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "bm90LWEtY2hhbGxlbmdl"]}
+{"fn": "PortCatalogResponseBlockReason", "args": ["", "aGVsbG8gY2xvdWRmbGFyZSB3b3JsZA=="]}
+{"fn": "PortObserveBlockDelay", "args": ["120", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["0", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["-5", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["abc", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": [" 120", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["+120", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["9999999999", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["9223372036854775807", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Mon, 02 Jan 2006 15:04:05 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 14 Nov 2023 22:23:20 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 14 Nov 2023 22:13:20 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 14 Nov 2023 22:13:19 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 19 Jan 2038 03:14:08 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tuesday, 14-Nov-23 22:23:20 MST", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tuesday, 14-Nov-99 22:23:20 MST", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue Nov 14 22:23:20 2023", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue Nov  4 22:23:20 2023", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["tue nov 14 22:23:20 2023", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 14 Feb 2023 22:23:20 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 30 Feb 2023 22:23:20 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Tue, 14 Nov 2023 25:23:20 GMT", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["not a date", 1700000000000]}
+{"fn": "PortObserveBlockDelay", "args": ["Wed, 31 Dec 2025 12:00:00 GMT", 1763894400000]}
+{"fn": "PortRequestBackoffError", "args": ["cdn.example.com", 429, "", 30]}
+{"fn": "PortRequestBackoffError", "args": ["cdn.example.com", 403, "Cloudflare 拒绝了当前请求", 60]}
+{"fn": "PortRequestBackoffError", "args": ["a.b.c", 503, "站点要求浏览器验证，当前请求无法通过", 0.5]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 0.001]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 0.0009]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 0.002]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 1.002]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", -5]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 1]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 90]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 3600]}
+{"fn": "PortRequestBackoffError", "args": ["x", 429, "", 1800.5]}
+{"fn": "PortRequestBackoffError", "args": ["", 429, "", 30]}
+{"fn": "PortIsolatedBackoff", "args": [false, false]}
+{"fn": "PortIsolatedBackoff", "args": [true, false]}
+{"fn": "PortIsolatedBackoff", "args": [false, true]}
+{"fn": "PortIsolatedBackoff", "args": [true, true]}
+{"fn": "PortRateLimitBackoffShared", "args": [false, false]}
+{"fn": "PortRateLimitBackoffShared", "args": [true, false]}
+{"fn": "PortRateLimitBackoffShared", "args": [false, true]}
+{"fn": "PortRateLimitBackoffShared", "args": [true, true]}
+{"fn": "PortObserveBlockSequence", "args": ["[]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"30\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"120\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"challenge\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"CHALLENGE\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":200,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"A.COM\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"b.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["not json"]}
+{"fn": "PortObserveBlockSequence", "args": ["{\"host\":\"a.com\"}"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":123,\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":\"403\",\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":\"yes\",\"background\":false}]"]}
+{"fn": "PortObserveBlockSequence", "args": ["[1]"]}
+{"fn": "PortObserveBlockSequence", "args": ["null"]}
+{"fn": "PortObserveBlockSequence", "args": ["[{\"host\":\"a.com\",\"status_code\":403,\"unknown_field\":true,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"]}
+{"fn": "PortObserveGate", "args": [200, "", false, false]}
+{"fn": "PortObserveGate", "args": [403, "", false, false]}
+{"fn": "PortObserveGate", "args": [429, "", false, false]}
+{"fn": "PortObserveGate", "args": [403, "challenge", false, false]}
+{"fn": "PortObserveGate", "args": [403, "", false, true]}
+{"fn": "PortObserveGate", "args": [403, "challenge", false, true]}
+{"fn": "PortObserveGate", "args": [429, "", false, true]}
+{"fn": "PortObserveGate", "args": [200, "", true, false]}
+{"fn": "PortObserveGate", "args": [429, "", true, false]}
+{"fn": "PortObserveGate", "args": [500, "", false, false]}
+{"fn": "PortObserveGate", "args": [502, "Challenge", false, false]}
+{"fn": "PortLimiterConcurrencyClamp", "args": [0]}
+{"fn": "PortLimiterConcurrencyClamp", "args": [-3]}
+{"fn": "PortLimiterConcurrencyClamp", "args": [1]}
+{"fn": "PortLimiterConcurrencyClamp", "args": [8]}
+{"fn": "PortLimiterConcurrencyClamp", "args": [100]}

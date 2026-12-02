@@ -1,0 +1,250 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/network_limiter.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-netlimit-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortCatalogResponseBlockReason",
+      "file": "core/portapi_netlimit.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "cfMitigated",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "bodyB64",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCatalogResponseBlockReason(cfMitigated string, bodyB64 string) string"
+    },
+    {
+      "name": "PortRequestBackoffError",
+      "file": "core/portapi_netlimit.go",
+      "line": 33,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "status",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "reason",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "seconds",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "float64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRequestBackoffError(host string, status int, reason string, seconds float64) string"
+    },
+    {
+      "name": "PortIsolatedBackoff",
+      "file": "core/portapi_netlimit.go",
+      "line": 47,
+      "params": [
+        {
+          "name": "backgroundBackoff",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "backgroundCatalog",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortIsolatedBackoff(backgroundBackoff bool, backgroundCatalog bool) bool"
+    },
+    {
+      "name": "PortRateLimitBackoffShared",
+      "file": "core/portapi_netlimit.go",
+      "line": 58,
+      "params": [
+        {
+          "name": "backgroundBackoff",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "backgroundCatalog",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortRateLimitBackoffShared(backgroundBackoff bool, backgroundCatalog bool) bool"
+    },
+    {
+      "name": "PortObserveBlockDelay",
+      "file": "core/portapi_netlimit.go",
+      "line": 69,
+      "params": [
+        {
+          "name": "retryAfter",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nowMS",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortObserveBlockDelay(retryAfter string, nowMS int64) int64"
+    },
+    {
+      "name": "PortObserveBlockSequence",
+      "file": "core/portapi_netlimit.go",
+      "line": 106,
+      "params": [
+        {
+          "name": "obsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortObserveBlockSequence(obsJSON string) string"
+    },
+    {
+      "name": "PortObserveGate",
+      "file": "core/portapi_netlimit.go",
+      "line": 152,
+      "params": [
+        {
+          "name": "statusCode",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "cfMitigated",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "probeSkip",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "media",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortObserveGate(statusCode int, cfMitigated string, probeSkip bool, media bool) bool"
+    },
+    {
+      "name": "PortLimiterConcurrencyClamp",
+      "file": "core/portapi_netlimit.go",
+      "line": 174,
+      "params": [
+        {
+          "name": "concurrency",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortLimiterConcurrencyClamp(concurrency int) int"
+    }
+  ]
+}

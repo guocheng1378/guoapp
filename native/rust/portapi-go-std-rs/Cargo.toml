@@ -1,0 +1,9 @@
+[package]
+name = "portapi-go-std"
+version = "0.1.0"
+edition = "2021"
+
+# Go 标准库语义的 Rust 移植（base64.StdEncoding、strings.EqualFold），
+# 供各 portapi-* crate 以 path 依赖共享，替代逐 crate 复制。
+[lib]
+path = "src/lib.rs"

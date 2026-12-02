@@ -7,6 +7,8 @@ import 'package:flutter/services.dart';
 import 'app_layout.dart';
 import 'core_bridge.dart';
 import 'download_collections.dart';
+import 'download_summary.dart';
+import 'floating_card.dart';
 import 'glass.dart';
 import 'local_store.dart';
 import 'local_media_screen.dart';
@@ -78,6 +80,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
   @override
   void initState() {
     super.initState();
+    // 用户正在看下载页：清空全局汇总徽标，避免边看边累计。
+    DownloadSummary.instance.markSeen();
     _epoch = widget.store.profileEpoch;
     _updater = DownloadCollectionUpdater(widget.repository, widget.store)
       ..addListener(_changed);
@@ -107,17 +111,24 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
     try {
       final jobs = await widget.repository.downloads();
       if (mounted && _allowed) {
-        setState(() {
-          _jobs = jobs;
-          _selected.retainAll(jobs.map((job) => job.id));
-          _error = null;
-        });
+        _selected.retainAll(jobs.map((job) => job.id));
+        // 核心按内容指纹返回同一份列表实例（见 core_bridge 的 downloads）：
+        // 2 秒一次的轮询在状态没变时不能 setState 重建整页。
+        if (!identical(jobs, _jobs) || _error != null) {
+          setState(() {
+            _jobs = jobs;
+            _error = null;
+          });
+        }
       }
     } catch (error) {
-      if (mounted && _allowed) setState(() => _error = error.toString());
+      final message = friendlyError(error);
+      if (mounted && _allowed && _error != message) {
+        setState(() => _error = message);
+      }
     } finally {
       _refreshing = false;
-      if (mounted) setState(() => _loading = false);
+      if (mounted && _loading) setState(() => _loading = false);
     }
   }
 
@@ -149,27 +160,24 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
     }
     if (command == 'remove') {
       final completed = jobs.where((job) => job.completed).length;
-      final accepted = await showDialog<bool>(
+      final accepted = await showFloatingDialog<bool>(
         context: context,
-        builder: (context) => GlassDialogShell(
-          child: AlertDialog(
-            title: Text(completed > 0 ? '删除所选视频？' : '取消所选下载？'),
-            content: Text(
-              '共 ${jobs.length} 项${completed > 0 ? '，包含 $completed 个已下载视频' : ''}，文件也会删除。\n需要保留视频时，请选择"清理任务，保留视频"。',
-            ),
-            actions: [
-              TextButton(
-                autofocus: AppLayout.isTelevision(context),
-                onPressed: () => Navigator.pop(context, false),
-                child: const Text('保留'),
-              ),
-              FilledButton(
-                onPressed: () => Navigator.pop(context, true),
-                child: const Text('确认删除'),
-              ),
-            ],
-          ),
+        barrierLabel: '删除所选',
+        title: Text(completed > 0 ? '删除所选视频？' : '取消所选下载？'),
+        content: Text(
+          '共 ${jobs.length} 项${completed > 0 ? '，包含 $completed 个已下载视频' : ''}，文件也会删除。\n需要保留视频时，请选择"清理任务，保留视频"。',
         ),
+        actions: [
+          TextButton(
+            autofocus: AppLayout.isTelevision(context),
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text('保留'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text('确认删除'),
+          ),
+        ],
       );
       if (accepted != true || !mounted || !_allowed) return;
     }
@@ -198,10 +206,14 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
           );
           if (!mounted || !_allowed) return;
           completed += result.completed.length;
+          // 继续/重试会让任务重新活跃：唤醒全局汇总轮询，别让它停摆。
+          if (command == 'resume' && result.completed.isNotEmpty) {
+            DownloadSummary.instance.poke();
+          }
           _selected.removeAll(result.completed);
           failures.addAll(result.failures);
         } catch (error) {
-          failures.addAll({for (final id in ids) id: error.toString()});
+          failures.addAll({for (final id in ids) id: friendlyError(error)});
         }
       }
       if (!mounted || !_allowed) return;
@@ -257,10 +269,8 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
       job.drama,
       completed.map((entry) => entry.episode).toList(),
     );
-    final watch = widget.store.watched(job.drama.id);
-    final position = watch?.episode == job.episode.number && !watch!.finished
-        ? watch.position
-        : 0.0;
+    final saved = widget.store.episodeWatched(job.drama.id, job.episode.number);
+    final position = saved != null && !saved.finished ? saved.position : 0.0;
     try {
       await Navigator.of(context).push(
         MaterialPageRoute<void>(
@@ -296,77 +306,72 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
 
   Future<void> _filters() async {
     var state = _filter, release = _release;
-    final result = await showDialog<bool>(
+    final result = await showFloatingDialog<bool>(
       context: context,
-      builder: (context) => StatefulBuilder(
-        builder: (context, change) => GlassDialogShell(
-          child: AlertDialog(
-          title: const Text('筛选下载合集'),
-          content: SizedBox(
-            width: 420,
-            child: SingleChildScrollView(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
+      barrierLabel: '筛选下载合集',
+      width: 340,
+      title: const Text('筛选下载合集'),
+      content: StatefulBuilder(
+        builder: (context, change) => SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text('任务状态'),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
                 children: [
-                  const Text('任务状态'),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final entry in const {
-                        'all': '全部任务',
-                        'pending': '未完成',
-                        'active': '进行中',
-                        'paused': '已暂停',
-                        'failed': '失败',
-                        'completed': '已下载',
-                        'archived': '已保留视频',
-                      }.entries)
-                        ChoiceChip(
-                          label: Text(entry.value),
-                          selected: state == entry.key,
-                          onSelected: (_) => change(() => state = entry.key),
-                        ),
-                    ],
-                  ),
-                  const SizedBox(height: 20),
-                  const Text('剧集状态'),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final entry in const {
-                        '': '全部',
-                        'ongoing': '连载中',
-                        'finished': '已完结',
-                      }.entries)
-                        ChoiceChip(
-                          label: Text(entry.value),
-                          selected: release == entry.key,
-                          onSelected: (_) => change(() => release = entry.key),
-                        ),
-                    ],
-                  ),
+                  for (final entry in const {
+                    'all': '全部任务',
+                    'pending': '未完成',
+                    'active': '进行中',
+                    'paused': '已暂停',
+                    'failed': '失败',
+                    'completed': '已下载',
+                    'archived': '已保留视频',
+                  }.entries)
+                    ChoiceChip(
+                      label: Text(entry.value),
+                      selected: state == entry.key,
+                      onSelected: (_) => change(() => state = entry.key),
+                    ),
                 ],
               ),
-            ),
+              const SizedBox(height: 20),
+              const Text('剧集状态'),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final entry in const {
+                    '': '全部',
+                    'ongoing': '连载中',
+                    'finished': '已完结',
+                  }.entries)
+                    ChoiceChip(
+                      label: Text(entry.value),
+                      selected: release == entry.key,
+                      onSelected: (_) => change(() => release = entry.key),
+                    ),
+                ],
+              ),
+            ],
           ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: const Text('取消'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: const Text('应用'),
-            ),
-          ],
-        ),
         ),
       ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context, false),
+          child: const Text('取消'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(context, true),
+          child: const Text('应用'),
+        ),
+      ],
     );
     if (result == true && mounted) {
       setState(() {
@@ -423,6 +428,12 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
           ),
         ),
         icon: AppIcon(AppIcons.videoLibrary),
+      ),
+      IconButton(
+        key: const ValueKey('download-storage'),
+        tooltip: '下载目录与空间',
+        onPressed: _openStorage,
+        icon: AppIcon(AppIcons.folder),
       ),
     ],
     PopupMenuButton<String>(
@@ -634,6 +645,18 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
 
   Iterable<DownloadJob> get _selectedJobs =>
       _jobs.where((job) => _selected.contains(job.id));
+
+  void _openStorage() {
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (_) => StorageScreen(
+          repository: widget.repository,
+          store: widget.store,
+        ),
+      ),
+    );
+  }
 
   Future<void> _televisionSearch() async {
     final value = await showDialog<String>(
@@ -848,6 +871,7 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
           ),
         ),
         ('queue', '队列操作', AppIcon(AppIcons.tune), _busy ? null : _queueActions),
+        ('storage', '下载目录', AppIcon(AppIcons.folder), _openStorage),
       ],
       ('refresh', '刷新', AppIcon(AppIcons.refresh), _refresh),
     ];
@@ -1019,7 +1043,18 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
   @override
   Widget build(BuildContext context) {
     if (!_allowed) {
-      return const StatusPanel(title: '当前用户无权访问下载', message: '请返回后重新操作。');
+      // 之前直接返回裸 StatusPanel：切用户/关权限后整页变成无标题、无返回
+      // 入口的空白面板（嵌入式 tab 甚至退不出去）。
+      return Scaffold(
+        appBar: AppBar(
+          flexibleSpace: const TopFog(),
+          title: const Text('下载合集'),
+        ),
+        body: const StatusPanel(
+          title: '当前用户无权访问下载',
+          message: '请返回后重新操作。',
+        ),
+      );
     }
     final collections = _collections;
     final television = AppLayout.isTelevision(context);
@@ -1039,7 +1074,9 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
       children: [
         if (widget.embedded)
           Padding(
-            padding: const EdgeInsets.fromLTRB(16, 4, 4, 0),
+            // 手机端首页 extendBodyBehindAppBar：嵌入的标题等固定行必须让出
+            // 悬浮玻璃顶栏整体高度（topInset=状态栏+顶栏），与 SavedLibrary 头部同款。
+            padding: EdgeInsets.fromLTRB(16, 4 + widget.topInset, 4, 0),
             child: Row(
               children: [
                 Expanded(
@@ -1137,7 +1174,7 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                         _ => 'row-$index',
                       },
                   ],
-                  itemExtent: RemoteListTile.extent,
+                  itemExtent: RemoteListTile.extentFor(context),
                   spacing: 8,
                   padding: const EdgeInsets.fromLTRB(12, 4, 12, 20),
                   onExitUp: () => _toolbarKey.currentState?.focusCurrent(),
@@ -1168,9 +1205,11 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                       },
                 )
               : ListView.builder(
+                  // 顶部只留 4：topInset 已由上方嵌入标题行让出，避免双重留白；
+                  // 底部仍要 bottomInset 让开悬浮玻璃底栏（无批量操作栏时的滚动尽头）。
                   padding: EdgeInsets.fromLTRB(
                     12,
-                    4 + widget.topInset,
+                    4,
                     12,
                     20 + widget.bottomInset,
                   ),
@@ -1182,15 +1221,19 @@ class _DownloadsScreenState extends State<DownloadsScreen> {
                   },
                 ),
         ),
-        if (_selecting) television ? _televisionBatchBar() : _batchBar(),
+        if (_selecting)
+          Padding(
+            // 手机端悬浮玻璃底栏（extendBody）同理：批量操作栏让出 bottomInset。
+            padding: EdgeInsets.only(bottom: widget.bottomInset),
+            child: television ? _televisionBatchBar() : _batchBar(),
+          ),
       ],
     );
     if (widget.embedded) return body;
     return CallbackShortcuts(
       bindings: {
+        // 返回键交给系统 popRoute，避免与 goBack 键事件双通道各弹一层。
         const SingleActivator(LogicalKeyboardKey.escape): () =>
-            Navigator.of(context).maybePop(),
-        const SingleActivator(LogicalKeyboardKey.goBack): () =>
             Navigator.of(context).maybePop(),
       },
       child: Scaffold(

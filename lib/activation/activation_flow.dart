@@ -1,12 +1,14 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'activation_screen.dart';
 import 'device_id.dart';
 import 'license.dart';
+import 'online_activation.dart';
 
 /// 设备码解析：测试注入优先；FLUTTER_TEST 且未注入时返回占位码——
 /// Windows 的真实解析走 Process.run，在 fake-async 测试区永不完成
@@ -14,7 +16,7 @@ import 'license.dart';
 /// 也能走到激活页 UI。
 Future<String> _resolveDeviceCode(String? debugDeviceCode) async {
   if (debugDeviceCode != null) return debugDeviceCode;
-  if (Platform.environment.containsKey('FLUTTER_TEST')) {
+  if (kDebugMode && Platform.environment.containsKey('FLUTTER_TEST')) {
     return 'FLUTTERTEST';
   }
   return DeviceIdentity.instance.deviceCode();
@@ -38,10 +40,14 @@ Future<bool> activationActive({
     final payload =
         await (debugVerifier ?? LicenseVerifier()).verify(record.code);
     final deviceCode = await _resolveDeviceCode(debugDeviceCode);
+    final accepted = debugDeviceCode != null
+        ? <String>[deviceCode]
+        : await DeviceIdentity.instance.deviceCodes();
     return evaluateActivation(
           record: record,
           verified: payload,
           currentDevice: deviceCode,
+          acceptedDevices: accepted,
           now: DateTime.now(),
         ) ==
         ActivationStatus.active;
@@ -67,16 +73,26 @@ Future<bool> showActivationPage(
   final prefs = await _resolvePrefs(debugStore);
   final record = ActivationStore(prefs).load();
   final deviceCode = await _resolveDeviceCode(debugDeviceCode);
+  final accepted = debugDeviceCode != null
+      ? <String>[deviceCode]
+      : await DeviceIdentity.instance.deviceCodes();
   if (!context.mounted) return false;
   var activated = false;
   await Navigator.of(context).push(
     MaterialPageRoute<void>(
       builder: (_) => ActivationScreen(
         deviceCode: deviceCode,
+        acceptedDeviceCodes: accepted,
         record: record,
         onActivated: (record) {
           activated = true;
           unawaited(_persist(record, debugStore));
+          // 在线激活：把授权码摘要登记到服务端账本（网络失败静默，
+          // 离线激活照常；本地验签仍是唯一权威）。
+          // 测试注入了 debugStore/verifier 时跳过真实网络，避免测试污染。
+          if (debugStore == null && debugVerifier == null && debugDeviceCode == null) {
+            unawaited(registerOnlineActivation(record));
+          }
           onActivated?.call(record);
         },
         verifier: debugVerifier,

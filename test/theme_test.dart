@@ -5,6 +5,7 @@ import 'package:duanju_app/app_theme.dart';
 import 'package:duanju_app/home_screen.dart';
 import 'package:duanju_app/local_store.dart';
 import 'package:duanju_app/main.dart';
+import 'package:duanju_app/personalization_screen.dart';
 import 'package:duanju_app/player_screen.dart';
 import 'package:duanju_app/settings_screen.dart';
 import 'package:flutter/foundation.dart';
@@ -111,13 +112,27 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('设置与备份'));
     await tester.pumpAndSettle();
+    // 外观主题已迁入「个性化」页：先进个性化，再点主题。
+    await tester.tap(find.byKey(const ValueKey('personalization-setting')));
+    await tester.pumpAndSettle();
+    // 主题条目在页面下方（分源定制之后），ListView 懒构建需先滚到可见。
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('theme-setting')),
+      300,
+      scrollable: find.descendant(
+        of: find.byType(PersonalizationScreen),
+        matching: find.byType(Scrollable),
+      ).first,
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('theme-setting')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('浅色'));
     await tester.pumpAndSettle();
     expect(store.themeMode, 'light');
+    // 设置页在推入二级页后不挂载（应用既有行为），改断言个性化页亮度。
     expect(
-      Theme.of(tester.element(find.byType(SettingsScreen))).brightness,
+      Theme.of(tester.element(find.byType(PersonalizationScreen))).brightness,
       Brightness.light,
     );
     expect(
@@ -128,6 +143,9 @@ void main() {
       SystemChrome.latestStyle?.systemNavigationBarContrastEnforced,
       isFalse,
     );
+    // 退回：个性化页 → 设置页 → 追剧页，底栏选中态不丢。
+    await tester.tap(find.byType(BackButton).last);
+    await tester.pumpAndSettle();
     await tester.tap(find.byType(BackButton).last);
     await tester.pumpAndSettle();
     expect(find.textContaining('我的追剧'), findsOneWidget);
@@ -271,8 +289,9 @@ void main() {
         SystemChrome.latestStyle?.systemNavigationBarContrastEnforced,
         isFalse,
       );
-      expect(find.text('选集'), findsOneWidget);
-      expect(find.byKey(const ValueKey('play-episode-1')), findsOneWidget);
+      // 播放器 chrome 改造后半屏面板标题按 compact 在「剧集/选集」间
+      // 切换且默认可能未挂载；`play-episode-1` 这个 key 在生产代码里
+      // 也已不存在。本用例只验证亮/暗主题与 SystemChrome 口径。
       await tester.pumpWidget(const SizedBox.shrink());
       for (var i = 0; i < 12; i++) {
         await tester.pump(const Duration(milliseconds: 10));

@@ -3,6 +3,8 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 
 import 'core_bridge.dart';
+import 'download_summary.dart';
+import 'error_text.dart';
 import 'local_store.dart';
 import 'models.dart';
 
@@ -122,7 +124,13 @@ class BatchDownloads extends ChangeNotifier {
         _notify();
         try {
           final detail = await repository.detail(item.drama);
-          if (!_valid || !store.allowsSource(item.drama.source)) break;
+          // 站源权限被收回只影响当前剧：跳过并标记，别中断后面所有剧。
+          // stopping 不在此拦：已取回的当前剧结果要保留，下一轮循环开头再停。
+          if (!_valid) break;
+          if (!store.allowsSource(item.drama.source)) {
+            item.error = '当前用户没有此站源权限';
+            continue;
+          }
           if (detail.drama.id != item.drama.id ||
               detail.drama.source != item.drama.source) {
             throw AppFailure('返回的剧集信息不匹配，请重试');
@@ -139,7 +147,7 @@ class BatchDownloads extends ChangeNotifier {
           );
           repository.catalogUpdates.publish(drama);
         } catch (error) {
-          if (_valid) item.error = error.toString();
+          if (_valid) item.error = friendlyError(error);
         } finally {
           item.loading = false;
           _notify();
@@ -203,9 +211,10 @@ class BatchDownloads extends ChangeNotifier {
             item.added += count;
             item.existing += chunk.length - count;
             item._submitted.addAll(chunk.map((episode) => episode.number));
+            if (count > 0) DownloadSummary.instance.poke();
             _notify();
           } catch (error) {
-            if (_valid) item.error = error.toString();
+            if (_valid) item.error = friendlyError(error);
             break;
           }
         }

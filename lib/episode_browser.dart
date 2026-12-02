@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'app_layout.dart';
-import 'glass.dart';
+import 'floating_card.dart';
 import 'models.dart';
 import 'remote_widgets.dart';
 import 'app_icons.dart';
@@ -19,57 +19,59 @@ class EpisodeRangeBar extends StatelessWidget {
     required this.onLocate,
     this.currentNumber,
     this.title = '选集',
+    this.note = '',
   });
   final List<Episode> episodes;
   final int page;
   final ValueChanged<int> onLocate;
   final int? currentNumber;
   final String title;
+  /// 标题追加的剧集状态（已完结 / 连载中），空则不显示。
+  final String note;
 
   Future<void> _jump(BuildContext context) async {
     final controller = TextEditingController();
     String? error;
-    final index = await showDialog<int>(
-      context: context,
-      builder: (context) => StatefulBuilder(
-        builder: (context, setState) {
-          void submit() {
-            final number = int.tryParse(controller.text.trim());
-            final found = episodes.indexWhere(
-              (episode) => episode.number == number,
-            );
-            if (found < 0) {
-              setState(() => error = '没有找到这一集，请输入已有集数');
-            } else {
-              Navigator.pop(context, found);
-            }
-          }
+    void Function(VoidCallback)? setStateDialog;
+    void submit() {
+      final number = int.tryParse(controller.text.trim());
+      final found = episodes.indexWhere(
+        (episode) => episode.number == number,
+      );
+      if (found < 0) {
+        setStateDialog?.call(() => error = '没有找到这一集，请输入已有集数');
+      } else {
+        Navigator.of(context, rootNavigator: true).pop(found);
+      }
+    }
 
-          return GlassDialogShell(
-            child: AlertDialog(
-              title: const Text('跳转到指定集数'),
-              content: TextField(
-                controller: controller,
-                autofocus: true,
-                keyboardType: TextInputType.number,
-                inputFormatters: [FilteringTextInputFormatter.digitsOnly],
-                decoration: InputDecoration(
-                  labelText: '集数',
-                  errorText: error,
-                ),
-                onSubmitted: (_) => submit(),
-              ),
-              actions: [
-                TextButton(
-                  onPressed: () => Navigator.pop(context),
-                  child: const Text('取消'),
-                ),
-                FilledButton(onPressed: submit, child: const Text('定位')),
-              ],
+    final index = await showFloatingDialog<int>(
+      context: context,
+      barrierLabel: '跳转集数',
+      title: const Text('跳转到指定集数'),
+      content: StatefulBuilder(
+        builder: (innerContext, setState) {
+          setStateDialog = setState;
+          return TextField(
+            controller: controller,
+            autofocus: true,
+            keyboardType: TextInputType.number,
+            inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+            decoration: InputDecoration(
+              labelText: '集数',
+              errorText: error,
             ),
+            onSubmitted: (_) => submit(),
           );
         },
       ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(context, rootNavigator: true).pop(),
+          child: const Text('取消'),
+        ),
+        FilledButton(onPressed: submit, child: const Text('定位')),
+      ],
     );
     controller.dispose();
     if (index != null && context.mounted) onLocate(index);
@@ -90,7 +92,11 @@ class EpisodeRangeBar extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  '$title · ${episodes.length} 集',
+                  [
+                    title,
+                    '${episodes.length} 集',
+                    if (note.isNotEmpty) note,
+                  ].join(' · '),
                   style: Theme.of(context).textTheme.titleMedium,
                 ),
               ),
@@ -162,6 +168,8 @@ class EpisodeBrowser extends StatefulWidget {
     this.keyPrefix = 'episode',
     this.title = '选集',
     this.compact = false,
+    this.dense = false,
+    this.note = '',
     this.onExitUp,
     this.onExitDown,
   });
@@ -172,6 +180,12 @@ class EpisodeBrowser extends StatefulWidget {
   final String keyPrefix;
   final String title;
   final bool compact;
+
+  /// 小格子密度档：窄容器（播放器右侧面板 320dp）里 3 列大格子太占地方，
+  /// 打开后按每行 5 列、42dp 行高排，接近主流短剧片单的密度。
+  final bool dense;
+  /// 标题追加的剧集状态（已完结 / 连载中），空则不显示。
+  final String note;
   final VoidCallback? onExitUp;
   final VoidCallback? onExitDown;
   @override
@@ -228,6 +242,7 @@ class _EpisodeBrowserState extends State<EpisodeBrowser> {
           episodes: widget.episodes,
           page: _page,
           title: widget.title,
+          note: widget.note,
           currentNumber: widget.currentNumber,
           onLocate: (index) => setState(() {
             _page = index ~/ episodePageSize;
@@ -243,26 +258,29 @@ class _EpisodeBrowserState extends State<EpisodeBrowser> {
                     max(value, episode.number.toString().length),
               );
               final scale = MediaQuery.textScalerOf(context);
+              // dense 只在窄容器（播放器右侧面板）里生效：电视仍按大格走。
+              final dense = widget.dense && !television;
               final columns =
-                  ((constraints.maxWidth - (widget.compact ? 8 : 36)) /
+                  ((constraints.maxWidth - (dense ? 24 : 36)) /
                           max(
-                            widget.compact
-                                ? 64
+                            dense
+                                ? 46
                                 : television
                                 ? 100
                                 : 82,
-                            scale.scale(widget.compact ? 18 : 20) *
-                                    digits *
-                                    .65 +
-                                (widget.compact ? 28 : 40),
+                            scale.scale(dense ? 18 : 20) * digits * .65 +
+                                (dense ? 24 : 40),
                           ))
                       .floor()
-                      .clamp(widget.compact ? 4 : 1, 12);
+                      .clamp(1, 12);
               final extent = max(
-                widget.compact ? 46.0 : 56.0,
-                scale.scale(widget.compact ? 18 : 20) +
-                    (widget.compact ? 24 : 30),
+                dense ? 40.0 : 56.0,
+                scale.scale(dense ? 18 : 20) + (dense ? 20 : 30),
               );
+              final spacing = dense ? 6.0 : 8.0;
+              final padding = dense
+                  ? const EdgeInsets.fromLTRB(12, 2, 12, 12)
+                  : const EdgeInsets.fromLTRB(18, 2, 18, 18);
               final target = max(
                 0,
                 visible.indexWhere(
@@ -279,8 +297,8 @@ class _EpisodeBrowserState extends State<EpisodeBrowser> {
                     return;
                   }
                   _scroll.jumpTo(
-                    (18 +
-                            target ~/ columns * (extent + 8) -
+                    (padding.left +
+                            target ~/ columns * (extent + spacing) -
                             constraints.maxHeight / 2 +
                             extent / 2)
                         .clamp(0.0, _scroll.position.maxScrollExtent),
@@ -299,15 +317,15 @@ class _EpisodeBrowserState extends State<EpisodeBrowser> {
                     .toList(),
                 columns: columns,
                 itemExtent: extent,
-                spacing: widget.compact ? 6 : 8,
-                padding: widget.compact
-                    ? const EdgeInsets.fromLTRB(4, 4, 4, 12)
-                    : const EdgeInsets.fromLTRB(18, 2, 18, 18),
+                spacing: spacing,
+                padding: padding,
                 itemBuilder: (_, index, node, onFocus) {
                   final episode = visible[index];
                   return RemoteEpisodeButton(
                     key: ValueKey('${widget.keyPrefix}-${episode.number}'),
                     number: episode.number,
+                    label: episode.remoteLabel,
+                    semanticsLabel: episode.title,
                     vip: episode.vip,
                     compact: widget.compact,
                     current:
@@ -426,6 +444,8 @@ class _EpisodeBrowserState extends State<EpisodeBrowser> {
                 return RemoteEpisodeButton(
                   key: ValueKey('${widget.keyPrefix}-${episode.number}'),
                   number: episode.number,
+                  label: episode.remoteLabel,
+                  semanticsLabel: episode.title,
                   vip: episode.vip,
                   compact: true,
                   current:

@@ -21,11 +21,7 @@ func init() {
 }
 
 type duanjuSourceAdapter struct {
-	spec        provider.Spec
-	categories  func(d *Downloader, ctx context.Context) ([]nativeCategory, error)
-	catalogPage func(d *Downloader, ctx context.Context, page int, category string) ([]Drama, bool, error)
-	detail      func(d *Downloader, ctx context.Context, sourceID string) (Drama, []Chapter, error)
-	search      func(d *Downloader, ctx context.Context, query string) ([]Drama, error)
+	spec provider.Spec
 }
 
 func (adapter *duanjuSourceAdapter) Spec() provider.Spec { return adapter.spec }
@@ -51,61 +47,25 @@ func (bound *boundDuanjuSourceAdapter) Categories(ctx context.Context, host prov
 		}
 		return categories, nil
 	}
-	if bound.adapter.categories == nil {
-		return nil, errors.New("该站源暂未提供分类")
-	}
-	return bound.adapter.categories(bound.downloader, ctx)
+	// 站源实现已删（改由在线 JS 模块提供，模块未装时该源不可用）。
+	return nil, errors.New("该站源暂未提供分类")
 }
 
 func (bound *boundDuanjuSourceAdapter) CatalogPage(ctx context.Context, host provider.Host, page int, category, query string) ([]Drama, bool, error) {
-	if bound.adapter.catalogPage == nil {
-		return nil, false, errors.New("该站源暂未接入目录")
-	}
-	return bound.adapter.catalogPage(bound.downloader, ctx, page, category)
+	return nil, false, errors.New("该站源暂未接入目录")
 }
 
 func (bound *boundDuanjuSourceAdapter) Detail(ctx context.Context, host provider.Host, sourceID string) (Drama, []Chapter, error) {
-	if bound.adapter.detail == nil {
-		return Drama{}, nil, errors.New("该站源暂未接入详情")
-	}
-	return bound.adapter.detail(bound.downloader, ctx, sourceID)
+	return Drama{}, nil, errors.New("该站源暂未接入详情")
 }
 
 func (bound *boundDuanjuSourceAdapter) Search(ctx context.Context, host provider.Host, query string) ([]Drama, error) {
-	if bound.adapter.search == nil {
-		return nil, errors.New("该站源不支持在线搜索")
-	}
-	return bound.adapter.search(bound.downloader, ctx, query)
+	return nil, errors.New("该站源不支持在线搜索")
 }
 
 func newDuanjuSourceAdapter(spec provider.Spec) *duanjuSourceAdapter {
 	adapter := &duanjuSourceAdapter{spec: spec}
-	switch spec.ID {
-	case sourceSorani:
-		adapter.catalogPage = func(d *Downloader, ctx context.Context, page int, category string) ([]Drama, bool, error) {
-			return d.fetchSoraniCatalogPage(ctx, page, category, "")
-		}
-		adapter.detail = func(d *Downloader, ctx context.Context, sourceID string) (Drama, []Chapter, error) {
-			return d.fetchSoraniDetail(ctx, sourceID)
-		}
-		adapter.search = func(d *Downloader, ctx context.Context, query string) ([]Drama, error) {
-			items, _, err := d.fetchSoraniCatalogPage(ctx, 1, "", query)
-			return items, err
-		}
-	case sourceDongpiandi:
-		adapter.categories = func(d *Downloader, ctx context.Context) ([]nativeCategory, error) {
-			return fetchDongpiandiCategories(), nil
-		}
-		adapter.catalogPage = func(d *Downloader, ctx context.Context, page int, category string) ([]Drama, bool, error) {
-			return d.fetchDongpiandiCatalogPage(ctx, page, category, "")
-		}
-		adapter.detail = func(d *Downloader, ctx context.Context, sourceID string) (Drama, []Chapter, error) {
-			return d.fetchDongpiandiDetail(ctx, sourceID)
-		}
-		adapter.search = func(d *Downloader, ctx context.Context, query string) ([]Drama, error) {
-			return d.searchDongpiandi(ctx, query)
-		}
-	}
+	// 动皮地等内置站源实现已删（改由在线 JS 模块提供，模块未装时该源不可用）。
 	return adapter
 }
 

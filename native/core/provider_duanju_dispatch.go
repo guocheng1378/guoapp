@@ -1,24 +1,15 @@
 package core
 
 import (
+	rustDuanju "rust-anything.local/portapi_duanju_rs"
+
 	"context"
 	"duanjuapp/native/provider"
 	"errors"
 	"fmt"
 	"strings"
+	"time"
 )
-
-func (d *Downloader) fetchDuanjuCategories(ctx context.Context, source string) ([]nativeCategory, error) {
-	source = canonicalProviderSource(source)
-	if !isDuanjuProviderSource(source) {
-		return nil, errors.New("该站源不支持分类读取")
-	}
-	cataloguer, ok := duanjuSourceFor(d, source).(provider.Cataloguer)
-	if !ok {
-		return nil, errors.New("该站源暂未提供分类")
-	}
-	return cataloguer.Categories(ctx, d.host())
-}
 
 func (d *Downloader) fetchDuanjuCatalogPage(ctx context.Context, source string, page int, category, sort string) ([]Drama, bool, error) {
 	source = canonicalProviderSource(source)
@@ -32,7 +23,13 @@ func (d *Downloader) fetchDuanjuCatalogPage(ctx context.Context, source string, 
 	case "", "source":
 	default:
 		if sorted, sorted_ok := cataloguer.(provider.CatalogSorter); sorted_ok {
-			return sorted.CatalogPageSorted(ctx, d.host(), page, category, sort)
+			items, more, err := sorted.CatalogPageSorted(ctx, d.host(), page, category, sort)
+			if err == nil {
+				return items, more, nil
+			}
+			// 模块没覆盖该排序/该分类时回落源站顺序，而不是把错误抛给上层：
+			// nativeCatalog 重试同一函数只会再失败一次，整页变成空白+报错。
+			// 客户端 sortCatalog 仍会兜底排序。
 		}
 	}
 	return cataloguer.CatalogPage(ctx, d.host(), page, category, "")
@@ -48,22 +45,47 @@ func (d *Downloader) fetchDuanjuDetail(ctx context.Context, source, sourceID str
 }
 
 func (d *Downloader) searchDuanju(ctx context.Context, source, query string) ([]Drama, error) {
+	items, _, _, err := d.searchDuanjuPage(ctx, source, query, 1)
+	return items, err
+}
+
+// searchDuanjuPage 让在线搜索与目录共用 page/hasMore 语义。实现
+// PagedSearcher 的源（maccms 视频源）按页拉取；只实现 Searcher 的源
+// 仍是单页结果，hasMore=false，不会每次上拉都重复第一页。
+// warning 是源站部分失败时的说明（实现 WarningSearcher 的源才会给）。
+func (d *Downloader) searchDuanjuPage(ctx context.Context, source, query string, page int) ([]Drama, bool, string, error) {
 	source = canonicalProviderSource(source)
-	searcher, ok := duanjuSourceFor(d, source).(provider.Searcher)
-	if !ok {
-		return nil, errors.New("该站源不支持在线搜索")
+	entry := duanjuSourceFor(d, source)
+	if warn, ok := entry.(provider.WarningSearcher); ok {
+		items, more, warning, err := warn.SearchPageWithWarning(ctx, d.host(), query, page)
+		// 模块只导出 search、没导出 searchWithWarning 时，这一层会回
+		// errModuleCapabilityUnsupported。必须继续往下回落普通分页搜索，
+		// 否则 maccms 系模块（影视工厂/360/魔都/电影天堂…）的搜索会被
+		// 静默判死——表现就是「搜索只剩真果·鉴」。
+		if !errors.Is(err, errModuleCapabilityUnsupported) {
+			return items, more, warning, err
+		}
 	}
-	return searcher.Search(ctx, d.host(), query)
+	if paged, ok := entry.(provider.PagedSearcher); ok {
+		items, more, err := paged.SearchPage(ctx, d.host(), query, page)
+		return items, more, "", err
+	}
+	searcher, ok := entry.(provider.Searcher)
+	if !ok {
+		return nil, false, "", errors.New("该站源不支持在线搜索")
+	}
+	items, err := searcher.Search(ctx, d.host(), query)
+	return items, false, "", err
 }
 
 func duanjuSupportsSearch(source string) bool {
-	spec, found := duanjuSourceSpecFor(source)
-	return found && spec.Searcher
+	// 已切 Rust（portapi-duanju-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDuanju.PortDuanjuSupportsSearch(source)
 }
 
 func duanjuSupportsPaging(source string) bool {
-	spec, found := duanjuSourceSpecFor(source)
-	return found && spec.Paged
+	// 已切 Rust（portapi-duanju-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDuanju.PortDuanjuSupportsPaging(source)
 }
 
 // providerMediaFromResolved 把独立包返回的 provider.Media 映射回 core 内部结构。
@@ -76,6 +98,25 @@ func providerMediaFromResolved(media provider.Media) providerMedia {
 		HLSKey:   media.HLSKey,
 		CENCKey:  media.CENCKey,
 		Quality:  media.Quality,
+		// 线路名与官方线标记随映射保留：丢了它们，起播线路表整列无名、
+		// 官方分组缺席（线路面板只能显示「线路 N」）。
+		Label:    media.Label,
+		Official: media.Official,
+	}
+	// 播放凭证随映射保留：丢了它，检测步与播放会话取分型列表/分片时无
+	// Cookie 可附，被防盗链 CDN 判 403 MissingKey（剧果实测复现）。
+	if media.Credentials != nil {
+		credentials := &providerMediaCredentials{
+			cookie:            media.Credentials.Cookie,
+			origin:            media.Credentials.Origin,
+			referer:           media.Credentials.Referer,
+			userAgent:         media.Credentials.UserAgent,
+			omitFetchMetadata: media.Credentials.OmitFetchMetadata,
+		}
+		if media.Credentials.ExpiresMs > 0 {
+			credentials.expires = time.UnixMilli(media.Credentials.ExpiresMs)
+		}
+		converted.credentials = credentials
 	}
 	for _, variant := range media.Variants {
 		converted.Variants = append(converted.Variants, providerMediaFromResolved(variant))
@@ -88,10 +129,19 @@ func (d *Downloader) resolveDuanjuMedia(ctx context.Context, task Task) (provide
 	// 独立包站源自带播放解析（provider.MediaResolver），优先走注册表。
 	if resolver, ok := duanjuSourceFor(d, source).(provider.MediaResolver); ok {
 		media, err := resolver.ResolveMedia(ctx, d.host(), task)
-		if err != nil {
-			return providerMedia{}, err
+		if err == nil {
+			return providerMediaFromResolved(media), nil
 		}
-		return providerMediaFromResolved(media), nil
+		// 模块协议地址（huangju-play:// 等非 HTTP 直链）只有模块自己能解；
+		// 分集又没有网页页地址时，内置「详情刷新 + 播放页解析」兜底拿到的
+		// 仍是协议地址，必然落到「未返回有效播放地址」的误导文案，还会掩盖
+		// 模块真实报错。这种情况直接透传模块错误，站源检测才能看到真实原因。
+		if !isProviderHTTPMediaURL(strings.TrimSpace(task.Chapter.VideoURL)) &&
+			strings.TrimSpace(task.Chapter.PageURL) == "" {
+			return providerMedia{}, fmt.Errorf("%s模块取流失败: %w", duanjuSourceName(source), err)
+		}
+		// 模块取流失败（只覆盖部分线路 / 站点改版）时继续走下面的内置
+		// 「详情刷新 + 播放页解析」兜底，不要直接判死整条播放。
 	}
 	name := duanjuSourceName(source)
 	base := d.duanjuBaseURL(source)
@@ -159,8 +209,6 @@ func (d *Downloader) duanjuSourceProbe(ctx context.Context, source string) (stri
 }
 
 func duanjuFirstCategory(source string) string {
-	if static, found := duanjuStaticCategories[canonicalProviderSource(source)]; found && len(static) > 0 {
-		return static[0].ID
-	}
-	return ""
+	// 已切 Rust（portapi-duanju-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDuanju.PortDuanjuFirstCategory(source)
 }

@@ -1,0 +1,61 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_runtime.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-runtime-hosts-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortSanitizeProviderHosts",
+      "file": "core/portapi_runtime_hosts.go",
+      "line": 12,
+      "params": [
+        {
+          "name": "tableJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[string, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, bool)",
+      "prototype": "func PortSanitizeProviderHosts(tableJSON string) (string, bool)"
+    },
+    {
+      "name": "PortNativeResolveCacheKey",
+      "file": "core/portapi_runtime_hosts.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "taskJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "quality",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeResolveCacheKey(taskJSON string, quality int) string"
+    }
+  ]
+}

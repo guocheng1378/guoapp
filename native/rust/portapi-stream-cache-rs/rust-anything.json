@@ -1,0 +1,96 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_stream_cache.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-stream-cache-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortNativeCacheableAsset",
+      "file": "core/portapi_stream_cache.go",
+      "line": 6,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]byte"
+        },
+        {
+          "name": "contentType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeCacheableAsset(data []byte, contentType string, address string) bool"
+    },
+    {
+      "name": "PortNativeCacheTotal",
+      "file": "core/portapi_stream_cache.go",
+      "line": 11,
+      "params": [
+        {
+          "name": "contentRange",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "contentLength",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortNativeCacheTotal(contentRange string, contentLength int64) int64"
+    },
+    {
+      "name": "PortParseNativeRange",
+      "file": "core/portapi_stream_cache.go",
+      "line": 19,
+      "params": [
+        {
+          "name": "header",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[int, int, boolean, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64, int64, bool, bool)",
+      "prototype": "func PortParseNativeRange(header string) (int64, int64, bool, bool)"
+    }
+  ]
+}

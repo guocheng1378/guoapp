@@ -1,0 +1,61 @@
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "VIDEO/MP4", "http://h/a.MP4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.Mp4?x=1"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4#frag"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4/"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/dir.x/a"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "application/vnd.apple.mpegurl", "http://h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mpegurl"]}
+{"fn": "PortNativeCacheableAsset", "args": [[1, 2, 3], "video/mp4", "http://h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[0], "video/mp4", "http://h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/%zz"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a\n.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/视频.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "//h/a.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4?u=http://x/b.mp4"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4x"]}
+{"fn": "PortNativeCacheableAsset", "args": [[], "video/mp4", "http://h/a.mp4."]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-99/200", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 5-4/200", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-99/0", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["", 0]}
+{"fn": "PortNativeCacheTotal", "args": ["", -5]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-0/0", 0]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-99", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-99/abc", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-99/9223372036854775807", 50]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 0-9223372036854775807/9223372036854775807", 0]}
+{"fn": "PortNativeCacheTotal", "args": ["bytes 9223372036854775807-9223372036854775807/9223372036854775807", 0]}
+{"fn": "PortParseNativeRange", "args": [""]}
+{"fn": "PortParseNativeRange", "args": ["   "]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-0"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=5-4"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=-5"]}
+{"fn": "PortParseNativeRange", "args": ["bytes="]}
+{"fn": "PortParseNativeRange", "args": ["bytes=5"]}
+{"fn": "PortParseNativeRange", "args": ["bytes= 5 - 10 "]}
+{"fn": "PortParseNativeRange", "args": ["BYTES=0-99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-99,0-99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=9223372036854775807-9223372036854775807"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=9223372036854775808-0"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-9223372036854775808"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=-0-5"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=+5-10"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=5-+10"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=5-1 0"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-0099"]}
+{"fn": "PortParseNativeRange", "args": [" bytes=0-99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-99\n"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=-"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=--"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0- 99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0\t-\t99"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-99 extra"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-99-100"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-"]}
+{"fn": "PortParseNativeRange", "args": ["bytes=0-  "]}

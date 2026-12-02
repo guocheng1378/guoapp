@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/media_cenc.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-cenc-rs",
+  "exports": [
+    {
+      "name": "PortCencLayout",
+      "file": "core/portapi_cenc.go",
+      "line": 30,
+      "params": [
+        {
+          "name": "moovHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "start",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        },
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        },
+        {
+          "name": "keyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortCencLayout(moovHex string, start, total int64, keyHex string) (string, error)"
+    },
+    {
+      "name": "PortCencApply",
+      "file": "core/portapi_cenc.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "layoutJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "offset",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        },
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortCencApply(layoutJSON string, offset int64, dataHex string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

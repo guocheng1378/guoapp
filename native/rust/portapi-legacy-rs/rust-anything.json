@@ -1,0 +1,215 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_legacy.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-legacy-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortLegacyTabListUnmarshal",
+      "file": "core/portapi_legacy.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyTabListUnmarshal(raw string) string"
+    },
+    {
+      "name": "PortLegacyAPIHashEnabled",
+      "file": "core/portapi_legacy.go",
+      "line": 29,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "bool",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortLegacyAPIHashEnabled(raw string) bool"
+    },
+    {
+      "name": "PortLegacyDetailUnmarshal",
+      "file": "core/portapi_legacy.go",
+      "line": 36,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyDetailUnmarshal(body string) string"
+    },
+    {
+      "name": "PortLegacyPkcs7Pad",
+      "file": "core/portapi_legacy.go",
+      "line": 52,
+      "params": [
+        {
+          "name": "srcB64",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "blockSize",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyPkcs7Pad(srcB64 string, blockSize int) string"
+    },
+    {
+      "name": "PortLegacyPkcs7Unpad",
+      "file": "core/portapi_legacy.go",
+      "line": 71,
+      "params": [
+        {
+          "name": "srcB64",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "blockSize",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyPkcs7Unpad(srcB64 string, blockSize int) string"
+    },
+    {
+      "name": "PortLegacyEncryptParam",
+      "file": "core/portapi_legacy.go",
+      "line": 89,
+      "params": [
+        {
+          "name": "obj",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "iv",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyEncryptParam(obj, key, iv string) string"
+    },
+    {
+      "name": "PortLegacySHA256",
+      "file": "core/portapi_legacy.go",
+      "line": 108,
+      "params": [
+        {
+          "name": "data",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacySHA256(data string) string"
+    },
+    {
+      "name": "PortLegacyDecryptResponse",
+      "file": "core/portapi_legacy.go",
+      "line": 115,
+      "params": [
+        {
+          "name": "dataStr",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "interfaceKey",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLegacyDecryptResponse(dataStr, interfaceKey string) string"
+    }
+  ]
+}

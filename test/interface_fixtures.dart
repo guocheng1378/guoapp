@@ -4,6 +4,11 @@ import 'package:duanju_app/models.dart';
 
 import 'fixtures.dart';
 
+/// 全源开关：与上游 test/support/source_fixture.dart 同口径，按 ONLY_HONGGUO
+/// 编译期变量取反。integration_test/interface_test.dart 依赖此常量分流
+/// 全源/单源断言；夹具同时备有黄豆（受限）与红果，两个分支均可跑。
+const allSourcesEnabled = !bool.fromEnvironment('ONLY_HONGGUO');
+
 class InterfaceRepository extends FixtureRepository {
   Completer<CatalogPage>? pendingCatalog;
   final commands = <String>[];

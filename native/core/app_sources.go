@@ -31,6 +31,10 @@ type nativeSourceRecord struct {
 	MetadataChecked map[string]time.Time `json:"metadataChecked,omitempty"`
 	MetadataRetryAt map[string]time.Time `json:"metadataRetryAt,omitempty"`
 	MetadataCursor  string               `json:"metadataCursor,omitempty"`
+	// CatalogFailures 是目录类任务连续失败次数，达到 staleSourceFailures 即标记失联。
+	CatalogFailures int `json:"catalogFailures,omitempty"`
+	// Stale 表示站点已连续多次目录失败，列表中沉底显示但不隐藏不删除。
+	Stale bool `json:"stale,omitempty"`
 }
 
 type nativeSourceStatus struct {
@@ -52,6 +56,8 @@ type nativeSourceStatus struct {
 	FinishedAt   time.Time           `json:"finishedAt"`
 	RetryAt      time.Time           `json:"retryAt"`
 	Health       *nativeSourceHealth `json:"health,omitempty"`
+	// Stale 透传站源失联标记，供 UI 沉底排序与角标展示。
+	Stale bool `json:"stale,omitempty"`
 }
 
 func (engine *nativeEngine) lockSourceCatalog(ctx context.Context, source string) (func(), error) {
@@ -124,12 +130,46 @@ func (engine *nativeEngine) saveSourceRecordsLocked() error {
 
 func (engine *nativeEngine) sourceStatus(source string) nativeSourceStatus {
 	source = canonicalProviderSource(source)
+	engine.ensureLoaded()
 	engine.mu.Lock()
 	defer engine.mu.Unlock()
 	return engine.sourceStatusLocked(source)
 }
 
+// sourceTaskWatchdog 是站源任务「仍在运行」的最长容忍时间：任务 ctx 只有
+// 3 分钟，超过说明 goroutine 卡在不感知取消的环节（如模块调用锁），
+// 记录会永远停在「检测中」。状态查询时惰性收尾：取消任务、释放占位并
+// 把记录判成超时失败，用户可以重试而不是永久转圈。
+const sourceTaskWatchdog = 4 * time.Minute
+
+func (engine *nativeEngine) sweepStuckSourceTasksLocked(now time.Time) {
+	for source, task := range engine.sourceTasks {
+		record := engine.sourceRecords[source]
+		if task == nil || !record.Running || now.Sub(record.StartedAt) < sourceTaskWatchdog {
+			continue
+		}
+		task.cancel()
+		delete(engine.sourceTasks, source)
+		record.Running = false
+		record.FinishedAt = now
+		record.Error = "任务内部卡住，已强制放弃；可重试"
+		record.Stage = "已超时"
+		if record.Health != nil && record.Health.State == "checking" {
+			record.Health.State = "failed"
+			record.Health.CheckedAt = now
+			record.Health.Steps = append(record.Health.Steps, nativeHealthStep{
+				Name: "看门狗", State: "failed",
+				Message:   "检测内部卡住，已强制放弃（超过 4 分钟无进展）",
+				ElapsedMS: now.Sub(record.StartedAt).Milliseconds(),
+			})
+		}
+		engine.sourceRecords[source] = record
+		engine.saveSourceRecordsLocked()
+	}
+}
+
 func (engine *nativeEngine) sourceStatusLocked(source string) nativeSourceStatus {
+	engine.sweepStuckSourceTasksLocked(time.Now())
 	record := engine.sourceRecords[source]
 	state, found := engine.catalogStates[source]
 	warning := engine.storageWarningLocked()
@@ -149,7 +189,8 @@ func (engine *nativeEngine) sourceStatusLocked(source string) nativeSourceStatus
 		UpdatedAt: state.UpdatedAt, Operation: record.Operation, Running: record.Running, Stage: stage,
 		Completed: record.Completed, Total: record.Total, Added: record.Added, Error: record.Error,
 		StorageError: warning,
-		StartedAt:    record.StartedAt, FinishedAt: record.FinishedAt, RetryAt: record.RetryAt, Health: record.Health}
+		StartedAt:    record.StartedAt, FinishedAt: record.FinishedAt, RetryAt: record.RetryAt, Health: record.Health,
+		Stale: record.Stale}
 }
 
 func (engine *nativeEngine) changeSourceRecord(source string, change func(*nativeSourceRecord)) {
@@ -166,11 +207,12 @@ func (engine *nativeEngine) changeSourceRecord(source string, change func(*nativ
 
 func (engine *nativeEngine) startSourceTask(source, operation string, drama nativeDrama) (nativeSourceStatus, error) {
 	source = canonicalProviderSource(source)
+	engine.ensureLoaded()
 	if !nativeSourceAvailable(source) {
 		return nativeSourceStatus{}, errNativeBuildSource
 	}
 	switch operation {
-	case "update", "more", "metadata", "vipMetadata", "check", "checkCatalog", "retrySave":
+	case "update", "more", "metadata", "vipMetadata", "check", "checkCatalog", "retrySave", "clearCache":
 	default:
 		return nativeSourceStatus{}, errors.New("无效的站源操作")
 	}
@@ -182,6 +224,9 @@ func (engine *nativeEngine) startSourceTask(source, operation string, drama nati
 	}
 	if operation == "retrySave" {
 		return engine.retrySourceSave(source), nil
+	}
+	if operation == "clearCache" {
+		return engine.clearSourceCache(source), nil
 	}
 	engine.mu.Lock()
 	if engine.sourceTasks == nil {
@@ -215,6 +260,36 @@ func (engine *nativeEngine) startSourceTask(source, operation string, drama nati
 	return status, nil
 }
 
+// clearSourceCache 清空模块站源的共享缓存（登录会话等）：站源管理页
+// 「清空缓存」入口，同步完成不进任务队列。非模块源没有共享缓存落盘，
+// 返回提示性状态；黄果旧版清空后下次使用会重新注册设备（4007 限频风险
+// 由调用方文案提示）。
+func (engine *nativeEngine) clearSourceCache(source string) nativeSourceStatus {
+	engine.mu.Lock()
+	cleared := false
+	if engine.downloader != nil {
+		cleared = engine.downloader.ClearModuleCache(source)
+	}
+	record := engine.sourceRecords[source]
+	record.Operation, record.Running = "clearCache", false
+	record.Completed, record.Total, record.Added = 0, 0, 0
+	record.FinishedAt = time.Now()
+	if cleared {
+		record.Stage = "缓存已清空，下次使用会重新登录"
+	} else {
+		record.Stage = "该站源没有可清的缓存"
+	}
+	engine.sourceRecords[source] = record
+	engine.mu.Unlock()
+	// 站源管理页的「缓存 N 部」读的是 engine.catalogs 里的目录快照，只清
+	// 模块共享缓存数字不会动；这里把目录缓存一并失效，下次进页重新联网。
+	// invalidateSourceCatalog 内部自己拿 engine.mu，必须先解锁再调用，否则死锁。
+	engine.invalidateSourceCatalog(source)
+	engine.mu.Lock()
+	defer engine.mu.Unlock()
+	return engine.sourceStatusLocked(source)
+}
+
 func (engine *nativeEngine) cancelSourceTask(source string) nativeSourceStatus {
 	source = canonicalProviderSource(source)
 	engine.mu.Lock()
@@ -242,7 +317,9 @@ func (engine *nativeEngine) runSourceTask(ctx context.Context, source, operation
 		record.Running, record.FinishedAt = false, time.Now()
 		record.Stage = "已完成"
 		if err != nil {
-			record.Stage, record.Error = "未完成", publicError(err).Error()
+			// 「最近一次播放/解析失败」同样直接展示：底层网络报错翻译成中文，
+			// 与检测详情的口径保持一致。
+			record.Stage, record.Error = "未完成", friendlyErrorText(err)
 			var persistence *nativePersistenceError
 			if errors.As(err, &persistence) {
 				record.NeedsSave, record.Error = engine.catalogSaveError != nil, ""
@@ -262,6 +339,7 @@ func (engine *nativeEngine) runSourceTask(ctx context.Context, source, operation
 				record.RetryAt = backoff.until
 			}
 		}
+		engine.trackSourceReachabilityLocked(source, operation, err)
 		engine.sourceRecords[source] = record
 		engine.saveSourceRecordsLocked()
 	}()
@@ -271,6 +349,34 @@ func (engine *nativeEngine) runSourceTask(ctx context.Context, source, operation
 		ctx = context.WithValue(ctx, backgroundCatalogKey{}, true)
 		err = engine.updateSource(ctx, source, operation)
 	}
+}
+
+// staleSourceFailures 是把站源判成「失联」的连续失败次数阈值：目录连续
+// 3 次拉取失败（更新/加载更多/仅检测目录）即标记，成功一次即解除。
+const staleSourceFailures = 3
+
+// trackSourceReachabilityLocked 维护站源的失联标记：目录类任务失败递增
+// 计数、成功清零并解除标记；失联站源在站源列表里沉底显示，不隐藏不删除
+// （站点可能复活）。调用方需持有 engine.mu。
+func (engine *nativeEngine) trackSourceReachabilityLocked(source, operation string, taskErr error) {
+	record := engine.sourceRecords[source]
+	switch {
+	case taskErr == nil:
+		// 成功即恢复：清零计数、解除失联标记。
+		if record.CatalogFailures != 0 || record.Stale {
+			record.CatalogFailures, record.Stale = 0, false
+		}
+	// 仅目录类任务参与计数；补资料/取消/存储类失败不反映站点活性。
+	case operation == "update" || operation == "more" || operation == "checkCatalog":
+		if errors.Is(taskErr, context.Canceled) {
+			return
+		}
+		record.CatalogFailures++
+		if record.CatalogFailures >= staleSourceFailures {
+			record.Stale = true
+		}
+	}
+	engine.sourceRecords[source] = record
 }
 
 func (engine *nativeEngine) updateSource(ctx context.Context, source, operation string) error {

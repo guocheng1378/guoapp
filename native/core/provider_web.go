@@ -16,6 +16,15 @@ import (
 type providerTextUserAgentKey struct{}
 type providerTextNoCacheKey struct{}
 
+// providerTextCookieKey 给单次站源请求附加 Cookie（黑桃播放器页的年龄确认门
+// 只认 heitao_age_confirmed=1，否则返回无播放配置的确认页）。
+type providerTextCookieKey struct{}
+
+// providerTextHeadersKey 让调用方（XBPQ 自定义源的 头部集合/播放请求头）给页面
+// 抓取附加自定义请求头。抓取侧只会 Set 这些键，不会清掉内置的 UA / Referer /
+// Accept-Language，因此同名键由这里覆盖。
+type providerTextHeadersKey struct{}
+
 var webProviderNumericID = regexp.MustCompile(`^[1-9][0-9]{0,17}$`)
 
 func webProviderInteger(value any, maximum int) (int, bool) {
@@ -33,10 +42,6 @@ func providerHTMLClass(node *html.Node, name string) bool {
 
 func providerHTMLNodes(root *html.Node, match func(*html.Node) bool) []*html.Node {
 	return provider.HTMLNodes(root, match)
-}
-
-func providerHTMLFirstClass(root *html.Node, names ...string) *html.Node {
-	return provider.HTMLFirstClass(root, names...)
 }
 
 func providerHTMLText(root *html.Node) string {

@@ -14,14 +14,24 @@ import 'fixtures.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  // 黄豆/真果·鉴已改为 JS 模块分发（内置核心只剩红果，见 models.dart
+  // _coreGoValues）：测试环境模拟「模块已安装」，否则下方考察受限源开关
+  // 语义与恢复用户权限的用例无从下手。
+  SourceSite.registerModuleSites([
+    if (SourceSite.byId('dongpiandi') != null) SourceSite.byId('dongpiandi')!,
+    if (SourceSite.byId('huangdou') != null) SourceSite.byId('huangdou')!,
+  ]);
+  tearDownAll(() => SourceSite.registerModuleSites(const []));
   const red = FixtureRepository.free;
   const other = FixtureRepository.vip;
 
   test('edition sources exclude the retired DSD source', () async {
     SharedPreferences.setMockInitialValues({'source': 'huangdou'});
     final store = LocalStore(await SharedPreferences.getInstance());
-    expect(appSlug, allSourcesEnabled ? 'zhenguojian' : 'hongguojian');
-    expect(store.sources.length, allSourcesEnabled ? 20 : 1);
+    expect(appSlug, 'zhenguojian');
+    // 默认只启用红果 + 真果·鉴（真果·鉴由模块提供，上方已模拟安装），
+    // 两个变体默认可见数均为 2；黄豆是受限源，默认关、不计入。
+    expect(store.sources.length, 2);
     expect(
       SourceSite.values.any((source) => source.id == 'dsd'),
       isFalse,
@@ -48,16 +58,17 @@ void main() {
       ];
       SharedPreferences.setMockInitialValues({
         'source': 'huangdou',
-        // 黄豆为受限源，默认关；此用例考察「开关开着时」的收藏与历史语义。
+        // 黄豆为受限源，默认关；此用例考察「开关开着时」的收藏与历史语义
+        // （黄豆由模块提供，上方已模拟安装，两个变体行为一致）。
         'sourceSwitches': jsonEncode({'huangdou': true}),
         'favorites': jsonEncode([red.toJson(), other.toJson()]),
         'history': jsonEncode(history),
       });
       final store = LocalStore(await SharedPreferences.getInstance());
-      expect(store.favorites.length, allSourcesEnabled ? 2 : 1);
-      expect(store.history.length, allSourcesEnabled ? 2 : 1);
-      expect(store.isFavorite(other.id), allSourcesEnabled);
-      expect(store.watched(other.id) != null, allSourcesEnabled);
+      expect(store.favorites.length, 2);
+      expect(store.history.length, 2);
+      expect(store.isFavorite(other.id), isTrue);
+      expect(store.watched(other.id), isNotNull);
       await store.toggleFavorite(red);
       final backup = await store.exportBackup();
       final library =
@@ -68,11 +79,8 @@ void main() {
       expect(library['history'], hasLength(2));
       await store.importBackup(backup);
       expect(store.preferences.getString('source'), 'huangdou');
-      expect(store.history, hasLength(allSourcesEnabled ? 2 : 1));
-      expect(
-        store.favorites.map((drama) => drama.id),
-        allSourcesEnabled ? [other.id] : isEmpty,
-      );
+      expect(store.history, hasLength(2));
+      expect(store.favorites.map((drama) => drama.id), [other.id]);
       store.dispose();
     },
   );
@@ -106,9 +114,10 @@ void main() {
       expect(store.profile.admin, isFalse);
       expect(store.profile.sources, ['huangdou']);
       expect(store.canDownload, isFalse);
-      expect(store.source, allSourcesEnabled ? 'huangdou' : '');
+      // 黄豆由模块提供（上方已模拟安装），开关开启后两个变体都能落回它。
+      expect(store.source, 'huangdou');
       expect(store.allowsSource('hongguo'), isFalse);
-      expect(store.allowsSource('huangdou'), allSourcesEnabled);
+      expect(store.allowsSource('huangdou'), isTrue);
       store.dispose();
     },
   );

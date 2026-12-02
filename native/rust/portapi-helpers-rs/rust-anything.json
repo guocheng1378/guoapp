@@ -1,0 +1,593 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "provider/helpers.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-helpers-rs",
+  "exports": [
+    {
+      "name": "PortNativeText",
+      "file": "core/portapi_helpers.go",
+      "line": 17,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeText(valueJSON string) string"
+    },
+    {
+      "name": "PortFirstNonEmpty",
+      "file": "core/portapi_helpers.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFirstNonEmpty(values []string) string"
+    },
+    {
+      "name": "PortTruncate",
+      "file": "core/portapi_helpers.go",
+      "line": 29,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "n",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortTruncate(s string, n int) string"
+    },
+    {
+      "name": "PortRedactErrorString",
+      "file": "core/portapi_helpers.go",
+      "line": 32,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRedactErrorString(s string) string"
+    },
+    {
+      "name": "PortFindString",
+      "file": "core/portapi_helpers.go",
+      "line": 35,
+      "params": [
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFindString(nodeJSON string, keys []string) string"
+    },
+    {
+      "name": "PortFindInt",
+      "file": "core/portapi_helpers.go",
+      "line": 44,
+      "params": [
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortFindInt(nodeJSON string, keys []string) int"
+    },
+    {
+      "name": "PortParseNumber",
+      "file": "core/portapi_helpers.go",
+      "line": 53,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int, error)",
+      "prototype": "func PortParseNumber(value string) (int, error)"
+    },
+    {
+      "name": "PortFindMap",
+      "file": "core/portapi_helpers.go",
+      "line": 56,
+      "params": [
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFindMap(nodeJSON string, keys []string) string"
+    },
+    {
+      "name": "PortFindList",
+      "file": "core/portapi_helpers.go",
+      "line": 73,
+      "params": [
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFindList(nodeJSON string, keys []string) string"
+    },
+    {
+      "name": "PortMapList",
+      "file": "core/portapi_helpers.go",
+      "line": 90,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMapList(valueJSON string) string"
+    },
+    {
+      "name": "PortStringList",
+      "file": "core/portapi_helpers.go",
+      "line": 107,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]string)",
+      "prototype": "func PortStringList(valueJSON string) []string"
+    },
+    {
+      "name": "PortCoverAddress",
+      "file": "core/portapi_helpers.go",
+      "line": 116,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCoverAddress(valueJSON string, pageURL string) string"
+    },
+    {
+      "name": "PortCover",
+      "file": "core/portapi_helpers.go",
+      "line": 125,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCover(base string, nodeJSON string, keys []string) string"
+    },
+    {
+      "name": "PortReleaseStatus",
+      "file": "core/portapi_helpers.go",
+      "line": 134,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "current",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortReleaseStatus(raw string, total, current int) string"
+    },
+    {
+      "name": "PortPlainText",
+      "file": "core/portapi_helpers.go",
+      "line": 139,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortPlainText(raw string) string"
+    },
+    {
+      "name": "PortDramaID",
+      "file": "core/portapi_helpers.go",
+      "line": 142,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDramaID(source, sourceID string) string"
+    },
+    {
+      "name": "PortChapterID",
+      "file": "core/portapi_helpers.go",
+      "line": 145,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "chapterKey",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortChapterID(source, sourceID, chapterKey string) string"
+    },
+    {
+      "name": "PortFindBool",
+      "file": "core/portapi_helpers.go",
+      "line": 150,
+      "params": [
+        {
+          "name": "nodeJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keys",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortFindBool(nodeJSON string, keys []string) bool"
+    },
+    {
+      "name": "PortMD5",
+      "file": "core/portapi_helpers.go",
+      "line": 159,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMD5(value string) string"
+    },
+    {
+      "name": "PortViewsText",
+      "file": "core/portapi_helpers.go",
+      "line": 162,
+      "params": [
+        {
+          "name": "count",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortViewsText(count int) string"
+    },
+    {
+      "name": "PortIsNumericID",
+      "file": "core/portapi_helpers.go",
+      "line": 165,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortIsNumericID(value string) bool"
+    },
+    {
+      "name": "PortLooksLikeMedia",
+      "file": "core/portapi_helpers.go",
+      "line": 168,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortLooksLikeMedia(address string) bool"
+    },
+    {
+      "name": "PortHTTPMediaURL",
+      "file": "core/portapi_helpers.go",
+      "line": 171,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHTTPMediaURL(raw string) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

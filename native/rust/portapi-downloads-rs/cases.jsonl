@@ -1,0 +1,1318 @@
+{"args":["abc",100],"fn":"PortNativeDownloadID","ok":"ef0eba799a9fa8270851d27656e65e97"}
+{"args":[".leading",-1],"fn":"PortNativeDownloadID","ok":"4299fefa9c3803d9d5a7536195197508"}
+{"args":["tab\tseparated",0],"fn":"PortNativeDownloadID","ok":"ca86f2f52190d556880a8228b7001308"}
+{"args":["  padded  ",100],"fn":"PortNativeDownloadID","ok":"f6377172ed9ec3fd6e1fcaee2bee0df2"}
+{"args":["a😀b😀c",0],"fn":"PortNativeDownloadID","ok":"b29a3934fc8bb50a6bd70443f921a646"}
+{"args":["trailing.",-1],"fn":"PortNativeDownloadID","ok":"a31748d4a4c09314b7f1c1b5b11e63db"}
+{"args":["ΣΊΣΥΦΟΣ",100],"fn":"PortNativeDownloadID","ok":"0052cb6f541c59e47c5de9ccded896a5"}
+{"args":["a..b",42],"fn":"PortNativeDownloadID","ok":"26160dc912ee26df7593d4b1b4873bb7"}
+{"args":["a:b:c",-2147483648],"fn":"PortNativeDownloadID","ok":"8f9882a4a2618a942fcdd0cc78cea371"}
+{"args":["straße",2147483647],"fn":"PortNativeDownloadID","ok":"c72db70a374e20bbc43fab9d42b7d94c"}
+{"args":[":a😀b😀c",-100],"fn":"PortNativeDownloadID","ok":"8d03e55d5c112cf83984421fc9f5902d"}
+{"args":["éa",42],"fn":"PortNativeDownloadID","ok":"a0025e55e0d6f65b75d5311a6eb914d5"}
+{"args":["a:b:c",100],"fn":"PortNativeDownloadID","ok":"1794ee268a878aacb77cbf104157becc"}
+{"args":["tab\tseparatedHello World",0],"fn":"PortNativeDownloadID","ok":"855148178f9e3d9dfe8f6b87bf99384c"}
+{"args":["",100],"fn":"PortNativeDownloadID","ok":"140fd61778802b13c05c0f8fafcfe843"}
+{"args":[".leading",9223372036854775807],"fn":"PortNativeDownloadID","ok":"4eb7f2197e1c2eb134c76f71bd9f1865"}
+{"args":["Hello World",100],"fn":"PortNativeDownloadID","ok":"a33bf73327c3df60dab87a1da77e7c2b"}
+{"args":["Hello WorldHello World",2147483647],"fn":"PortNativeDownloadID","ok":"d2809c7154c563f578ec903753cd1ed9"}
+{"args":["trailing.",1],"fn":"PortNativeDownloadID","ok":"0af019c1ddb8dabe14f6f3b20b8a2860"}
+{"args":["İstanbul",-1],"fn":"PortNativeDownloadID","ok":"b427a0d031899763fee0af2f15d32b97"}
+{"args":["a😀b😀c",2147483647],"fn":"PortNativeDownloadID","ok":"ca98a082438c53e58af37fb46e2d75a9"}
+{"args":["a:b:c",2147483647],"fn":"PortNativeDownloadID","ok":"c05abd90cc93ce6274e152edb4ba8a95"}
+{"args":["a😀b😀c",2],"fn":"PortNativeDownloadID","ok":"afd82ef11f630175c11475bc75da4780"}
+{"args":["ab{name} has {count} items",-2147483648],"fn":"PortNativeDownloadID","ok":"cb2e218281e5919621662383d38a8bae"}
+{"args":["ünïcödétrailing.",-2147483648],"fn":"PortNativeDownloadID","ok":"445508a700b91b2254d15dad0dd0c302"}
+{"args":["İstanbul",2],"fn":"PortNativeDownloadID","ok":"0ac6d6b26e3dd0e15cce94f8d1cc8c15"}
+{"args":["ΣΊΣΥΦΟΣHELLO",100],"fn":"PortNativeDownloadID","ok":"503ec0708863315e3be27779d00eafc5"}
+{"args":["hello",0],"fn":"PortNativeDownloadID","ok":"b14460b06ce868c31ca1296086cdcca9"}
+{"args":["İstanbul",-2147483648],"fn":"PortNativeDownloadID","ok":"607804b14c0fac61fadfe03c0b0c1c74"}
+{"args":["straßesrc/a/b.ts",-100],"fn":"PortNativeDownloadID","ok":"230456cecc3c6957415a3230d86052fb"}
+{"args":["Hello Worldhello world",2147483647],"fn":"PortNativeDownloadID","ok":"a9d59d3b992f9613da28013040a9d1a6"}
+{"args":["trailing.",-100],"fn":"PortNativeDownloadID","ok":"9d2f5a86bb75da215a1955c861cc8de5"}
+{"args":["abc",42],"fn":"PortNativeDownloadID","ok":"38f3b08b5474bf29643d7e3fbd314454"}
+{"args":["hello world",1],"fn":"PortNativeDownloadID","ok":"a8aff50347ac83911602789b2ce3ec47"}
+{"args":["./x/**/*.json",2],"fn":"PortNativeDownloadID","ok":"cf50e566a4b46c0c2826619477bae0a3"}
+{"args":["İstanbulHello World",100],"fn":"PortNativeDownloadID","ok":"9e927a89a40314fe7b5df959d4cc4099"}
+{"args":["trailing.",2],"fn":"PortNativeDownloadID","ok":"99f3fa63da5b230f8448baee3be2e161"}
+{"args":["日本語のテキストsrc/a/b.ts",2],"fn":"PortNativeDownloadID","ok":"c28ece1cc5bb73425dbd9277f9f89f48"}
+{"args":["hello world",255],"fn":"PortNativeDownloadID","ok":"cf6aaa85da9b4a6ef1bf5356da6296f2"}
+{"args":["HELLO",9223372036854775807],"fn":"PortNativeDownloadID","ok":"8f94b87decef65b5d2d7ff6f2bc63c0b"}
+{"args":["./x/**/*.jsonline1\nline2",2],"fn":"PortNativeDownloadID","ok":"d96ec85e18711ef8346d2c670243047a"}
+{"args":["emoji 👍🏽 mix",-1],"fn":"PortNativeDownloadID","ok":"44dfd12f09bc984895459fc94ae56854"}
+{"args":[":",7],"fn":"PortNativeDownloadID","ok":"8e323a6d21f6c7ab1a2c2fc30f9b13b9"}
+{"args":["HELLO",1],"fn":"PortNativeDownloadID","ok":"b9c5ccf34b676922455c8aa14c41a81b"}
+{"args":["😀",100],"fn":"PortNativeDownloadID","ok":"76d147a9aafc165f85e4e910db0091fa"}
+{"args":["hello",42],"fn":"PortNativeDownloadID","ok":"58a47569faaa042b1f1df381c94f6fe6"}
+{"args":["straße",2],"fn":"PortNativeDownloadID","ok":"7d25b1803b5311b029de98d6f117ee6d"}
+{"args":["emoji 👍🏽 mix",-100],"fn":"PortNativeDownloadID","ok":"ef6cdeef28cd57524d1c781f85e0d77e"}
+{"args":["tab\tseparated",100],"fn":"PortNativeDownloadID","ok":"254bfadd47e19ab5aaf378a1eefaf664"}
+{"args":["é",-1],"fn":"PortNativeDownloadID","ok":"3612f160896ca6c95eb5f7135c4b1967"}
+{"args":["a",2],"fn":"PortNativeDownloadID","ok":"ab111f21ecf8211a3f5696b688766c89"}
+{"args":["ΣΊΣΥΦΟΣ",42],"fn":"PortNativeDownloadID","ok":"04f1713dfb89829bf5f949c1c06367a5"}
+{"args":["hello",2147483647],"fn":"PortNativeDownloadID","ok":"1378222e0f8603f3fb30e16627e81065"}
+{"args":["é",9223372036854775807],"fn":"PortNativeDownloadID","ok":"35e97179efd7e5e3306f50f5043fdc02"}
+{"args":["Hello World",-1],"fn":"PortNativeDownloadID","ok":"e6cf69c5345cf4baac2b452113f740f2"}
+{"args":["日本語のテキスト",7],"fn":"PortNativeDownloadID","ok":"ff05b4a5f5009fe60ba37254e528d381"}
+{"args":["ünïcödé",9223372036854775807],"fn":"PortNativeDownloadID","ok":"8f57befaf60e407e9f175abb7b3730bd"}
+{"args":["straße",1],"fn":"PortNativeDownloadID","ok":"ec1fbef767288b705a2a5cbe7708fa50"}
+{"args":["  padded  ",42],"fn":"PortNativeDownloadID","ok":"52d363facbfe3409a0fee9de69259d1f"}
+{"args":["key_name-1日本語のテキスト",2],"fn":"PortNativeDownloadID","ok":"7e9d0c2debf81e35b44cf27a19478155"}
+{"args":["a..b",2],"fn":"PortNativeDownloadID","ok":"8e7f2e853b2d5f1e405e250b4a62368b"}
+{"args":["aba.b.c",9223372036854775807],"fn":"PortNativeDownloadID","ok":"44a547c6b6a4f347d2510c06fc9a982e"}
+{"args":["hello worldé",-100],"fn":"PortNativeDownloadID","ok":"ec83bad31d357ae267db4e9e78e962da"}
+{"args":["hello world",2147483647],"fn":"PortNativeDownloadID","ok":"be2807d8d9a7cd228777e4dcf3b1d5ae"}
+{"args":["straße",100],"fn":"PortNativeDownloadID","ok":"0cdc6e80fd97feab6a2286332efff6c1"}
+{"args":["trailing.",-2147483648],"fn":"PortNativeDownloadID","ok":"a8a0b3e0889eea3f67537f7853f8d994"}
+{"args":["﻿bom",-1],"fn":"PortNativeDownloadID","ok":"274325f23bd2a04f737082a3ae3d9ece"}
+{"args":["ns:key.path",7],"fn":"PortNativeDownloadID","ok":"55a2aec1c383a8307b0d7bbaafe94ab5"}
+{"args":["abc日本語のテキスト",-100],"fn":"PortNativeDownloadID","ok":"1b32e47efc54cbdc321fe53a369a9414"}
+{"args":["a",255],"fn":"PortNativeDownloadID","ok":"04d2ae61a41e33bb835fba3e610332f5"}
+{"args":["src/a/b.ts",9223372036854775807],"fn":"PortNativeDownloadID","ok":"22bcfbc9480abeaa5ffaf0e5d0d45792"}
+{"args":["a",9223372036854775807],"fn":"PortNativeDownloadID","ok":"7a668e069cf84355489dad54d088a8df"}
+{"args":["line1\nline2",7],"fn":"PortNativeDownloadID","ok":"9a79e6cb603e2a09d864ce3d58c25654"}
+{"args":["",0],"fn":"PortNativeDownloadID","ok":"db3426e878068d28d269b6c87172322c"}
+{"args":["日本語のテキストHELLO",9223372036854775807],"fn":"PortNativeDownloadID","ok":"21c80997aaf8088e8306010ee1eb4adb"}
+{"args":["HELLOa:b:c",-1],"fn":"PortNativeDownloadID","ok":"ca2babae109320f3227c5166ff15b7a7"}
+{"args":["a😀b😀c",-2147483648],"fn":"PortNativeDownloadID","ok":"eba71bcb0144cea63e47b9dd6d13345d"}
+{"args":["trailing.日本語のテキスト",-100],"fn":"PortNativeDownloadID","ok":"b867e0a57ce5191c8f663676870c7ded"}
+{"args":["emoji 👍🏽 mix  padded  ",-1],"fn":"PortNativeDownloadID","ok":"72ab0e34dd620dd39fc2d7d756c8c937"}
+{"args":["",-1],"fn":"PortNativeDownloadID","ok":"afa699ddf9e5207e978c71b708902673"}
+{"args":["hello world",9223372036854775807],"fn":"PortNativeDownloadID","ok":"3ea2c2655fdc67fdabf39db4fc5a4ed7"}
+{"args":["./x/**/*.json",1],"fn":"PortNativeDownloadID","ok":"c7d1a6c8f316a06c2cb90358412ab597"}
+{"args":["a..b",-100],"fn":"PortNativeDownloadID","ok":"8eb414e356ab2a79c6811bb0ff8de787"}
+{"args":["{name} has {count} items",-1],"fn":"PortNativeDownloadID","ok":"84bcc73dc1986d527687fab51791652b"}
+{"args":["tab\tseparateda.b.c",255],"fn":"PortNativeDownloadID","ok":"4d69010f798db288ae4721af5dcf0b63"}
+{"args":["Hello World",-100],"fn":"PortNativeDownloadID","ok":"2efce87d85886657f578ce2b98f13856"}
+{"args":["ünïcödéline1\nline2",0],"fn":"PortNativeDownloadID","ok":"a7a6f72a454aafde845e32adee505c4b"}
+{"args":["İstanbul",100],"fn":"PortNativeDownloadID","ok":"d30c32aedcf38b7f5c421956a34367bc"}
+{"args":["Hello World😀",7],"fn":"PortNativeDownloadID","ok":"fe1a6cd068e946b9a65da074a3ec5f07"}
+{"args":["abca.b.c",1],"fn":"PortNativeDownloadID","ok":"b61144d0f0b97d5684f4733f56716eb1"}
+{"args":["",42],"fn":"PortNativeDownloadID","ok":"12c76361ff32013c4b04017c1de5990b"}
+{"args":["emoji 👍🏽 mix",100],"fn":"PortNativeDownloadID","ok":"b9b8c9ce17c262f2a9dc061f8734a192"}
+{"args":["a..b",9223372036854775807],"fn":"PortNativeDownloadID","ok":"3aed0639a6c012e9bc174b8eea5839d1"}
+{"args":["ΣΊΣΥΦΟΣ  padded  ",255],"fn":"PortNativeDownloadID","ok":"a687b539b9fe8d09f640cff37ee87c34"}
+{"args":["{name} has {count} itemsabc",100],"fn":"PortNativeDownloadID","ok":"ad873e628abcdc23031637a246a0ac3d"}
+{"args":["hello world",42],"fn":"PortNativeDownloadID","ok":"f7f38e479053d1431bfbba7e11cbb402"}
+{"args":["hello worldhello world",-100],"fn":"PortNativeDownloadID","ok":"029a8af9e3abe19c3ded3d9b4e65e0bc"}
+{"args":["{name} has {count} items",1],"fn":"PortNativeDownloadID","ok":"63fea81ac3167d8db38c092def5028b7"}
+{"args":["é",255],"fn":"PortNativeDownloadID","ok":"6b7965fa2ac52ea6d467f0c30842e7b1"}
+{"args":["ab",9223372036854775807],"fn":"PortNativeDownloadID","ok":"b3e8f2018f7f1a0f4b896d99278a3af7"}
+{"args":[".leading",-100],"fn":"PortNativeDownloadID","ok":"c981aaac5dc6e124bfd5485cbab60751"}
+{"args":["{name} has {count} items",42],"fn":"PortNativeDownloadID","ok":"7eb56df64a35486d2b455e4cb1132d2b"}
+{"args":["ns:key.path",9223372036854775807],"fn":"PortNativeDownloadID","ok":"38234f4b61d601ff199bf5097b755b76"}
+{"args":["ns:key.path",2147483647],"fn":"PortNativeDownloadID","ok":"2f12422fbbc062e14a25990125f120ec"}
+{"args":["  padded  ",-2147483648],"fn":"PortNativeDownloadID","ok":"d4d54cbb0a4e0fa9429286cfb0f401e9"}
+{"args":["😀",-2147483648],"fn":"PortNativeDownloadID","ok":"1f8aa29c09577cf23eff890226a924e3"}
+{"args":["hellosrc/a/b.ts",2],"fn":"PortNativeDownloadID","ok":"43f1a76701f022f3bd111cc44d37766d"}
+{"args":["﻿bom",42],"fn":"PortNativeDownloadID","ok":"fee5c02b19f9ef18fe508eaf774d8e2b"}
+{"args":["line1\nline2",100],"fn":"PortNativeDownloadID","ok":"8d36786a422f4b19343ec3702d128aae"}
+{"args":["ünïcödé",-2147483648],"fn":"PortNativeDownloadID","ok":"2de4d9599554f18569af9a5bd3a3eee4"}
+{"args":["",9223372036854775807],"fn":"PortNativeDownloadID","ok":"ed62ddddc5c509ed0586e6efad066b09"}
+{"args":["é",7],"fn":"PortNativeDownloadID","ok":"2b37ecc5bbdf56b3ff41e7ed4dc0c76d"}
+{"args":["﻿bom",1],"fn":"PortNativeDownloadID","ok":"6696d979e1d435a4499fa9358a315efb"}
+{"args":["src/a/b.ts",1],"fn":"PortNativeDownloadID","ok":"62b6ef4be0a836ac3376ecf04dfa459b"}
+{"args":["HELLO",-100],"fn":"PortNativeDownloadID","ok":"c954abb8b77fe45eee6ee602ce966943"}
+{"args":["hello world",7],"fn":"PortNativeDownloadID","ok":"6ba4f6ba6fdc2dda269ea7bca1582491"}
+{"args":[":",2147483647],"fn":"PortNativeDownloadID","ok":"a80934b4f58874ab9c51894f7bb67b71"}
+{"args":["é",1],"fn":"PortNativeDownloadID","ok":"63799db2ff20c907c158e95fac46c6d3"}
+{"args":["ΣΊΣΥΦΟΣ",255],"fn":"PortNativeDownloadID","ok":"6bd9e8477a5925c6c308cc637fa0e536"}
+{"args":["key_name-1",-100],"fn":"PortNativeDownloadID","ok":"e56e4e62ac6f47d87ca94978147e46c8"}
+{"args":["  padded  ",-100],"fn":"PortNativeDownloadID","ok":"446b20e2b6978f335f7ee21148866988"}
+{"args":["﻿bom",9223372036854775807],"fn":"PortNativeDownloadID","ok":"2852cb42de4e0173e207b5af6cef3e7a"}
+{"args":["{name} has {count} items",9223372036854775807],"fn":"PortNativeDownloadID","ok":"d28542395f3675fa0cd9d6e5f51c20ef"}
+{"args":["é",100],"fn":"PortNativeDownloadID","ok":"ff01f41efd586351b2d94f2e2349234d"}
+{"args":["é",0],"fn":"PortNativeDownloadID","ok":"a466d41d9da411d584c529cd0971b9d9"}
+{"args":["straße",-2147483648],"fn":"PortNativeDownloadID","ok":"a112f210a11923558c82dbbcaa3594eb"}
+{"args":["src/a/b.ts",7],"fn":"PortNativeDownloadID","ok":"b2e0ad462e0a64a156781861f10100db"}
+{"args":["key_name-1a..b",42],"fn":"PortNativeDownloadID","ok":"8a5f8137a8d6887ebf97b1f589d31d05"}
+{"args":["straße",42],"fn":"PortNativeDownloadID","ok":"ad55b351f902bfe9db54d19a896903fe"}
+{"args":["key_name-1",-1],"fn":"PortNativeDownloadID","ok":"e3068d7defe1acdb6aa5276ca2047367"}
+{"args":["a.b.c",7],"fn":"PortNativeDownloadID","ok":"c0cbb6740d41808012a6fc88d720db0d"}
+{"args":["a..b日本語のテキスト",42],"fn":"PortNativeDownloadID","ok":"ef44e3c2e5a04d2a5623749aa3e4a714"}
+{"args":["é",2],"fn":"PortNativeDownloadID","ok":"6b4e05eb8e96ff5a3d8f7e617e018655"}
+{"args":["trailing.a..b",-100],"fn":"PortNativeDownloadID","ok":"0ee9ecebdf281c034219699a990b86b5"}
+{"args":["ünïcödé./x/**/*.json",255],"fn":"PortNativeDownloadID","ok":"0cedd92509b863c83f4ae60c0045ac5c"}
+{"args":["ab",100],"fn":"PortNativeDownloadID","ok":"c8f0b8af5625367440ecd63092fb9744"}
+{"args":["ns:key.path",255],"fn":"PortNativeDownloadID","ok":"7f19bb632e102864da4d68215586ee1b"}
+{"args":["ünïcödéhello",1],"fn":"PortNativeDownloadID","ok":"2fee5e3702289549fe59f9e734671fb5"}
+{"args":["a:b:c",2],"fn":"PortNativeDownloadID","ok":"490f525a2dbeb420ed0a51f18dcb9942"}
+{"args":["  padded  ",2],"fn":"PortNativeDownloadID","ok":"2166857a507e5c864e2b265ce455a6fc"}
+{"args":["a",0],"fn":"PortNativeDownloadID","ok":"b0e8de8d4e6b1207f3869a7d8738f251"}
+{"args":["ns:key.path",-100],"fn":"PortNativeDownloadID","ok":"f73a321fe998239553a96ff8df6a9b73"}
+{"args":["﻿bom",0],"fn":"PortNativeDownloadID","ok":"57c19febb42102765de02aa5f85b668b"}
+{"args":["hello",-1],"fn":"PortNativeDownloadID","ok":"cc91eb0dad8446e365a6eaf82208c17c"}
+{"args":["a😀b😀c",7],"fn":"PortNativeDownloadID","ok":"8f5dad9019f1acf216faa49fa3bd6da8"}
+{"args":["HELLO",-2147483648],"fn":"PortNativeDownloadID","ok":"02cefe7023f41c7e294a6f1133755477"}
+{"args":["a.b.c",1],"fn":"PortNativeDownloadID","ok":"ed8ad8ed557119c89a8a85808db29be8"}
+{"args":["line1\nline2",0],"fn":"PortNativeDownloadID","ok":"58067eb4941375293d682bf5f099e649"}
+{"args":["trailing.",0],"fn":"PortNativeDownloadID","ok":"1058f8fba2437fa6fd694665c8bce875"}
+{"args":["a.b.c",9223372036854775807],"fn":"PortNativeDownloadID","ok":"649749b839d0f974300e71f88ea70b01"}
+{"args":["a.b.ctrailing.",42],"fn":"PortNativeDownloadID","ok":"0d2b1b250f5124d89b80f1121357a891"}
+{"args":["ns:key.path",1],"fn":"PortNativeDownloadID","ok":"9d6c114660f7d9bd6e5332d4ceedbf88"}
+{"args":["a",-1],"fn":"PortNativeDownloadID","ok":"3ee49a362db5b24b7542c05f463c5a17"}
+{"args":["  padded  ",-1],"fn":"PortNativeDownloadID","ok":"2c4100a68a248a02c48cc68b37c87cf9"}
+{"args":["key_name-1",2147483647],"fn":"PortNativeDownloadID","ok":"7802d35f328f6384fc3c0a5084218062"}
+{"args":["﻿bomİstanbul",-100],"fn":"PortNativeDownloadID","ok":"9d007f063828516ce93fc5e2f8939a9c"}
+{"args":["line1\nline2",-100],"fn":"PortNativeDownloadID","ok":"ca9113898eed8a7c6e9eae009294c78a"}
+{"args":[":",0],"fn":"PortNativeDownloadID","ok":"dca5c22b0e1c5fb9f9e4302fe50a8bb6"}
+{"args":["a:b:c",42],"fn":"PortNativeDownloadID","ok":"9989fe086b0617b88dd67674a4af5a5e"}
+{"args":["line1\nline2",255],"fn":"PortNativeDownloadID","ok":"5dd325b893183304f746efa7b39262a0"}
+{"args":["emoji 👍🏽 mix",2],"fn":"PortNativeDownloadID","ok":"7cf81bd135c191f509203d861c23833d"}
+{"args":["日本語のテキスト",1],"fn":"PortNativeDownloadID","ok":"1c272c1e6bc6fe80615b37f21b86d984"}
+{"args":["HELLO",255],"fn":"PortNativeDownloadID","ok":"968a058742ce857ec2885de3c551d36c"}
+{"args":["./x/**/*.json",7],"fn":"PortNativeDownloadID","ok":"fafdb7e221e3a632d9c41be848ac8e89"}
+{"args":["ΣΊΣΥΦΟΣ",0],"fn":"PortNativeDownloadID","ok":"66d9b305e2673be49eaa3d87c67a894c"}
+{"args":["😀",42],"fn":"PortNativeDownloadID","ok":"5de6f2f28321b971d4794bd4e090d698"}
+{"args":["HELLOhello world",9223372036854775807],"fn":"PortNativeDownloadID","ok":"cc4c29b0c87d1311056027f64fd70dc3"}
+{"args":["straße",7],"fn":"PortNativeDownloadID","ok":"041c40fa8fae70520928e81ea728a594"}
+{"args":["ans:key.path",-1],"fn":"PortNativeDownloadID","ok":"0d6a4df4cc29d9cf39ce17081a737e0e"}
+{"args":["helloünïcödé",255],"fn":"PortNativeDownloadID","ok":"a2fc951530c9d73bd4e8aa9f1ad79781"}
+{"args":["a😀b😀cns:key.path",2],"fn":"PortNativeDownloadID","ok":"0340528c24e994c48ba38d47b7aa8149"}
+{"args":["日本語のテキスト./x/**/*.json",42],"fn":"PortNativeDownloadID","ok":"b270f59fdcd8a59f63fefe7bc7b8734c"}
+{"args":[":",-2147483648],"fn":"PortNativeDownloadID","ok":"c0039beed3a5f97a0a46f146df3d2cb3"}
+{"args":["",255],"fn":"PortNativeDownloadID","ok":"299f3f20708171a9d52c5c3ae2906cbd"}
+{"args":["straße",-100],"fn":"PortNativeDownloadID","ok":"5b380fb9d60b423e713c0d7b83189c0b"}
+{"args":["ns:key.path",42],"fn":"PortNativeDownloadID","ok":"29925e6579e0c43a16f03dc1db2eea77"}
+{"args":["İstanbul",-100],"fn":"PortNativeDownloadID","ok":"48d541b38648c59732b7a6c24726f9fd"}
+{"args":["a.b.c",-1],"fn":"PortNativeDownloadID","ok":"3b0cfa3dcb3170c15562afa6acb29b43"}
+{"args":["./x/**/*.jsonHello World",7],"fn":"PortNativeDownloadID","ok":"5e7129d72b1261fdabeb65d162032a18"}
+{"args":["😀",7],"fn":"PortNativeDownloadID","ok":"d38f1d6e0ceeabaef3602f9ed55623f5"}
+{"args":["ns:key.patha:b:c",42],"fn":"PortNativeDownloadID","ok":"396cbc636f87d6bb0c2dedf2466d0b87"}
+{"args":["日本語のテキスト",9223372036854775807],"fn":"PortNativeDownloadID","ok":"265ef1c715f0172bcf1a239f546fd845"}
+{"args":["key_name-1",100],"fn":"PortNativeDownloadID","ok":"705ead33110ac680105764e4e855d244"}
+{"args":["a",1],"fn":"PortNativeDownloadID","ok":"05a9c569a185ac60f5511f9760bc3f1a"}
+{"args":["😀",2147483647],"fn":"PortNativeDownloadID","ok":"d65f4d8dcc840f35535149d8fd26a3d3"}
+{"args":["a:",0],"fn":"PortNativeDownloadID","ok":"d813ab06caed11f35f3ff86418c2f89d"}
+{"args":["﻿bom",-100],"fn":"PortNativeDownloadID","ok":"5aa29847befc742fe5ab00e4fc984106"}
+{"args":["  padded  abc",1],"fn":"PortNativeDownloadID","ok":"6157bb8bf76d63a956f21e7d86036c73"}
+{"args":[".leadingline1\nline2",1],"fn":"PortNativeDownloadID","ok":"42b4ef9bc714bf9a0729138c7b021739"}
+{"args":["ab",-2147483648],"fn":"PortNativeDownloadID","ok":"00f9b1bcbac661ebfcad024c348c3801"}
+{"args":["emoji 👍🏽 mix",-2147483648],"fn":"PortNativeDownloadID","ok":"af50b07d0f9c5b663d86ad72095af17c"}
+{"args":["a..b",100],"fn":"PortNativeDownloadID","ok":"b8dfd35251606dd215170a53de540205"}
+{"args":[".leading",7],"fn":"PortNativeDownloadID","ok":"b5decb4b75b6dd6fda9824f9b84d39b4"}
+{"args":["İstanbul",42],"fn":"PortNativeDownloadID","ok":"eb867ba231e1fe8e2b538147b7c8df9d"}
+{"args":["a:b:c",9223372036854775807],"fn":"PortNativeDownloadID","ok":"3c9c2f81ae15e2a6fedfee4bb9da1974"}
+{"args":["src/a/b.tsa😀b😀c",2147483647],"fn":"PortNativeDownloadID","ok":"0f13105a05facc301ad24af99441c446"}
+{"args":["a..bline1\nline2",42],"fn":"PortNativeDownloadID","ok":"5237c7f31322f83e363c2439db0ac7e4"}
+{"args":[":abc",1],"fn":"PortNativeDownloadID","ok":"e16d869b8114e44e52bf18a0a3204d7d"}
+{"args":["emoji 👍🏽 mix😀",0],"fn":"PortNativeDownloadID","ok":"703f0b4c3673b77d1855975e835ede7b"}
+{"args":["日本語のテキストabc",2],"fn":"PortNativeDownloadID","ok":"439a783f918f3a899ecaf33316b6a863"}
+{"args":[".leading",2],"fn":"PortNativeDownloadID","ok":"bf88163965735460aa0911548b8044e7"}
+{"args":["a:b:c",1],"fn":"PortNativeDownloadID","ok":"cb3defe32b0b03e89f2bd8f19041daa8"}
+{"args":["abc",7],"fn":"PortNativeDownloadID","ok":"d3fc7cdce52f63cda324f66528ebc7df"}
+{"args":["hello world  padded  ",100],"fn":"PortNativeDownloadID","ok":"04789f8f8beb5b8c43be30f4879e161d"}
+{"args":["abc",2],"fn":"PortNativeDownloadID","ok":"f19965ff65daf094e4e0e16d5a6715a4"}
+{"args":["helloHELLO",0],"fn":"PortNativeDownloadID","ok":"8a92e4da3029ee8b158ad713f90347f1"}
+{"args":["a..b",7],"fn":"PortNativeDownloadID","ok":"33f28d0411c088e5894b56723a6e5265"}
+{"args":["a😀b😀c",9223372036854775807],"fn":"PortNativeDownloadID","ok":"886710b28cb8695f10b616421f11c78b"}
+{"args":["Hello World",2],"fn":"PortNativeDownloadID","ok":"ec9de2828f3caf9672be0d329e1da79c"}
+{"args":["a..b{name} has {count} items",2],"fn":"PortNativeDownloadID","ok":"ccea2458df71b269063cc5311bd92fd4"}
+{"args":["key_name-1a😀b😀c",7],"fn":"PortNativeDownloadID","ok":"4124f3959cdb5383845c53d5f2c93d57"}
+{"args":["ünïcödé",42],"fn":"PortNativeDownloadID","ok":"5bee50adeac6334eb6603a446c7cdbf7"}
+{"args":["hello😀",-100],"fn":"PortNativeDownloadID","ok":"5b187774b64055dc4abc03e7c7929713"}
+{"args":["ns:key.patha",42],"fn":"PortNativeDownloadID","ok":"126e20d415bda72bf3ac6dd4454e9d24"}
+{"args":["abc",-1],"fn":"PortNativeDownloadID","ok":"2f1989699ee5e99b1ceedd066b3c5b7e"}
+{"args":["İstanbul",2147483647],"fn":"PortNativeDownloadID","ok":"8e57abf8eb8410dd54e2128a2c9c5eb8"}
+{"args":["a",-2147483648],"fn":"PortNativeDownloadID","ok":"94d78f5d0922022c92e88724aa3d054c"}
+{"args":["trailing.",100],"fn":"PortNativeDownloadID","ok":"8eda78a2fe9f0a3372eef67500eb85b3"}
+{"args":["trailing.",7],"fn":"PortNativeDownloadID","ok":"dd96e6aa533135d792cfc879bbdd5f90"}
+{"args":["straße",255],"fn":"PortNativeDownloadID","ok":"e6670e37b24c63194d63f48a912c95d3"}
+{"args":["﻿bom",7],"fn":"PortNativeDownloadID","ok":"08179ff34de5d334e84ca8207feee066"}
+{"args":["HELLO",0],"fn":"PortNativeDownloadID","ok":"3f38cdaa1cdec8d6e1482d0309c311df"}
+{"args":["aba😀b😀c",-1],"fn":"PortNativeDownloadID","ok":"f2ffd24548b8bd7a9108fc6a782aa3f5"}
+{"args":[".leading",-2147483648],"fn":"PortNativeDownloadID","ok":"4be3f88f65456bfddee9f56bd7181927"}
+{"args":["a..b",255],"fn":"PortNativeDownloadID","ok":"88ff7cfd8473ca06d0d77ba90cd3e05d"}
+{"args":["hello worldΣΊΣΥΦΟΣ",-2147483648],"fn":"PortNativeDownloadID","ok":"2a041ab812707f8e785409c238fe6f52"}
+{"args":["Hello World  padded  ",7],"fn":"PortNativeDownloadID","ok":"bc910e55bbf552b0ca6f36127617678f"}
+{"args":["a./x/**/*.json",9223372036854775807],"fn":"PortNativeDownloadID","ok":"42fb982319fcd5f84ac55b03c10eaaeb"}
+{"args":["é",42],"fn":"PortNativeDownloadID","ok":"2c5ec0dae1e89843c8d1c7c00fb984b5"}
+{"args":["HELLO",2147483647],"fn":"PortNativeDownloadID","ok":"b32a5c6a97aafa401a234c6e7acd3181"}
+{"args":["hello",7],"fn":"PortNativeDownloadID","ok":"eb6c9827bc3e2ad0f669e9aa372ad2a0"}
+{"args":["abünïcödé",-2147483648],"fn":"PortNativeDownloadID","ok":"2654762917a7dca753b4e18e74294ea3"}
+{"args":["a.b.c",255],"fn":"PortNativeDownloadID","ok":"4fe25f2578ab45f37b46e47b50d0d503"}
+{"args":["{name} has {count} items",100],"fn":"PortNativeDownloadID","ok":"de85bf34667d3ea86f9c6112c1ba1eac"}
+{"args":["ΣΊΣΥΦΟΣ",7],"fn":"PortNativeDownloadID","ok":"b68fb4e95d5a0c87654545cbc0bc6f96"}
+{"args":["key_name-1",7],"fn":"PortNativeDownloadID","ok":"5d799a9678eda97c9495a48411a9b740"}
+{"args":["ab",0],"fn":"PortNativeDownloadID","ok":"cc4ea91d79d5357f170fa1fc7d6ca1c8"}
+{"args":[".leadingstraße",-1],"fn":"PortNativeDownloadID","ok":"488b5bb0d309a3948613d6aac14e97bc"}
+{"args":["abc",255],"fn":"PortNativeDownloadID","ok":"6caffaffbfae2d2f2bb13789f65c5395"}
+{"args":["hello",2],"fn":"PortNativeDownloadID","ok":"adf4207a307fca934fce47afbbca1688"}
+{"args":["tab\tseparated",-2147483648],"fn":"PortNativeDownloadID","ok":"675070ec97acc6371fe88f8792987be8"}
+{"args":["İstanbula..b",42],"fn":"PortNativeDownloadID","ok":"44dd04896a3e53f69c0c5dbe070af8a3"}
+{"args":["日本語のテキスト",100],"fn":"PortNativeDownloadID","ok":"76ddc134c9b14cb6ea3a4c1f34749eea"}
+{"args":["a",42],"fn":"PortNativeDownloadID","ok":"98d93c949bbbf0875ac54cdebf7a9f61"}
+{"args":["{name} has {count} items",7],"fn":"PortNativeDownloadID","ok":"f04cd3e1d3ab3c7b14668ab4c7818437"}
+{"args":["ab",2147483647],"fn":"PortNativeDownloadID","ok":"3f2b6b2eff224fb837ea100decb296b6"}
+{"args":["abc日本語のテキスト",2147483647],"fn":"PortNativeDownloadID","ok":"7d0f7d4481ffcca2770d4d794392ecb0"}
+{"args":["src/a/b.ts",0],"fn":"PortNativeDownloadID","ok":"d552228e87fbcd65fabd32460388c57c"}
+{"args":["ΣΊΣΥΦΟΣ",-2147483648],"fn":"PortNativeDownloadID","ok":"473101bb88a2af548f2f684092965351"}
+{"args":["a.b.c",2147483647],"fn":"PortNativeDownloadID","ok":"4813444ea8a076a3e85563fb57fd94e1"}
+{"args":["tab\tseparatedab",42],"fn":"PortNativeDownloadID","ok":"300db7c08546baf0b11ad51a7de01613"}
+{"args":["{name} has {count} items",2],"fn":"PortNativeDownloadID","ok":"8c84f6a619b218f17c52d6267e27bf2e"}
+{"args":["﻿bom😀",9223372036854775807],"fn":"PortNativeDownloadID","ok":"63f1124fa6c7e712d19a9fa0ff32a973"}
+{"args":["a:b:c",-1],"fn":"PortNativeDownloadID","ok":"bc0dc7518f7507f9ebd8051f5feb1303"}
+{"args":["./x/**/*.json",-100],"fn":"PortNativeDownloadID","ok":"769875466fe97c077e24db1b9b2a9ba5"}
+{"args":["a:b:ca.b.c",1],"fn":"PortNativeDownloadID","ok":"84dc502c8ef3a3f0f0f7524cf238d086"}
+{"args":["helloHELLO",42],"fn":"PortNativeDownloadID","ok":"3b906d6f549f7ec4e3b99c682c215587"}
+{"args":[":",9223372036854775807],"fn":"PortNativeDownloadID","ok":"9ef7ec084c630fdb79471ee2241d2c07"}
+{"args":["hello world",-2147483648],"fn":"PortNativeDownloadID","ok":"097ad0e8b89295c9ddd118491db7b7ea"}
+{"args":["key_name-1",2],"fn":"PortNativeDownloadID","ok":"9d852fa208e7e102aeeabde297bcce32"}
+{"args":["hello world",2],"fn":"PortNativeDownloadID","ok":"3b06d979651fbba9468f5565a9ff8e9b"}
+{"args":["a..b",-2147483648],"fn":"PortNativeDownloadID","ok":"d07ec0e3b4cd1b7c0261ef8461a85bb4"}
+{"args":["{name} has {count} itemshello",7],"fn":"PortNativeDownloadID","ok":"49e4759560ff3ed4d9a289a74b4595a8"}
+{"args":["日本語のテキスト",-100],"fn":"PortNativeDownloadID","ok":"c8690b8a2ae5621183dfe06c3b07ae30"}
+{"args":["a:b:c",255],"fn":"PortNativeDownloadID","ok":"d89554316b515089a9a2831230212c47"}
+{"args":["./x/**/*.json",2147483647],"fn":"PortNativeDownloadID","ok":"e2506fc0fa05114cde230486490ee7de"}
+{"args":["a:b:cHello World",255],"fn":"PortNativeDownloadID","ok":"b00f01dc67b25fb1d716b8fd23cff276"}
+{"args":["line1\nline2",-2147483648],"fn":"PortNativeDownloadID","ok":"628b04c3fae129ddf8aa81f72014f555"}
+{"args":["a.b.c",100],"fn":"PortNativeDownloadID","ok":"4874e7f65c013f0ba5e8ec21643eb8c2"}
+{"args":["a.b.c{name} has {count} items",7],"fn":"PortNativeDownloadID","ok":"d2a4547d2f9902063396071d419059d8"}
+{"args":["日本語のテキスト",-1],"fn":"PortNativeDownloadID","ok":"602f01d7d7141009b2df7548d5951538"}
+{"args":["./x/**/*.jsonHELLO",0],"fn":"PortNativeDownloadID","ok":"7db93862ede6461854232c8c7bd7d8d0"}
+{"args":["tab\tseparated",-100],"fn":"PortNativeDownloadID","ok":"393f73a2fe8567760dfa08d6aacb6435"}
+{"args":["line1\nline2",9223372036854775807],"fn":"PortNativeDownloadID","ok":"38a6ea2e601b06347976e1d654bea717"}
+{"args":["ns:key.path",2],"fn":"PortNativeDownloadID","ok":"6da0f45187d335bbeee353c2c59b6bed"}
+{"args":["hello",-100],"fn":"PortNativeDownloadID","ok":"16fc6230c3060d069f7521f6699cb06b"}
+{"args":["a..bkey_name-1",2147483647],"fn":"PortNativeDownloadID","ok":"2b499e79362158752ae601e9498823c9"}
+{"args":["日本語のテキスト",2],"fn":"PortNativeDownloadID","ok":"c2455955508f641c53fc91ad8df34802"}
+{"args":["  padded  ",7],"fn":"PortNativeDownloadID","ok":"6440b51a691251054fead3ba54b8fee6"}
+{"args":["ab.leading",2],"fn":"PortNativeDownloadID","ok":"1dc902bba4a432686afa6dc04acc0e51"}
+{"args":["hello world",100],"fn":"PortNativeDownloadID","ok":"f15421200fd56b69900b0a8bb99e4971"}
+{"args":["key_name-1key_name-1",42],"fn":"PortNativeDownloadID","ok":"9b567be6ba10c78f0848250aee8fbde5"}
+{"args":["日本語のテキスト",255],"fn":"PortNativeDownloadID","ok":"6ecde3a6e4d204bfb88c13eacfb47742"}
+{"args":["a😀b😀c",-1],"fn":"PortNativeDownloadID","ok":"a8bc8368f136e1e8e851f592fe24fed1"}
+{"args":["trailing.src/a/b.ts",-2147483648],"fn":"PortNativeDownloadID","ok":"b7e4f8ed8e8497418850d782c55ea93e"}
+{"args":["key_name-1",0],"fn":"PortNativeDownloadID","ok":"a7131083c70f7d1b1d9d7c25f7c5f951"}
+{"args":["İstanbul日本語のテキスト",-1],"fn":"PortNativeDownloadID","ok":"77b3411c9f2e0fab430e8cfb4f7f3661"}
+{"args":["ünïcödé",255],"fn":"PortNativeDownloadID","ok":"aff7a598b0ee67b60110c2b7e5f1d7d1"}
+{"args":["日本語のテキスト日本語のテキスト",2],"fn":"PortNativeDownloadID","ok":"a0796bce26d0ed9499e2f3a6f1ec6929"}
+{"args":["a😀b😀c",-100],"fn":"PortNativeDownloadID","ok":"5f03d72a297ac9fba441c12fc209c672"}
+{"args":["a..ba😀b😀c",-1],"fn":"PortNativeDownloadID","ok":"ce37fbf894f0028d2097a88e8303da29"}
+{"args":["src/a/b.ts",100],"fn":"PortNativeDownloadID","ok":"95587765c44128f0d75e566ef190b6e2"}
+{"args":["日本語のテキストsrc/a/b.ts",255],"fn":"PortNativeDownloadID","ok":"887793adff50dd0c1b5b3e1f7a5a0775"}
+{"args":["hello world",-1],"fn":"PortNativeDownloadID","ok":"3c0126758c75bd8813318cb7d8bb1fa6"}
+{"args":["a:b:ca",9223372036854775807],"fn":"PortNativeDownloadID","ok":"68ed490febb26c0b3a7000e32cc0f8e3"}
+{"args":["日本語のテキスト.leading",2],"fn":"PortNativeDownloadID","ok":"01ebff0db34e352c4b1a2a3724af5eab"}
+{"args":[":a:b:c",-2147483648],"fn":"PortNativeDownloadID","ok":"9d46c16516d78cf70c84e847eb839852"}
+{"args":["src/a/b.ts",255],"fn":"PortNativeDownloadID","ok":"777c5847d50ae8f43535aa6eaa449e25"}
+{"args":["{name} has {count} items﻿bom",2],"fn":"PortNativeDownloadID","ok":"9dc19a0b71237b2237fcd798dc4c0c85"}
+{"args":["{name} has {count} itemsünïcödé",1],"fn":"PortNativeDownloadID","ok":"45b373cfed811b40348e1da39106b386"}
+{"args":["ΣΊΣΥΦΟΣ",2],"fn":"PortNativeDownloadID","ok":"1fa9825033589093456ef0cef5c175f1"}
+{"args":["  padded  ",2147483647],"fn":"PortNativeDownloadID","ok":"bb115584f211b9be0f6f3f11d2a46d36"}
+{"args":["Hello World:",255],"fn":"PortNativeDownloadID","ok":"c4c5478dd6a0f8623872f1bdd9fe33cc"}
+{"args":["{name} has {count} items  padded  ",-1],"fn":"PortNativeDownloadID","ok":"200ea9fba35fc31b622d90196e94b3f1"}
+{"args":["﻿bomhello world",-2147483648],"fn":"PortNativeDownloadID","ok":"5b255a099e834490e4616be1b055ca0c"}
+{"args":["{name} has {count} items",2147483647],"fn":"PortNativeDownloadID","ok":"bdb7408bf910f9d2e25680ae11c7eaa3"}
+{"args":["./x/**/*.json",-1],"fn":"PortNativeDownloadID","ok":"49047ca9b82bc589be75cc82b5135c0e"}
+{"args":["ab",-1],"fn":"PortNativeDownloadID","ok":"3c4bf6683a0bcc55b3d6613d756c87fc"}
+{"args":[".leadingé",0],"fn":"PortNativeDownloadID","ok":"01481488f434655231ff6153625cb9e2"}
+{"args":["ns:key.path  padded  ",-2147483648],"fn":"PortNativeDownloadID","ok":"6bee471691debb23363c53aae58de17c"}
+{"args":["tab\tseparatedabc",-100],"fn":"PortNativeDownloadID","ok":"747b7f31a47bdf91bab86118cbcae99e"}
+{"args":["Hello World",255],"fn":"PortNativeDownloadID","ok":"54cdb5b0f4aefb66649d7a17d38942cc"}
+{"args":["ns:key.path",100],"fn":"PortNativeDownloadID","ok":"5e12da27bfefa5cc8832ad0d6e6b50ed"}
+{"args":["trailing.",42],"fn":"PortNativeDownloadID","ok":"36d954b5d532bb50ba24c66c0472c4dd"}
+{"args":["straße.leading",2147483647],"fn":"PortNativeDownloadID","ok":"e3b60a89a6d948d0a48bca0df0fe6641"}
+{"args":["key_name-1",42],"fn":"PortNativeDownloadID","ok":"78d18eaadf96098c9509270caa894efa"}
+{"args":["./x/**/*.json",-2147483648],"fn":"PortNativeDownloadID","ok":"036d67d2317bcc3718d8bf786235afe3"}
+{"args":["ΣΊΣΥΦΟΣünïcödé",7],"fn":"PortNativeDownloadID","ok":"408e01d65acf3dad92704164fc699e86"}
+{"args":["hello worldHello World",-2147483648],"fn":"PortNativeDownloadID","ok":"21bc40016af8e4ab5309d310b3414dad"}
+{"args":[":",42],"fn":"PortNativeDownloadID","ok":"6e72f11a7f87d1f3ddf81cfe196b46b2"}
+{"args":["ab",255],"fn":"PortNativeDownloadID","ok":"83eb9872407f72d1e56dc48cde8f4dbd"}
+{"args":["helloabc",2147483647],"fn":"PortNativeDownloadID","ok":"c51020c34092da181a9b1029133afcfd"}
+{"args":["",-2147483648],"fn":"PortNativeDownloadID","ok":"4455cf89028fee6f70f0ce18a5b0dc3e"}
+{"args":["﻿bom",100],"fn":"PortNativeDownloadID","ok":"4e00dcde17d5ef670a6493f04fcb9bc1"}
+{"args":["ünïcödé",100],"fn":"PortNativeDownloadID","ok":"41e60d174d7ec367b114a9c03a05953e"}
+{"args":["./x/**/*.json",0],"fn":"PortNativeDownloadID","ok":"241236a997871d55e4dab92bcd3a3442"}
+{"args":["abc😀",-1],"fn":"PortNativeDownloadID","ok":"4b0c6e8cf88e76166a32f8c978622a66"}
+{"args":["./x/**/*.json",9223372036854775807],"fn":"PortNativeDownloadID","ok":"3f8140439207df4d95b0c4d19dbe2ff5"}
+{"args":["straße",0],"fn":"PortNativeDownloadID","ok":"b96eb992c90381aa0250303947cef7cd"}
+{"args":["emoji 👍🏽 mix",9223372036854775807],"fn":"PortNativeDownloadID","ok":"8754e4e6616597c9b9237afb2b42022a"}
+{"args":[":abc",100],"fn":"PortNativeDownloadID","ok":"872abcc05f82af1610369906595f8961"}
+{"args":[".leading",42],"fn":"PortNativeDownloadID","ok":"a068eaf23be8d884f78c757f7dd993f4"}
+{"args":["hello world",0],"fn":"PortNativeDownloadID","ok":"f02b6d08c6f9973383c9d1eef2f45296"}
+{"args":["tab\tseparated",2147483647],"fn":"PortNativeDownloadID","ok":"eca2d4e5ddecedf4bb6bfe8b4879e3ac"}
+{"args":["src/a/b.ts",-100],"fn":"PortNativeDownloadID","ok":"b158bf46c4778cd12b21322f63f22c38"}
+{"args":["tab\tseparated",2],"fn":"PortNativeDownloadID","ok":"c4053eaf80d6a92f5edeed53e246ee18"}
+{"args":["﻿bom",255],"fn":"PortNativeDownloadID","ok":"f4c0bdbd774d3fae24b7b071819fcf21"}
+{"args":[".leading",2147483647],"fn":"PortNativeDownloadID","ok":"d33bdc3b3b601e7b0ca109f4bd58cc76"}
+{"args":["{name} has {count} items",-100],"fn":"PortNativeDownloadID","ok":"9c3d4060b53fa11c3e77efbe6f2077ff"}
+{"args":[":",255],"fn":"PortNativeDownloadID","ok":"69e41461e077c6157efedbda307ce90d"}
+{"args":["straße",-1],"fn":"PortNativeDownloadID","ok":"ec9d590b2709445a4758711e14c8b234"}
+{"args":[".leading",100],"fn":"PortNativeDownloadID","ok":"060fb9ed193f4f7b18d96fb3accfcbf5"}
+{"args":["src/a/b.ts",2],"fn":"PortNativeDownloadID","ok":"be3e1a885e790aa544d0b485fe2e0022"}
+{"args":["./x/**/*.json",255],"fn":"PortNativeDownloadID","ok":"d85e62505698cbf917d83dcf47ce51b4"}
+{"args":["key_name-1hello",-100],"fn":"PortNativeDownloadID","ok":"9a4c1c4d9e06ca9dc7b7da286abc7b21"}
+{"args":["a😀b😀ckey_name-1",-2147483648],"fn":"PortNativeDownloadID","ok":"3bd254d1a68dc295705aec9b40475570"}
+{"args":["﻿bomsrc/a/b.ts",2147483647],"fn":"PortNativeDownloadID","ok":"4ca4d18a7f405299ade557d47e27633b"}
+{"args":["ns:key.path😀",255],"fn":"PortNativeDownloadID","ok":"d0d154e49a490f87be50c408713b4017"}
+{"args":["a:b:cstraße",-2147483648],"fn":"PortNativeDownloadID","ok":"ee18d33f49fdd52afe49e2ab407c9f24"}
+{"args":["İstanbul",0],"fn":"PortNativeDownloadID","ok":"b0e019291656d809c8f07fb2b22c1562"}
+{"args":["straßeHello World",42],"fn":"PortNativeDownloadID","ok":"c2b2fc6549f5d64a056fc2033090a147"}
+{"args":["ab",1],"fn":"PortNativeDownloadID","ok":"4b293b806f070da17083e24b50d87821"}
+{"args":["ünïcödé",2147483647],"fn":"PortNativeDownloadID","ok":"5cc12353b78ec73703e44c749f37a518"}
+{"args":["straße日本語のテキスト",7],"fn":"PortNativeDownloadID","ok":"79e11ef30121afcd864692ea3c38001d"}
+{"args":["ns:key.path",-2147483648],"fn":"PortNativeDownloadID","ok":"065432050ee8f90e50baad5729a93cca"}
+{"args":[".leadinga.b.c",100],"fn":"PortNativeDownloadID","ok":"d3feabefbdae84e789fd0fe81665762d"}
+{"args":["hello",255],"fn":"PortNativeDownloadID","ok":"d7b2e917e8e4d4c4628651eb92f596a9"}
+{"args":["ΣΊΣΥΦΟΣstraße",0],"fn":"PortNativeDownloadID","ok":"0f6839dfdba3e9d7d09387b4a4cb8fb3"}
+{"args":["a..b",1],"fn":"PortNativeDownloadID","ok":"7636c5592333e6a2b2557dff197abaa9"}
+{"args":["😀",255],"fn":"PortNativeDownloadID","ok":"b81f2d24c90f52cf2b6cb5ca55fb8038"}
+{"args":["a.b.c",42],"fn":"PortNativeDownloadID","ok":"10a0e7d39ea0182249180e408990a6c0"}
+{"args":[":src/a/b.ts",-1],"fn":"PortNativeDownloadID","ok":"1a895d5c3059d7e8129c686bff68f5cd"}
+{"args":["  padded  ",0],"fn":"PortNativeDownloadID","ok":"c05fb1a11ba97edf539f9e71cfe01ac2"}
+{"args":["é:",100],"fn":"PortNativeDownloadID","ok":"c713e7a249364391e89ff04716271db2"}
+{"args":["line1\nline2",2],"fn":"PortNativeDownloadID","ok":"82db807ff18f0bac7d0215283960256c"}
+{"args":["Hello World",9223372036854775807],"fn":"PortNativeDownloadID","ok":"455aec1633314eb5d666d1968bbbb94c"}
+{"args":["a.b.c",-100],"fn":"PortNativeDownloadID","ok":"65883081f83f231e14043e8dd1939419"}
+{"args":["﻿bomé",2147483647],"fn":"PortNativeDownloadID","ok":"795a4093e34853ab5d8012e653b3df02"}
+{"args":["a😀b😀c",1],"fn":"PortNativeDownloadID","ok":"f82a44107c82916225e39a6ad5d280f9"}
+{"args":["src/a/b.ts",-2147483648],"fn":"PortNativeDownloadID","ok":"3c74454ee5e14fad060adf666bf21bb0"}
+{"args":["Hello World",2147483647],"fn":"PortNativeDownloadID","ok":"80338192444c0817ba38842c1f327409"}
+{"args":["{name} has {count} itemsa..b",-100],"fn":"PortNativeDownloadID","ok":"357ad8a5b39b098acc1b18a2f3ca45b9"}
+{"args":["key_name-1  padded  ",9223372036854775807],"fn":"PortNativeDownloadID","ok":"42382d95034675390234b3a0a26710b5"}
+{"args":["a.leading",2147483647],"fn":"PortNativeDownloadID","ok":"76266f7086e8b0cf63e581dceaeaefe1"}
+{"args":["a:b:c",0],"fn":"PortNativeDownloadID","ok":"f4c804918828ba02974d9626870e2d0b"}
+{"args":["ΣΊΣΥΦΟΣ",-100],"fn":"PortNativeDownloadID","ok":"26d2ca0698e9fabf6fae388061efad80"}
+{"args":["abHello World",100],"fn":"PortNativeDownloadID","ok":"67ff1885add6f11cf7f9b6e67b57452b"}
+{"args":["a:b:c",7],"fn":"PortNativeDownloadID","ok":"5bb7f73535bf2a4b88bd459687108117"}
+{"args":["HELLO",2],"fn":"PortNativeDownloadID","ok":"f9811ecec72b9a7f4c01b61e2fb80838"}
+{"args":["日本語のテキスト",42],"fn":"PortNativeDownloadID","ok":"b3c85960bf5424b122f2cb050763cfa0"}
+{"args":["hello",-2147483648],"fn":"PortNativeDownloadID","ok":"8ef9eba27586870e11d4337a34f2949f"}
+{"args":["line1\nline2",42],"fn":"PortNativeDownloadID","ok":"28da55946feb3a8d96216edccaca28b4"}
+{"args":[":ns:key.path",255],"fn":"PortNativeDownloadID","ok":"8a6241f14b34c6296948812575c2cf0e"}
+{"args":["abcsrc/a/b.ts",7],"fn":"PortNativeDownloadID","ok":"7a68fcf07859c08e1c3bc093d1050988"}
+{"args":["straße",9223372036854775807],"fn":"PortNativeDownloadID","ok":"f3f7cb1dfa5c5b18c32ed88c21b9debf"}
+{"args":["line1\nline2:",-100],"fn":"PortNativeDownloadID","ok":"d532b5cd6721b1e04fcb709e5411077f"}
+{"args":["  padded  ",9223372036854775807],"fn":"PortNativeDownloadID","ok":"a0f8197856c3b87dcb7afd9494f6d096"}
+{"args":["İstanbul",1],"fn":"PortNativeDownloadID","ok":"de73143411ec323f13ef34bd9e52df14"}
+{"args":["Hello World",7],"fn":"PortNativeDownloadID","ok":"3692112aeb60b39ff4b8130eeebbf5ad"}
+{"args":["  padded  :",42],"fn":"PortNativeDownloadID","ok":"b2e3cf7f34042b4a2b519f7c1f4b862c"}
+{"args":["{name} has {count} itemstab\tseparated",42],"fn":"PortNativeDownloadID","ok":"129884394ce99af91cdae11cd026e417"}
+{"args":["hello world",-100],"fn":"PortNativeDownloadID","ok":"12bf34c516de6b32c813e0275d39531e"}
+{"args":["HELLO",42],"fn":"PortNativeDownloadID","ok":"099679db11c0bae573712395d11ead8f"}
+{"args":["abc",0],"fn":"PortNativeDownloadID","ok":"e16f2935cab918f9b90988378ba435fe"}
+{"args":["line1\nline2",-1],"fn":"PortNativeDownloadID","ok":"764847ce415b1b4fac0a020e509cf854"}
+{"args":["abca:b:c",42],"fn":"PortNativeDownloadID","ok":"d972eb479b7531b143cb9430916830e0"}
+{"args":["ünïcödé",1],"fn":"PortNativeDownloadID","ok":"e7bafd9391c96f5fd118a4aa664ae230"}
+{"args":["İstanbulé",1],"fn":"PortNativeDownloadID","ok":"22362abe402d87e5a08bbd2d0dce953e"}
+{"args":["key_name-1",9223372036854775807],"fn":"PortNativeDownloadID","ok":"0403126c1ed5c51f0903b9059d540f2d"}
+{"args":["😀",1],"fn":"PortNativeDownloadID","ok":"bc9f1cf7c977f62008636c5b2b721467"}
+{"args":["héllo wörld",100],"fn":"PortNativeDownloadID","ok":"31351e6a2b3e755d3a12baedcbac4b2b"}
+{"args":["👍🏽 thumbs",100],"fn":"PortNativeDownloadID","ok":"3f6060347d0a6aa8992a8c84a98292aa"}
+{"args":["日本語",100],"fn":"PortNativeDownloadID","ok":"e54c506071f1d91e377f1d409175bc66"}
+{"args":["ılık ırmak",100],"fn":"PortNativeDownloadID","ok":"c057a3b9d4db55317ed0dc8ab2e95006"}
+{"args":["👨‍👩‍👧 family",100],"fn":"PortNativeDownloadID","ok":"1223b9d1f09a3214b5be41603d0d52a4"}
+{"args":["a b",100],"fn":"PortNativeDownloadID","ok":"b63b8193410ff963bb0cf3e2c900938e"}
+{"args":["a😀b",100],"fn":"PortNativeDownloadID","ok":"c82e62d02e6b987643251dfd6e9dfd6f"}
+{"args":["a²b x½ y①",100],"fn":"PortNativeDownloadID","ok":"6ed8afafe8aa5b88c32cac6bc5f457db"}
+{"args":["aⅠb Ⅻ",100],"fn":"PortNativeDownloadID","ok":"aebc6077d663c0093fc3a20bc32d15ed"}
+{"args":["a𐐀b 𝐀bc",100],"fn":"PortNativeDownloadID","ok":"2403e64da53c56b2b7d3c71e61d526fa"}
+{"args":["कि ٣٤",100],"fn":"PortNativeDownloadID","ok":"ce40bf7caad8c5987a6a1e0f1f331541"}
+{"args":["abc",-7],"fn":"PortNativeDownloadID","ok":"6e116b48a9c6f60551fc7081b17caccf"}
+{"args":["abc",2147483648],"fn":"PortNativeDownloadID","ok":"e036a7765f119922ff566db5067784fa"}
+{"args":["abc",-2147483649],"fn":"PortNativeDownloadID","ok":"1a5ab92bc779b904b21f114013b50e36"}
+{"args":["abc",9007199254740993],"fn":"PortNativeDownloadID","ok":"9511568fbae7929cfd40e16ebfa75651"}
+{"args":["abc",9223372036854775807],"fn":"PortNativeDownloadID","ok":"6dfe7361848d653691b0fbff3a912dee"}
+{"args":["abc",-9223372036854775808],"fn":"PortNativeDownloadID","ok":"9078a5afaba2b8e15f38da5d17adde03"}
+{"args":[-2147483648,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0-100"}
+{"args":[2,-2147483648,-2147483648,42],"fn":"PortNativeDownloadVersion","ok":"2--2147483648--2147483648-42"}
+{"args":[7,100,255,42],"fn":"PortNativeDownloadVersion","ok":"7-100-255-42"}
+{"args":[-2147483648,9223372036854775807,-2147483648,7],"fn":"PortNativeDownloadVersion","ok":"-2147483648-9223372036854775807--2147483648-7"}
+{"args":[42,2147483647,2,255],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-2-255"}
+{"args":[0,-2147483648,9223372036854775807,0],"fn":"PortNativeDownloadVersion","ok":"0--2147483648-9223372036854775807"}
+{"args":[0,0,2147483647,-2147483648],"fn":"PortNativeDownloadVersion","ok":"0-0-2147483647"}
+{"args":[7,9223372036854775807,9223372036854775807,1],"fn":"PortNativeDownloadVersion","ok":"7-9223372036854775807-9223372036854775807-1"}
+{"args":[-1,-1,-1,2],"fn":"PortNativeDownloadVersion","ok":"-1--1--1-2"}
+{"args":[-2147483648,100,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-2147483648-100-100-9223372036854775807"}
+{"args":[-2147483648,1,255,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-1-255-100"}
+{"args":[100,2147483647,42,42],"fn":"PortNativeDownloadVersion","ok":"100-2147483647-42-42"}
+{"args":[1,2,-1,0],"fn":"PortNativeDownloadVersion","ok":"1-2--1"}
+{"args":[-100,0,255,-1],"fn":"PortNativeDownloadVersion","ok":"-100-0-255"}
+{"args":[255,-1,2147483647,255],"fn":"PortNativeDownloadVersion","ok":"255--1-2147483647-255"}
+{"args":[100,0,-100,1],"fn":"PortNativeDownloadVersion","ok":"100-0--100-1"}
+{"args":[0,2147483647,100,42],"fn":"PortNativeDownloadVersion","ok":"0-2147483647-100-42"}
+{"args":[255,1,255,-1],"fn":"PortNativeDownloadVersion","ok":"255-1-255"}
+{"args":[2147483647,7,-2147483648,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647-7--2147483648"}
+{"args":[1,42,2,100],"fn":"PortNativeDownloadVersion","ok":"1-42-2-100"}
+{"args":[9223372036854775807,9223372036854775807,-100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-9223372036854775807--100-9223372036854775807"}
+{"args":[-2147483648,0,2147483647,255],"fn":"PortNativeDownloadVersion","ok":"-2147483648-0-2147483647-255"}
+{"args":[-1,9223372036854775807,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"-1-9223372036854775807--2147483648-100"}
+{"args":[100,2,255,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"100-2-255-9223372036854775807"}
+{"args":[-1,100,1,7],"fn":"PortNativeDownloadVersion","ok":"-1-100-1-7"}
+{"args":[-100,-1,-2147483648,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-100--1--2147483648"}
+{"args":[2,2,42,-100],"fn":"PortNativeDownloadVersion","ok":"2-2-42"}
+{"args":[42,-100,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"42--100-2-2147483647"}
+{"args":[7,2,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-2-2-2147483647"}
+{"args":[9223372036854775807,7,2147483647,7],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-7-2147483647-7"}
+{"args":[0,9223372036854775807,-1,0],"fn":"PortNativeDownloadVersion","ok":"0-9223372036854775807--1"}
+{"args":[1,9223372036854775807,42,-100],"fn":"PortNativeDownloadVersion","ok":"1-9223372036854775807-42"}
+{"args":[0,7,1,1],"fn":"PortNativeDownloadVersion","ok":"0-7-1-1"}
+{"args":[-2147483648,255,7,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-255-7-100"}
+{"args":[0,-100,1,1],"fn":"PortNativeDownloadVersion","ok":"0--100-1-1"}
+{"args":[100,2147483647,-100,100],"fn":"PortNativeDownloadVersion","ok":"100-2147483647--100-100"}
+{"args":[2,255,-100,-100],"fn":"PortNativeDownloadVersion","ok":"2-255--100"}
+{"args":[0,-1,1,255],"fn":"PortNativeDownloadVersion","ok":"0--1-1-255"}
+{"args":[7,7,255,2],"fn":"PortNativeDownloadVersion","ok":"7-7-255-2"}
+{"args":[1,-1,7,42],"fn":"PortNativeDownloadVersion","ok":"1--1-7-42"}
+{"args":[9223372036854775807,-2147483648,-100,100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--2147483648--100-100"}
+{"args":[255,-1,1,7],"fn":"PortNativeDownloadVersion","ok":"255--1-1-7"}
+{"args":[255,0,42,-1],"fn":"PortNativeDownloadVersion","ok":"255-0-42"}
+{"args":[2147483647,7,7,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2147483647-7-7"}
+{"args":[2,7,100,0],"fn":"PortNativeDownloadVersion","ok":"2-7-100"}
+{"args":[2,100,42,0],"fn":"PortNativeDownloadVersion","ok":"2-100-42"}
+{"args":[1,-2147483648,42,-100],"fn":"PortNativeDownloadVersion","ok":"1--2147483648-42"}
+{"args":[2147483647,-2147483648,1,7],"fn":"PortNativeDownloadVersion","ok":"2147483647--2147483648-1-7"}
+{"args":[100,0,0,0],"fn":"PortNativeDownloadVersion","ok":"100-0-0"}
+{"args":[100,42,2147483647,-1],"fn":"PortNativeDownloadVersion","ok":"100-42-2147483647"}
+{"args":[0,-100,-2147483648,7],"fn":"PortNativeDownloadVersion","ok":"0--100--2147483648-7"}
+{"args":[255,-1,-2147483648,42],"fn":"PortNativeDownloadVersion","ok":"255--1--2147483648-42"}
+{"args":[-100,-100,-2147483648,0],"fn":"PortNativeDownloadVersion","ok":"-100--100--2147483648"}
+{"args":[7,-1,2,2],"fn":"PortNativeDownloadVersion","ok":"7--1-2-2"}
+{"args":[9223372036854775807,2147483647,0,-2147483648],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-2147483647-0"}
+{"args":[2147483647,42,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-2-2147483647"}
+{"args":[2,1,0,7],"fn":"PortNativeDownloadVersion","ok":"2-1-0-7"}
+{"args":[42,100,1,7],"fn":"PortNativeDownloadVersion","ok":"42-100-1-7"}
+{"args":[7,1,2,-1],"fn":"PortNativeDownloadVersion","ok":"7-1-2"}
+{"args":[-100,0,-2147483648,7],"fn":"PortNativeDownloadVersion","ok":"-100-0--2147483648-7"}
+{"args":[100,2,2147483647,100],"fn":"PortNativeDownloadVersion","ok":"100-2-2147483647-100"}
+{"args":[7,-100,2147483647,1],"fn":"PortNativeDownloadVersion","ok":"7--100-2147483647-1"}
+{"args":[0,2147483647,-1,2],"fn":"PortNativeDownloadVersion","ok":"0-2147483647--1-2"}
+{"args":[-1,-2147483648,2,7],"fn":"PortNativeDownloadVersion","ok":"-1--2147483648-2-7"}
+{"args":[-1,-1,255,-100],"fn":"PortNativeDownloadVersion","ok":"-1--1-255"}
+{"args":[255,-2147483648,7,7],"fn":"PortNativeDownloadVersion","ok":"255--2147483648-7-7"}
+{"args":[7,2,255,-1],"fn":"PortNativeDownloadVersion","ok":"7-2-255"}
+{"args":[0,0,-2147483648,255],"fn":"PortNativeDownloadVersion","ok":"0-0--2147483648-255"}
+{"args":[2147483647,255,-1,2],"fn":"PortNativeDownloadVersion","ok":"2147483647-255--1-2"}
+{"args":[42,255,2,-1],"fn":"PortNativeDownloadVersion","ok":"42-255-2"}
+{"args":[7,0,1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"7-0-1-9223372036854775807"}
+{"args":[9223372036854775807,2,9223372036854775807,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-2-9223372036854775807-9223372036854775807"}
+{"args":[2147483647,9223372036854775807,0,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807-0"}
+{"args":[100,0,1,7],"fn":"PortNativeDownloadVersion","ok":"100-0-1-7"}
+{"args":[255,1,255,2147483647],"fn":"PortNativeDownloadVersion","ok":"255-1-255-2147483647"}
+{"args":[7,255,42,2],"fn":"PortNativeDownloadVersion","ok":"7-255-42-2"}
+{"args":[-2147483648,1,2,1],"fn":"PortNativeDownloadVersion","ok":"-2147483648-1-2-1"}
+{"args":[9223372036854775807,-1,7,2],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--1-7-2"}
+{"args":[1,2,9223372036854775807,-1],"fn":"PortNativeDownloadVersion","ok":"1-2-9223372036854775807"}
+{"args":[1,0,2147483647,-100],"fn":"PortNativeDownloadVersion","ok":"1-0-2147483647"}
+{"args":[42,0,-100,7],"fn":"PortNativeDownloadVersion","ok":"42-0--100-7"}
+{"args":[42,7,255,42],"fn":"PortNativeDownloadVersion","ok":"42-7-255-42"}
+{"args":[0,-2147483648,0,2147483647],"fn":"PortNativeDownloadVersion","ok":"0--2147483648-0-2147483647"}
+{"args":[-1,2147483647,0,255],"fn":"PortNativeDownloadVersion","ok":"-1-2147483647-0-255"}
+{"args":[-2147483648,1,255,-100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-1-255"}
+{"args":[42,-1,2147483647,255],"fn":"PortNativeDownloadVersion","ok":"42--1-2147483647-255"}
+{"args":[2,2,2147483647,0],"fn":"PortNativeDownloadVersion","ok":"2-2-2147483647"}
+{"args":[100,255,0,1],"fn":"PortNativeDownloadVersion","ok":"100-255-0-1"}
+{"args":[100,42,42,0],"fn":"PortNativeDownloadVersion","ok":"100-42-42"}
+{"args":[42,-2147483648,1,7],"fn":"PortNativeDownloadVersion","ok":"42--2147483648-1-7"}
+{"args":[-2147483648,-2147483648,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"-2147483648--2147483648-9223372036854775807-7"}
+{"args":[255,0,0,-100],"fn":"PortNativeDownloadVersion","ok":"255-0-0"}
+{"args":[100,2147483647,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"100-2147483647--1-9223372036854775807"}
+{"args":[255,0,-100,255],"fn":"PortNativeDownloadVersion","ok":"255-0--100-255"}
+{"args":[2147483647,-1,42,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"2147483647--1-42-9223372036854775807"}
+{"args":[-1,42,42,-1],"fn":"PortNativeDownloadVersion","ok":"-1-42-42"}
+{"args":[2,-1,9223372036854775807,42],"fn":"PortNativeDownloadVersion","ok":"2--1-9223372036854775807-42"}
+{"args":[1,0,0,2147483647],"fn":"PortNativeDownloadVersion","ok":"1-0-0-2147483647"}
+{"args":[1,255,255,100],"fn":"PortNativeDownloadVersion","ok":"1-255-255-100"}
+{"args":[-1,7,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"-1-7-2-2147483647"}
+{"args":[2147483647,2,1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"2147483647-2-1-9223372036854775807"}
+{"args":[42,42,7,-2147483648],"fn":"PortNativeDownloadVersion","ok":"42-42-7"}
+{"args":[0,7,1,-100],"fn":"PortNativeDownloadVersion","ok":"0-7-1"}
+{"args":[255,-1,-2147483648,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"255--1--2147483648-9223372036854775807"}
+{"args":[-1,100,7,-100],"fn":"PortNativeDownloadVersion","ok":"-1-100-7"}
+{"args":[7,2,42,255],"fn":"PortNativeDownloadVersion","ok":"7-2-42-255"}
+{"args":[-1,100,-100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-1-100--100-9223372036854775807"}
+{"args":[255,0,2,-1],"fn":"PortNativeDownloadVersion","ok":"255-0-2"}
+{"args":[-2147483648,2,-1,2],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2--1-2"}
+{"args":[255,255,-1,42],"fn":"PortNativeDownloadVersion","ok":"255-255--1-42"}
+{"args":[9223372036854775807,255,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-9223372036854775807-7"}
+{"args":[9223372036854775807,255,100,-100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-100"}
+{"args":[-2147483648,255,255,7],"fn":"PortNativeDownloadVersion","ok":"-2147483648-255-255-7"}
+{"args":[0,9223372036854775807,2147483647,-1],"fn":"PortNativeDownloadVersion","ok":"0-9223372036854775807-2147483647"}
+{"args":[-2147483648,2,7,1],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2-7-1"}
+{"args":[1,1,-2147483648,0],"fn":"PortNativeDownloadVersion","ok":"1-1--2147483648"}
+{"args":[7,0,1,-100],"fn":"PortNativeDownloadVersion","ok":"7-0-1"}
+{"args":[42,-2147483648,42,-2147483648],"fn":"PortNativeDownloadVersion","ok":"42--2147483648-42"}
+{"args":[255,-100,2147483647,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"255--100-2147483647-9223372036854775807"}
+{"args":[2,7,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"2-7-9223372036854775807-7"}
+{"args":[255,100,7,2147483647],"fn":"PortNativeDownloadVersion","ok":"255-100-7-2147483647"}
+{"args":[1,100,255,0],"fn":"PortNativeDownloadVersion","ok":"1-100-255"}
+{"args":[7,2,1,-100],"fn":"PortNativeDownloadVersion","ok":"7-2-1"}
+{"args":[7,-2147483648,1,2],"fn":"PortNativeDownloadVersion","ok":"7--2147483648-1-2"}
+{"args":[2,7,255,2],"fn":"PortNativeDownloadVersion","ok":"2-7-255-2"}
+{"args":[-1,255,9223372036854775807,42],"fn":"PortNativeDownloadVersion","ok":"-1-255-9223372036854775807-42"}
+{"args":[9223372036854775807,2,100,42],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-2-100-42"}
+{"args":[-2147483648,-100,2147483647,2147483647],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-2147483647-2147483647"}
+{"args":[-2147483648,42,-1,0],"fn":"PortNativeDownloadVersion","ok":"-2147483648-42--1"}
+{"args":[0,1,1,0],"fn":"PortNativeDownloadVersion","ok":"0-1-1"}
+{"args":[7,2,255,-100],"fn":"PortNativeDownloadVersion","ok":"7-2-255"}
+{"args":[1,-1,-100,255],"fn":"PortNativeDownloadVersion","ok":"1--1--100-255"}
+{"args":[255,100,2,-100],"fn":"PortNativeDownloadVersion","ok":"255-100-2"}
+{"args":[0,42,7,1],"fn":"PortNativeDownloadVersion","ok":"0-42-7-1"}
+{"args":[-100,2,-100,7],"fn":"PortNativeDownloadVersion","ok":"-100-2--100-7"}
+{"args":[0,9223372036854775807,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"0-9223372036854775807-9223372036854775807-7"}
+{"args":[255,1,255,100],"fn":"PortNativeDownloadVersion","ok":"255-1-255-100"}
+{"args":[2,7,-1,255],"fn":"PortNativeDownloadVersion","ok":"2-7--1-255"}
+{"args":[9223372036854775807,-100,9223372036854775807,0],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--100-9223372036854775807"}
+{"args":[255,100,100,7],"fn":"PortNativeDownloadVersion","ok":"255-100-100-7"}
+{"args":[-100,255,42,2147483647],"fn":"PortNativeDownloadVersion","ok":"-100-255-42-2147483647"}
+{"args":[100,-100,42,-100],"fn":"PortNativeDownloadVersion","ok":"100--100-42"}
+{"args":[9223372036854775807,-2147483648,-1,100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--2147483648--1-100"}
+{"args":[42,-2147483648,2,255],"fn":"PortNativeDownloadVersion","ok":"42--2147483648-2-255"}
+{"args":[2147483647,255,1,2147483647],"fn":"PortNativeDownloadVersion","ok":"2147483647-255-1-2147483647"}
+{"args":[255,1,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"255-1-100-9223372036854775807"}
+{"args":[0,42,42,7],"fn":"PortNativeDownloadVersion","ok":"0-42-42-7"}
+{"args":[7,1,255,-1],"fn":"PortNativeDownloadVersion","ok":"7-1-255"}
+{"args":[2147483647,2147483647,42,255],"fn":"PortNativeDownloadVersion","ok":"2147483647-2147483647-42-255"}
+{"args":[42,-100,7,0],"fn":"PortNativeDownloadVersion","ok":"42--100-7"}
+{"args":[2147483647,-2147483648,2,42],"fn":"PortNativeDownloadVersion","ok":"2147483647--2147483648-2-42"}
+{"args":[42,2147483647,42,0],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-42"}
+{"args":[42,2147483647,-2147483648,2147483647],"fn":"PortNativeDownloadVersion","ok":"42-2147483647--2147483648-2147483647"}
+{"args":[7,2147483647,2147483647,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-2147483647-2147483647-2147483647"}
+{"args":[-100,7,2,42],"fn":"PortNativeDownloadVersion","ok":"-100-7-2-42"}
+{"args":[-2147483648,42,42,42],"fn":"PortNativeDownloadVersion","ok":"-2147483648-42-42-42"}
+{"args":[0,42,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"0-42-100-9223372036854775807"}
+{"args":[2,42,100,-1],"fn":"PortNativeDownloadVersion","ok":"2-42-100"}
+{"args":[2147483647,9223372036854775807,-2147483648,42],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807--2147483648-42"}
+{"args":[7,42,100,-2147483648],"fn":"PortNativeDownloadVersion","ok":"7-42-100"}
+{"args":[1,42,0,255],"fn":"PortNativeDownloadVersion","ok":"1-42-0-255"}
+{"args":[2,255,-100,255],"fn":"PortNativeDownloadVersion","ok":"2-255--100-255"}
+{"args":[2,255,-2147483648,-100],"fn":"PortNativeDownloadVersion","ok":"2-255--2147483648"}
+{"args":[255,-1,9223372036854775807,-2147483648],"fn":"PortNativeDownloadVersion","ok":"255--1-9223372036854775807"}
+{"args":[255,0,-2147483648,-2147483648],"fn":"PortNativeDownloadVersion","ok":"255-0--2147483648"}
+{"args":[2,7,7,-100],"fn":"PortNativeDownloadVersion","ok":"2-7-7"}
+{"args":[2,9223372036854775807,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2-9223372036854775807-2"}
+{"args":[-1,42,2147483647,100],"fn":"PortNativeDownloadVersion","ok":"-1-42-2147483647-100"}
+{"args":[-2147483648,255,1,255],"fn":"PortNativeDownloadVersion","ok":"-2147483648-255-1-255"}
+{"args":[-1,255,-2147483648,42],"fn":"PortNativeDownloadVersion","ok":"-1-255--2147483648-42"}
+{"args":[2147483647,42,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"2147483647-42--1-9223372036854775807"}
+{"args":[42,1,255,42],"fn":"PortNativeDownloadVersion","ok":"42-1-255-42"}
+{"args":[42,100,-1,7],"fn":"PortNativeDownloadVersion","ok":"42-100--1-7"}
+{"args":[0,42,2,255],"fn":"PortNativeDownloadVersion","ok":"0-42-2-255"}
+{"args":[0,42,-100,42],"fn":"PortNativeDownloadVersion","ok":"0-42--100-42"}
+{"args":[-2147483648,9223372036854775807,42,2147483647],"fn":"PortNativeDownloadVersion","ok":"-2147483648-9223372036854775807-42-2147483647"}
+{"args":[2147483647,0,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"2147483647-0--2147483648-100"}
+{"args":[1,100,255,42],"fn":"PortNativeDownloadVersion","ok":"1-100-255-42"}
+{"args":[42,2147483647,100,-2147483648],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-100"}
+{"args":[9223372036854775807,1,100,255],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-1-100-255"}
+{"args":[-2147483648,2,0,255],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2-0-255"}
+{"args":[42,0,2,-1],"fn":"PortNativeDownloadVersion","ok":"42-0-2"}
+{"args":[0,-100,7,255],"fn":"PortNativeDownloadVersion","ok":"0--100-7-255"}
+{"args":[7,42,-100,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-42--100-2147483647"}
+{"args":[-100,-100,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-100--100--1-9223372036854775807"}
+{"args":[42,42,-1,2],"fn":"PortNativeDownloadVersion","ok":"42-42--1-2"}
+{"args":[7,2147483647,2147483647,255],"fn":"PortNativeDownloadVersion","ok":"7-2147483647-2147483647-255"}
+{"args":[9223372036854775807,255,1,7],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-1-7"}
+{"args":[1,100,-2147483648,2147483647],"fn":"PortNativeDownloadVersion","ok":"1-100--2147483648-2147483647"}
+{"args":[2147483647,42,100,1],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-100-1"}
+{"args":[9223372036854775807,100,42,7],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-100-42-7"}
+{"args":[1,-100,42,100],"fn":"PortNativeDownloadVersion","ok":"1--100-42-100"}
+{"args":[2,100,-1,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2-100--1"}
+{"args":[-1,42,-2147483648,-1],"fn":"PortNativeDownloadVersion","ok":"-1-42--2147483648"}
+{"args":[0,-1,42,-1],"fn":"PortNativeDownloadVersion","ok":"0--1-42"}
+{"args":[42,2147483647,2147483647,2],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-2147483647-2"}
+{"args":[2147483647,100,42,1],"fn":"PortNativeDownloadVersion","ok":"2147483647-100-42-1"}
+{"args":[-2147483648,42,7,255],"fn":"PortNativeDownloadVersion","ok":"-2147483648-42-7-255"}
+{"args":[-2147483648,2,-2147483648,42],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2--2147483648-42"}
+{"args":[2,-100,42,1],"fn":"PortNativeDownloadVersion","ok":"2--100-42-1"}
+{"args":[2147483647,7,2,255],"fn":"PortNativeDownloadVersion","ok":"2147483647-7-2-255"}
+{"args":[42,7,100,100],"fn":"PortNativeDownloadVersion","ok":"42-7-100-100"}
+{"args":[-100,-100,100,1],"fn":"PortNativeDownloadVersion","ok":"-100--100-100-1"}
+{"args":[-1,9223372036854775807,1,0],"fn":"PortNativeDownloadVersion","ok":"-1-9223372036854775807-1"}
+{"args":[-2147483648,42,7,2],"fn":"PortNativeDownloadVersion","ok":"-2147483648-42-7-2"}
+{"args":[2147483647,42,1,100],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-1-100"}
+{"args":[9223372036854775807,-1,2147483647,-100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--1-2147483647"}
+{"args":[9223372036854775807,-100,9223372036854775807,-1],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--100-9223372036854775807"}
+{"args":[1,0,-1,1],"fn":"PortNativeDownloadVersion","ok":"1-0--1-1"}
+{"args":[-2147483648,2147483647,0,2147483647],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2147483647-0-2147483647"}
+{"args":[255,7,0,-100],"fn":"PortNativeDownloadVersion","ok":"255-7-0"}
+{"args":[42,9223372036854775807,-100,-1],"fn":"PortNativeDownloadVersion","ok":"42-9223372036854775807--100"}
+{"args":[1,0,-2147483648,-1],"fn":"PortNativeDownloadVersion","ok":"1-0--2147483648"}
+{"args":[2,255,42,255],"fn":"PortNativeDownloadVersion","ok":"2-255-42-255"}
+{"args":[42,2147483647,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-2"}
+{"args":[-2147483648,7,-100,0],"fn":"PortNativeDownloadVersion","ok":"-2147483648-7--100"}
+{"args":[-100,255,0,-1],"fn":"PortNativeDownloadVersion","ok":"-100-255-0"}
+{"args":[2,7,2,-1],"fn":"PortNativeDownloadVersion","ok":"2-7-2"}
+{"args":[9223372036854775807,2147483647,7,-1],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-2147483647-7"}
+{"args":[-1,100,-1,42],"fn":"PortNativeDownloadVersion","ok":"-1-100--1-42"}
+{"args":[-1,2147483647,9223372036854775807,-1],"fn":"PortNativeDownloadVersion","ok":"-1-2147483647-9223372036854775807"}
+{"args":[100,42,7,42],"fn":"PortNativeDownloadVersion","ok":"100-42-7-42"}
+{"args":[2147483647,2147483647,-2147483648,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"2147483647-2147483647--2147483648-9223372036854775807"}
+{"args":[42,1,9223372036854775807,0],"fn":"PortNativeDownloadVersion","ok":"42-1-9223372036854775807"}
+{"args":[0,100,255,1],"fn":"PortNativeDownloadVersion","ok":"0-100-255-1"}
+{"args":[2,255,255,1],"fn":"PortNativeDownloadVersion","ok":"2-255-255-1"}
+{"args":[7,100,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-100-2-2147483647"}
+{"args":[1,255,0,-1],"fn":"PortNativeDownloadVersion","ok":"1-255-0"}
+{"args":[2,100,1,1],"fn":"PortNativeDownloadVersion","ok":"2-100-1-1"}
+{"args":[-1,0,2,2],"fn":"PortNativeDownloadVersion","ok":"-1-0-2-2"}
+{"args":[2147483647,42,7,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-7"}
+{"args":[2147483647,-100,100,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2147483647--100-100"}
+{"args":[2,-2147483648,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"2--2147483648-2-2147483647"}
+{"args":[-100,42,42,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-100-42-42"}
+{"args":[-100,-100,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"-100--100--2147483648-100"}
+{"args":[-100,0,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"-100-0--2147483648-100"}
+{"args":[1,7,2147483647,-2147483648],"fn":"PortNativeDownloadVersion","ok":"1-7-2147483647"}
+{"args":[255,-1,255,100],"fn":"PortNativeDownloadVersion","ok":"255--1-255-100"}
+{"args":[42,9223372036854775807,-1,2147483647],"fn":"PortNativeDownloadVersion","ok":"42-9223372036854775807--1-2147483647"}
+{"args":[9223372036854775807,-1,-1,42],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--1--1-42"}
+{"args":[1,2,2147483647,-100],"fn":"PortNativeDownloadVersion","ok":"1-2-2147483647"}
+{"args":[1,7,-100,-100],"fn":"PortNativeDownloadVersion","ok":"1-7--100"}
+{"args":[2,2147483647,100,255],"fn":"PortNativeDownloadVersion","ok":"2-2147483647-100-255"}
+{"args":[100,2147483647,2,0],"fn":"PortNativeDownloadVersion","ok":"100-2147483647-2"}
+{"args":[42,42,9223372036854775807,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"42-42-9223372036854775807-9223372036854775807"}
+{"args":[42,2,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"42-2--2147483648-100"}
+{"args":[2,255,2147483647,2],"fn":"PortNativeDownloadVersion","ok":"2-255-2147483647-2"}
+{"args":[2,7,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2-7-2"}
+{"args":[42,0,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"42-0-100-9223372036854775807"}
+{"args":[7,100,2147483647,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-100-2147483647-2147483647"}
+{"args":[2147483647,7,2,2],"fn":"PortNativeDownloadVersion","ok":"2147483647-7-2-2"}
+{"args":[100,255,2,255],"fn":"PortNativeDownloadVersion","ok":"100-255-2-255"}
+{"args":[9223372036854775807,100,255,0],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-100-255"}
+{"args":[1,2,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"1-2-100-9223372036854775807"}
+{"args":[1,255,-2147483648,0],"fn":"PortNativeDownloadVersion","ok":"1-255--2147483648"}
+{"args":[-1,42,9223372036854775807,0],"fn":"PortNativeDownloadVersion","ok":"-1-42-9223372036854775807"}
+{"args":[-100,9223372036854775807,9223372036854775807,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-100-9223372036854775807-9223372036854775807-9223372036854775807"}
+{"args":[-100,2,100,-100],"fn":"PortNativeDownloadVersion","ok":"-100-2-100"}
+{"args":[2,1,-100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"2-1--100-9223372036854775807"}
+{"args":[1,0,1,-1],"fn":"PortNativeDownloadVersion","ok":"1-0-1"}
+{"args":[100,100,-2147483648,2],"fn":"PortNativeDownloadVersion","ok":"100-100--2147483648-2"}
+{"args":[100,7,-2147483648,2],"fn":"PortNativeDownloadVersion","ok":"100-7--2147483648-2"}
+{"args":[255,9223372036854775807,-2147483648,100],"fn":"PortNativeDownloadVersion","ok":"255-9223372036854775807--2147483648-100"}
+{"args":[2147483647,-1,-100,1],"fn":"PortNativeDownloadVersion","ok":"2147483647--1--100-1"}
+{"args":[100,-100,1,-1],"fn":"PortNativeDownloadVersion","ok":"100--100-1"}
+{"args":[2,-1,2,100],"fn":"PortNativeDownloadVersion","ok":"2--1-2-100"}
+{"args":[-1,-1,-100,1],"fn":"PortNativeDownloadVersion","ok":"-1--1--100-1"}
+{"args":[-2147483648,1,42,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-2147483648-1-42"}
+{"args":[7,-100,1,7],"fn":"PortNativeDownloadVersion","ok":"7--100-1-7"}
+{"args":[42,100,100,255],"fn":"PortNativeDownloadVersion","ok":"42-100-100-255"}
+{"args":[2147483647,-1,2147483647,0],"fn":"PortNativeDownloadVersion","ok":"2147483647--1-2147483647"}
+{"args":[7,0,9223372036854775807,-1],"fn":"PortNativeDownloadVersion","ok":"7-0-9223372036854775807"}
+{"args":[9223372036854775807,-2147483648,2147483647,2],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--2147483648-2147483647-2"}
+{"args":[-1,2147483647,0,42],"fn":"PortNativeDownloadVersion","ok":"-1-2147483647-0-42"}
+{"args":[2147483647,42,1,2],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-1-2"}
+{"args":[2,7,9223372036854775807,255],"fn":"PortNativeDownloadVersion","ok":"2-7-9223372036854775807-255"}
+{"args":[-100,-2147483648,100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-100--2147483648-100-9223372036854775807"}
+{"args":[255,0,-2147483648,2147483647],"fn":"PortNativeDownloadVersion","ok":"255-0--2147483648-2147483647"}
+{"args":[2147483647,1,42,100],"fn":"PortNativeDownloadVersion","ok":"2147483647-1-42-100"}
+{"args":[1,-2147483648,-100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"1--2147483648--100-9223372036854775807"}
+{"args":[9223372036854775807,255,9223372036854775807,-1],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-9223372036854775807"}
+{"args":[-1,100,-100,42],"fn":"PortNativeDownloadVersion","ok":"-1-100--100-42"}
+{"args":[2147483647,9223372036854775807,2147483647,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807-2147483647"}
+{"args":[42,2147483647,9223372036854775807,0],"fn":"PortNativeDownloadVersion","ok":"42-2147483647-9223372036854775807"}
+{"args":[0,9223372036854775807,-2147483648,7],"fn":"PortNativeDownloadVersion","ok":"0-9223372036854775807--2147483648-7"}
+{"args":[1,2147483647,7,2],"fn":"PortNativeDownloadVersion","ok":"1-2147483647-7-2"}
+{"args":[255,9223372036854775807,7,100],"fn":"PortNativeDownloadVersion","ok":"255-9223372036854775807-7-100"}
+{"args":[7,-100,2,-100],"fn":"PortNativeDownloadVersion","ok":"7--100-2"}
+{"args":[1,2,7,0],"fn":"PortNativeDownloadVersion","ok":"1-2-7"}
+{"args":[100,100,0,-2147483648],"fn":"PortNativeDownloadVersion","ok":"100-100-0"}
+{"args":[0,2,255,7],"fn":"PortNativeDownloadVersion","ok":"0-2-255-7"}
+{"args":[2147483647,9223372036854775807,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807-2"}
+{"args":[100,9223372036854775807,0,100],"fn":"PortNativeDownloadVersion","ok":"100-9223372036854775807-0-100"}
+{"args":[0,-1,2147483647,42],"fn":"PortNativeDownloadVersion","ok":"0--1-2147483647-42"}
+{"args":[2,2,7,255],"fn":"PortNativeDownloadVersion","ok":"2-2-7-255"}
+{"args":[2,255,2,42],"fn":"PortNativeDownloadVersion","ok":"2-255-2-42"}
+{"args":[-100,9223372036854775807,100,7],"fn":"PortNativeDownloadVersion","ok":"-100-9223372036854775807-100-7"}
+{"args":[2147483647,0,-2147483648,2],"fn":"PortNativeDownloadVersion","ok":"2147483647-0--2147483648-2"}
+{"args":[100,7,0,7],"fn":"PortNativeDownloadVersion","ok":"100-7-0-7"}
+{"args":[-100,9223372036854775807,7,0],"fn":"PortNativeDownloadVersion","ok":"-100-9223372036854775807-7"}
+{"args":[-100,2147483647,-100,-100],"fn":"PortNativeDownloadVersion","ok":"-100-2147483647--100"}
+{"args":[1,1,7,-2147483648],"fn":"PortNativeDownloadVersion","ok":"1-1-7"}
+{"args":[7,2147483647,255,-1],"fn":"PortNativeDownloadVersion","ok":"7-2147483647-255"}
+{"args":[1,1,100,1],"fn":"PortNativeDownloadVersion","ok":"1-1-100-1"}
+{"args":[100,-100,42,42],"fn":"PortNativeDownloadVersion","ok":"100--100-42-42"}
+{"args":[100,255,0,100],"fn":"PortNativeDownloadVersion","ok":"100-255-0-100"}
+{"args":[0,100,255,-2147483648],"fn":"PortNativeDownloadVersion","ok":"0-100-255"}
+{"args":[42,0,7,-1],"fn":"PortNativeDownloadVersion","ok":"42-0-7"}
+{"args":[-1,255,9223372036854775807,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-1-255-9223372036854775807-9223372036854775807"}
+{"args":[42,0,42,7],"fn":"PortNativeDownloadVersion","ok":"42-0-42-7"}
+{"args":[1,255,9223372036854775807,255],"fn":"PortNativeDownloadVersion","ok":"1-255-9223372036854775807-255"}
+{"args":[2147483647,42,7,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647-42-7"}
+{"args":[9223372036854775807,-2147483648,9223372036854775807,-100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--2147483648-9223372036854775807"}
+{"args":[-1,0,-1,255],"fn":"PortNativeDownloadVersion","ok":"-1-0--1-255"}
+{"args":[9223372036854775807,-2147483648,0,-100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--2147483648-0"}
+{"args":[2147483647,9223372036854775807,100,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807-100"}
+{"args":[-1,9223372036854775807,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-1-9223372036854775807--1-9223372036854775807"}
+{"args":[7,-2147483648,1,100],"fn":"PortNativeDownloadVersion","ok":"7--2147483648-1-100"}
+{"args":[2,0,7,-1],"fn":"PortNativeDownloadVersion","ok":"2-0-7"}
+{"args":[-2147483648,-1,1,-100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--1-1"}
+{"args":[-2147483648,255,-100,2147483647],"fn":"PortNativeDownloadVersion","ok":"-2147483648-255--100-2147483647"}
+{"args":[2147483647,-1,0,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647--1-0"}
+{"args":[-100,1,1,1],"fn":"PortNativeDownloadVersion","ok":"-100-1-1-1"}
+{"args":[100,2,2147483647,-100],"fn":"PortNativeDownloadVersion","ok":"100-2-2147483647"}
+{"args":[-100,9223372036854775807,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-100-9223372036854775807-2"}
+{"args":[-1,100,100,7],"fn":"PortNativeDownloadVersion","ok":"-1-100-100-7"}
+{"args":[42,100,-2147483648,-1],"fn":"PortNativeDownloadVersion","ok":"42-100--2147483648"}
+{"args":[-100,-1,100,7],"fn":"PortNativeDownloadVersion","ok":"-100--1-100-7"}
+{"args":[2147483647,-2147483648,42,2147483647],"fn":"PortNativeDownloadVersion","ok":"2147483647--2147483648-42-2147483647"}
+{"args":[0,-100,1,2147483647],"fn":"PortNativeDownloadVersion","ok":"0--100-1-2147483647"}
+{"args":[0,2147483647,-100,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"0-2147483647--100-9223372036854775807"}
+{"args":[2,0,2,1],"fn":"PortNativeDownloadVersion","ok":"2-0-2-1"}
+{"args":[2,0,-100,2],"fn":"PortNativeDownloadVersion","ok":"2-0--100-2"}
+{"args":[9223372036854775807,9223372036854775807,-1,1],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-9223372036854775807--1-1"}
+{"args":[9223372036854775807,-1,9223372036854775807,2147483647],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--1-9223372036854775807-2147483647"}
+{"args":[9223372036854775807,255,255,7],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-255-7"}
+{"args":[255,-2147483648,9223372036854775807,2],"fn":"PortNativeDownloadVersion","ok":"255--2147483648-9223372036854775807-2"}
+{"args":[100,-100,7,100],"fn":"PortNativeDownloadVersion","ok":"100--100-7-100"}
+{"args":[7,100,0,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-100-0-2147483647"}
+{"args":[-1,9223372036854775807,2,2147483647],"fn":"PortNativeDownloadVersion","ok":"-1-9223372036854775807-2-2147483647"}
+{"args":[1,-1,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"1--1-9223372036854775807-7"}
+{"args":[2,255,2147483647,100],"fn":"PortNativeDownloadVersion","ok":"2-255-2147483647-100"}
+{"args":[42,7,42,-100],"fn":"PortNativeDownloadVersion","ok":"42-7-42"}
+{"args":[100,2,-2147483648,255],"fn":"PortNativeDownloadVersion","ok":"100-2--2147483648-255"}
+{"args":[100,100,100,100],"fn":"PortNativeDownloadVersion","ok":"100-100-100-100"}
+{"args":[7,100,-100,0],"fn":"PortNativeDownloadVersion","ok":"7-100--100"}
+{"args":[-100,-2147483648,-2147483648,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-100--2147483648--2147483648-9223372036854775807"}
+{"args":[-1,-1,42,42],"fn":"PortNativeDownloadVersion","ok":"-1--1-42-42"}
+{"args":[9223372036854775807,100,-1,100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-100--1-100"}
+{"args":[-100,-1,9223372036854775807,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-100--1-9223372036854775807"}
+{"args":[2147483647,255,9223372036854775807,2],"fn":"PortNativeDownloadVersion","ok":"2147483647-255-9223372036854775807-2"}
+{"args":[42,2,9223372036854775807,100],"fn":"PortNativeDownloadVersion","ok":"42-2-9223372036854775807-100"}
+{"args":[100,2147483647,255,-1],"fn":"PortNativeDownloadVersion","ok":"100-2147483647-255"}
+{"args":[-100,0,-2147483648,255],"fn":"PortNativeDownloadVersion","ok":"-100-0--2147483648-255"}
+{"args":[1,1,-1,-2147483648],"fn":"PortNativeDownloadVersion","ok":"1-1--1"}
+{"args":[2,255,100,7],"fn":"PortNativeDownloadVersion","ok":"2-255-100-7"}
+{"args":[100,9223372036854775807,-100,-1],"fn":"PortNativeDownloadVersion","ok":"100-9223372036854775807--100"}
+{"args":[9223372036854775807,-1,0,0],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--1-0"}
+{"args":[7,1,255,2147483647],"fn":"PortNativeDownloadVersion","ok":"7-1-255-2147483647"}
+{"args":[255,0,2147483647,0],"fn":"PortNativeDownloadVersion","ok":"255-0-2147483647"}
+{"args":[2147483647,7,-2147483648,255],"fn":"PortNativeDownloadVersion","ok":"2147483647-7--2147483648-255"}
+{"args":[-1,255,-100,100],"fn":"PortNativeDownloadVersion","ok":"-1-255--100-100"}
+{"args":[100,2147483647,255,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"100-2147483647-255-9223372036854775807"}
+{"args":[9223372036854775807,255,-100,-100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255--100"}
+{"args":[2147483647,-1,9223372036854775807,-100],"fn":"PortNativeDownloadVersion","ok":"2147483647--1-9223372036854775807"}
+{"args":[-2147483648,42,-1,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-42--1-100"}
+{"args":[100,100,7,-1],"fn":"PortNativeDownloadVersion","ok":"100-100-7"}
+{"args":[-1,2,0,1],"fn":"PortNativeDownloadVersion","ok":"-1-2-0-1"}
+{"args":[-1,-2147483648,0,42],"fn":"PortNativeDownloadVersion","ok":"-1--2147483648-0-42"}
+{"args":[-100,2147483647,7,0],"fn":"PortNativeDownloadVersion","ok":"-100-2147483647-7"}
+{"args":[9223372036854775807,100,0,255],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-100-0-255"}
+{"args":[-1,1,100,255],"fn":"PortNativeDownloadVersion","ok":"-1-1-100-255"}
+{"args":[2,255,2147483647,2147483647],"fn":"PortNativeDownloadVersion","ok":"2-255-2147483647-2147483647"}
+{"args":[9223372036854775807,255,255,100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-255-255-100"}
+{"args":[-100,42,255,1],"fn":"PortNativeDownloadVersion","ok":"-100-42-255-1"}
+{"args":[7,0,9223372036854775807,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"7-0-9223372036854775807-9223372036854775807"}
+{"args":[7,100,2,-2147483648],"fn":"PortNativeDownloadVersion","ok":"7-100-2"}
+{"args":[0,2,0,-100],"fn":"PortNativeDownloadVersion","ok":"0-2-0"}
+{"args":[2,-1,7,2],"fn":"PortNativeDownloadVersion","ok":"2--1-7-2"}
+{"args":[7,2147483647,2,-1],"fn":"PortNativeDownloadVersion","ok":"7-2147483647-2"}
+{"args":[2147483647,1,42,1],"fn":"PortNativeDownloadVersion","ok":"2147483647-1-42-1"}
+{"args":[2147483647,9223372036854775807,-100,255],"fn":"PortNativeDownloadVersion","ok":"2147483647-9223372036854775807--100-255"}
+{"args":[-1,255,9223372036854775807,7],"fn":"PortNativeDownloadVersion","ok":"-1-255-9223372036854775807-7"}
+{"args":[100,-2147483648,42,255],"fn":"PortNativeDownloadVersion","ok":"100--2147483648-42-255"}
+{"args":[7,0,2,2],"fn":"PortNativeDownloadVersion","ok":"7-0-2-2"}
+{"args":[7,1,100,1],"fn":"PortNativeDownloadVersion","ok":"7-1-100-1"}
+{"args":[-2147483648,2,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2--1-9223372036854775807"}
+{"args":[100,1,100,2],"fn":"PortNativeDownloadVersion","ok":"100-1-100-2"}
+{"args":[42,7,-1,100],"fn":"PortNativeDownloadVersion","ok":"42-7--1-100"}
+{"args":[255,0,1,2147483647],"fn":"PortNativeDownloadVersion","ok":"255-0-1-2147483647"}
+{"args":[2147483647,7,1,255],"fn":"PortNativeDownloadVersion","ok":"2147483647-7-1-255"}
+{"args":[-1,42,42,0],"fn":"PortNativeDownloadVersion","ok":"-1-42-42"}
+{"args":[1,42,2,42],"fn":"PortNativeDownloadVersion","ok":"1-42-2-42"}
+{"args":[-2147483648,9223372036854775807,100,-2147483648],"fn":"PortNativeDownloadVersion","ok":"-2147483648-9223372036854775807-100"}
+{"args":[0,7,2,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"0-7-2-9223372036854775807"}
+{"args":[2,255,2,255],"fn":"PortNativeDownloadVersion","ok":"2-255-2-255"}
+{"args":[1,-2147483648,42,2147483647],"fn":"PortNativeDownloadVersion","ok":"1--2147483648-42-2147483647"}
+{"args":[0,2,42,255],"fn":"PortNativeDownloadVersion","ok":"0-2-42-255"}
+{"args":[-1,7,9223372036854775807,-100],"fn":"PortNativeDownloadVersion","ok":"-1-7-9223372036854775807"}
+{"args":[1,1,-100,7],"fn":"PortNativeDownloadVersion","ok":"1-1--100-7"}
+{"args":[-7,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"-7--100-0-100"}
+{"args":[-1,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"-1--100-0-100"}
+{"args":[0,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"0--100-0-100"}
+{"args":[2147483648,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"2147483648--100-0-100"}
+{"args":[-2147483649,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483649--100-0-100"}
+{"args":[9007199254740993,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"9007199254740993--100-0-100"}
+{"args":[9223372036854775807,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807--100-0-100"}
+{"args":[-9223372036854775808,-100,0,100],"fn":"PortNativeDownloadVersion","ok":"-9223372036854775808--100-0-100"}
+{"args":[-2147483648,-7,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--7-0-100"}
+{"args":[-2147483648,-1,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--1-0-100"}
+{"args":[-2147483648,0,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-0-0-100"}
+{"args":[-2147483648,2147483648,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-2147483648-0-100"}
+{"args":[-2147483648,-2147483649,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--2147483649-0-100"}
+{"args":[-2147483648,9007199254740993,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-9007199254740993-0-100"}
+{"args":[-2147483648,9223372036854775807,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648-9223372036854775807-0-100"}
+{"args":[-2147483648,-9223372036854775808,0,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--9223372036854775808-0-100"}
+{"args":[-2147483648,-100,-7,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100--7-100"}
+{"args":[-2147483648,-100,-1,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100--1-100"}
+{"args":[-2147483648,-100,2147483648,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-2147483648-100"}
+{"args":[-2147483648,-100,-2147483649,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100--2147483649-100"}
+{"args":[-2147483648,-100,9007199254740993,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-9007199254740993-100"}
+{"args":[-2147483648,-100,9223372036854775807,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-9223372036854775807-100"}
+{"args":[-2147483648,-100,-9223372036854775808,100],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100--9223372036854775808-100"}
+{"args":[-2147483648,-100,0,-7],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0"}
+{"args":[-2147483648,-100,0,-1],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0"}
+{"args":[-2147483648,-100,0,0],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0"}
+{"args":[-2147483648,-100,0,2147483648],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0-2147483648"}
+{"args":[-2147483648,-100,0,-2147483649],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0"}
+{"args":[-2147483648,-100,0,9007199254740993],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0-9007199254740993"}
+{"args":[-2147483648,-100,0,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0-9223372036854775807"}
+{"args":[-2147483648,-100,0,-9223372036854775808],"fn":"PortNativeDownloadVersion","ok":"-2147483648--100-0"}
+{"args":["hello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀a😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixhello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[""],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["abcé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ab.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["é"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..ba:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキスト:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["asrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.c.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbultrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hellosrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloa😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..b:"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["İstanbulünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worlda😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":é"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bomab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ab{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  ns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparated﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..ba😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["İstanbulhello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:cns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hellotab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀ctrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßea..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["HELLOtab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀ca.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.patha"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  straße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abctrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worlda"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello world.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀hello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbulline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aba:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":abc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödékey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadingab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldtab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..ba.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a..bhello world"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["ünïcödétab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abchello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  hello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparateda"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.c😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:cHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ahello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀hello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:ca😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aa..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["Hello Worlda:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.ca😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["étrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ab日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..bİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["./x/**/*.jsona..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["aa:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadingünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßetab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßeünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1ab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leading﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..ba..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["😀ns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  a:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparatedhello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1hello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éa.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straße:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀key_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:c./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemshello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparatedünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["atab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  ünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbulns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  ab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":tab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.jsona"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leading{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.chello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemsabc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßeHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éa:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéa"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  line1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbul./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tshello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éa😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀ca:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..bé"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a😀b😀cns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéhello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßeİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödétrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀a"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  key_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßesrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOa..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["line1\nline2.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.c:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} items.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:c{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["akey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  tab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:ca..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["{name} has {count} itemstrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":a..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a.b.ca:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":a"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  HELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ésrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  İstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparated😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödé😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1trailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello World  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbultab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.line1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparatedİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello world{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadingé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abhello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abca..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["İstanbulstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadingsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßehello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..bhello"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":hello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.é"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1ns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  hello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadinga:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2a😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bomtab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abca.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straße  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abctab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀cé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1hello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbulab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.jsonHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["straßea😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..b./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéa:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worlda..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["hello world  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abca:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello world😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsabc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.HELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1a😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldhello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀a.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  a.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bom﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abca"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":src/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:cab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparatedé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀straße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLOsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["absrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abİstanbul"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bomline1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ahello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.json  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.pathsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbula:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["atrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bomé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["﻿bom{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparateda:b:c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.tsa..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["ns:key.patha..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":[".leadinga"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:chello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello world./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldhello"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..bns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["hello worldkey_name-1"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀c  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀line1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.Hello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello World:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.path./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ns:key.pathtrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cünïcödé"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2trailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語のテキスト.leading"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcabc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..ba"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["tab\tseparateda..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["ns:key.patha.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..bstraße"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["HELLO日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abstraße"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello worldtab\tseparated"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2a"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abc{name} has {count} items"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["éabc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leading  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["{name} has {count} itemsab"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["Hello Worldhello world"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello./x/**/*.json"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leading:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[".leadingns:key.path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a:b:cHello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["😀😀"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.c日本語のテキスト"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["helloHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b😀ca..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["İstanbulHELLO"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["hello  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ab:"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["HELLO﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["İstanbula.b.c"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["  padded  :"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2a..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["Hello World﻿bom"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["tab\tseparatedtrailing."],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["trailing.a"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["line1\nline2line1\nline2"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["abcsrc/a/b.ts"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[":Hello World"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["src/a/b.ts  padded  "],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["héllo wörld"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["👍🏽 thumbs"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["日本語"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["ılık ırmak"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["👨‍👩‍👧 family"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a b"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a😀b"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a²b x½ y①"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["aⅠb Ⅻ"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["कि ٣٤"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[100],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 100，请稍后重试"}
+{"args":[2],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 2，请稍后重试"}
+{"args":[1],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 1，请稍后重试"}
+{"args":[-2147483648],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -2147483648，请稍后重试"}
+{"args":[-1],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -1，请稍后重试"}
+{"args":[0],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 0，请稍后重试"}
+{"args":[-100],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -100，请稍后重试"}
+{"args":[7],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 7，请稍后重试"}
+{"args":[42],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 42，请稍后重试"}
+{"args":[9223372036854775807],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 9223372036854775807，请稍后重试"}
+{"args":[2147483647],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 2147483647，请稍后重试"}
+{"args":[255],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 255，请稍后重试"}
+{"args":[-7],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -7，请稍后重试"}
+{"args":[2147483648],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 2147483648，请稍后重试"}
+{"args":[-2147483649],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -2147483649，请稍后重试"}
+{"args":[9007199254740993],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 9007199254740993，请稍后重试"}
+{"args":[-9223372036854775808],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -9223372036854775808，请稍后重试"}
+{"args":["",0],"fn":"PortNativeDownloadID","ok":"db3426e878068d28d269b6c87172322c"}
+{"args":["",1],"fn":"PortNativeDownloadID","ok":"2215e8ac4e2b871c2a48189e79738c95"}
+{"args":["测试剧",3],"fn":"PortNativeDownloadID","ok":"c383b1843311bfe1ac3d7a5c7e5f8d4f"}
+{"args":["测试剧",-3],"fn":"PortNativeDownloadID","ok":"acb95cb5c1118204d020031a6df0ce81"}
+{"args":["测试剧",2147483647],"fn":"PortNativeDownloadID","ok":"3f183b23014d09271a99836860231c37"}
+{"args":["测试剧",-2147483648],"fn":"PortNativeDownloadID","ok":"d276ec66ed942ba5bba6cb23c51ad4d6"}
+{"args":["a\u0000b",0],"fn":"PortNativeDownloadID","ok":"182b27f897ef4c861aad356f838f305e"}
+{"args":["😀",42],"fn":"PortNativeDownloadID","ok":"5de6f2f28321b971d4794bd4e090d698"}
+{"args":[0,0,0,0],"fn":"PortNativeDownloadVersion","ok":"0-0-0"}
+{"args":[1700000000000,123456789,1080,0],"fn":"PortNativeDownloadVersion","ok":"1700000000000-123456789-1080"}
+{"args":[1700000000000,123456789,1080,1],"fn":"PortNativeDownloadVersion","ok":"1700000000000-123456789-1080-1"}
+{"args":[1700000000000,123456789,1080,-1],"fn":"PortNativeDownloadVersion","ok":"1700000000000-123456789-1080"}
+{"args":[-1,-1,-1,9223372036854775807],"fn":"PortNativeDownloadVersion","ok":"-1--1--1-9223372036854775807"}
+{"args":[9223372036854775807,9223372036854775807,2147483647,5],"fn":"PortNativeDownloadVersion","ok":"9223372036854775807-9223372036854775807-2147483647-5"}
+{"args":[""],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["."],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":[".."],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["../a"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/../b"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a/../../b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["/abs/path"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["rel/path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["rel//path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["rel/./path"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/..b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/../.."],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/.."],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["..a/"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/..."],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["./"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a/"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["//"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["a\\..\\b"],"fn":"PortNativeDownloadFolderSafe","ok":false}
+{"args":["中/文/目录"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":["a/b/../c/./d"],"fn":"PortNativeDownloadFolderSafe","ok":true}
+{"args":[0],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 0，请稍后重试"}
+{"args":[200],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 200，请稍后重试"}
+{"args":[404],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 404，请稍后重试"}
+{"args":[500],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 500，请稍后重试"}
+{"args":[-1],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP -1，请稍后重试"}
+{"args":[999999],"fn":"PortNativeDownloadError","ok":"媒体服务器返回 HTTP 999999，请稍后重试"}

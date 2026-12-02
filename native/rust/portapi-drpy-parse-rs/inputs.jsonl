@@ -1,0 +1,85 @@
+{"fn": "PortDrpyPDFH", "args": ["<html><body><div class=\"module-item\"><a href=\"/v/1\">第一集</a></div><div class=\"module-item\"><a href=\"/v/2\">第二集</a></div></body></html>", "body&&.module-item&&a&&href"]}
+{"fn": "PortDrpyPDFA", "args": ["<html><body><div class=\"module-item\"><a href=\"/v/1\">第一集</a></div><div class=\"module-item\"><a href=\"/v/2\">第二集</a></div></body></html>", "body&&.module-item&&a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<ul class=\"list\"><li>导航</li><li>片单1</li><li>片单2</li><li>片单3</li><li>片单4</li><li>片单5</li><li>片单6</li></ul>", "ul&&li:gt(0):lt(5)&&text"]}
+{"fn": "PortDrpyPDFA", "args": ["<ul class=\"list\"><li>导航</li><li>片单1</li><li>片单2</li><li>片单3</li><li>片单4</li><li>片单5</li><li>片单6</li></ul>", "ul&&li:gt(0):lt(5)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div id=\"main\"><a class=\"play\" data-id=\"88\">A</a><a class=\"play\" data-id=\"99\">B</a></div>", "div&&a[data-id=88]&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div id=\"main\"><a data-id=\"88\">A</a></div>", "div&&a[data-id=\"88\"]&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a data-x>有</a><a>无</a></div>", "div&&a[data-x]&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"a\"><a href=\"/1\">一</a></div><div class=\"b\"><a href=\"/2\">二</a></div>", "div--a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<body><h1>标题</h1><a title=\"提示\">链接</a></body>", "body&&a&&title"]}
+{"fn": "PortDrpyPDFA", "args": ["<body><h1>标题</h1><a title=\"提示\">链接</a></body>", "body&&a&&title"]}
+{"fn": "PortDrpyPDFH", "args": ["<body><h1>标题</h1></body>", "body&&h1"]}
+{"fn": "PortDrpyPDFA", "args": ["<body><h1>标题</h1></body>", "body&&h1"]}
+{"fn": "PortDrpyPDFH", "args": ["<a value=\"v1\">x</a>", "a&&value"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>你好</p></div>", "div&&p&&@text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>你好</p></div>", "div&&p&&@html"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>你好</p></div>", "div&&p&&@outerhtml"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><span>文</span><b>字</b></div>", "div&&textnode"]}
+{"fn": "PortDrpyPDFA", "args": ["<div><span>文</span><b>字</b></div>", "div&&textnode"]}
+{"fn": "PortDrpyPDFH", "args": ["<a title=\"含&quot;引号&quot;\">x</a>", "a&&outerhtml"]}
+{"fn": "PortDrpyPDFA", "args": ["<a title=\"含&quot;引号&quot;\">x</a>", "a&&outerhtml"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><!-- 注释 --><p>正文</p></div>", "div&&p&&outerhtml"]}
+{"fn": "PortDrpyPDFH", "args": ["<DIV CLASS=\"X\"><P>大写</P></DIV>", "div&&p&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"item.title\"><a>x</a></div>", ".item.title&&a&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"item-title\"><a>x</a></div>", ".item&&a&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["", "body&&a&&href"]}
+{"fn": "PortDrpyPDFA", "args": ["", "body&&a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["纯文本没有标签", "body&&a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>x</a>", "&&"]}
+{"fn": "PortDrpyPDFA", "args": ["<a>x</a>", "&&"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>x</a>", "text"]}
+{"fn": "PortDrpyPDFA", "args": ["<a>x</a>", "text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a title=\"t\">x</a>", "title"]}
+{"fn": "PortDrpyPDFA", "args": ["<a title=\"t\">x</a>", "title"]}
+{"fn": "PortDrpyPDFH", "args": ["<a href=\"/a\">1</a><a>2</a>", "a[href]&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>1</a><a>2</a><a>3</a>", "a:eq(5)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>1</a><a>2</a><a>3</a>", "a:eq(-1)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>1</a><a>2</a><a>3</a>", "a:eq(-4)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>1</a><a>2</a><a>3</a>", "a:gt(4)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a>1</a><a>2</a><a>3</a>", "a:lt(2)&&text"]}
+{"fn": "PortDrpyPDFA", "args": ["<a>1</a><a>2</a><a>3</a>", "a:lt(2)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>中文<em>强调</em>结尾</p></div>", "div&&p&&html"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><img src=\"/封面.jpg\" alt=\"剧名\"></div>", "div&&img&&src"]}
+{"fn": "PortDrpyPDFA", "args": ["<div><img src=\"/封面.jpg\" alt=\"剧名\"></div>", "div&&img&&alt"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"module\"><a href=\"/1\">1</a></div><div class=\"module\"><a href=\"/2\">2</a></div>", ".module&&a:eq(0)&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"/1\">1</a></div>", "div&&a&&href&&extra"]}
+{"fn": "PortDrpyPDFH", "args": ["<select><option value=\"v1\">一</option><option value=\"v2\">二</option></select>", "select&&option&&value"]}
+{"fn": "PortDrpyPDFH", "args": ["<table><tr><td>甲</td><td>乙</td></tr></table>", "table&&tr&&td&&text"]}
+{"fn": "PortDrpyPDFA", "args": ["<table><tr><td>甲</td><td>乙</td></tr></table>", "table&&tr&&td&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a data-u=\"a&amp;b\">x</a></div>", "div&&a&&data-u"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a>x</a></div>", "div&&a&&notanattr"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a>x</a></div>", "div&&a&&data-missing"]}
+{"fn": "PortDrpyPDFH", "args": ["<p>片段</p>", "p&&text"]}
+{"fn": "PortDrpyPDFA", "args": ["<p>片段</p>", "p&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div id=\"a1\"><span>s</span></div>", "#a1&&span&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a class=\"btn\" href=\"/x\">go</a></div>", "div&&a.btn&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<input type=\"text\" value=\"默认\">", "input&&value"]}
+{"fn": "PortDrpyPDFA", "args": ["<input type=\"text\" value=\"默认\">", "input&&value"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><br></div>", "div&&br&&outerhtml"]}
+{"fn": "PortDrpyPDFH", "args": ["<ul><li>a</li><li>b</li></ul>", "ul&&li:eq(-2)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<a href=\"/1\">1</a><a href=\"/2\">2</a>", "a&&href"]}
+{"fn": "PortDrpyPDFA", "args": ["<a href=\"/1\">1</a><a href=\"/2\">2</a>", "a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><svg><path d=\"M0 0\"/></svg></div>", "div&&path&&d"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"wrap\"><p>外</p><div class=\"inner\"><p>内</p></div></div>", ".wrap&&.inner&&p&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"javascript:void(0)\">js</a></div>", "div&&a&&href"]}
+{"fn": "PortDrpyPDFA", "args": ["<div><a href=\"javascript:void(0)\">js</a></div>", "div&&a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><span title=\"t1\">1</span><span title=\"t2\">2</span></div>", "div&&span&&title"]}
+{"fn": "PortDrpyPDFH", "args": ["<script>var a = 1;</script>", "script&&html"]}
+{"fn": "PortDrpyPDFH", "args": ["<style>.a{color:red}</style>", "style&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>段落一</p><p>段落二</p></div>", "div&&p:eq(1)&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>段落一</p><p>段落二</p></div>", "div&&p:eq(-1)&&outerhtml"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"/1\">1</a></div><div><a href=\"/2\">2</a></div>", "div&&a:gt(0)&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<video><source src=\"/v.mp4\" type=\"video/mp4\"></video>", "video&&source&&src"]}
+{"fn": "PortDrpyPDFH", "args": ["<div data-config='{\"k\":1}'>x</div>", "div&&data-config"]}
+{"fn": "PortDrpyPDFA", "args": ["<div data-config='{\"k\":1}'>x</div>", "div&&data-config"]}
+{"fn": "PortDrpyPDFH", "args": ["<a HREF=\"/up\">x</a>", "a&&HREF"]}
+{"fn": "PortDrpyPDFH", "args": ["<a href=\"/up\">x</a>", "a&&href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>  带空白  </p></div>", "div&&p&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"/1\">1</a></div>", "div && a && href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"/1\">1</a></div>", "div&&a&&href:eq(0)"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><a href=\"/1\">1</a></div>", "div&&a&&@href"]}
+{"fn": "PortDrpyPDFH", "args": ["<div><p>无属性</p></div>", "div&&p&&class"]}
+{"fn": "PortDrpyPDFH", "args": ["<div class=\"x\"><p>有类</p></div>", "div&&p&&class"]}
+{"fn": "PortDrpyPDFH", "args": ["<html><head><title>页面标题</title></head></html>", "head&&title&&text"]}
+{"fn": "PortDrpyPDFH", "args": ["<html><head><title>页面标题</title></head></html>", "html&&title"]}
+{"fn": "PortDrpyPDFA", "args": ["<html><head><title>页面标题</title></head></html>", "html&&title"]}

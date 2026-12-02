@@ -1,0 +1,68 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_drpy_parse.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-drpy-parse-rs",
+  "exports": [
+    {
+      "name": "PortDrpyPDFH",
+      "file": "core/provider_drpy_parse.go",
+      "line": 9,
+      "params": [
+        {
+          "name": "pageHTML",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rule",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyPDFH(pageHTML, rule string) string"
+    },
+    {
+      "name": "PortDrpyPDFA",
+      "file": "core/provider_drpy_parse.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "pageHTML",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rule",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpyPDFA(pageHTML, rule string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

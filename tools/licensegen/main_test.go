@@ -34,18 +34,65 @@ func TestSignVerifyRoundTrip(t *testing.T) {
 		if err != nil {
 			t.Fatalf("Sign(%s,%d): %v", c.dev, c.days, err)
 		}
-		gotDev, gotDays, err := VerifyLicense(pub, code)
+		gotDev, gotDays, gotDate, err := VerifyLicense(pub, code)
 		if err != nil {
 			t.Fatalf("Verify(%s,%d): %v", c.dev, c.days, err)
 		}
-		if gotDev != c.dev || gotDays != c.days {
-			t.Fatalf("往返不一致: got dev=%s days=%d, want %s/%d", gotDev, gotDays, c.dev, c.days)
+		if gotDev != c.dev || gotDays != c.days || gotDate != "" {
+			t.Fatalf("往返不一致: got dev=%s days=%d date=%q, want %s/%d/空", gotDev, gotDays, gotDate, c.dev, c.days)
 		}
 		// 带展示连字符的码也应能验
-		gotDev, gotDays, err = VerifyLicense(pub, FormatCode(code))
-		if err != nil || gotDev != c.dev || gotDays != c.days {
-			t.Fatalf("带连字符验签失败: %v dev=%s days=%d", err, gotDev, gotDays)
+		gotDev, gotDays, gotDate, err = VerifyLicense(pub, FormatCode(code))
+		if err != nil || gotDev != c.dev || gotDays != c.days || gotDate != "" {
+			t.Fatalf("带连字符验签失败: %v dev=%s days=%d date=%q", err, gotDev, gotDays, gotDate)
 		}
+	}
+}
+
+func TestSignVerifyRoundTripV2(t *testing.T) {
+	priv := testKey(t)
+	pub := priv.Public().(ed25519.PublicKey)
+
+	cases := []struct {
+		dev  string
+		days int
+		date string
+	}{
+		{"ABCDE23456", 0, "20261101"},  // 永久卡也带签发日期
+		{"ABCDEFGH23", 30, "20261101"}, // 30 天卡
+		{"ABCDEFGHJK", 365, "20261231"},
+	}
+	for _, c := range cases {
+		code, err := SignLicenseV2(priv, c.dev, c.days, c.date)
+		if err != nil {
+			t.Fatalf("SignV2(%s,%d,%s): %v", c.dev, c.days, c.date, err)
+		}
+		gotDev, gotDays, gotDate, err := VerifyLicense(pub, code)
+		if err != nil {
+			t.Fatalf("Verify(%s,%d,%s): %v", c.dev, c.days, c.date, err)
+		}
+		if gotDev != c.dev || gotDays != c.days || gotDate != c.date {
+			t.Fatalf("V2 往返不一致: got dev=%s days=%d date=%q, want %s/%d/%s", gotDev, gotDays, gotDate, c.dev, c.days, c.date)
+		}
+	}
+}
+
+func TestSignLicenseV2InvalidDate(t *testing.T) {
+	priv := testKey(t)
+	// 非法格式
+	if _, err := SignLicenseV2(priv, "ABCDE23456", 30, "2026-11-01"); err == nil {
+		t.Fatal("非 YYYYMMDD 格式应报错")
+	}
+	if _, err := SignLicenseV2(priv, "ABCDE23456", 30, "2026110"); err == nil {
+		t.Fatal("7 位日期应报错")
+	}
+	// 格式合法但日历不存在（BuildPayloadV2 只查格式，VerifyLicense 查日历）
+	payload, err := BuildPayloadV2("ABCDE23456", 30, "20260230")
+	if err != nil {
+		t.Fatalf("BuildPayloadV2 格式校验不应拒绝 20260230: %v", err)
+	}
+	if !strings.HasSuffix(payload, "|20260230") {
+		t.Fatalf("载荷末段异常: %s", payload)
 	}
 }
 
@@ -65,16 +112,16 @@ func TestVerifyTampered(t *testing.T) {
 			break
 		}
 	}
-	if _, _, err := VerifyLicense(pub, string(b)); err == nil {
+	if _, _, _, err := VerifyLicense(pub, string(b)); err == nil {
 		t.Fatal("篡改后的授权码不应通过验签")
 	}
 	// 错误公钥
 	otherPub, _, _ := ed25519.GenerateKey(rand.Reader)
-	if _, _, err := VerifyLicense(otherPub, code); err == nil {
+	if _, _, _, err := VerifyLicense(otherPub, code); err == nil {
 		t.Fatal("公钥不匹配时不应通过验签")
 	}
 	// 截断
-	if _, _, err := VerifyLicense(pub, code[:len(code)-8]); err == nil {
+	if _, _, _, err := VerifyLicense(pub, code[:len(code)-8]); err == nil {
 		t.Fatal("截断的授权码不应通过验签")
 	}
 }

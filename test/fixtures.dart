@@ -22,6 +22,10 @@ class FixtureRepository extends AppRepository {
     title: '测试短剧',
     episodes: 2,
     category: '合成数据',
+    // 显式定性长剧：长短剧判定已不看时长（时长会漂移），改由 contentKind
+    // 定性，保播放器存量用例继续走长剧分支（短剧会进竖屏全屏形态）。
+    contentKind: 'long',
+    duration: 1200,
   );
   static const vip = Drama(
     id: 'huangdou:200',
@@ -29,9 +33,18 @@ class FixtureRepository extends AppRepository {
     title: '会员测试剧',
     episodes: 4,
     vip: true,
+    contentKind: 'long',
+    duration: 1200,
   );
+  // 「仅官方线路」下发流水（设置页开关与启动引导都应落到这里）。
+  final officialOnlyValues = <bool>[];
   @override
   Future<void> initialize() async {}
+  @override
+  Future<void> setDongpiandiOfficialOnly(bool value) async {
+    officialOnlyValues.add(value);
+  }
+
   @override
   Future<RankingPage> rankings(
     String board, {
@@ -107,6 +120,9 @@ class FixtureRepository extends AppRepository {
   @override
   Future<PlaybackPlan> fallback(PlaybackPlan current) async =>
       throw AppFailure('没有备用线路');
+  @override
+  Future<PlaybackPlan> selectPlayback(PlaybackPlan current, int route) async =>
+      throw AppFailure('测试桩不支持选线');
   @override
   Future<void> cancelPlayback() async {}
   @override

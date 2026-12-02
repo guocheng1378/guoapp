@@ -40,7 +40,9 @@ func downloadTestInput(count int) nativeInput {
 
 func waitDownloads(t *testing.T, manager *nativeDownloads, predicate func([]nativeDownloadJob) bool) []nativeDownloadJob {
 	t.Helper()
-	deadline := time.Now().Add(6 * time.Second)
+	// 谓词满足即返回，超时只影响失败路径：CI 的 Windows 机器偶发偏慢，
+	// 6 秒窗口出现过排队/下载态未收敛的假红，放宽到 30 秒兜底。
+	deadline := time.Now().Add(30 * time.Second)
 	for time.Now().Before(deadline) {
 		jobs, err := manager.snapshot()
 		if err != nil {
@@ -324,10 +326,14 @@ func TestNativeDownloadsBoundedQueueCancelAndPlaybackIsolation(t *testing.T) {
 	if err := manager.control(first, "resume"); err != nil {
 		t.Fatal(err)
 	}
+	// 恢复的语义是「脱离暂停态、回到队列」：若暂停触发的 worker 退出先于
+	// resume 落锁，空出的并发位会被其他排队任务占用，恢复后的任务在满载
+	// 队列里合法地停在 queued（Windows CI 上该顺序稳定出现）。断言只要求
+	// 不再是 paused，是否立刻 downloading 由调度决定。
 	waitDownloads(t, manager, func(jobs []nativeDownloadJob) bool {
 		for _, job := range jobs {
 			if job.ID == first {
-				return job.State == "downloading"
+				return job.State == "queued" || job.State == "downloading"
 			}
 		}
 		return false

@@ -9,9 +9,8 @@
 name: test
 
 on:
-  push:
-    branches: [main]
-  pull_request:
+  # 已改为仅手动触发：push/PR 自动测试太耗 Actions 分钟数，需要时在 Actions 页手动运行。
+  workflow_dispatch:
 
 jobs:
   go-test:
@@ -24,10 +23,26 @@ jobs:
         with:
           go-version: 1.27.2
           cache-dependency-path: native/go.sum
+      # 全切后 cgo 包装层链接 portapi_combined_rs：CI 必须先装 Rust 并构建
+      # 合并库，否则 go test 链接失败（12-01 额度恢复全量实测红点）。
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build Rust combined library
+        run: python scripts/build_rust_all.py --skip-go
+        shell: bash
+        env:
+          # Windows runner 默认 cp1252，脚本收尾中文 print 会崩；双保险强制 UTF-8。
+          PYTHONUTF8: '1'
       - name: Go test (native)
-        run: go test ./...
+        # Windows 不认 cgo 的 -Wl,-rpath：测试进程启动按 PATH 搜
+        # portapi_combined_rs.dll，不把 target/release 加进 PATH 会
+        # 0xc0000135 (STATUS_DLL_NOT_FOUND)。
+        run: |
+          export PATH="$(pwd)/rust/portapi-combined-rs/target/release:$PATH"
+          go test ./...
         working-directory: native
         shell: bash
+        env:
+          CGO_ENABLED: '1'
 
   analyze:
     runs-on: windows-latest
@@ -41,9 +56,10 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
         shell: bash
-      # analyze 默认仅对 error 级问题非零退出，info/warning 不阻断门禁。
+      # 门禁口径：仅 error 级问题非零退出（--no-fatal-warnings/--no-fatal-infos
+      # 显式声明，避免 Flutter 默认把 warning 也算致命导致跨平台口径漂移）。
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
         shell: bash
 
   test:
@@ -51,12 +67,12 @@ jobs:
     strategy:
       # 不因一个变体红而掐断另一变体的日志，便于一次拿全红名单。
       fail-fast: false
+      # 变体机制已删（红果鉴单源口径，见 scripts/test_matrix.py 的 VARIANTS），
+      # 矩阵只剩 default；--variant all 会被 argparse 拒绝，不再传。
       matrix:
         include:
           - variant: default
             args: --variant default
-          - variant: all_sources
-            args: --variant all
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2

@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_metadata.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-cluster-a-rs",
+  "exports": [
+    {
+      "name": "PortNativeNeedsExtraMetadata",
+      "file": "core/portapi_cluster_a.go",
+      "line": 6,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "onlineDate",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "heat",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "vipSet",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "vipValue",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeNeedsExtraMetadata(source, onlineDate, heat string, vipSet bool, vipValue bool) bool"
+    },
+    {
+      "name": "PortDongpiandiHomeExpiryUnix",
+      "file": "core/portapi_cluster_a.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "until",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nowMillis",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortDongpiandiHomeExpiryUnix(until string, nowMillis int64) int64"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

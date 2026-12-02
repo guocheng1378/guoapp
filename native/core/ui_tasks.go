@@ -1,18 +1,15 @@
 package core
 
 import (
+	rustRankingsHuangdou "rust-anything.local/portapi_rankings_huangdou_rs"
+
 	"regexp"
-	"strings"
+
 )
 
 var finishedEpisodeRemark = regexp.MustCompile(`(?:全\s*\d+\s*集|\d+\s*集全|已完结|大结局)`)
 
-func releaseStatusFromRemark(remark string) string {
-	if strings.Contains(remark, "未完结") || strings.Contains(remark, "更新至") || strings.Contains(remark, "连载") {
-		return "ongoing"
-	}
-	if finishedEpisodeRemark.MatchString(remark) || strings.Contains(remark, "完结") {
-		return "finished"
-	}
-	return "unknown"
+func releaseStatusFromRemark(remark string) string{
+	// 已切 Rust（portapi-rankings-huangdou-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustRankingsHuangdou.PortReleaseStatusFromRemark(remark)
 }

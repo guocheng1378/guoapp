@@ -1,0 +1,33 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_preload.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-cluster-b-rs",
+  "exports": [
+    {
+      "name": "PortNativeContentRange",
+      "file": "core/portapi_cluster_b.go",
+      "line": 6,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[int, int, int, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64, int64, int64, bool)",
+      "prototype": "func PortNativeContentRange(value string) (int64, int64, int64, bool)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

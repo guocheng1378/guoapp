@@ -1,0 +1,390 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_heitao.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-heitao-rs",
+  "exports": [
+    {
+      "name": "PortHeitaoValidCategory",
+      "file": "core/portapi_heitao.go",
+      "line": 20,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHeitaoValidCategory(category string) bool"
+    },
+    {
+      "name": "PortHeitaoRouteParameters",
+      "file": "core/portapi_heitao.go",
+      "line": 31,
+      "params": [
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "href",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoRouteParameters(pageURL, href string) string"
+    },
+    {
+      "name": "PortHeitaoSeriesMetadata",
+      "file": "core/portapi_heitao.go",
+      "line": 42,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoSeriesMetadata(src string) string"
+    },
+    {
+      "name": "PortHeitaoCategoryName",
+      "file": "core/portapi_heitao.go",
+      "line": 49,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoCategoryName(src string) string"
+    },
+    {
+      "name": "PortHeitaoTags",
+      "file": "core/portapi_heitao.go",
+      "line": 54,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoTags(src string) string"
+    },
+    {
+      "name": "PortHeitaoEpisodeCount",
+      "file": "core/portapi_heitao.go",
+      "line": 61,
+      "params": [
+        {
+          "name": "remark",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortHeitaoEpisodeCount(remark string) int"
+    },
+    {
+      "name": "PortHeitaoParseCards",
+      "file": "core/portapi_heitao.go",
+      "line": 66,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoParseCards(src, pageURL string) string"
+    },
+    {
+      "name": "PortHeitaoPageCount",
+      "file": "core/portapi_heitao.go",
+      "line": 73,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortHeitaoPageCount(src, pageURL, category, query string, page int) int"
+    },
+    {
+      "name": "PortHeitaoCatalogAddress",
+      "file": "core/portapi_heitao.go",
+      "line": 78,
+      "params": [
+        {
+          "name": "site",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoCatalogAddress(site string, page int, category, query string) string"
+    },
+    {
+      "name": "PortHeitaoChapters",
+      "file": "core/portapi_heitao.go",
+      "line": 83,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "site",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoChapters(src, site, sourceID string) string"
+    },
+    {
+      "name": "PortHeitaoSeparateEpisode",
+      "file": "core/portapi_heitao.go",
+      "line": 96,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoSeparateEpisode(key string) string"
+    },
+    {
+      "name": "PortHeitaoPlayerID",
+      "file": "core/portapi_heitao.go",
+      "line": 103,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHeitaoPlayerID(raw string) string"
+    },
+    {
+      "name": "PortHeitaoReadPlayerConfig",
+      "file": "core/portapi_heitao.go",
+      "line": 110,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHeitaoReadPlayerConfig(body string) (string, error)"
+    },
+    {
+      "name": "PortHeitaoDecryptMediaURL",
+      "file": "core/portapi_heitao.go",
+      "line": 123,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "encrypt",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHeitaoDecryptMediaURL(raw string, encrypt int) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

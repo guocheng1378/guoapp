@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_webdav_backup.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-webdav-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortWebdavLoopbackHost",
+      "file": "core/portapi_webdav.go",
+      "line": 20,
+      "params": [
+        {"name": "host", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortWebdavLoopbackHost(host string) bool"
+    },
+    {
+      "name": "PortWebdavParentDirs",
+      "file": "core/portapi_webdav.go",
+      "line": 26,
+      "params": [
+        {"name": "rawURL", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortWebdavParentDirs(rawURL string) string"
+    },
+    {
+      "name": "PortWebdavSeal",
+      "file": "core/portapi_webdav.go",
+      "line": 37,
+      "params": [
+        {"name": "plainB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "password", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "saltHex", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "nonceHex", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortWebdavSeal(plainB64, password, saltHex, nonceHex string) string"
+    },
+    {
+      "name": "PortWebdavOpen",
+      "file": "core/portapi_webdav.go",
+      "line": 75,
+      "params": [
+        {"name": "envelopeB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "password", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortWebdavOpen(envelopeB64, password string) string"
+    },
+    {
+      "name": "PortWebdavEnvelopeHead",
+      "file": "core/portapi_webdav.go",
+      "line": 88,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortWebdavEnvelopeHead() string"
+    }
+  ]
+}

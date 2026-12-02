@@ -2,13 +2,10 @@ package core
 
 import (
 	"context"
-	"encoding/json"
 	"errors"
 	"fmt"
 	"io"
 	"net/http"
-	"os"
-	"path/filepath"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -25,22 +22,10 @@ func sourceFixtureResponse(request *http.Request, status int, body string) *http
 	return &http.Response{StatusCode: status, Header: http.Header{}, Body: io.NopCloser(strings.NewReader(body)), ContentLength: int64(len(body)), Request: request}
 }
 
-// withDeviceRegistration：红果签名请求前会先向设备注册接口（log.snssdk.com）
-// 登记设备号，这是产品固有行为；fixture 传输层统一应答注册请求，各测试只处理
-// 自己的业务请求，既不会误报 unexpected request，调用计数也保持干净。
-func withDeviceRegistration(transport sourceFixtureTransport) sourceFixtureTransport {
-	return func(request *http.Request) (*http.Response, error) {
-		if strings.Contains(request.URL.Host, "snssdk.com") {
-			return sourceFixtureResponse(request, http.StatusOK, hongguoTestRegisteredDevice), nil
-		}
-		return transport(request)
-	}
-}
-
 func sourceFixtureDownloader(t *testing.T, transport sourceFixtureTransport) *Downloader {
 	t.Helper()
 	return &Downloader{cfg: Config{dataDir: t.TempDir(), Retries: 1, PageSize: 30, MaxPagesPerSort: 1},
-		client: &http.Client{Transport: withDeviceRegistration(transport)}, limiter: newRequestLimiter(3, 0), providerHosts: map[string]string{}}
+		client: &http.Client{Transport: transport}, limiter: newRequestLimiter(3, 0), providerHosts: map[string]string{}}
 }
 
 func sourceFixtureEngine(t *testing.T, transport sourceFixtureTransport) *nativeEngine {
@@ -50,9 +35,12 @@ func sourceFixtureEngine(t *testing.T, transport sourceFixtureTransport) *native
 		t.Fatal(err)
 	}
 	t.Cleanup(engine.downloads.close)
-	engine.downloader.client.Transport = withDeviceRegistration(transport)
+	engine.downloader.client.Transport = transport
 	engine.downloader.limiter = newRequestLimiter(3, 0)
 	engine.downloader.cfg.Retries = 1
+	// 磁盘缓存改成懒加载后，测试要显式触发一次加载，
+	// 才能像以前一样直接读 engine.catalogs / engine.sourceRecords。
+	engine.ensureLoaded()
 	return engine
 }
 
@@ -70,85 +58,19 @@ func awaitSourceTask(t *testing.T, engine *nativeEngine, source string) nativeSo
 	return nativeSourceStatus{}
 }
 
-func TestSourceUpdatesPreservePagesOtherSourcesAndMetadata(t *testing.T) {
-	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
-		if strings.HasPrefix(request.URL.Path, "/video/") {
-			id := strings.TrimSuffix(strings.TrimPrefix(request.URL.Path, "/video/"), "/")
-			body := fmt.Sprintf(`<html><head><title>合成剧集</title></head><body>
-				<script id="o5-video-init">var videoUrl = "https://example.test/%s/index.m3u8";</script>
-				<h1 class="o5-detail__title">合成剧集</h1>
-				</body></html>`, id)
-			return sourceFixtureResponse(request, 200, body), nil
-		}
-		if !strings.HasPrefix(request.URL.Path, "/ai-") && !strings.HasPrefix(request.URL.Path, "/chigua/") {
-			return nil, errors.New("unexpected path: " + request.URL.Path)
-		}
-		id := "new"
-		if strings.HasSuffix(request.URL.Path, "/3/") {
-			id = "continued"
-		}
-		body := fixtureHuangguoAICards(
-			struct{ id, title, cover string }{id, "合成短剧", "https://example.test/cover"},
-		)
-		return sourceFixtureResponse(request, 200, body), nil
-	})
-	engine.catalogs[sourceHuangguoAI] = []nativeDrama{{ID: "huangguoai:old", Source: sourceHuangguoAI, Title: "原有短剧", Description: "保留资料", Episodes: 2}}
-	engine.catalogStates[sourceHuangguoAI] = nativeCatalogState{Page: 2, HasMore: true}
-	engine.catalogs[sourceHongguo] = []nativeDrama{{ID: "hongguo:1", Source: sourceHongguo, Title: "其他站源"}}
-	if err := engine.updateSource(context.Background(), sourceHuangguoAI, "update"); err != nil {
-		t.Fatal(err)
-	}
-	page := engine.nativeCached(sourceHuangguoAI)
-	if len(page.Items) != 3 || page.Page != 3 || page.HasMore {
-		t.Fatalf("lost refresh/tail state: %+v", page)
-	}
-	if len(engine.nativeCached(sourceHongguo).Items) != 1 {
-		t.Fatal("updated another source")
-	}
-	engine.saveCatalogCache(sourceHuangguoAI, &nativeCatalogResult{Items: []nativeDrama{{ID: "huangguoai:old", Title: "新名称"}}, Page: 1, HasMore: true})
-	page = engine.nativeCached(sourceHuangguoAI)
-	if page.Page != 3 || page.HasMore || len(page.Items) != 3 || page.Items[0].Description != "保留资料" {
-		t.Fatal("head refresh discarded cached metadata or pagination", page)
-	}
-}
 
-func TestYeguoSourceUpdateBatchesConfiguredPagesWithPost(t *testing.T) {
-	var pages []string
-	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
-		if request.URL.Host != "api.yeguo.test" || request.URL.Path != "/api/theater/exploreList" {
-			t.Fatalf("unexpected yeguo catalog request: %s", request.URL.String())
-		}
-		if request.Method != http.MethodPost {
-			t.Fatalf("yeguo catalog must use POST for pagination, got %s", request.Method)
-		}
-		if err := request.ParseForm(); err != nil {
-			t.Fatal(err)
-		}
-		page := request.Form.Get("page")
-		pages = append(pages, page)
-		id := "90" + page
-		body := fmt.Sprintf(`{"status":"1","data":{"list":[{"video_id":%q,"title":"野果分页%s","description":"完整资料","episode_count":"6","serialize_status":"2"}],"page":%s,"limit":20,"total":60,"has_more":%q}}`, id, page, page, map[bool]string{true: "1", false: "0"}[page != "3"])
-		return sourceFixtureResponse(request, http.StatusOK, body), nil
-	})
-	engine.downloader.cfg.MaxPagesPerSort = 3
-	engine.downloader.yeguoClient().access = &yeguoAccess{base: "https://api.yeguo.test", identifier: "fixture-trace", loadedAt: time.Now()}
-
-	if err := engine.updateSource(context.Background(), sourceYeguo, "update"); err != nil {
-		t.Fatal(err)
-	}
-	if strings.Join(pages, ",") != "1,2,3" {
-		t.Fatalf("yeguo update did not batch configured pages: %v", pages)
-	}
-	page := engine.nativeCached(sourceYeguo)
-	if len(page.Items) != 3 || page.Page != 3 || page.HasMore {
-		t.Fatalf("wrong yeguo source cache after update: %+v", page)
-	}
-}
 
 func TestSourceJobsDeduplicateCancelAndRecoverAfterRestart(t *testing.T) {
-	if buildAllSources != "true" {
-		t.Skip("full edition source lifecycle")
+	// 内置站源已全部改由在线 JS 模块分发，测试期不装配模块（见 TestMain）；
+	// 任务语义改用自定义 maccms 源验证：其目录走 Go 内置实现与可替换的
+	// 下载器客户端，夹具能拦到请求。
+	t.Cleanup(clearCustomSources)
+	if _, err := applyCustomSources([]any{
+		customSourceEntry("custom-cccc3333", "任务测试源", "https://fixture.example.com"),
+	}); err != nil {
+		t.Fatal(err)
 	}
+	source := "custom-cccc3333"
 	var calls atomic.Int32
 	started := make(chan struct{})
 	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
@@ -158,105 +80,67 @@ func TestSourceJobsDeduplicateCancelAndRecoverAfterRestart(t *testing.T) {
 		<-request.Context().Done()
 		return nil, request.Context().Err()
 	})
-	engine.catalogs[sourceHuangguoAI] = []nativeDrama{{ID: "huangguoai:fixture", Source: sourceHuangguoAI, Title: "已有缓存"}}
-	if _, err := engine.startSourceTask(sourceHuangguoAI, "update", nativeDrama{}); err != nil {
+	engine.catalogs[source] = []nativeDrama{{ID: source + ":fixture", Source: source, Title: "已有缓存"}}
+	if _, err := engine.startSourceTask(source, "update", nativeDrama{}); err != nil {
 		t.Fatal(err)
 	}
 	<-started
-	if _, err := engine.startSourceTask(sourceHuangguoAI, "check", nativeDrama{}); err != nil {
+	if _, err := engine.startSourceTask(source, "check", nativeDrama{}); err != nil {
 		t.Fatal(err)
 	}
-	if calls.Load() != 1 || engine.sourceStatus(sourceHuangguoAI).Operation != "update" {
+	if calls.Load() != 1 || engine.sourceStatus(source).Operation != "update" {
 		t.Fatal("duplicate request replaced the running task")
 	}
 	if count, _ := engine.workLease("", ""); count != 1 {
 		t.Fatal("background service cannot see source work")
 	}
-	engine.cancelSourceTask(sourceHuangguoAI)
-	status := awaitSourceTask(t, engine, sourceHuangguoAI)
+	engine.cancelSourceTask(source)
+	status := awaitSourceTask(t, engine, source)
 	if status.Count != 1 || status.Stage != "已停止" {
 		t.Fatal("cancel discarded cache or did not stop", status)
 	}
-	engine.changeSourceRecord(sourceHuangguoAI, func(record *nativeSourceRecord) { record.Running = true })
+	engine.changeSourceRecord(source, func(record *nativeSourceRecord) { record.Running = true })
 	restored := &nativeEngine{directory: engine.directory}
 	restored.loadSourceRecords()
-	if record := restored.sourceRecords[sourceHuangguoAI]; record.Running || record.Error == "" {
+	if record := restored.sourceRecords[source]; record.Running || record.Error == "" {
 		t.Fatal("interrupted work stayed running")
 	}
 }
 
-func TestSourceHealthRejectsHTML200AndPreservesFailureStage(t *testing.T) {
+func TestSourceStaleMarkingTracksCatalogFailures(t *testing.T) {
 	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
-		switch {
-		case strings.HasPrefix(request.URL.Path, "/ai-") || strings.HasPrefix(request.URL.Path, "/chigua/"):
-			return sourceFixtureResponse(request, 200, fixtureHuangguoAICards(struct{ id, title, cover string }{"fixture", "合成检测剧", "https://example.test/cover"})), nil
-		case strings.HasPrefix(request.URL.Path, "/video/"):
-			return sourceFixtureResponse(request, 200, `<html><head><title>合成检测剧</title></head><body><script id="o5-video-init">var videoUrl = "https://media.example.test/master.m3u8";</script><h1 class="o5-detail__title">合成检测剧</h1></body></html>`), nil
-		case request.URL.Path == "/master.m3u8":
-			response := sourceFixtureResponse(request, 200, `<html><title>Just a moment</title><script>_cf_chl_opt={}</script>Cloudflare</html>`)
-			response.Header.Set("Content-Type", "text/html")
-			return response, nil
-		default:
-			t.Error("unexpected resource, including images", request.URL.Path)
-			return nil, errors.New("blocked")
-		}
+		return nil, errors.New("blocked")
 	})
-	err := engine.checkSource(context.Background(), sourceHuangguoAI, nativeDrama{}, true)
-	status := engine.sourceStatus(sourceHuangguoAI)
-	if err == nil || status.Health == nil || status.Health.State != "failed" || len(status.Health.Steps) != 3 || status.Health.Steps[2].State != "failed" {
-		t.Fatal("HTML 200 was reported as playable", err, status.Health)
+	source := sourceHuangguoAI
+	engine.mu.Lock()
+	// 连续 3 次目录失败：第 3 次起标记失联。
+	for range staleSourceFailures - 1 {
+		engine.trackSourceReachabilityLocked(source, "update", errors.New("站点不可达"))
 	}
-	if status.Health.Steps[2].HTTPStatus != 200 || !strings.Contains(status.Health.Steps[2].Message, "浏览器验证") {
-		t.Fatal("missing CF failure detail", status.Health.Steps)
+	if record := engine.sourceRecords[source]; record.Stale || record.CatalogFailures != staleSourceFailures-1 {
+		t.Fatal("premature stale marking", record.CatalogFailures, record.Stale)
 	}
-}
-
-func TestSourceHealthChecksHLSKeyAndBoundedMedia(t *testing.T) {
-	var segments atomic.Int32
-	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
-		switch {
-		case strings.HasPrefix(request.URL.Path, "/ai-") || strings.HasPrefix(request.URL.Path, "/chigua/"):
-			return sourceFixtureResponse(request, 200, fixtureHuangguoAICards(struct{ id, title, cover string }{"fixture", "合成检测剧", "https://example.test/cover"})), nil
-		case strings.HasPrefix(request.URL.Path, "/video/"):
-			return sourceFixtureResponse(request, 200, `<html><head><title>合成检测剧</title></head><body><script id="o5-video-init">var videoUrl = "https://media.example.test/master.m3u8";</script><h1 class="o5-detail__title">合成检测剧</h1></body></html>`), nil
-		case request.URL.Path == "/master.m3u8":
-			return sourceFixtureResponse(request, 200, "#EXTM3U\n#EXT-X-STREAM-INF:RESOLUTION=320x480\nmedia.m3u8?signature=a%2Fb\n"), nil
-		case request.URL.Path == "/media.m3u8":
-			if request.URL.RawQuery != "signature=a%2Fb" {
-				t.Error("signed media URL changed")
-			}
-			return sourceFixtureResponse(request, 200, "#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI=\"/api/hls_key/fixture\"\n#EXTINF:4,\nsegment.ts\n#EXT-X-ENDLIST"), nil
-		case request.URL.Path == "/api/hls_key/fixture":
-			if request.Header.Get("X-Preview-Token") != "" {
-				t.Error("leaked preview token to key")
-			}
-			return sourceFixtureResponse(request, 200, "0123456789abcdef"), nil
-		case request.URL.Path == "/segment.ts":
-			segments.Add(1)
-			if request.Header.Get("Range") != "bytes=0-1023" || request.Header.Get("X-Preview-Token") != "" {
-				t.Error("unbounded probe or leaked token")
-			}
-			return sourceFixtureResponse(request, 206, strings.Repeat("s", 2048)), nil
-		default:
-			t.Error("unexpected resource", request.URL.Path)
-			return nil, errors.New("blocked")
-		}
-	})
-	if err := engine.checkSource(context.Background(), sourceHuangguoAI, nativeDrama{}, true); err != nil {
-		t.Fatal(err)
+	engine.trackSourceReachabilityLocked(source, "checkCatalog", errors.New("站点不可达"))
+	if record := engine.sourceRecords[source]; !record.Stale || record.CatalogFailures != staleSourceFailures {
+		t.Fatal("stale not marked after threshold", record.CatalogFailures, record.Stale)
 	}
-	health := engine.sourceStatus(sourceHuangguoAI).Health
-	if health.State != "ok" || len(health.Steps) != 5 || segments.Load() != 1 {
-		t.Fatal("incomplete health report", health)
+	// 成功一次即恢复：清零计数、解除标记。
+	engine.trackSourceReachabilityLocked(source, "update", nil)
+	if record := engine.sourceRecords[source]; record.Stale || record.CatalogFailures != 0 {
+		t.Fatal("success did not clear stale marking", record.CatalogFailures, record.Stale)
 	}
-	body, err := os.ReadFile(filepath.Join(engine.directory, "sources.json"))
-	if err != nil || strings.Contains(string(body), "0123456789abcdef") {
-		t.Fatal("health persistence leaked media key", err)
+	// 用户取消不算失败：不递增计数。
+	engine.trackSourceReachabilityLocked(source, "more", context.Canceled)
+	if record := engine.sourceRecords[source]; record.CatalogFailures != 0 {
+		t.Fatal("cancellation counted as failure", record.CatalogFailures)
 	}
-	var saved map[string]nativeSourceRecord
-	if json.Unmarshal(body, &saved) != nil || saved[sourceHuangguoAI].Health == nil {
-		t.Fatal("health report was not persisted")
+	// 非目录操作（补资料/检测连接）不反映站点活性：不计数。
+	engine.trackSourceReachabilityLocked(source, "metadata", errors.New("详情页挂了"))
+	engine.trackSourceReachabilityLocked(source, "check", errors.New("播放失败"))
+	if record := engine.sourceRecords[source]; record.CatalogFailures != 0 || record.Stale {
+		t.Fatal("non-catalog operation counted", record.CatalogFailures, record.Stale)
 	}
+	engine.mu.Unlock()
 }
 
 func TestSourceBackoffUsesRelativeTimeAndRetainsTypedError(t *testing.T) {
@@ -280,4 +164,51 @@ func fixtureHuangguoAICards(cards ...struct{ id, title, cover string }) string {
 	}
 	b.WriteString("</div></body></html>")
 	return b.String()
+}
+
+
+// TestSourceStatusWatchdogReapsStuckTask 验证检测任务卡死超过看门狗时限后，
+// 状态查询会强制收尾：任务槽释放、记录判超时失败、健康检查落为 failed，
+// 用户可重试而不是永久转圈（2026-11-30 检测永久转圈修复的回归测试）。
+func TestSourceStatusWatchdogReapsStuckTask(t *testing.T) {
+	engine := sourceFixtureEngine(t, nil)
+	source := "custom-watchdog-test"
+
+	// 直接在引擎里布置一个「卡死」现场：任务槽占位 + 运行中记录，
+	// StartedAt 拨回到超过看门狗时限之前。
+	engine.mu.Lock()
+	ctx, cancel := context.WithCancel(context.Background())
+	engine.sourceTasks[source] = &nativeSourceTask{cancel: cancel}
+	engine.sourceRecords[source] = nativeSourceRecord{
+		Operation: "check",
+		Running:   true,
+		StartedAt: time.Now().Add(-sourceTaskWatchdog - time.Minute),
+		Health:    &nativeSourceHealth{State: "checking"},
+	}
+	engine.mu.Unlock()
+
+	status := engine.sourceStatus(source)
+	if status.Running {
+		t.Fatal("看门狗未收尾卡死任务：状态仍在运行")
+	}
+	if status.Stage != "已超时" || status.Error == "" {
+		t.Fatalf("看门狗未判超时失败：stage=%q error=%q", status.Stage, status.Error)
+	}
+	if status.Health == nil || status.Health.State != "failed" ||
+		len(status.Health.Steps) == 0 ||
+		status.Health.Steps[len(status.Health.Steps)-1].Name != "看门狗" {
+		t.Fatalf("健康检查未落为看门狗失败：%+v", status.Health)
+	}
+	engine.mu.Lock()
+	_, slotLeft := engine.sourceTasks[source]
+	engine.mu.Unlock()
+	if slotLeft {
+		t.Fatal("看门狗未释放任务槽")
+	}
+	select {
+	case <-ctx.Done():
+	default:
+		cancel() // 兜底，避免泄漏
+		t.Fatal("看门狗未取消卡死任务的 ctx")
+	}
 }

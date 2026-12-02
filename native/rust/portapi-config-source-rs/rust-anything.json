@@ -1,0 +1,40 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_config_source.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-config-source-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortSetAppConfigSourceURL",
+      "file": "core/portapi_config_source.go",
+      "line": 25,
+      "params": [
+        {"name": "opJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSetAppConfigSourceURL(opJSON string) string"
+    },
+    {
+      "name": "PortDongpiandiHomeExpiryUnix",
+      "file": "core/portapi_config_source.go",
+      "line": 62,
+      "params": [],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int64)",
+      "prototype": "func PortDongpiandiHomeExpiryUnix() int64"
+    }
+  ]
+}

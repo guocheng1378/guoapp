@@ -349,6 +349,51 @@ void main() {
   );
 
   test(
+    'danmaku scroll speed shortens flight lifetime and packs more items',
+    () {
+      final items = [
+        for (var i = 0; i < 60; i++)
+          DanmakuItem(id: '$i', text: '合成弹幕', timeMs: i * 500),
+      ];
+      int count(int lifetimeMs) => planDanmaku(
+        items,
+        width: 400,
+        rows: 2,
+        lifetimeMs: lifetimeMs,
+        measure: (text) => text.length * 16,
+      ).length;
+
+      // 速度 2× → 单条存活 4 秒，同一轨道能更早接纳下一条，窗口内排上的更多；
+      // 0.5× → 16 秒，密度必须更小。密度上限（同时 24 条）不受速度影响。
+      final fast = count(danmakuLifetimeMs ~/ 2);
+      final normal = count(danmakuLifetimeMs);
+      final slow = count(danmakuLifetimeMs * 2);
+      expect(fast, greaterThan(normal));
+      expect(normal, greaterThan(slow));
+      expect(fast, lessThanOrEqualTo(items.length));
+    },
+  );
+
+  test('danmaku speed preference round-trips, clamps and labels', () {
+    expect(danmakuSpeedLabel(1), '1×');
+    expect(danmakuSpeedLabel(.5), '0.5×');
+    expect(danmakuSpeedLabel(1.25), '1.25×');
+    expect(danmakuSpeedLabel(2), '2×');
+
+    const fast = PlaybackPreferences(danmakuSpeed: 2);
+    expect(PlaybackPreferences.fromJson(fast.toJson()).danmakuSpeed, 2);
+    expect(
+      PlaybackPreferences.fromJson({'danmakuSpeed': 9}).danmakuSpeed,
+      danmakuSpeedMax,
+    );
+    expect(
+      PlaybackPreferences.fromJson({'danmakuSpeed': .1}).danmakuSpeed,
+      danmakuSpeedMin,
+    );
+    expect(PlaybackPreferences.fromJson({}).danmakuSpeed, 1);
+  });
+
+  test(
     'danmaku preference survives restart, backup, old backups and user switching',
     () async {
       SharedPreferences.setMockInitialValues({});
@@ -379,14 +424,14 @@ void main() {
       addTearDown(restarted.dispose);
       await restarted.switchProfile('default', pin: 'synthetic-pin');
       expect(restarted.playbackPreferences.danmaku, isFalse);
-      await store.importBackup(backup);
+      await store.importBackup(backup, pin: 'synthetic-pin');
       expect(store.locked, isTrue);
       await store.switchProfile('default', pin: 'synthetic-pin');
       expect(store.playbackPreferences.danmaku, isFalse);
       final legacy = jsonDecode(backup) as Map<String, dynamic>;
       (((legacy['libraries'] as Map)['default'] as Map)['playback'] as Map)
           .remove('danmaku');
-      await store.importBackup(jsonEncode(legacy));
+      await store.importBackup(jsonEncode(legacy), pin: 'synthetic-pin');
       expect(store.locked, isTrue);
       await store.switchProfile('default', pin: 'synthetic-pin');
       expect(store.playbackPreferences.danmaku, isTrue);
@@ -408,5 +453,155 @@ void main() {
       throwsStateError,
     );
     expect(store.playbackPreferences.danmaku, isFalse);
+  });
+
+  test(
+    'portrait danmaku lanes split to top and bottom, leaving center clear',
+    () {
+      const height = 1000.0;
+      const rowHeight = 30.0;
+      const rows = 4;
+      // 横屏保持原样：从顶部顺序排布。
+      for (var lane = 0; lane < rows; lane++) {
+        expect(
+          danmakuLaneTop(
+            lane: lane,
+            rows: rows,
+            height: height,
+            rowHeight: rowHeight,
+            portrait: false,
+          ),
+          8 + lane * rowHeight,
+        );
+      }
+      // 竖屏：前两行贴顶、后两行贴底，中间留空。
+      expect(
+        danmakuLaneTop(
+          lane: 0,
+          rows: rows,
+          height: height,
+          rowHeight: rowHeight,
+          portrait: true,
+        ),
+        8,
+      );
+      expect(
+        danmakuLaneTop(
+          lane: 1,
+          rows: rows,
+          height: height,
+          rowHeight: rowHeight,
+          portrait: true,
+        ),
+        8 + rowHeight,
+      );
+      expect(
+        danmakuLaneTop(
+          lane: 2,
+          rows: rows,
+          height: height,
+          rowHeight: rowHeight,
+          portrait: true,
+        ),
+        height - 8 - 2 * rowHeight,
+      );
+      expect(
+        danmakuLaneTop(
+          lane: 3,
+          rows: rows,
+          height: height,
+          rowHeight: rowHeight,
+          portrait: true,
+        ),
+        height - 8 - rowHeight,
+      );
+      // 中间 2/3 画面区无任何弹幕行。
+      for (var lane = 0; lane < rows; lane++) {
+        final top = danmakuLaneTop(
+          lane: lane,
+          rows: rows,
+          height: height,
+          rowHeight: rowHeight,
+          portrait: true,
+        );
+        expect(top < height * 0.2 || top > height * 0.7, isTrue);
+      }
+    },
+  );
+
+  test('portrait danmaku with odd rows puts extra lane on top', () {
+    const height = 1000.0;
+    const rowHeight = 30.0;
+    const rows = 3;
+    expect(
+      danmakuLaneTop(
+        lane: 1,
+        rows: rows,
+        height: height,
+        rowHeight: rowHeight,
+        portrait: true,
+      ),
+      8 + rowHeight,
+    );
+    expect(
+      danmakuLaneTop(
+        lane: 2,
+        rows: rows,
+        height: height,
+        rowHeight: rowHeight,
+        portrait: true,
+      ),
+      height - 8 - rowHeight,
+    );
+  });
+
+  test('portrait danmaku lanes stay inside the letterbox bars', () {
+    const viewportHeight = 1000.0;
+    const bar = 60.0;
+    const rowHeight = 24.0;
+    const rows = 4;
+    for (var lane = 0; lane < 2; lane++) {
+      final top = danmakuLaneTop(
+        lane: lane,
+        rows: rows,
+        height: 900,
+        rowHeight: rowHeight,
+        portrait: true,
+        bar: bar,
+        viewportHeight: viewportHeight,
+      );
+      expect(top >= 0 && top + rowHeight <= bar, isTrue, reason: 'lane $lane');
+    }
+    for (var lane = 2; lane < 4; lane++) {
+      final top = danmakuLaneTop(
+        lane: lane,
+        rows: rows,
+        height: 900,
+        rowHeight: rowHeight,
+        portrait: true,
+        bar: bar,
+        viewportHeight: viewportHeight,
+      );
+      expect(
+        top >= viewportHeight - bar && top + rowHeight <= viewportHeight,
+        isTrue,
+        reason: 'lane $lane',
+      );
+    }
+  });
+
+  test('letterbox bar mode is ignored outside portrait fullscreen', () {
+    expect(
+      danmakuLaneTop(
+        lane: 0,
+        rows: 4,
+        height: 1000,
+        rowHeight: 30,
+        portrait: false,
+        bar: 60,
+        viewportHeight: 1000,
+      ),
+      8,
+    );
   });
 }

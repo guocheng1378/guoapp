@@ -1,0 +1,948 @@
+{"args":["a:b:c","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straßeemoji 👍🏽 mix","日本語のテキストünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a",":trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["I",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated.leading","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1",":src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","d"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","﻿bomünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items"," has {co"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","helloa.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","のテ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:ca.b.c","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","**/"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀","😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.jsonHello World","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße./x/**/*.json","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda😀b😀c","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["éİstanbul","ns:key.pathsrc/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello Worldünïcödé","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé.leading","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","om"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","a..b:"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["in","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path﻿bom","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda😀b😀c","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","l"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","ΣΊ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["edlin","tab\tseparatedline1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcöd","{name} has {count} itemsünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} itemsns:key.path","Hello Worldline1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödéhello",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","a😀b😀cabc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["AB","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world:","a😀b😀cHello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["helloİstanbul","l"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","nb"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.","a.b.cé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["orl","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","  padded  .leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","straßea.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキストhello","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path  padded  ",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","trailing.ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["helloé","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["e","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀chello","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["helloHELLO","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","﻿bomtab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","ト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["e","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","{name} has {count} itemsabc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀Hello World",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","😀emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","src/a/b.tsemoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[" has {coun","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","s"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","RAT"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é:","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["b","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2a","key_name-1😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキストsrc/a/b.ts","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","bc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["aünïcödé","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ta","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["のテ","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣab","a:b:csrc/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1İstanbul","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded  ","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["éΣΊΣΥΦΟΣ","ΣΥ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","ΥΦΟ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello Worlda..b","LO WO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","as {"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.","a日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["d","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","abcstraße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path  padded  ","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abünïcödé","{name} has {count} itemsa:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","./x/**/*.jsoné"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödéhello world","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","A/"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["atrailing.","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["o","éhello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":trailing.","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".L",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","line1\nline2a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["de","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":trailing.","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","😀ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mixa.b.c",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straßea:b:c","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["A","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path:",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Σ","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["́","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["B","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["N","a..bünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda:b:c","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json😀","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","HELLOemoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:cline1\nline2","{name} has {count} itemsstraße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ng",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c﻿bom","line1\nline2"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mixHELLO","moji 👍🏽 mixHE"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["b","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ELLO","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["éab",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading﻿bom","line1\nline2﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..bsrc/a/b.ts","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキストkey_name-1","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leadingİstanbul","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c  padded  ","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["il","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","A"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","日本語のテキスト:"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["llo World","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","key_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","ab:"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbulabc","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.jsonİstanbul","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","hello worldkey_name-1"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.😀","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded  ","d  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["B","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straß","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀b😀","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","ns:key.pathtab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded  😀","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..bHELLO","O"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキストkey_name-1","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded    padded  ","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","Hello Worldhello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worldns:key.path","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","has {count"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","rl"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","{name} has {count} items"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["RC/A/B.TS","a..bsrc/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","HELLOa.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","n"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":key.pat","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","hello"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated","ΣΊΣΥΦΟΣab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b","a."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["🏽 m","a😀b😀cemoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","MOJI 👍🏽 M"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト:","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["O WORLD","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.json","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a:"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1straße","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["\tsepa","tab\tseparated😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded  a.b.c","d  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","  padded  "],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbulstraße",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mixab","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["./x/**/*.jsontab\tseparated","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".leading","D"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".","a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["HELLO","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","テキス"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","﻿bomemoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b","b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["E","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[" WORLD","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul",".leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","u"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ey.p","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a..b","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["é","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abca.b.c","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße﻿bom",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["src/a/b.ts","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[".t","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["éstraße","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","tab\tseparated"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","HELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["trailing.","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ANB","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["i","a..b.leading"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["😀","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.pathHELLO","straßehello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ns:key.path","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["tab\tseparated{name} has {count} items",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda:b:c","ns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello😀","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","ab"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abc","a.b.c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","a.b.cΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mix","İstanbula:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","tab\tseparatedns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","a😀b😀c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello worlda.b.c","WORL"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["line1\nline2","Hello World"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello","a..ba"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","abcHELLO"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["  padded  ","abc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["A","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":HELLO","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","ünïcödé"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["s","src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom😀","  padded  a..b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b😀c","hello worldhello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","./x/**/*.json"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["İstanbul","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a.b.c","src/a/b.tsns:key.path"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["/B.TS","😀src/a/b.ts"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":İstanbul","stanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["abns:key.path","emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ünïcödé","😀"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["hello world","hello world"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[":","a:b:c"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["d ","  padded  emoji 👍🏽 mix"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["{name} has {count} items","trailing."],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["key_name-1","日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ab","key_name-1日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["Hello World","D"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","abc日本語のテキスト"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語のテキスト","の"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["aab",":"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["emoji 👍🏽 mixhello","hell"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["m","﻿bom"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΟΣ","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["héllo wörld","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["👍🏽 thumbs","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["日本語","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["straße","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ılık ırmak","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["👨‍👩‍👧 family","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a b","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a😀b","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["﻿bom","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a²b x½ y①","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["aⅠb Ⅻ","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a𐐀b 𝐀bc","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["कि ٣٤","İstanbul"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","héllo wörld"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","👍🏽 thumbs"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","日本語"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","é"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","straße"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","ılık ırmak"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","👨‍👩‍👧 family"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","ΣΊΣΥΦΟΣ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a😀b"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a²b x½ y①"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","aⅠb Ⅻ"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","a𐐀b 𝐀bc"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["a:b:c","कि ٣٤"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":[true,false],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[false,false],"fn":"PortIsolatedBackoff","ok":false}
+{"args":[true,true],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[false,true],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[true,false],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":[true,true],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":[false,false],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":[false,true],"fn":"PortRateLimitBackoffShared","ok":true}
+{"args":["a:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[""],"fn":"PortObserveBlockSequence","ok":"ERR:unexpected end of JSON input"}
+{"args":["HELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["tab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["İstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[".leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["src/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tab\tseparated  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":[":"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["HELLOns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["hello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["helloa..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abcline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀c  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["  padded  a.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["trailing.ab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["key_name-1abc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["aba"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.cabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["é"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["abca.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ünïcödé:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["src/a/b.tsa"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["HELLOstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["{name} has {count} items:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["Hello Worldhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a..bHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[":src/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a:b:cline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["HELLO./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello worldünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["./x/**/*.jsona..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["{name} has {count} itemsa"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["  padded  Hello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["line1\nline2Hello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["src/a/b.tsabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["  padded  straße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["a..bline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["{name} has {count} itemsa..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["line1\nline2hello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["a..bkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéa.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["日本語のテキスト:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["İstanbul:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["😀:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀chello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello world{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["src/a/b.ts﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1ünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["trailing.  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["İstanbulstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["İstanbul😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["HELLOab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["key_name-1a..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["日本語のテキスト.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["src/a/b.ts😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straßens:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["  padded  a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀İstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["aa:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[".leadingab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["日本語のテキスト{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ünïcödéns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["😀  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["abHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["straßestraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straßea..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["İstanbul﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["straßeİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[":./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["hello worldhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ünïcödéünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["{name} has {count} itemstrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["trailing../x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["﻿bomhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["HELLOtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["Hello Worldİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[":İstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[":ΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a.b.chello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbultab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[".leadinga"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["  padded  :"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["straßeHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["日本語のテキストab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":[":HELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["étab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ünïcödéİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":[".leadinghello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["key_name-1key_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a.b.ca.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödé日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["trailing.ünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["hello﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ns:key.pathHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["a:b:cİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["helloabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["trailing.src/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["tab\tseparatedns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["src/a/b.tsé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["hello:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["line1\nline2hello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["key_name-1:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["HELLOHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿bom./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["a:b:chello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["😀😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a😀b😀c.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worlda..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[":a😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[".leadinga😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["Hello Worldsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ns:key.patha😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["tab\tseparateda.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["key_name-1hello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["aİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abcabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["key_name-1line1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a:b:cns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["helloa😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["./x/**/*.json.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a.b.cHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀a:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["hello./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["😀abc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a.b.c日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":straße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a😀b😀cİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéa:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["  padded  ünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["é{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["tab\tseparatedé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ns:key.pathns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["trailing.a..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["éHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["  padded  {name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixa..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["﻿bom﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["line1\nline2a.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ns:key.pathHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["  padded  a..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["./x/**/*.jsonhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a:b:ctrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  a😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["absrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1Hello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["tab\tseparateda..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.pathhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["HELLOline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["  padded  trailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["İstanbula"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["abcİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOa:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["hellohello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀ca.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["éünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["hello world./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":Hello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a.b.c:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.trailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a:b:cHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparatedab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["abc.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["atab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bomns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["src/a/b.tsns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["😀a..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["😀hello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["straßeünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a..bhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["tab\tseparatedhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ahello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["tab\tseparated日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["﻿bomline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["hello worlda..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["﻿bom  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["İstanbulünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["key_name-1src/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["helloHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["Hello Worldns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["straßetrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[":ns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["﻿bomHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2trailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ns:key.pathstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["trailing.tab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a..babc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödékey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["src/a/b.tsstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straße:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["ns:key.path:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["hello worldstraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["abtrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["abab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀é"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["abkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["éhello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["{name} has {count} itemsünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["a.b.cHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.tsa.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["line1\nline2abc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["﻿bom{name} has {count} items"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["astraße"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["hello worldns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["straßeab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a:b:ca:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.pathkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["aa.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abctrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["aa..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a😀b😀cünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキストİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["Hello WorldHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a😀b😀ctab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödéab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["hello worldsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a:b:cHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["hello worlda"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["﻿bom:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["trailing.İstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["{name} has {count} itemsHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["İstanbulİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["helloa"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a:b:cé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ans:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.chello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ns:key.path.leading"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["aa"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["::"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbulns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["HELLOé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["aabc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hello worlda:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["abcünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abc  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["Hello Worlda:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["hellotrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b😀ca..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLO:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["aba.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[":ab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["line1\nline2ab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello Worldab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a:b:ca..b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀line1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["HELLOhello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["aé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aab"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hello worldline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["line1\nline2tab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["日本語のテキストHello World"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a:b:ckey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello WorldHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a﻿bom"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLOa.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿bomtrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["aba:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["é  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":[".leading:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["line1\nline2:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["hello worldHELLO"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["﻿boma"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":[":line1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["./x/**/*.json😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["line1\nline2a😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["éns:key.path"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a..bé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leadingline1\nline2"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[":key_name-1"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLO😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abc日本語のテキスト"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..ba:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a..btab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worldünïcödé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿boma😀b😀c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["{name} has {count} itemshello world"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["Hello World  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["line1\nline2a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["Hello World./x/**/*.json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["﻿boma:b:c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a  padded  "],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["﻿boma.b.c"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["src/a/b.tshello"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["  padded  abc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["key_name-1a"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["straße😀"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["éé"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["héllo wörld"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👍🏽 thumbs"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '👍' looking for beginning of value"}
+{"args":["日本語"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["ılık ırmak"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'ı' looking for beginning of value"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character '👨' looking for beginning of value"}
+{"args":["a b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a²b x½ y①"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aⅠb Ⅻ"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["कि ٣٤"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'क' looking for beginning of value"}
+{"args":["",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","aGVsbG8gd29ybGQ="],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","Q2xvdWRmbGFyZSBzb3JyeSwgeW91IGhhdmUgYmVlbiBibG9ja2Vk"],"fn":"PortCatalogResponseBlockReason","ok":"Cloudflare 拒绝了当前请求"}
+{"args":["","Y2xvdWRmbGFyZSBZb3UgQXJlIFVuYWJsZSBUbyBBY2Nlc3M="],"fn":"PortCatalogResponseBlockReason","ok":"Cloudflare 拒绝了当前请求"}
+{"args":["","Y2xvdWRmbGFyZSBvbmx5"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["challenge",""],"fn":"PortCatalogResponseBlockReason","ok":"站点要求浏览器验证，当前请求无法通过"}
+{"args":["CHALLENGE","aGVsbG8="],"fn":"PortCatalogResponseBlockReason","ok":"站点要求浏览器验证，当前请求无法通过"}
+{"args":["Challenge",""],"fn":"PortCatalogResponseBlockReason","ok":"站点要求浏览器验证，当前请求无法通过"}
+{"args":["challeng",""],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","X2NmX2NobF9vcHQgcGFnZQ=="],"fn":"PortCatalogResponseBlockReason","ok":"站点要求浏览器验证，当前请求无法通过"}
+{"args":["","PHRpdGxlPkp1c3QgYSBtb21lbnQ8L3RpdGxlPiBjbG91ZGZsYXJl"],"fn":"PortCatalogResponseBlockReason","ok":"站点要求浏览器验证，当前请求无法通过"}
+{"args":["","PHRpdGxlPkp1c3QgYSBtb21lbnQ8L3RpdGxlPiBvbmx5"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","bm90LWEtY2hhbGxlbmdl"],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["","aGVsbG8gY2xvdWRmbGFyZSB3b3JsZA=="],"fn":"PortCatalogResponseBlockReason","ok":""}
+{"args":["120",1700000000000],"fn":"PortObserveBlockDelay","ok":120000000000}
+{"args":["0",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["-5",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["abc",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":[" 120",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["+120",1700000000000],"fn":"PortObserveBlockDelay","ok":120000000000}
+{"args":["9999999999",1700000000000],"fn":"PortObserveBlockDelay","ok":-8446744074709551616}
+{"args":["9223372036854775807",1700000000000],"fn":"PortObserveBlockDelay","ok":-1000000000}
+{"args":["Mon, 02 Jan 2006 15:04:05 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue, 14 Nov 2023 22:23:20 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":600000000000}
+{"args":["Tue, 14 Nov 2023 22:13:20 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue, 14 Nov 2023 22:13:19 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue, 19 Jan 2038 03:14:08 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":1800000000000}
+{"args":["Tuesday, 14-Nov-23 22:23:20 MST",1700000000000],"fn":"PortObserveBlockDelay","ok":600000000000}
+{"args":["Tuesday, 14-Nov-99 22:23:20 MST",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue Nov 14 22:23:20 2023",1700000000000],"fn":"PortObserveBlockDelay","ok":600000000000}
+{"args":["Tue Nov  4 22:23:20 2023",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["tue nov 14 22:23:20 2023",1700000000000],"fn":"PortObserveBlockDelay","ok":600000000000}
+{"args":["Tue, 14 Feb 2023 22:23:20 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue, 30 Feb 2023 22:23:20 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Tue, 14 Nov 2023 25:23:20 GMT",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["not a date",1700000000000],"fn":"PortObserveBlockDelay","ok":60000000000}
+{"args":["Wed, 31 Dec 2025 12:00:00 GMT",1763894400000],"fn":"PortObserveBlockDelay","ok":1800000000000}
+{"args":["cdn.example.com",429,"",30],"fn":"PortRequestBackoffError","ok":"cdn.example.com HTTP 429，请在 30 秒后重试"}
+{"args":["cdn.example.com",403,"Cloudflare 拒绝了当前请求",60],"fn":"PortRequestBackoffError","ok":"cdn.example.com HTTP 403：Cloudflare 拒绝了当前请求，请在 60 秒后重试"}
+{"args":["a.b.c",503,"站点要求浏览器验证，当前请求无法通过",0.5],"fn":"PortRequestBackoffError","ok":"a.b.c HTTP 503：站点要求浏览器验证，当前请求无法通过，请在 1 秒后重试"}
+{"args":["x",429,"",0.001],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1 秒后重试"}
+{"args":["x",429,"",0.0009],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1 秒后重试"}
+{"args":["x",429,"",0.002],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1 秒后重试"}
+{"args":["x",429,"",1.002],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 2 秒后重试"}
+{"args":["x",429,"",-5],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1 秒后重试"}
+{"args":["x",429,"",1],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1 秒后重试"}
+{"args":["x",429,"",90],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 90 秒后重试"}
+{"args":["x",429,"",3600],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 3600 秒后重试"}
+{"args":["x",429,"",1800.5],"fn":"PortRequestBackoffError","ok":"x HTTP 429，请在 1801 秒后重试"}
+{"args":["",429,"",30],"fn":"PortRequestBackoffError","ok":" HTTP 429，请在 30 秒后重试"}
+{"args":[false,false],"fn":"PortIsolatedBackoff","ok":false}
+{"args":[true,false],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[false,true],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[true,true],"fn":"PortIsolatedBackoff","ok":true}
+{"args":[false,false],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":[true,false],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":[false,true],"fn":"PortRateLimitBackoffShared","ok":true}
+{"args":[true,true],"fn":"PortRateLimitBackoffShared","ok":false}
+{"args":["[]"],"fn":"PortObserveBlockSequence","ok":"[]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"30\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":429,\"background_status\":0,\"block_count\":2}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"120\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":429,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"challenge\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"CHALLENGE\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":200,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":503,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":503,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0},{\"foreground_status\":403,\"background_status\":0,\"block_count\":1},{\"foreground_status\":403,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":0,\"background_status\":403,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":true,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":429,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":429,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":429,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":true}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":0,\"background_status\":403,\"block_count\":0}]"}
+{"args":["[{\"host\":\"A.COM\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":0},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"b.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2}]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false},{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1},{\"foreground_status\":0,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0},{\"foreground_status\":403,\"background_status\":0,\"block_count\":1},{\"foreground_status\":403,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0},{\"foreground_status\":403,\"background_status\":0,\"block_count\":1},{\"foreground_status\":403,\"background_status\":0,\"block_count\":2},{\"foreground_status\":403,\"background_status\":0,\"block_count\":0}]"}
+{"args":["not json"],"fn":"PortObserveBlockSequence","ok":"ERR:invalid character 'o' in literal null (expecting 'u')"}
+{"args":["{\"host\":\"a.com\"}"],"fn":"PortObserveBlockSequence","ok":"ERR:json: cannot unmarshal object into Go value of type []core.netlimitObs"}
+{"args":["[{\"host\":123,\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"ERR:json: cannot unmarshal number into Go struct field .0.host of type string"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":\"403\",\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"ERR:json: cannot unmarshal string into Go struct field .0.status_code of type int"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":\"yes\",\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"ERR:json: cannot unmarshal string into Go struct field .0.isolated of type bool"}
+{"args":["[1]"],"fn":"PortObserveBlockSequence","ok":"ERR:json: cannot unmarshal number into .0 of type core.netlimitObs"}
+{"args":["null"],"fn":"PortObserveBlockSequence","ok":"[]"}
+{"args":["[{\"host\":\"a.com\",\"status_code\":403,\"unknown_field\":true,\"cf_mitigated\":\"\",\"retry_after\":\"\",\"isolated\":false,\"background\":false}]"],"fn":"PortObserveBlockSequence","ok":"[{\"foreground_status\":0,\"background_status\":0,\"block_count\":1}]"}
+{"args":[200,"",false,false],"fn":"PortObserveGate","ok":false}
+{"args":[403,"",false,false],"fn":"PortObserveGate","ok":true}
+{"args":[429,"",false,false],"fn":"PortObserveGate","ok":true}
+{"args":[403,"challenge",false,false],"fn":"PortObserveGate","ok":true}
+{"args":[403,"",false,true],"fn":"PortObserveGate","ok":false}
+{"args":[403,"challenge",false,true],"fn":"PortObserveGate","ok":true}
+{"args":[429,"",false,true],"fn":"PortObserveGate","ok":true}
+{"args":[200,"",true,false],"fn":"PortObserveGate","ok":false}
+{"args":[429,"",true,false],"fn":"PortObserveGate","ok":false}
+{"args":[500,"",false,false],"fn":"PortObserveGate","ok":false}
+{"args":[502,"Challenge",false,false],"fn":"PortObserveGate","ok":true}
+{"args":[0],"fn":"PortLimiterConcurrencyClamp","ok":1}
+{"args":[-3],"fn":"PortLimiterConcurrencyClamp","ok":1}
+{"args":[1],"fn":"PortLimiterConcurrencyClamp","ok":1}
+{"args":[8],"fn":"PortLimiterConcurrencyClamp","ok":8}
+{"args":[100],"fn":"PortLimiterConcurrencyClamp","ok":100}

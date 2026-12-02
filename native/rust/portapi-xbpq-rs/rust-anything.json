@@ -1,0 +1,1685 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_xbpq.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-xbpq-rs",
+  "exports": [
+    {
+      "name": "PortParseXBPQRule",
+      "file": "core/portapi_xbpq.go",
+      "line": 114,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseXBPQRule(text string) string"
+    },
+    {
+      "name": "PortXbpqNormalizeKey",
+      "file": "core/portapi_xbpq.go",
+      "line": 170,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqNormalizeKey(key string) string"
+    },
+    {
+      "name": "PortXbpqNormalizeValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 173,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqNormalizeValue(value string) string"
+    },
+    {
+      "name": "PortXbpqStringValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 176,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqStringValue(valueJSON string) string"
+    },
+    {
+      "name": "PortXbpqExtractLongText",
+      "file": "core/portapi_xbpq.go",
+      "line": 185,
+      "params": [
+        {
+          "name": "tail",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqExtractLongText(tail string) string"
+    },
+    {
+      "name": "PortXbpqTrimTrailingComma",
+      "file": "core/portapi_xbpq.go",
+      "line": 188,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTrimTrailingComma(text string) string"
+    },
+    {
+      "name": "PortXbpqMergeLongText",
+      "file": "core/portapi_xbpq.go",
+      "line": 191,
+      "params": [
+        {
+          "name": "head",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "embedded",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqMergeLongText(head, embedded string) string"
+    },
+    {
+      "name": "PortXbpqField",
+      "file": "core/portapi_xbpq.go",
+      "line": 194,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "namesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqField(ruleJSON, namesJSON string) string"
+    },
+    {
+      "name": "PortXbpqHomeURL",
+      "file": "core/portapi_xbpq.go",
+      "line": 207,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqHomeURL(ruleJSON string) string"
+    },
+    {
+      "name": "PortXbpqUserAgent",
+      "file": "core/portapi_xbpq.go",
+      "line": 216,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqUserAgent(ruleJSON string) string"
+    },
+    {
+      "name": "PortXbpqValidHeaderName",
+      "file": "core/portapi_xbpq.go",
+      "line": 225,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortXbpqValidHeaderName(name string) bool"
+    },
+    {
+      "name": "PortXbpqParseHeaderSet",
+      "file": "core/portapi_xbpq.go",
+      "line": 228,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqParseHeaderSet(raw string) string"
+    },
+    {
+      "name": "PortXbpqHeaderValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 242,
+      "params": [
+        {
+          "name": "headersJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqHeaderValue(headersJSON, name string) string"
+    },
+    {
+      "name": "PortXbpqPlayReferer",
+      "file": "core/portapi_xbpq.go",
+      "line": 261,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fallback",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqPlayReferer(ruleJSON, fallback string) string"
+    },
+    {
+      "name": "PortXbpqSplitUnescaped",
+      "file": "core/portapi_xbpq.go",
+      "line": 270,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sep",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSplitUnescaped(s, sep string) string"
+    },
+    {
+      "name": "PortXbpqUnescape",
+      "file": "core/portapi_xbpq.go",
+      "line": 279,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqUnescape(s string) string"
+    },
+    {
+      "name": "PortXbpqMatchStart",
+      "file": "core/portapi_xbpq.go",
+      "line": 283,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortXbpqMatchStart(pattern, source string) int"
+    },
+    {
+      "name": "PortXbpqMatchEnd",
+      "file": "core/portapi_xbpq.go",
+      "line": 291,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func PortXbpqMatchEnd(pattern, source string) int"
+    },
+    {
+      "name": "PortXbpqTrimModifier",
+      "file": "core/portapi_xbpq.go",
+      "line": 299,
+      "params": [
+        {
+          "name": "token",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTrimModifier(token string) string"
+    },
+    {
+      "name": "PortXbpqSplitList",
+      "file": "core/portapi_xbpq.go",
+      "line": 323,
+      "params": [
+        {
+          "name": "payload",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSplitList(payload string) string"
+    },
+    {
+      "name": "PortXbpqParseSteps",
+      "file": "core/portapi_xbpq.go",
+      "line": 332,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqParseSteps(pattern string) string"
+    },
+    {
+      "name": "PortXbpqSplitTopLevelPlus",
+      "file": "core/portapi_xbpq.go",
+      "line": 337,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSplitTopLevelPlus(pattern string) string"
+    },
+    {
+      "name": "PortXbpqConcatCut",
+      "file": "core/portapi_xbpq.go",
+      "line": 346,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqConcatCut(source, pattern string) string"
+    },
+    {
+      "name": "PortXbpqCutOnce",
+      "file": "core/portapi_xbpq.go",
+      "line": 359,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqCutOnce(source, pattern string) string"
+    },
+    {
+      "name": "PortXbpqFinishSegment",
+      "file": "core/portapi_xbpq.go",
+      "line": 367,
+      "params": [
+        {
+          "name": "segment",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stepJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqFinishSegment(segment, stepJSON string) string"
+    },
+    {
+      "name": "PortXbpqApplyStepOnce",
+      "file": "core/portapi_xbpq.go",
+      "line": 376,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stepJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqApplyStepOnce(source, stepJSON string) string"
+    },
+    {
+      "name": "PortXbpqApplyStepScan",
+      "file": "core/portapi_xbpq.go",
+      "line": 394,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stepJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqApplyStepScan(source, stepJSON string) string"
+    },
+    {
+      "name": "PortXbpqList",
+      "file": "core/portapi_xbpq.go",
+      "line": 412,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqList(source, pattern string) string"
+    },
+    {
+      "name": "PortXbpqOrderItems",
+      "file": "core/portapi_xbpq.go",
+      "line": 421,
+      "params": [
+        {
+          "name": "itemsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "orderJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqOrderItems(itemsJSON, orderJSON string) string"
+    },
+    {
+      "name": "PortXbpqRenderURL",
+      "file": "core/portapi_xbpq.go",
+      "line": 436,
+      "params": [
+        {
+          "name": "template",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "valuesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqRenderURL(template, base, valuesJSON string) string"
+    },
+    {
+      "name": "PortXbpqJoinLink",
+      "file": "core/portapi_xbpq.go",
+      "line": 443,
+      "params": [
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJoinLink(pageURL, raw string) string"
+    },
+    {
+      "name": "PortXbpqIDFromLink",
+      "file": "core/portapi_xbpq.go",
+      "line": 446,
+      "params": [
+        {
+          "name": "link",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "numeric",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqIDFromLink(link string, numeric bool) string"
+    },
+    {
+      "name": "PortXbpqLinkFromID",
+      "file": "core/portapi_xbpq.go",
+      "line": 451,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqLinkFromID(base, id string) string"
+    },
+    {
+      "name": "PortXbpqCleanText",
+      "file": "core/portapi_xbpq.go",
+      "line": 454,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqCleanText(value string) string"
+    },
+    {
+      "name": "PortXbpqRuleCategories",
+      "file": "core/portapi_xbpq.go",
+      "line": 457,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqRuleCategories(ruleJSON string) string"
+    },
+    {
+      "name": "PortXbpqCategoryURL",
+      "file": "core/portapi_xbpq.go",
+      "line": 474,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "categoryID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqCategoryURL(ruleJSON, base, categoryID string, page int) string"
+    },
+    {
+      "name": "PortXbpqArrayMismatchHint",
+      "file": "core/portapi_xbpq.go",
+      "line": 483,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "prefix",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqArrayMismatchHint(ruleJSON, prefix string) string"
+    },
+    {
+      "name": "PortXbpqComposeSpec",
+      "file": "core/portapi_xbpq.go",
+      "line": 493,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "method",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqComposeSpec(address, method, body string) string"
+    },
+    {
+      "name": "PortXbpqJumpValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 498,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "jump",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJumpValue(body, jump string) string"
+    },
+    {
+      "name": "PortXbpqJumpCandidates",
+      "file": "core/portapi_xbpq.go",
+      "line": 501,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "jump",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJumpCandidates(body, jump string) string"
+    },
+    {
+      "name": "PortDedupeStrings",
+      "file": "core/portapi_xbpq.go",
+      "line": 510,
+      "params": [
+        {
+          "name": "valuesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDedupeStrings(valuesJSON string) string"
+    },
+    {
+      "name": "PortXbpqJSONField",
+      "file": "core/portapi_xbpq.go",
+      "line": 523,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJSONField(itemJSON, pattern string) string"
+    },
+    {
+      "name": "PortXbpqAgent",
+      "file": "core/portapi_xbpq.go",
+      "line": 547,
+      "params": [
+        {
+          "name": "agent",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqAgent(agent string) string"
+    },
+    {
+      "name": "PortXbpqMergeHeaders",
+      "file": "core/portapi_xbpq.go",
+      "line": 550,
+      "params": [
+        {
+          "name": "groupsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqMergeHeaders(groupsJSON string) string"
+    },
+    {
+      "name": "PortXbpqSplitSpec",
+      "file": "core/portapi_xbpq.go",
+      "line": 567,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSplitSpec(raw string) string"
+    },
+    {
+      "name": "PortXbpqHostOrigin",
+      "file": "core/portapi_xbpq.go",
+      "line": 581,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqHostOrigin(address string) string"
+    },
+    {
+      "name": "PortXbpqCleanEmptySegments",
+      "file": "core/portapi_xbpq.go",
+      "line": 584,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqCleanEmptySegments(address string) string"
+    },
+    {
+      "name": "PortXbpqEpisodes",
+      "file": "core/portapi_xbpq.go",
+      "line": 587,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "pageURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqEpisodes(body, pageURL, ruleJSON string) string"
+    },
+    {
+      "name": "PortXbpqJSONPathValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 616,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJSONPathValue(source, path string) string"
+    },
+    {
+      "name": "PortXbpqJSONStringValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 629,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJSONStringValue(source, path string) string"
+    },
+    {
+      "name": "PortXbpqJSONPathRaw",
+      "file": "core/portapi_xbpq.go",
+      "line": 634,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJSONPathRaw(source, path string) string"
+    },
+    {
+      "name": "PortXbpqJSONArrayItems",
+      "file": "core/portapi_xbpq.go",
+      "line": 637,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqJSONArrayItems(source, path string) string"
+    },
+    {
+      "name": "PortXbpqJSONLikely",
+      "file": "core/portapi_xbpq.go",
+      "line": 646,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortXbpqJSONLikely(source string) bool"
+    },
+    {
+      "name": "PortXbpqIsJSONPattern",
+      "file": "core/portapi_xbpq.go",
+      "line": 649,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortXbpqIsJSONPattern(pattern string) bool"
+    },
+    {
+      "name": "PortXbpqDecodeBase64Segment",
+      "file": "core/portapi_xbpq.go",
+      "line": 652,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqDecodeBase64Segment(s string) string"
+    },
+    {
+      "name": "PortXbpqBase64Wrapper",
+      "file": "core/portapi_xbpq.go",
+      "line": 655,
+      "params": [
+        {
+          "name": "pattern",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqBase64Wrapper(pattern string) string"
+    },
+    {
+      "name": "PortMaccmsSourceIDFromURL",
+      "file": "core/portapi_xbpq.go",
+      "line": 670,
+      "params": [
+        {
+          "name": "link",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsSourceIDFromURL(link string) string"
+    },
+    {
+      "name": "PortMaccmsNormalizePlaybackURL",
+      "file": "core/portapi_xbpq.go",
+      "line": 673,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsNormalizePlaybackURL(raw string) string"
+    },
+    {
+      "name": "PortMaccmsDecodeUnicode",
+      "file": "core/portapi_xbpq.go",
+      "line": 676,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMaccmsDecodeUnicode(value string) string"
+    },
+    {
+      "name": "PortXbpqTokenRefreshEndpoint",
+      "file": "core/portapi_xbpq.go",
+      "line": 681,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTokenRefreshEndpoint(ruleJSON, base) string"
+    },
+    {
+      "name": "PortXbpqTokenRefreshValue",
+      "file": "core/portapi_xbpq.go",
+      "line": 690,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTokenRefreshValue(ruleJSON) string"
+    },
+    {
+      "name": "PortXbpqTokenAccessPath",
+      "file": "core/portapi_xbpq.go",
+      "line": 699,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTokenAccessPath(ruleJSON) string"
+    },
+    {
+      "name": "PortXbpqTokenRefreshPath",
+      "file": "core/portapi_xbpq.go",
+      "line": 708,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqTokenRefreshPath(ruleJSON) string"
+    },
+    {
+      "name": "PortXbpqFormatHeaderSet",
+      "file": "core/portapi_xbpq.go",
+      "line": 717,
+      "params": [
+        {
+          "name": "headersJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqFormatHeaderSet(headersJSON) string"
+    },
+    {
+      "name": "PortXbpqHeaderSetWithToken",
+      "file": "core/portapi_xbpq.go",
+      "line": 726,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "access",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqHeaderSetWithToken(raw, access) string"
+    },
+    {
+      "name": "PortXbpqRuleWithToken",
+      "file": "core/portapi_xbpq.go",
+      "line": 732,
+      "params": [
+        {
+          "name": "ruleJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "access",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "refresh",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqRuleWithToken(ruleJSON, access, refresh) string"
+    },
+    {
+      "name": "PortXbpqMediaToProvider",
+      "file": "core/portapi_xbpq.go",
+      "line": 749,
+      "params": [
+        {
+          "name": "mediaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqMediaToProvider(mediaJSON) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_hongguo_v5_sign.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-hongguo-v5-sign-rs",
+  "exports": [
+    {
+      "name": "PortHongguoV5Iv",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 22,
+      "params": [
+        {
+          "name": "queryHashHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "bodyMd5Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ts",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoV5Iv(queryHashHex, bodyMd5Hex string, ts uint32) string"
+    },
+    {
+      "name": "PortHongguoV5Hash",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "queryHashHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "bodyMd5Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ts",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHongguoV5Hash(queryHashHex, bodyMd5Hex string, ts uint32) (string, error)"
+    },
+    {
+      "name": "PortHongguoV5Carrier",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "keyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ivHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ts",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHongguoV5Carrier(keyHex, ivHex, sourceHex string, ts uint32) (string, error)"
+    },
+    {
+      "name": "PortHongguoV5Xmxor",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 47,
+      "params": [
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoV5Xmxor(dataHex, keyHex string) string"
+    },
+    {
+      "name": "PortHongguoV5Helios",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 52,
+      "params": [
+        {
+          "name": "ts",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "prefixHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoV5Helios(ts uint32, prefixHex string) string"
+    },
+    {
+      "name": "PortHongguoV5Proto",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "fieldsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoV5Proto(fieldsJSON string) string"
+    },
+    {
+      "name": "PortHongguoV5Medusa",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 104,
+      "params": [
+        {
+          "name": "queryHashHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "f13Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ts",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint32"
+        },
+        {
+          "name": "whoJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "processNonce",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "startedJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rand1Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rand2Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "rand3Hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoV5Medusa(queryHashHex, f13Hex string, ts uint32, whoJSON, processNonce, startedJSON, rand1Hex, rand2Hex, rand3Hex string) string"
+    },
+    {
+      "name": "PortHongguoV5Sign",
+      "file": "core/portapi_hongguo_v5_sign.go",
+      "line": 124,
+      "params": [
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "valuesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "bodyHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "hasBody",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "nowMs",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHongguoV5Sign(base, valuesJSON, bodyHex string, hasBody bool, nowMs int64) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

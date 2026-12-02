@@ -1,0 +1,186 @@
+{"fn": "PortBrowserTransportMatchesHost", "args": ["img1.doubanio.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": ["doubanio.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": [""]}
+{"fn": "PortBrowserTransportMatchesHost", "args": [".doubanio.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": ["IMG1.Doubanio.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": ["m.douban.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": ["xdoubanio.com"]}
+{"fn": "PortBrowserTransportMatchesHost", "args": ["a.doubanio.com.doubanio.com"]}
+{"fn": "PortNativeDownloadValidator", "args": ["\"abc123\"", ""]}
+{"fn": "PortNativeDownloadValidator", "args": ["W/\"abc123\"", "Mon, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["w/\"abc\"", "Mon, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "not a time"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Tue, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 UTC"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Monday, 02-Jan-06 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon Jan 02 15:04:05 2006"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 32 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 25:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:60 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 5:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05.5 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 GMT "]}
+{"fn": "PortNativeDownloadValidator", "args": ["", " Mon, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 00 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Sat, 29 Feb 2000 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Thu, 29 Feb 2001 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Monday, 2-Jan-06 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Monday, 02-Jan-00 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon Jan 2 15:04:05 2006"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon Jan  2 15:04:05 2006"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon Jan  02 15:04:05 2006"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 0000 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 10000 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "mon, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 GMTX"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 +0000"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05  GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006 15:04:05 GMT\r"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", ""]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon,"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon, 02 Jan 2006"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Mon 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Xyz, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Sun, 02 Jan 2006 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadValidator", "args": ["", "Tue, 02-Jan-07 15:04:05 GMT"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99/100 "]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes  0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes\t0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0 - 99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0- 99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99 /100"]}
+{"fn": "PortNativeDownloadRange", "args": ["\nbytes 0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": [" bytes 0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes\n0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes \n0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes \t 0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes \r0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes \u000b0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes \u000c0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes -5-10/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes +5-10/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 99999999999999999999-1/2"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 9223372036854775807-1/2"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes -9223372036854775808-1/2"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99/"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes /100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes -99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes x-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99/100x"]}
+{"fn": "PortNativeDownloadRange", "args": ["BYTES 0-99/100"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 0-99/100\n"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 00-099/100"]}
+{"fn": "PortNativeDownloadRange", "args": [""]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes"]}
+{"fn": "PortNativeDownloadRange", "args": ["b"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 1"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 1-"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 1-2/"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes 1-2/3/4"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes +"]}
+{"fn": "PortNativeDownloadRange", "args": ["bytes -x"]}
+{"fn": "PortProviderMediaReferer", "args": ["https://example.com/a.m3u8", "https://fallback.test/"]}
+{"fn": "PortProviderMediaReferer", "args": ["http://EXAMPLE.com:8080/a", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["  https://x.test/y  ", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["ftp://x.test/y", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["//x.test/y", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["/path/only", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["not a url at all", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["http://[::1]:8080/x", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["HTTP://X.TEST/y", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["https://user:pass@x.test/y", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["https://x.test", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["https://", "fb"]}
+{"fn": "PortProviderMediaReferer", "args": ["http://a b.test/", "fb"]}
+{"fn": "PortParseAPIHosts", "args": [""]}
+{"fn": "PortParseAPIHosts", "args": ["no hosts here"]}
+{"fn": "PortParseAPIHosts", "args": ["https://abc.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://d2pypzndaqisk.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["a https://a1.cloudfront.net b https://a1.cloudfront.net c https://a2.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://d2pypzndaqisk.cloudfront.net https://a1.cloudfront.net https://d2pypzndaqisk.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://a1.cloudfront.net https://a2.cloudfront.net https://a3.cloudfront.net https://a4.cloudfront.net https://a5.cloudfront.net https://a6.cloudfront.net https://a7.cloudfront.net https://a8.cloudfront.net https://a9.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://ABC.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://a.cloudfront.netb"]}
+{"fn": "PortParseAPIHosts", "args": ["xhttps://a.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://a.cloudfront.net https://b.cloudfront.net https://c.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://.cloudfront.net"]}
+{"fn": "PortParseAPIHosts", "args": ["https://a-b.cloudfront.net"]}
+{"fn": "PortNativeRecommendationKey", "args": ["hongguo", "drama"]}
+{"fn": "PortNativeRecommendationKey", "args": ["", ""]}
+{"fn": "PortNativeRecommendationKey", "args": ["a|b", "c:d"]}
+{"fn": "PortNativeRecommendationKey", "args": ["日本語", "😀"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["null", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["5", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["\"x\"", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["[]", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["true", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["1.5", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{1: 2}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": 1}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": \"s\"}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": {\"b\": 1}}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [1]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [\"x\", 2, null, true]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": null}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": []}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [true]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [\"x\"], \"b\": 3}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [1], \"b\": [2]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a\": [1], \"a\": [\"x\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"a.b\": [1]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{}", ""]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"https://other.test/x\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"https://LOCAL.TEST/x\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"https://local.test:8080/x\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"/relative/path\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"http://[::1]/x\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"not a url ://\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Referer\": [\"https://other.test/x\"], \"referer\": [\"y\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Sec-Fetch-Mode\": [\"cors\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Sec-Fetch-Mode\": [\"navigate\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"sec-fetch-mode\": [\"cors\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"SEC-FETCH-MODE\": [\"cors\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Sec-Fetch-Mode\": [\"cors\"], \"Accept\": [\"application/json\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Sec-Fetch-Mode\": [\"cors\"], \"Sec-Fetch-Dest\": [\"video\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Sec-Fetch-Mode\": [\"cors\"], \"upgrade-insecure-requests\": [\"1\"], \"sec-fetch-user\": [\"?1\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"upgrade-insecure-requests\": [\"9\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"sec-fetch-user\": [\"?2\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"X-Custom\": [\"v1\", \"v2\"], \"x-custom\": [\"v3\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Host\": [\"h\"], \"Connection\": [\"keep-alive\"], \"host\": [\"h2\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"HeaderOrderKey\": [\"z\"], \"header-order:\": [\"z2\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"X-Empty\": []}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"X-Nil\": null}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"X-Weird Key!\": [\"v\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"日本語\": [\"v\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"X-A\": [\"<script>&amp;\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"Cookie\": [\"a=b\"], \"Accept-Encoding\": [\"gzip\"]}", "local.test"]}
+{"fn": "PortHuangguoBrowserHeaders", "args": ["{\"sec-fetch-site\": [\"x\"], \"sec-fetch-mode\": [\"cors\"]}", "local.test"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://155api.com/x"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://155API.com/x"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://api.huangju.net:8080/x"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://sub.api.huangju.net/x"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://x.ediayikma.cc/y"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://x.buxefaex.cc/y"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://ediayikma.cc/y"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://huangguoai.ediayikma.cc/y"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://yeguo.buxefaex.cc/y"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://unknown.example.com/x"]}
+{"fn": "PortProviderSourceForURL", "args": ["not a url"]}
+{"fn": "PortProviderSourceForURL", "args": ["http://[::1]:8080/x"]}
+{"fn": "PortProviderSourceForURL", "args": [""]}
+{"fn": "PortProviderSourceForURL", "args": ["/relative/path"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://beabox.net"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://x.beabox.net"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://caiji.dyttzyapi.com/a?b=c"]}
+{"fn": "PortProviderSourceForURL", "args": ["https:// 155api.com"]}
+{"fn": "PortProviderSourceForURL", "args": ["https://d2pypzndaqisk.cloudfront.net/x"]}

@@ -1,20 +1,25 @@
 package core
 
 import (
+	rustStream "rust-anything.local/portapi_stream_rs"
+
 	"bytes"
 	"context"
 	"crypto/rand"
 	"crypto/sha256"
 	"encoding/hex"
 	"errors"
+	"fmt"
 	"io"
 	"net"
 	"net/http"
 	"net/url"
 	"path"
 	"regexp"
+	"strconv"
 	"strings"
 	"sync"
+	"syscall"
 	"time"
 )
 
@@ -28,14 +33,22 @@ type nativeStreamAsset struct {
 }
 
 type nativeStreamSession struct {
-	credentials *providerMediaCredentials
-	mu          sync.Mutex
-	assets      map[string]nativeStreamAsset
-	referer     string
-	key         []byte
-	ctx         context.Context
-	cancel      context.CancelFunc
-	lastUsed    time.Time
+	credentials  *providerMediaCredentials
+	mu           sync.Mutex
+	assets       map[string]nativeStreamAsset
+	referer      string
+	key          []byte
+	diagnosticID string
+	ctx          context.Context
+	cancel       context.CancelFunc
+	lastUsed     time.Time
+	// origin 是会话打开时取流服务的根地址：监听自愈换端口后，旧会话的
+	// 资产地址仍指向打开时的端口，保证会话内地址自洽（对齐上游 iOS 修复）。
+	origin string
+	// seq 是会话的单调使用序号（打开与每次请求都推进），逐出时按它排序。
+	// lastUsed 只分辨到毫秒，短时间内批量打开的多集会同毫秒打平，用它排序
+	// 会把正在播的会话随机逐出。
+	seq         uint64
 	refresher   func(context.Context) (providerMedia, error)
 	renewMu     sync.Mutex
 	renewedAt   time.Time
@@ -43,6 +56,18 @@ type nativeStreamSession struct {
 	renewing    map[string]chan nativeRenewResult
 	// caches 是本集媒体各资产的本地预读缓存（直链媒体才有），见 app_stream_cache.go。
 	caches map[string]*nativeStreamCache
+	// manifests 复用清单改写结果（同会话内上游校验符未变就直接回放），
+	// 见 app_stream_manifest_cache.go；改写会向 assets 注册资产，
+	// 缓存只存在于会话内，资产的生命周期与之一致。
+	manifestMu    sync.Mutex
+	manifests     map[string]nativeManifestCache
+	manifestBytes int
+	manifestSeq   int64
+	// CENC 加密媒体：key 来自站源，布局在首次请求时解析并缓存；解密在
+	// 本机流代理层完成，输出明文 mp4，播放器无需任何 CENC/DRM 支持。
+	cencKey []byte
+	cencMu  sync.Mutex
+	cenc    *cencLayout
 }
 
 // nativeRenewResult 是一次后台重签的结果。
@@ -51,18 +76,103 @@ type nativeRenewResult struct {
 	ok      bool
 }
 
+// nativeStreamMeter 统计本机代理写回播放器的字节速率（电视播放页状态栏用）。
+// 只统计 Get 响应的转发字节；取样间隔不足 1 秒时直接返还上次结果，避免
+// 高刷界面把读数抖成噪声。
+type nativeStreamMeter struct {
+	mu      sync.Mutex
+	total   int64
+	sampled int64
+	at      time.Time
+	rate    int64
+}
+
+func (meter *nativeStreamMeter) add(bytes int64) {
+	if bytes <= 0 {
+		return
+	}
+	meter.mu.Lock()
+	meter.total += bytes
+	meter.mu.Unlock()
+}
+
+func (meter *nativeStreamMeter) bytesPerSecond() int64 {
+	meter.mu.Lock()
+	defer meter.mu.Unlock()
+	now := time.Now()
+	if meter.at.IsZero() {
+		meter.at, meter.sampled = now, meter.total
+		return 0
+	}
+	elapsed := now.Sub(meter.at)
+	if elapsed < time.Second {
+		return meter.rate
+	}
+	meter.rate = int64(float64(meter.total-meter.sampled) / elapsed.Seconds())
+	meter.at, meter.sampled = now, meter.total
+	return meter.rate
+}
+
+// nativeStreamStats 把当前转发速率报给 Dart（播放页「网速」读数）。
+func (engine *nativeEngine) nativeStreamStats() map[string]any {
+	return map[string]any{"bytesPerSecond": nativeStreamMeterShared.bytesPerSecond()}
+}
+
+// nativeStreamMeterShared 是进程内唯一的转发计量器：流服务和引擎分属两个
+// 结构体，同一时刻只有少量会话，用包级变量比层层回传更省事。
+var nativeStreamMeterShared nativeStreamMeter
+
+// nativeCountingReader 在 io.Copy 转发时累加已写出的字节数。
+type nativeCountingReader struct {
+	source io.Reader
+	meter  *nativeStreamMeter
+}
+
+func (reader *nativeCountingReader) Read(p []byte) (int, error) {
+	n, err := reader.source.Read(p)
+	reader.meter.add(int64(n))
+	return n, err
+}
+
 type nativeStreamServer struct {
 	mu         sync.Mutex
 	downloader *Downloader
 	address    string
 	sessions   map[string]*nativeStreamSession
-	server     *http.Server
+	// seqNext 是会话使用序号的发号器，只在 mu 保护下自增。
+	seqNext uint64
+	server  *http.Server
+	// listenerMu 保护监听的重建：探活与换端口不能和 nativeOpen 的
+	// 地址快照交错（对齐上游 iOS 修复）。
+	listenerMu sync.Mutex
+}
+
+// nativeTouch 推进会话的最近使用序号（调用方需持有 stream.mu）。
+func (stream *nativeStreamServer) nativeTouch(session *nativeStreamSession) {
+	stream.seqNext++
+	session.seq = stream.seqNext
 }
 
 func (stream *nativeStreamServer) nativeRequest(request *http.Request) (*http.Response, error) {
 	client := *stream.downloader.client
 	client.Timeout = 0
-	return stream.downloader.doMediaRequestWithClient(request, &client)
+	info, _ := request.Context().Value(nativeStreamDiagnosticKey{}).(nativeStreamDiagnostic)
+	response, err := stream.downloader.doMediaRequestWithClient(request, &client)
+	if err != nil {
+		stream.nativeLogError(info, "upstream_error", request.URL.String(), err, "")
+		return response, err
+	}
+	if response != nil {
+		address := request.URL.String()
+		if response.Request != nil && response.Request.URL != nil {
+			address = response.Request.URL.String()
+		}
+		if response.StatusCode != http.StatusOK && response.StatusCode != http.StatusPartialContent {
+			stream.nativeLog(info, "upstream_status", address, "", response.StatusCode, response.Header.Get("Content-Type"))
+		}
+		response.Body = &nativeDiagnosticBody{ReadCloser: response.Body, stream: stream, info: info, address: address}
+	}
+	return response, nil
 }
 
 var nativePlaylistURI = regexp.MustCompile(`URI="([^"]+)"`)
@@ -73,113 +183,99 @@ var nativePlaylistURI = regexp.MustCompile(`URI="([^"]+)"`)
 // 地址后，目录与主目录（分片数最多的目录）不同的分片视为广告，连同其
 // 前置标签行（EXTINF/KEY/BYTERANGE/包夹 DISCONTINUITY）一并移除。
 // 主清单（多码率索引）、单目录清单与主目录不显著的清单原样返回。
-func nativePruneAdSegments(lines []string, base string) []string {
-	parsed, err := url.Parse(base)
-	if err != nil {
-		return lines
-	}
-	dirCount := map[string]int{}
-	segDirs := make([]string, len(lines))
-	segments := 0
-	for i, line := range lines {
-		text := strings.TrimSpace(line)
-		if text == "" || strings.HasPrefix(text, "#") {
-			continue
-		}
-		reference, err := url.Parse(text)
-		if err != nil {
-			continue
-		}
-		resolved := parsed.ResolveReference(reference)
-		if resolved.Host == "" {
-			continue
-		}
-		dir := resolved.Host + path.Dir(resolved.Path)
-		segDirs[i] = dir
-		dirCount[dir]++
-		segments++
-	}
-	if segments == 0 {
-		return lines
-	}
-	mainDir, mainCount, other := "", 0, 0
-	for dir, count := range dirCount {
-		if count > mainCount {
-			mainDir, mainCount = dir, count
-		}
-	}
-	for dir, count := range dirCount {
-		if dir != mainDir {
-			other += count
-		}
-	}
-	if mainDir == "" || mainCount < 4 || mainCount <= other {
-		// 主目录不显著（清单过短或目录对半分）时不动清单，避免误杀正片。
-		return lines
-	}
-	remove := map[int]bool{}
-	lastSegment := -1
-	for i, line := range lines {
-		dir := segDirs[i]
-		if dir == "" || dir == mainDir {
-			if strings.TrimSpace(line) != "" && !strings.HasPrefix(strings.TrimSpace(line), "#") {
-				lastSegment = i
-			}
-			continue
-		}
-		// HLS 中分片行之间的 # 行都修饰其后的第一个分片行，因此从上一个
-		// 正片分片到当前广告分片之间的标签行随广告段一并删除；
-		// 清单级标签与加密声明保留（正片解密不依赖广告段）。
-		for j := lastSegment + 1; j <= i; j++ {
-			text := strings.TrimSpace(lines[j])
-			if text == "" || nativePlaylistGlobalTag(text) {
-				continue
-			}
-			remove[j] = true
-		}
-	}
-	if len(remove) == 0 {
-		return lines
-	}
-	output := make([]string, 0, len(lines))
-	for i, line := range lines {
-		if remove[i] {
-			continue
-		}
-		if strings.TrimSpace(line) == "#EXT-X-DISCONTINUITY" && len(output) > 0 && strings.TrimSpace(output[len(output)-1]) == "#EXT-X-DISCONTINUITY" {
-			continue
-		}
-		output = append(output, line)
-	}
-	return output
+//
+// 剔除块边界补插两件事（中插广告才有前后正片）：
+//   - 补一个 #EXT-X-DISCONTINUITY：广告与正片独立转码打轴，包夹标记
+//     随段删除后正片时间轴出现无提示跳变，播放器音频同步拉扯出杂音。
+//   - 广告段自带的 #EXT-X-KEY 随段删除（KEY 是持续作用标签，残留会把
+//     广告密钥套到后续正片上，解密失败即爆音），并在块边界恢复正片
+//     原本生效的 KEY。
+func nativePruneAdSegments(lines []string, base string) []string{
+	// 已切 Rust（portapi-stream-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustStream.PortNativePruneAdSegments(lines, base)
 }
 
 // nativePlaylistGlobalTag 判断是否清单级标签（不属于任何单个分片，剔除
 // 广告段时必须保留）。
-func nativePlaylistGlobalTag(text string) bool {
-	if colon := strings.IndexByte(text, ':'); colon >= 0 {
-		text = text[:colon]
-	}
-	switch text {
-	case "#EXTM3U", "#EXT-X-VERSION", "#EXT-X-TARGETDURATION", "#EXT-X-MEDIA-SEQUENCE",
-		"#EXT-X-DISCONTINUITY-SEQUENCE", "#EXT-X-PLAYLIST-TYPE", "#EXT-X-ALLOW-CACHE",
-		"#EXT-X-INDEPENDENT-SEGMENTS", "#EXT-X-START", "#EXT-X-MAP", "#EXT-X-KEY",
-		"#EXT-X-SESSION-KEY", "#EXT-X-ENDLIST":
-		return true
-	}
-	return false
+func nativePlaylistGlobalTag(text string) bool{
+	// 已切 Rust（portapi-stream-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustStream.PortNativePlaylistGlobalTag(text)
 }
 
 func newNativeStreamServer(d *Downloader) (*nativeStreamServer, error) {
+	stream := &nativeStreamServer{downloader: d, sessions: map[string]*nativeStreamSession{}}
+	if err := stream.startLoopback(); err != nil {
+		return nil, err
+	}
+	return stream, nil
+}
+
+// startLoopback 在 127.0.0.1 上新开监听并替换旧服务。已发布过的流要换端口时
+// （iOS 挂起后监听被系统拆掉但描述符还在），旧 server 先关再换地址。
+// 调用方需持有 listenerMu（首次创建除外）。
+func (stream *nativeStreamServer) startLoopback() error {
 	listener, err := net.Listen("tcp4", "127.0.0.1:0")
 	if err != nil {
-		return nil, errors.New("无法初始化本机播放器")
+		recordStreamListener(stream.downloader, "listen_failed", 0, err)
+		return errors.New("无法初始化本机播放器")
 	}
-	stream := &nativeStreamServer{downloader: d, address: "http://" + listener.Addr().String(), sessions: map[string]*nativeStreamSession{}}
 	server := &http.Server{Handler: http.HandlerFunc(stream.nativeServe), ReadHeaderTimeout: 5 * time.Second, IdleTimeout: 30 * time.Second, MaxHeaderBytes: 16384}
+	previous := stream.server
 	stream.server = server
-	go func() { _ = server.Serve(listener) }()
-	return stream, nil
+	stream.address = "http://" + listener.Addr().String()
+	port := listener.Addr().(*net.TCPAddr).Port
+	recordStreamListener(stream.downloader, "listen_started", port, nil)
+	go func() { recordStreamListener(stream.downloader, "listen_exited", port, server.Serve(listener)) }()
+	if previous != nil {
+		_ = previous.Close()
+	}
+	return nil
+}
+
+// ensureLoopback 在打开播放前探活本机监听：iOS 会把挂起应用的监听拆成
+// 死端口但不关描述符，表现为锁屏后换集必失败。探不通就当场换端口重建。
+func (stream *nativeStreamServer) ensureLoopback(ctx context.Context) error {
+	stream.listenerMu.Lock()
+	defer stream.listenerMu.Unlock()
+	dialer := net.Dialer{Timeout: 500 * time.Millisecond}
+	conn, err := dialer.DialContext(ctx, "tcp4", strings.TrimPrefix(stream.address, "http://"))
+	if conn != nil {
+		_ = conn.Close()
+	}
+	if ctx.Err() != nil {
+		return ctx.Err()
+	}
+	if err == nil {
+		return nil
+	}
+	_, portText, _ := net.SplitHostPort(strings.TrimPrefix(stream.address, "http://"))
+	port, _ := strconv.Atoi(portText)
+	recordStreamListener(stream.downloader, "listen_probe_failed", port, err)
+	return stream.startLoopback()
+}
+
+// recordStreamListener 把监听生命周期事件写进诊断：端口、退出原因与 errno，
+// 不带任何地址细节，供「锁屏后换集失败」类问题远程定位。
+func recordStreamListener(d *Downloader, event string, port int, err error) {
+	if d == nil {
+		return
+	}
+	level := "info"
+	message := fmt.Sprintf("port=%d", port)
+	switch {
+	case errors.Is(err, http.ErrServerClosed):
+		message += " reason=server_closed"
+	case err != nil:
+		level = "warning"
+		message += " reason=" + nativeStreamError(err)
+		var errno syscall.Errno
+		if errors.As(err, &errno) {
+			message += fmt.Sprintf(" errno=%d", errno)
+		}
+	}
+	d.recordDiagnostic(diagnosticEvent{
+		Event: "stream." + event, Level: level, Host: "127.0.0.1", Message: message,
+	})
 }
 
 func (stream *nativeStreamServer) nativeOpen(media providerMedia, refresher ...func(context.Context) (providerMedia, error)) (string, string, error) {
@@ -189,11 +285,17 @@ func (stream *nativeStreamServer) nativeOpen(media providerMedia, refresher ...f
 	}
 	token := hex.EncodeToString(tokenBytes)
 	ctx, cancel := context.WithCancel(providerMediaContext(context.Background(), media.credentials))
-	session := &nativeStreamSession{assets: map[string]nativeStreamAsset{}, referer: media.Referer, key: media.HLSKey, ctx: ctx, cancel: cancel, lastUsed: time.Now(), credentials: media.credentials, caches: map[string]*nativeStreamCache{}}
+	// 会话打开时快照取流根地址：监听自愈换端口后，旧会话继续用打开时的
+	// 地址，播放器已拿到的播放链接不会因换端口而中途失效。
+	stream.listenerMu.Lock()
+	origin := stream.address
+	stream.listenerMu.Unlock()
+	session := &nativeStreamSession{assets: map[string]nativeStreamAsset{}, referer: media.Referer, key: media.HLSKey, cencKey: media.CENCKey, ctx: ctx, cancel: cancel, lastUsed: time.Now(), credentials: media.credentials, caches: map[string]*nativeStreamCache{}, diagnosticID: nativeStreamID(token), origin: origin}
 	if len(refresher) > 0 {
 		session.refresher = refresher[0]
 	}
 	stream.mu.Lock()
+	stream.nativeTouch(session)
 	for id, old := range stream.sessions {
 		if time.Since(old.lastUsed) > 10*time.Minute {
 			old.cancel()
@@ -204,7 +306,7 @@ func (stream *nativeStreamServer) nativeOpen(media providerMedia, refresher ...f
 	if len(stream.sessions) >= 8 {
 		oldest := ""
 		for id, old := range stream.sessions {
-			if oldest == "" || old.lastUsed.Before(stream.sessions[oldest].lastUsed) {
+			if oldest == "" || old.seq < stream.sessions[oldest].seq {
 				oldest = id
 			}
 		}
@@ -271,12 +373,18 @@ func (stream *nativeStreamServer) nativeAsset(token string, session *nativeStrea
 		session.assets[id] = asset
 	}
 	session.mu.Unlock()
-	return stream.address + "/" + token + "/" + id
+	// 用会话快照的根地址拼播放链接：换端口自愈后旧会话仍指向打开时的端口。
+	return session.origin + "/" + token + "/" + id
 }
 
 func (stream *nativeStreamServer) nativeRewrite(token string, session *nativeStreamSession, body, base string) (string, error) {
 	lines := strings.Split(strings.ReplaceAll(body, "\r\n", "\n"), "\n")
-	body = strings.Join(nativePruneAdSegments(lines, base), "\n")
+	// 直播（无 #EXT-X-ENDLIST 的滑动窗口）不做广告剔除：删掉分片会让
+	// #EXT-X-MEDIA-SEQUENCE 与实际分片失配，播放端时间轴倒退或卡在同一段。
+	// 采集站注入的广告目前只在点播短剧里出现，直播保守放行。
+	if nativeManifestVOD(body) {
+		body = strings.Join(nativePruneAdSegments(lines, base), "\n")
+	}
 	var output []string
 	nextPlaylist := false
 	for _, line := range strings.Split(strings.ReplaceAll(body, "\r\n", "\n"), "\n") {
@@ -349,31 +457,12 @@ func (stream *nativeStreamServer) nativeRewrite(token string, session *nativeStr
 // nativeRenewedURL 从重新解析出的媒体里挑选与旧地址形态匹配的替换地址：
 // 优先主地址，形态不符时在变体里找同扩展名的第一个，避免拿清单替换直链。
 func nativeRenewedURL(media providerMedia, oldAddress string) string {
-	suffix := ""
-	if parsed, err := url.Parse(oldAddress); err == nil {
-		suffix = strings.ToLower(path.Ext(parsed.Path))
+	// 已切 Rust（portapi-stream-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	variantURLs := make([]string, len(media.Variants))
+	for i, variant := range media.Variants {
+		variantURLs[i] = variant.URL
 	}
-	consider := func(candidate providerMedia) string {
-		if !isProviderHTTPMediaURL(candidate.URL) {
-			return ""
-		}
-		if suffix == "" {
-			return candidate.URL
-		}
-		if parsed, err := url.Parse(candidate.URL); err == nil && strings.ToLower(path.Ext(parsed.Path)) == suffix {
-			return candidate.URL
-		}
-		return ""
-	}
-	if address := consider(media); address != "" {
-		return address
-	}
-	for _, variant := range media.Variants {
-		if address := consider(variant); address != "" {
-			return address
-		}
-	}
-	return ""
+	return rustStream.PortNativeRenewedURL(media.URL, variantURLs, oldAddress)
 }
 
 // nativeRenewAsset 在媒体地址失效（403/404/410）时重新解析并热替换会话内
@@ -394,7 +483,11 @@ func (session *nativeStreamSession) nativeRenewAsset(ctx context.Context, id, ol
 	if !session.renewedByID[id].IsZero() && since < 5*time.Second {
 		return "", false
 	}
-	media, err := session.refresher(ctx)
+	// 重签走整条解析链（模块取流可能多跳请求）。给个硬上限：解析链挂死
+	// 时最多等 30 秒就放弃，不让一次坏地址把会话的重签通道长期占住。
+	renewCtx, cancelRenew := context.WithTimeout(ctx, 30*time.Second)
+	defer cancelRenew()
+	media, err := session.refresher(renewCtx)
 	session.mu.Lock()
 	if session.renewedByID == nil {
 		session.renewedByID = map[string]time.Time{}
@@ -450,15 +543,27 @@ func (session *nativeStreamSession) nativeRenewAssetAsync(ctx context.Context, i
 	return results
 }
 
-// nativeLastUsed 返回流会话最近一次被播放器读取的时间；会话已不存在时
-// 返回零值（视为完全空闲），供播放会话逐出时优先清理。
-func (stream *nativeStreamServer) nativeLastUsed(token string) time.Time {
+// nativeSequence 返回流会话的最近使用序号；会话已不存在时返回 0（视为
+// 完全空闲），供播放会话逐出时优先清理。序号单调递增，毫秒内批量打开
+// 的会话也能分出先后，逐出结果确定。
+func (stream *nativeStreamServer) nativeSequence(token string) uint64 {
 	stream.mu.Lock()
 	defer stream.mu.Unlock()
 	if session := stream.sessions[token]; session != nil {
-		return session.lastUsed
+		return session.seq
 	}
-	return time.Time{}
+	return 0
+}
+
+// httpFallbackAddress 把 https 地址降级成 http，供 CDN 证书不匹配时兜底。
+// 只处理最基础的形式；解析失败或本来就不是 https 时返回空串（不降级）。
+func httpFallbackAddress(address string) string {
+	parsed, err := url.Parse(address)
+	if err != nil || !strings.EqualFold(parsed.Scheme, "https") || parsed.Host == "" {
+		return ""
+	}
+	parsed.Scheme = "http"
+	return parsed.String()
 }
 
 // nativeForward 将播放器对资产代理地址的请求转发到真实媒体地址。红果等
@@ -469,9 +574,13 @@ func (stream *nativeStreamServer) nativeForward(ctx context.Context, request *ht
 	attempt := func(address string) (*http.Response, *http.Request) {
 		upstream, err := http.NewRequestWithContext(ctx, request.Method, address, nil)
 		if err != nil {
+			// 这里以前静默返回 nil，导致 upstream_failed 只剩 "all attempts failed"，
+			// 无法区分是 ctx 已取消还是地址非法。补一条可诊断日志。
+			info, _ := ctx.Value(nativeStreamDiagnosticKey{}).(nativeStreamDiagnostic)
+			stream.nativeLogError(info, "upstream_request_build", address, err, "ctxErr="+nativeStreamError(ctx.Err()))
 			return nil, nil
 		}
-		upstream.Header.Set("User-Agent", hongguoWebMediaUserAgent(address))
+		upstream.Header.Set("User-Agent", webMediaUserAgent(address))
 		upstream.Header.Set("Referer", session.referer)
 		for _, name := range []string{"Range", "If-Range"} {
 			if value := request.Header.Get(name); value != "" {
@@ -520,6 +629,18 @@ func (stream *nativeStreamServer) nativeForward(ctx context.Context, request *ht
 		}
 		response, upstream = attempt(asset.address)
 	}
+	// TLS 证书不匹配时降级到 HTTP（2026-11-29）：
+	// 网宿等 CDN 对未备案/未配置的加速域名会回退成 default.chinanetcenter.com
+	// 的默认证书，SAN 里没有实际域名，握手必然失败（实测 chw.ycblhs.com）。
+	// 同一地址走 http 明文可正常返回（实测 200 / 492KB），内容与 https 一致。
+	// 只在本机代理→上游这一段降级，不影响播放器到本机的链路；
+	// 且仅在 https 握手失败（response 为 nil）时尝试，不掩盖正常的 4xx/5xx。
+	if response == nil && ctx.Err() == nil && strings.HasPrefix(strings.ToLower(asset.address), "https://") {
+		if fallback := httpFallbackAddress(asset.address); fallback != "" {
+			stream.nativeLog(nativeStreamDiagnostic{}, "upstream_tls_fallback", asset.address, "https→http", 0, "")
+			response, upstream = attempt(fallback)
+		}
+	}
 	if response != nil && renewable(response) {
 		// 后台重签 + 短暂等待：整条解析链可能要数秒，不能堵在播放器的
 		// 请求线程里。等待窗口内拿到新地址就重试，否则交回播放器——它
@@ -551,6 +672,7 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	session := stream.sessions[parts[0]]
 	if session != nil {
 		session.lastUsed = time.Now()
+		stream.nativeTouch(session)
 	}
 	stream.mu.Unlock()
 	if session == nil {
@@ -560,12 +682,15 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	session.mu.Lock()
 	asset, found := session.assets[parts[1]]
 	session.mu.Unlock()
+	info := nativeStreamDiagnostic{session: session.diagnosticID, asset: nativeStreamID(parts[1])}
 	if !found {
+		stream.nativeLog(info, "asset_missing", "", "", 0, "")
 		http.NotFound(writer, request)
 		return
 	}
 	ctx, cancel := context.WithCancel(providerMediaContext(request.Context(), session.credentials))
 	defer cancel()
+	ctx = context.WithValue(ctx, nativeStreamDiagnosticKey{}, info)
 	stop := context.AfterFunc(session.ctx, cancel)
 	defer stop()
 	writer.Header().Set("Cache-Control", "no-store")
@@ -579,6 +704,7 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 		if strings.Contains(asset.contentType, "mpegurl") {
 			body, err := stream.nativeRewrite(parts[0], session, string(asset.data), asset.address)
 			if err != nil {
+				stream.nativeLog(info, "playlist_rewrite", asset.address, "kind="+nativePlaylistKind(string(asset.data))+" error="+nativeStreamError(err), 0, "")
 				http.Error(writer, err.Error(), http.StatusBadGateway)
 				return
 			}
@@ -596,6 +722,13 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 		return
 	}
 	if len(asset.data) == 0 && !strings.Contains(asset.contentType, "mpegurl") {
+		// CENC 加密媒体：在流代理层边读边 AES-CTR 解密，输出明文 mp4。
+		// mpv/lavf 不解析 CENC，直接喂密文会花屏；本地预取缓存也只能存
+		// 密文，所以这条路径必须绕过预取/缓存，逐个 Range 现解密。
+		if len(session.cencKey) > 0 {
+			stream.nativeServeDecrypted(ctx, writer, request, session, parts[1], asset)
+			return
+		}
 		// 直链媒体：后台单连接把整集拉进本地缓存，播放器的请求改读本地文件。
 		// 源站响应头排队实测最长 27 秒，这一刻提前付掉，切集才是零等待；
 		// 缓存没就绪时再走回源路径（见 nativeForward）。
@@ -606,6 +739,7 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	}
 	response, upstream := stream.nativeForward(ctx, request, session, parts[1], asset)
 	if response == nil {
+		stream.nativeLog(info, "upstream_failed", asset.address, "all attempts failed", 0, "")
 		http.Error(writer, "读取媒体失败，请重试", http.StatusBadGateway)
 		return
 	}
@@ -613,6 +747,11 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	if response.StatusCode != http.StatusOK && response.StatusCode != http.StatusPartialContent {
 		body, _ := io.ReadAll(io.LimitReader(response.Body, 64<<10))
 		err := stream.downloader.catalogResponseError(upstream, response, body)
+		address := asset.address
+		if upstream != nil && upstream.URL != nil {
+			address = upstream.URL.String()
+		}
+		stream.nativeLog(info, "upstream_status", address, "", response.StatusCode, response.Header.Get("Content-Type"))
 		http.Error(writer, err.Error(), response.StatusCode)
 		return
 	}
@@ -642,19 +781,32 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	if playlist && request.Method == http.MethodGet {
 		body, err := io.ReadAll(io.LimitReader(response.Body, 4<<20+1))
 		if err != nil || len(body) > 4<<20 {
+			stream.nativeLogError(info, "playlist_read_failed", finalURL.String(), err, contentType)
 			http.Error(writer, "播放列表过大或读取失败", http.StatusBadGateway)
 			return
 		}
 		text := strings.TrimSpace(strings.TrimPrefix(string(body), "\ufeff"))
 		if !strings.HasPrefix(text, "#EXTM3U") {
+			stream.nativeLog(info, "playlist_invalid", finalURL.String(), "", 0, contentType)
 			http.Error(writer, "播放列表无效", http.StatusBadGateway)
 			return
 		}
-		rewritten, err := stream.nativeRewrite(parts[0], session, text, finalURL.String())
+		manifestURL := finalURL.String()
+		validator := nativeManifestValidator(response.Header)
+		if cached, hit := session.nativeCachedManifest(manifestURL, validator); hit {
+			// 上游校验符未变：改写输出逐字节相同，资产也已在首次改写时
+			// 注册完毕，直接回放省掉两趟逐行解析。
+			writer.Header().Set("Content-Type", "application/vnd.apple.mpegurl")
+			_, _ = io.WriteString(writer, cached)
+			return
+		}
+		rewritten, err := stream.nativeRewrite(parts[0], session, text, manifestURL)
 		if err != nil {
+			stream.nativeLog(info, "playlist_rewrite", manifestURL, "kind="+nativePlaylistKind(text)+" error="+nativeStreamError(err), 0, contentType)
 			http.Error(writer, err.Error(), http.StatusBadGateway)
 			return
 		}
+		session.nativeStoreManifest(manifestURL, validator, rewritten)
 		writer.Header().Set("Content-Type", "application/vnd.apple.mpegurl")
 		_, _ = io.WriteString(writer, rewritten)
 		return
@@ -666,6 +818,12 @@ func (stream *nativeStreamServer) nativeServe(writer http.ResponseWriter, reques
 	}
 	writer.WriteHeader(response.StatusCode)
 	if request.Method == http.MethodGet {
-		_, _ = io.Copy(writer, response.Body)
+		_, _ = io.Copy(
+			writer,
+			&nativeCountingReader{
+				source: response.Body,
+				meter:  &nativeStreamMeterShared,
+			},
+		)
 	}
 }

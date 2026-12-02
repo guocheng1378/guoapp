@@ -153,7 +153,7 @@ void main() {
       expect(find.text('倍速'), findsOneWidget);
       await press(tester, LogicalKeyboardKey.arrowRight);
       await press(tester, LogicalKeyboardKey.select);
-      expect(player.state.rate, 1.25);
+      expect(player.state.rate, 1.1); // 倍速列表新增 1.1x 档：1.0 右移一档现在是 1.1（原为 1.25）。
       expect(
         FocusManager.instance.primaryFocus?.debugLabel,
         'tv-player-settings',
@@ -168,7 +168,7 @@ void main() {
       await press(tester, LogicalKeyboardKey.select);
       expect(repository.requestedQualities.last, 720);
       expect(player.state.position, const Duration(seconds: 28));
-      expect(player.state.rate, 1.25);
+      expect(player.state.rate, 1.1); // 倍速列表新增 1.1x 档：1.0 右移一档现在是 1.1（原为 1.25）。
       expect(player.state.playing, isFalse);
       expect(
         FocusManager.instance.primaryFocus?.debugLabel,

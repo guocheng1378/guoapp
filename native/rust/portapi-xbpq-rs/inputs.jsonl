@@ -1,0 +1,87 @@
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api/refresh\", \"主页url\": \"https://a.com/x/\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api/refresh\", \"主页url\": \"https://a.com/x/\"}}", "https://b.com/y"]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api/refresh\"}}", "https://b.com"]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api/refresh\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"https://c.com/x\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"ftp://x\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"httpx\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"  /api/r  \", \"主页url\": \"https://a.com\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"令牌刷新地址\": \"/t\", \"主页url\": \"https://a.com\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新url\": \"/u\", \"主页url\": \"https://a.com\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新接口\": \"/i\", \"主页url\": \"https://a.com\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api\", \"分类url\": \"https://d.com/api/vod?ac=list\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api\", \"搜索url\": \"https://e.com/s\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷 新 地 址\": \"/x\", \"主页url\": \"https://a.com\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/api\", \"主页url\": \"https://a.com///\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["not json", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {}}", ""]}
+{"fn": "PortXbpqTokenRefreshEndpoint", "args": ["{\"fields\": {\"刷新地址\": \"/a\", \"主页url\": \"no-scheme\"}}", ""]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {\"刷新令牌\": \" tok \"}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {\"refreshToken\": \"abc\"}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {\"刷新token\": \"t2\"}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {\"令牌刷新值\": \"t3\"}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {\"刷新令牌\": \"  \"}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["{\"fields\": {}}"]}
+{"fn": "PortXbpqTokenRefreshValue", "args": ["not json"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["{\"fields\": {\"令牌路径\": \" data.token2 \"}}"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["{\"fields\": {\"新令牌路径\": \"a.b\"}}"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["{\"fields\": {\"访问令牌路径\": \"x\"}}"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["{\"fields\": {}}"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["{\"fields\": {\"令牌路径\": \"   \"}}"]}
+{"fn": "PortXbpqTokenAccessPath", "args": ["not json"]}
+{"fn": "PortXbpqTokenRefreshPath", "args": ["{\"fields\": {\"刷新令牌路径\": \" data.rt \"}}"]}
+{"fn": "PortXbpqTokenRefreshPath", "args": ["{\"fields\": {\"新刷新令牌路径\": \"r2\"}}"]}
+{"fn": "PortXbpqTokenRefreshPath", "args": ["{\"fields\": {}}"]}
+{"fn": "PortXbpqTokenRefreshPath", "args": ["{\"fields\": {\"刷新令牌路径\": \"  \"}}"]}
+{"fn": "PortXbpqTokenRefreshPath", "args": ["not json"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"Authorization\": \"Bearer x\", \"Accept\": \"application/json\"}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["null"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["not json"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"A\": \"x$y\", \"B\": \"p#q\"}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"A\": null}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"A\": 1}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"Z\": \"1\", \"a\": \"2\", \"B\": \"3\", \"\": \"4\"}"]}
+{"fn": "PortXbpqFormatHeaderSet", "args": ["{\"X-Test\": \"v\"}"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Accept$application/json", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Authorization$old#X$1", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["garbage#Authorization$old", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Accept: application/json", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Accept：application/json", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Accept=application/json", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["authorization$x", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["  Authorization$old  ", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["A$1##B$2", "tok"]}
+{"fn": "PortXbpqHeaderSetWithToken", "args": ["Authorization$old", ""]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头部集合\": \"Accept$a\", \"刷新令牌\": \"old\"}}", "t1", ""]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头部集合\": \"Accept$a\"}}", "t1", "r1"]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头 部 集 合\": \"Accept$a\"}}", "t1", "r1"]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头部集合\": \"Authorization$old#X$1\", \"主页url\": \"https://a.com\"}}", "t2", "r2"]}
+{"fn": "PortXbpqRuleWithToken", "args": ["not json", "t", "r"]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {}}", "t", ""]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头部集合\": \"\"}}", "t", "r"]}
+{"fn": "PortXbpqRuleWithToken", "args": ["{\"fields\": {\"头部集合\": \"garbage\"}}", "t", "r"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"https://x.com/v.m3u8\", \"referer\": \"https://x.com/\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"referer\": \"r\", \"duration\": 1500, \"playlist\": \"p\", \"quality\": 3}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"hlskey\": \"AQID\", \"cenckey\": null}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"hlskey\": null}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"hlskey\": \"\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"variants\": [\"{\\\"url\\\": \\\"v1\\\"}\", \"{\\\"url\\\": \\\"v2\\\", \\\"variants\\\": [\\\"{\\\\\\\"url\\\\\\\": \\\\\\\"v3\\\\\\\"}\\\"]}\"]}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"variants\": []}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"variants\": null}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"label\": \"L\", \"official\": true, \"credentials\": {\"a\": \"b\"}}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"label\": 123}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"official\": \"yes\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"duration\": 1.5}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"duration\": 1.0}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"quality\": \"3\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"URL\": \"y\", \"url\": \"x\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"UrL\": \"y\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"variants\": [\"{\\\"url\\\": \\\"v\\\", \\\"duration\\\": 2.5}\"]}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["not json"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["null"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["[]"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"duration\": 9223372036854775807}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"duration\": \"1000\"}"]}
+{"fn": "PortXbpqMediaToProvider", "args": ["{\"url\": \"u\", \"hlskey\": \"!!!not-base64\"}"]}

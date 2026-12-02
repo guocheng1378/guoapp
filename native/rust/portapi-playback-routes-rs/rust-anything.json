@@ -1,0 +1,58 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_playback_routes.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-playback-routes-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortNativePlaybackChoices",
+      "file": "core/portapi_playback_routes.go",
+      "line": 27,
+      "params": [
+        {"name": "mediaJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "quality", "ts_type": "number", "optional": false, "rest": false, "native_type": "int"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativePlaybackChoices(mediaJSON string, quality int) string"
+    },
+    {
+      "name": "PortNativeRouteLabels",
+      "file": "core/portapi_playback_routes.go",
+      "line": 38,
+      "params": [
+        {"name": "mediaJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeRouteLabels(mediaJSON string) string"
+    },
+    {
+      "name": "PortNativeRouteOfficial",
+      "file": "core/portapi_playback_routes.go",
+      "line": 48,
+      "params": [
+        {"name": "mediaJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeRouteOfficial(mediaJSON string) string"
+    }
+  ]
+}

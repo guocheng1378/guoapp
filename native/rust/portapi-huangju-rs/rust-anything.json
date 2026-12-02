@@ -1,0 +1,187 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_huangju.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-huangju-rs",
+  "exports": [
+    {
+      "name": "PortHuangjuValidID",
+      "file": "core/portapi_huangju.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHuangjuValidID(value string) bool"
+    },
+    {
+      "name": "PortHuangjuInteger",
+      "file": "core/portapi_huangju.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "maximum",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangjuInteger(valueJSON string, maximum int) string"
+    },
+    {
+      "name": "PortHuangjuCategoryNames",
+      "file": "core/portapi_huangju.go",
+      "line": 40,
+      "params": [
+        {
+          "name": "rowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangjuCategoryNames(rowJSON string) string"
+    },
+    {
+      "name": "PortHuangjuDramaFromMap",
+      "file": "core/portapi_huangju.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "rowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "site",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHuangjuDramaFromMap(rowJSON, site, sourceID string) (string, error)"
+    },
+    {
+      "name": "PortHuangjuExpiration",
+      "file": "core/portapi_huangju.go",
+      "line": 67,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangjuExpiration(valueJSON string) string"
+    },
+    {
+      "name": "PortHuangjuMediaCredentials",
+      "file": "core/portapi_huangju.go",
+      "line": 79,
+      "params": [
+        {
+          "name": "headersJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "site",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "expirationJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHuangjuMediaCredentials(headersJSON, address, site, expirationJSON, nowJSON string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

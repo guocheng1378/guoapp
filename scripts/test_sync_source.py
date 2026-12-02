@@ -36,6 +36,8 @@ class SourceSyncTests(unittest.TestCase):
             'windows/flutter/generated_plugins.cmake',
             'scripts/__pycache__/script.pyc', 'scripts/.env.local', '.DS_Store',
             '.git/config', 'sdk/flutter/lib/framework.dart', 'docs/old-note.md',
+            # 遗留样例配置不参与同步，避免覆盖 guoapp 仓库的 live 配置。
+            'app_config.json',
         ]
         for name in excluded:
             self.write(self.source / name, 'must not be copied')

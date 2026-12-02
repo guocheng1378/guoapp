@@ -18,6 +18,17 @@ function(duanju_native_archive filename url digest destination)
     endif()
   endif()
   if(NOT EXISTS "${archive}")
+    # 优先用仓库内置的同名归档（离线/CI 共享 IP 下载 GitHub release 常被限流）。
+    set(vendored "${CMAKE_CURRENT_LIST_DIR}/${filename}")
+    if(EXISTS "${vendored}")
+      file(SHA256 "${vendored}" vendored_digest)
+      if(vendored_digest STREQUAL digest)
+        file(COPY "${vendored}" DESTINATION "${CMAKE_BINARY_DIR}")
+        message(STATUS "Using vendored ${filename}")
+      endif()
+    endif()
+  endif()
+  if(NOT EXISTS "${archive}")
     file(DOWNLOAD "${url}" "${archive}"
       EXPECTED_HASH "SHA256=${digest}"
       TLS_VERIFY ON
@@ -67,7 +78,7 @@ endfunction()
 set(LIBMPV_SRC "${CMAKE_BINARY_DIR}/libmpv")
 duanju_native_archive(
   "mpv-dev-x86_64-20260921-git-e76a35ec95.7z"
-  "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20260921/mpv-dev-x86_64-20260921-git-e76a35ec95.7z"
+  "https://gh-proxy.com/https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20260921/mpv-dev-x86_64-20260921-git-e76a35ec95.7z"
   "361392d64a231830ac79d1c0f91ddb68c6a709accd282b2c87b13889d382fdec"
   "${LIBMPV_SRC}"
   "libmpv-2.dll" "libmpv.dll.a" "include/mpv/client.h" "include/mpv/render.h"

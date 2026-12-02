@@ -1,15 +1,23 @@
 import 'dart:async';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:flutter/material.dart';
 import 'package:media_kit/media_kit.dart';
 
 import 'danmaku_controller.dart';
+import 'folme.dart';
+import 'haptics.dart';
 import 'lan_controller.dart';
 import 'player_interactions.dart';
+import 'player_skip_marks.dart';
+import 'player_speed_capsule.dart';
+import 'soft_glass.dart';
 import 'widgets.dart';
 import 'video_enhancement.dart';
 import 'app_icons.dart';
+import 'app_layout.dart';
+import 'motion_tokens.dart';
 
 class PlayerControls extends StatefulWidget {
   const PlayerControls({
@@ -34,6 +42,7 @@ class PlayerControls extends StatefulWidget {
     this.onRoute,
     this.onDisplayOptions,
     this.skipMarksSet = false,
+    this.skipMarks = const EpisodeSkipMarks(),
     this.showDanmaku = false,
     this.danmakuEnabled = false,
     this.danmaku,
@@ -47,8 +56,11 @@ class PlayerControls extends StatefulWidget {
     this.enhancement,
     this.onNext,
     this.hasNext = false,
+    this.onPrevious,
+    this.hasPrevious = false,
     this.compact = false,
     this.landscapeChrome = false,
+    this.episodeSwipePriority = false,
     this.showQuality = true,
     this.onPortraitFullscreen,
     this.onLandscapeFullscreen,
@@ -56,6 +68,7 @@ class PlayerControls extends StatefulWidget {
     this.onLockChanged,
     this.danmakuStatusText = '',
     this.batteryLevel,
+    this.statusExtra,
   });
 
   final Player player;
@@ -83,6 +96,9 @@ class PlayerControls extends StatefulWidget {
 
   /// 这部剧是否已标定过片头尾：真则上行「画面」按钮点亮。
   final bool skipMarksSet;
+
+  /// 当前集的片头/片尾跳过点（秒）：细进度条上的黄色刻线来源。
+  final EpisodeSkipMarks skipMarks;
   final bool showDanmaku;
   final bool danmakuEnabled;
   final DanmakuController? danmaku;
@@ -99,12 +115,21 @@ class PlayerControls extends StatefulWidget {
   final VoidCallback? onNext;
   final bool hasNext;
 
+  /// 上一集（下一集左侧「|◀」）；hasPrevious=false 时置灰。
+  final VoidCallback? onPrevious;
+  final bool hasPrevious;
+
   /// 非全屏竖屏：视频区只有 200 来 dp，套两行会吃掉半屏画面，
   /// 降级为单行紧凑栏。
   final bool compact;
 
   /// 当前是否横屏全屏（决定上行/下行的按钮组合）。
   final bool landscapeChrome;
+
+  /// 竖屏沉浸（短剧竖屏全屏）：控制栏可见时也要放行中间区域的竖滑切集。
+  /// 旧实现把落在底部 26% 控制带的 pointerDown 整片吞掉，用户必须等
+  /// 2.5s 自动隐藏 + 180ms 淡出 + 200ms 下线之后才能滑下一集。
+  final bool episodeSwipePriority;
 
   /// 清晰度只对红果源开放（用户定调：其他源不要这颗按钮）。
   final bool showQuality;
@@ -122,30 +147,58 @@ class PlayerControls extends StatefulWidget {
   final String danmakuStatusText;
   final int? batteryLevel;
 
+  /// 标题行最右侧的附加状态（电视上的网速与时间）；手机端为 null。
+  final Widget? statusExtra;
+
   @override
   State<PlayerControls> createState() => _PlayerControlsState();
 }
 
-class _PlayerControlsState extends State<PlayerControls> {
+class _PlayerControlsState extends State<PlayerControls>
+    with SingleTickerProviderStateMixin {
   final List<StreamSubscription<dynamic>> _subscriptions = [];
   Timer? _hideTimer;
   bool _visible = true;
 
+  /// 控制栏显隐弹簧（ζ=0.86，对齐 Marco springHudPopup）：显隐切换交给
+  /// 弹簧——快速连点不会像 Tween 那样每段重新起步，中断续跳带速度。
+  late final SpringDriver _chromeFade;
+
   /// 横屏锁定：控制栏收起且点击画面不再唤出，只留左中锁钮可解锁。
   bool _locked = false;
 
-  /// 控制栏子树是否在树上：淡出 180ms 窗口内保持，结束后下线停绘。
+  /// 锁定态点击画面的解锁提示（约 1.6s 自动消失）：
+  /// 静默无响应会让用户以为画面坏了、不知道怎么解锁。
+  bool _lockHint = false;
+  Timer? _lockHintTimer;
+
+  /// 控制栏子树是否在树上：淡出 220ms 窗口内保持，结束后下线停绘。
   bool _fading = true;
   Timer? _fadeTimer;
+
+  /// 无操作自动收起阈值分端（对齐 Marco Movie）：移动端触屏误触少、
+  /// 阅读节奏慢给 3500ms；桌面/TV 光标与遥控操作密集给 2200ms。
+  bool get _mobile =>
+      !AppLayout.isTelevision(context) &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
+
+  /// 无操作自动收起延时：移动 3500ms / 桌面与 TV 2200ms。
+  Duration get _hideDelay => Duration(milliseconds: _mobile ? 3500 : 2200);
+
   bool _lastPlaying = false;
   double? _seekValue;
   int _rippleSeq = 0;
   _TapRipple? _ripple;
+  // 连点快进：窗口首击时的基准位置与窗口关闭定时器（见 onDoubleTap）。
+  Duration _multiTapBase = Duration.zero;
+  Timer? _multiTapCloseTimer;
 
   @override
   void initState() {
     super.initState();
     _visible = widget.showOnPlaybackReady;
+    _chromeFade = SpringDriver(this, value: _visible ? 1 : 0);
     _lastPlaying = widget.player.state.playing;
     // position/duration/buffer 是播放中最高频的流（~4 次/秒），不再
     // 在这里整树 setState——由 _progressRow 内的 StreamBuilder 自行
@@ -212,6 +265,13 @@ class _PlayerControlsState extends State<PlayerControls> {
       }
       if (_locked) _visible = false;
       if (!_visible) _scheduleControlsOffline();
+      // 显隐目标值统一交给弹簧：上面各分支改完 _visible 后同步一次。
+      // 隐藏方向走 kChromeFadeSpring（190ms 收干净），显示走 HUD 弹簧。
+      if (_visible) {
+        _chromeFade.to(1);
+      } else {
+        _chromeFade.to(0, spring: kChromeFadeSpring);
+      }
       _scheduleHide();
     }
   }
@@ -239,7 +299,7 @@ class _PlayerControlsState extends State<PlayerControls> {
     if (!widget.enabled || widget.panelOpen || _seekValue != null || _locked) {
       return;
     }
-    _hideTimer = Timer(const Duration(milliseconds: 2500), () {
+    _hideTimer = Timer(_hideDelay, () {
       if (!mounted ||
           !widget.enabled ||
           widget.panelOpen ||
@@ -253,10 +313,12 @@ class _PlayerControlsState extends State<PlayerControls> {
     });
   }
 
-  /// 淡出动画结束（180ms + 20ms 余量）后把控制栏子树下线停绘。
+  /// 淡出弹簧走完（约 190ms）后把控制栏子树下线停绘。
   void _scheduleControlsOffline() {
     _fadeTimer?.cancel();
-    _fadeTimer = Timer(const Duration(milliseconds: 200), () {
+    // 弹簧淡出（kChromeFadeSpring，response 0.19s）走完再下线：
+    // 220ms 时包络只剩约 0.2%，收干净且不拖泥带水。
+    _fadeTimer = Timer(const Duration(milliseconds: 220), () {
       if (mounted && !_visible) setState(() => _fading = false);
     });
   }
@@ -269,6 +331,12 @@ class _PlayerControlsState extends State<PlayerControls> {
       _visible = value;
       _fading = true;
     });
+    if (value) {
+      _chromeFade.to(1);
+    } else {
+      // 隐藏方向单独走更快的淡出弹簧：消失要比出现利落。
+      _chromeFade.to(0, spring: kChromeFadeSpring);
+    }
     if (!value) {
       _scheduleControlsOffline();
     }
@@ -281,7 +349,22 @@ class _PlayerControlsState extends State<PlayerControls> {
   }
 
   void _tap() {
-    if (widget.interactions.suppressTap || _locked) return;
+    if (widget.interactions.suppressTap) return;
+    // 锁定倍速时轻点画面：先恢复原速，不切控制栏（提示由恢复逻辑给出）。
+    if (widget.interactions.speedLocked) {
+      widget.interactions.restoreFromLock();
+      return;
+    }
+    if (_locked) {
+      // 锁定态点击不再静默：轻触感 + 短暂提示解锁入口在哪。
+      AppHaptics.selection();
+      setState(() => _lockHint = true);
+      _lockHintTimer?.cancel();
+      _lockHintTimer = Timer(const Duration(milliseconds: 1600), () {
+        if (mounted) setState(() => _lockHint = false);
+      });
+      return;
+    }
     widget.onFocusSurface();
     // 单击切换控制条显隐；控制栏收起后子树会下线，必须走 _setVisible
     // 才会重新上线。
@@ -298,6 +381,11 @@ class _PlayerControlsState extends State<PlayerControls> {
       _visible = !_locked;
       _fading = true;
     });
+    if (_visible) {
+      _chromeFade.to(1);
+    } else {
+      _chromeFade.to(0, spring: kChromeFadeSpring);
+    }
     widget.onLockChanged?.call(_locked);
     if (_locked) {
       _hideTimer?.cancel();
@@ -310,15 +398,24 @@ class _PlayerControlsState extends State<PlayerControls> {
   Future<void> _panel(Future<void> Function() open) async {
     if (_locked) return;
     _hideTimer?.cancel();
-    widget.interactions.cancel();
+    widget.interactions.cancel(GestureInterruptReason.dialogOpened);
     await open();
     _show();
   }
 
-  void _spawnRipple(Offset origin, {required bool forward}) {
+  void _spawnRipple(
+    Offset origin, {
+    required bool forward,
+    required String label,
+  }) {
     setState(() {
       _rippleSeq++;
-      _ripple = _TapRipple(seq: _rippleSeq, origin: origin, forward: forward);
+      _ripple = _TapRipple(
+        seq: _rippleSeq,
+        origin: origin,
+        forward: forward,
+        label: label,
+      );
     });
   }
 
@@ -335,7 +432,7 @@ class _PlayerControlsState extends State<PlayerControls> {
             child: TweenAnimationBuilder<double>(
               key: ValueKey('tap-ripple-${ripple.seq}'),
               tween: Tween(begin: 0, end: 1),
-              duration: const Duration(milliseconds: 480),
+              duration: MotionDurations.hero,
               onEnd: () {
                 if (mounted && _ripple?.seq == ripple.seq) {
                   setState(() => _ripple = null);
@@ -361,10 +458,18 @@ class _PlayerControlsState extends State<PlayerControls> {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     ripple.forward
-                        ? AppIcon(AppIcons.fastForward, color: Colors.white, size: 26)
-                        : AppIcon(AppIcons.fastRewind, color: Colors.white, size: 26),
+                        ? AppIcon(
+                            AppIcons.fastForward,
+                            color: Colors.white,
+                            size: 26,
+                          )
+                        : AppIcon(
+                            AppIcons.fastRewind,
+                            color: Colors.white,
+                            size: 26,
+                          ),
                     Text(
-                      ripple.forward ? '+10 秒' : '-10 秒',
+                      ripple.label,
                       style: const TextStyle(color: Colors.white, fontSize: 12),
                     ),
                   ],
@@ -381,6 +486,9 @@ class _PlayerControlsState extends State<PlayerControls> {
   void dispose() {
     _hideTimer?.cancel();
     _fadeTimer?.cancel();
+    _multiTapCloseTimer?.cancel();
+    _lockHintTimer?.cancel();
+    _chromeFade.dispose();
     widget.interactions.removeListener(_interactionChanged);
     for (final subscription in _subscriptions) {
       subscription.cancel();
@@ -416,18 +524,23 @@ class _PlayerControlsState extends State<PlayerControls> {
                     if (_locked) return;
                     // 控件显示时，落在底部控制区的手势交给控件自己处理，
                     // 否则裸 Listener 会先启动长按，把按钮长按抢成 2 倍速。
-                    if (visible &&
+                    final inControlBand =
+                        visible &&
                         _hitsControlBand(
                           event.localPosition,
                           constraints.biggest,
-                        )) {
-                      return;
-                    }
+                        );
+                    // 竖屏沉浸例外：短剧靠上下滑切集，若控制栏可见时整片
+                    // 底部带吞掉 pointerDown，手势永远起不来、控制栏也永不
+                    // 自动收起，用户只能干等 2.5s。这里照常放行手势，但
+                    // 抑制长按计时，按钮自身的长按/点按不受影响。
+                    if (inControlBand && !widget.episodeSwipePriority) return;
                     widget.interactions.pointerDown(
                       event,
                       swipeEnabled: widget.swipeEnabled,
                       width: constraints.maxWidth,
                       height: constraints.maxHeight,
+                      suppressHold: inControlBand,
                     );
                   },
                   onPointerMove: (event) {
@@ -448,31 +561,64 @@ class _PlayerControlsState extends State<PlayerControls> {
                           widget.interactions.suppressTap) {
                         return;
                       }
-                      final origin = widget.interactions.lastTapOrigin;
-                      final width = widget.interactions.viewWidth;
-                      if (origin != null &&
-                          width > 0 &&
-                          widget.onSeek != null) {
-                        final back = origin.dx < width * 0.5;
-                        final state = widget.player.state;
-                        final durationSec = state.duration.inSeconds;
-                        var target =
-                            state.position.inSeconds + (back ? -10 : 10);
-                        if (durationSec > 0) {
-                          target = target.clamp(0, durationSec);
-                        } else if (target < 0) {
-                          target = 0;
-                        }
-                        unawaited(widget.onSeek!(Duration(seconds: target)));
-                        widget.interactions.hint(
-                          back ? '快退 10 秒' : '快进 10 秒',
-                        );
-                        _spawnRipple(origin, forward: !back);
-                        _show();
-                      } else {
+                      // 双击快进/快退被关掉时：双击一律等于暂停/播放。
+                      if (!widget.interactions.doubleTapSeekEnabled) {
                         widget.onTogglePlayback();
                         _show();
+                        return;
                       }
+                      final origin = widget.interactions.lastTapOrigin;
+                      final width = widget.interactions.viewWidth;
+                      if (origin == null ||
+                          width <= 0 ||
+                          widget.onSeek == null) {
+                        widget.onTogglePlayback();
+                        _show();
+                        return;
+                      }
+                      // Marco 分区：左 28% 快退、右 28% 快进、中间暂停/播放
+                      // （右侧占七成，拇指自然落点基本都在快进侧）。
+                      final ratio = origin.dx / width;
+                      if (ratio >= 0.28 && ratio <= 0.72) {
+                        widget.onTogglePlayback();
+                        _show();
+                        return;
+                      }
+                      final back = ratio < 0.28;
+                      final state = widget.player.state;
+                      // 连点快进：同侧 650ms 内的再点逐次累计 +10 秒。
+                      final total = widget.interactions.registerMultiTap(
+                        forward: !back,
+                      );
+                      // 新窗口首击重记基准位置：慢 seek 时位置未更新也不丢步。
+                      if (total <= PlayerInteractions.multiTapSeekSeconds) {
+                        _multiTapBase = state.position;
+                      }
+                      final durationMs = state.duration.inMilliseconds;
+                      var targetMs =
+                          _multiTapBase.inMilliseconds + total * 1000;
+                      if (durationMs > 0) {
+                        targetMs = targetMs.clamp(0, durationMs);
+                      } else if (targetMs < 0) {
+                        targetMs = 0;
+                      }
+                      unawaited(
+                        widget.onSeek!(Duration(milliseconds: targetMs)),
+                      );
+                      widget.interactions.hint(
+                        back ? '快退 $total 秒' : '快进 $total 秒',
+                      );
+                      _spawnRipple(
+                        origin,
+                        forward: !back,
+                        label: '${back ? '-' : '+'}$total 秒',
+                      );
+                      // 连点期间不打断节奏，窗口关闭后再唤出控制栏。
+                      _multiTapCloseTimer?.cancel();
+                      _multiTapCloseTimer = Timer(
+                        const Duration(milliseconds: 650),
+                        _show,
+                      );
                     },
                   ),
                 ),
@@ -485,11 +631,13 @@ class _PlayerControlsState extends State<PlayerControls> {
                   ignoring: !visible,
                   child: ExcludeFocus(
                     excluding: !visible,
-                    // 淡出动画结束（+20ms 余量）后把整棵控制栏下线停绘。
+                    // 淡出弹簧走完（约 190ms）后把整棵控制栏下线停绘。
+                    // 显隐走 HUD 弹簧（ζ=0.86）：连点快切时弹簧携带当前
+                    // 速度续跳，不会每段重新起步；过冲被 FadeTransition
+                    // 钳制，无观感副作用。
                     child: _fading
-                        ? AnimatedOpacity(
-                            opacity: visible ? 1 : 0,
-                            duration: const Duration(milliseconds: 180),
+                        ? FadeTransition(
+                            opacity: _chromeFade.view,
                             child: _chromeLayer(constraints),
                           )
                         : const SizedBox.shrink(),
@@ -500,6 +648,26 @@ class _PlayerControlsState extends State<PlayerControls> {
                 // 再也解不开锁、只能退出页面。
                 if (widget.landscapeChrome && (widget.enabled || _locked))
                   _lockButton(visible || _locked),
+                if (_lockHint)
+                  IgnorePointer(
+                    child: Align(
+                      alignment: const Alignment(0, .22),
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 8,
+                        ),
+                        decoration: BoxDecoration(
+                          color: Colors.black.withValues(alpha: .62),
+                          borderRadius: BorderRadius.circular(20),
+                        ),
+                        child: const Text(
+                          '已锁定 · 点左侧锁钮解锁',
+                          style: TextStyle(color: Colors.white, fontSize: 13),
+                        ),
+                      ),
+                    ),
+                  ),
                 _gestureFeedback(),
               ],
             ),
@@ -589,6 +757,7 @@ class _PlayerControlsState extends State<PlayerControls> {
           ),
         ),
         ..._topStatusButtons(landscape, dense: dense),
+        if (widget.statusExtra != null) widget.statusExtra!,
         if (widget.batteryLevel != null) _batteryStatus(dense: dense),
       ],
     );
@@ -627,7 +796,8 @@ class _PlayerControlsState extends State<PlayerControls> {
 
   /// 上行右侧状态钮：横屏给比例/投屏/画中画/退出全屏，竖屏给弹幕/投屏/画中画。
   List<Widget> _topStatusButtons(bool landscape, {bool dense = false}) {
-    final danmakuInTop = !landscape && widget.showDanmaku && widget.danmaku != null;
+    final danmakuInTop =
+        !landscape && widget.showDanmaku && widget.danmaku != null;
     return [
       if (danmakuInTop) _danmakuTool(badge: false),
       // 画面比例 + 音轨 + 片头尾合成一颗，两栏都在上行（用户定调）。
@@ -704,19 +874,34 @@ class _PlayerControlsState extends State<PlayerControls> {
     ),
   );
 
-  /// 中央不再挂常驻控件（旧版那颗独立生命周期的播放键是「什么时候都在
-  /// 冒出来」的根源）：播放/暂停收到下行栏左侧。
-  Widget _playPauseButton({required bool playing, double size = 26}) => _toolIcon(
-    key: const ValueKey('player-play-pause'),
-    tooltip: playing ? '暂停播放' : '开始播放',
-    icon: AppIcon(playing ? AppIcons.playerPause : AppIcons.playerPlay, size: size),
-    onPressed: widget.enabled
-        ? () {
-            widget.onTogglePlayback();
-            _show();
-          }
-        : null,
-  );
+  /// 播放/暂停键：**恢复原来的样式**（白瓷圆底 + 深色图标，M3 tonal 风）。
+  ///
+  /// 用户 2026-10-29 定调「播放暂停键改回原来的样式」——此前改成了玻璃岛
+  /// （半透玻璃圆），在视频画面上读作"一块浮起来的玻璃"，不是按键。位置仍
+  /// 留在下行栏（2153 HUD 分离改造的布局决定不动，只换外观）。
+  Widget _playPauseButton({required bool playing, double size = 26}) =>
+      IconButton(
+        key: const ValueKey('player-play-pause'),
+        tooltip: playing ? '暂停播放' : '开始播放',
+        iconSize: size + 8,
+        style: IconButton.styleFrom(
+          backgroundColor: Colors.white.withValues(alpha: .92),
+          foregroundColor: Colors.black87,
+          minimumSize: const Size(44, 44),
+          padding: EdgeInsets.zero,
+        ),
+        onPressed: widget.enabled
+            ? () {
+                widget.onTogglePlayback();
+                _show();
+              }
+            : null,
+        icon: AppIcon(
+          playing ? AppIcons.playerPause : AppIcons.playerPlay,
+          size: size,
+          color: Colors.black87,
+        ),
+      );
 
   /// 左中锁钮：只在横屏出现，跟控制栏一起显隐。
   /// 锁定后控制栏消失、这颗常驻，图标换成「开锁」——用户要能一眼看出
@@ -728,7 +913,7 @@ class _PlayerControlsState extends State<PlayerControls> {
         ignoring: !show,
         child: AnimatedOpacity(
           opacity: show ? 1 : 0,
-          duration: const Duration(milliseconds: 120),
+          duration: MotionDurations.micro,
           child: GestureDetector(
             key: const ValueKey('player-lock'),
             behavior: HitTestBehavior.opaque,
@@ -737,27 +922,29 @@ class _PlayerControlsState extends State<PlayerControls> {
               message: _locked ? '点击解锁' : '锁定屏幕',
               child: Opacity(
                 opacity: _locked ? .78 : 1,
-                child: Container(
-                  width: 44,
-                  height: 44,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: _locked
-                        ? Colors.white.withValues(alpha: .3)
-                        : Colors.white.withValues(alpha: .22),
+                // 柔光圆：半透玻璃 + 上内阴影/下内高光/渐变描边，
+                // 代替原来的纯色圆（平面感 → 玻璃感）。
+                child: SoftGlassSurface.inherit(
+                  shape: SoftGlassShape.circle,
+                  tint: Colors.white.withValues(alpha: _locked ? .30 : .22),
+                  edgeColor: Colors.white.withValues(alpha: .28),
+                  child: SizedBox(
+                    width: 44,
+                    height: 44,
+                    child: Center(
+                      child: _locked
+                          ? AppIcon(
+                              AppIcons.playerLockOpen,
+                              size: 20,
+                              color: Colors.white,
+                            )
+                          : AppIcon(
+                              AppIcons.playerLock,
+                              size: 20,
+                              color: Colors.white.withValues(alpha: .9),
+                            ),
+                    ),
                   ),
-                  alignment: Alignment.center,
-                  child: _locked
-                      ? AppIcon(
-                          AppIcons.playerLockOpen,
-                          size: 20,
-                          color: Colors.white,
-                        )
-                      : AppIcon(
-                          AppIcons.playerLock,
-                          size: 20,
-                          color: Colors.white.withValues(alpha: .9),
-                        ),
                 ),
               ),
             ),
@@ -802,9 +989,9 @@ class _PlayerControlsState extends State<PlayerControls> {
     ),
   );
 
-  /// 横屏下行：进度行在上，按钮行在下（左：播放/下一集/弹幕+状态文字，
-  /// 右：播放源/倍速/选集）。不再用 FittedBox 等比缩小整行——按钮被压小
-  /// 正是旧版「挤成一坨」的根源。
+  /// 横屏下行：进度行在上，按钮行在下（左：播放/弹幕+状态文字，
+  /// 右：播放源/倍速/选集/下一集/全屏键）。不再用 FittedBox 等比缩小整行
+  /// ——按钮被压小正是旧版「挤成一坨」的根源。
   Widget _landscapeBottomRow({required double width}) {
     final playing = widget.player.state.playing;
     final hasDanmaku = widget.showDanmaku && widget.danmaku != null;
@@ -818,14 +1005,34 @@ class _PlayerControlsState extends State<PlayerControls> {
           child: Row(
             children: [
               _playPauseButton(playing: playing),
+              // 上一集在播放键旁（next 的左侧）；无上一集时整颗隐藏。
+              if (widget.onPrevious != null) ...[
+                const SizedBox(width: 4),
+                _toolIcon(
+                  key: const ValueKey('player-previous-episode'),
+                  tooltip: widget.hasPrevious ? '上一集' : '已经是第一集',
+                  icon: AppIcon(AppIcons.skipPrevious, size: 22),
+                  dimmed: !widget.hasPrevious,
+                  onPressed: !widget.enabled
+                      ? null
+                      : (widget.hasPrevious
+                            ? widget.onPrevious
+                            : () => _explainEpisodeEdge('已经是第一集')),
+                ),
+              ],
+              // 下一集在左侧播放键旁（用户定调：放回左侧）。
+              // 到最后一集时保持置灰，但点按会给「已经是最后一集」解释，
+              // 不再是「灰了却不知道为什么、点也没反应」。
               _toolIcon(
                 key: const ValueKey('player-next-episode'),
-                tooltip: '下一集',
+                tooltip: widget.hasNext ? '下一集' : '已经是最后一集',
                 icon: AppIcon(AppIcons.skipNext, size: 22),
-                onPressed:
-                    widget.enabled && widget.hasNext && widget.onNext != null
-                    ? widget.onNext
-                    : null,
+                dimmed: !widget.hasNext,
+                onPressed: !widget.enabled
+                    ? null
+                    : (widget.hasNext && widget.onNext != null
+                          ? widget.onNext
+                          : () => _explainEpisodeEdge('已经是最后一集')),
               ),
               if (hasDanmaku) ...[
                 const SizedBox(width: 4),
@@ -833,9 +1040,17 @@ class _PlayerControlsState extends State<PlayerControls> {
               ],
               if (widget.showDanmaku && widget.danmaku != null) ...[
                 const SizedBox(width: 8),
-                Flexible(child: _danmakuStatusLabel()),
+                // 弹幕状态文字**不参与 flex 瓜分**：原先 Flexible(状态) +
+                // Spacer + Expanded(右侧组) 三方平分剩余空间，右侧按钮组
+                // 只拿到 1/3，容器右缘停在屏幕中段 →「图标没靠右」根因。
+                // 固定宽度上限 + ellipsis：超长文字不推挤右侧。
+                ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 140),
+                  child: _danmakuStatusLabel(),
+                ),
               ],
-              const Spacer(),
+              // 右侧按钮组吃满剩余宽度：容器右缘 = 屏幕右缘，按钮组贴右。
+              // 反向滚动保留：内容溢出时「退出全屏」始终可见（用户定调）。
               // 右侧按钮组（线路/倍速/选集/增强对比/转竖屏全屏/退出全屏）
               // 包进横向滚动容器：窄宽（测试以竖屏设备模拟横屏视图模式，宽约
               // 390）下不再溢出，所有按钮始终保留（不再按宽度隐藏线路钮）；
@@ -845,6 +1060,9 @@ class _PlayerControlsState extends State<PlayerControls> {
                   scrollDirection: Axis.horizontal,
                   reverse: true,
                   child: Row(
+                    // 收缩到内容宽：反向滚动视口在内容不足时把内容贴右，
+                    // 配合上面的 Expanded 容器 → 整组按钮贴屏幕右边缘。
+                    mainAxisSize: MainAxisSize.min,
                     children: [
                       if (widget.routeLabel != null && widget.onRoute != null)
                         _toolText(
@@ -861,8 +1079,9 @@ class _PlayerControlsState extends State<PlayerControls> {
                         key: const ValueKey('player-speed'),
                         tooltip: '倍速',
                         label: '${widget.speed}x',
-                        onPressed:
-                            widget.enabled ? () => _panel(widget.onSpeed) : null,
+                        onPressed: widget.enabled
+                            ? () => _panel(widget.onSpeed)
+                            : null,
                         width: 50,
                       ),
                       const SizedBox(width: 12),
@@ -945,7 +1164,9 @@ class _PlayerControlsState extends State<PlayerControls> {
                   key: const ValueKey('player-speed'),
                   tooltip: '倍速',
                   label: '${widget.speed}x',
-                  onPressed: widget.enabled ? () => _panel(widget.onSpeed) : null,
+                  onPressed: widget.enabled
+                      ? () => _panel(widget.onSpeed)
+                      : null,
                   width: dense ? 40 : 44,
                 ),
               const Spacer(),
@@ -977,7 +1198,7 @@ class _PlayerControlsState extends State<PlayerControls> {
                           ? (widget.landscapeChrome
                                 ? widget.onPortraitFullscreen
                                 : (widget.onExitFullscreen ??
-                                    widget.onFullscreen))
+                                      widget.onFullscreen))
                           : widget.onPortraitFullscreen)
                     : null,
               ),
@@ -1028,7 +1249,8 @@ class _PlayerControlsState extends State<PlayerControls> {
                   ? (widget.fullscreen
                         ? (widget.landscapeChrome
                               ? widget.onPortraitFullscreen
-                              : (widget.onExitFullscreen ?? widget.onFullscreen))
+                              : (widget.onExitFullscreen ??
+                                    widget.onFullscreen))
                         : widget.onPortraitFullscreen)
                   : null,
             ),
@@ -1227,11 +1449,15 @@ class _PlayerControlsState extends State<PlayerControls> {
     required Widget icon,
     required VoidCallback? onPressed,
     bool selected = false,
+    bool island = false,
+    bool dimmed = false,
   }) => _toolButton(
     key: key,
     tooltip: tooltip,
     onPressed: onPressed,
     selected: selected,
+    island: island,
+    dimmed: dimmed,
     child: icon,
   );
 
@@ -1254,48 +1480,74 @@ class _PlayerControlsState extends State<PlayerControls> {
     ),
   );
 
+  /// 到头了的置灰按钮仍可点：轻震 + 走播放器既有提示通道，
+  /// 告诉用户「为什么点不动」，而不是静默无响应。
+  void _explainEpisodeEdge(String message) {
+    AppHaptics.light();
+    widget.interactions.hint(message);
+  }
+
   Widget _toolButton({
     required Key key,
     required String tooltip,
     required Widget child,
     required VoidCallback? onPressed,
     bool selected = false,
+    bool island = false,
+    bool dimmed = false,
     double visualWidth = 36,
   }) {
     final scheme = Theme.of(context).colorScheme;
     final enabled = onPressed != null;
+    // dimmed：仍可点（点按给「到头了」的解释），但视觉保持置灰，
+    // 与「彻底不可操作」的 enabled=false 区分开。
     final foreground = selected
         ? scheme.primary
-        : Colors.white.withValues(alpha: enabled ? .92 : .48);
+        : Colors.white.withValues(alpha: enabled && !dimmed ? .92 : .48);
     final targetWidth = visualWidth < 40 ? 44.0 : visualWidth + 8;
+    final button = GestureDetector(
+      key: key,
+      behavior: HitTestBehavior.opaque,
+      onTap: onPressed,
+      child: SizedBox(
+        width: targetWidth,
+        height: 44,
+        child: Center(
+          child: IconTheme.merge(
+            data: IconThemeData(color: foreground, size: 22),
+            child: DefaultTextStyle.merge(
+              style: TextStyle(
+                color: foreground,
+                fontSize: 13.5,
+                height: 1,
+                fontWeight: FontWeight.w700,
+              ),
+              child: child,
+            ),
+          ),
+        ),
+      ),
+    );
     return Tooltip(
       message: tooltip,
       child: Semantics(
         button: true,
         enabled: enabled,
         label: tooltip,
-        child: GestureDetector(
-          key: key,
-          behavior: HitTestBehavior.opaque,
-          onTap: onPressed,
-          child: SizedBox(
-            width: targetWidth,
-            height: 44,
-            child: Center(
-              child: IconTheme.merge(
-                data: IconThemeData(color: foreground, size: 22),
-                child: DefaultTextStyle.merge(
-                  style: TextStyle(
-                    color: foreground,
-                    fontSize: 13.5,
-                    height: 1,
-                    fontWeight: FontWeight.w700,
-                  ),
-                  child: child,
-                ),
-              ),
-            ),
-          ),
+        // 「点按有光，操作有回应」：跟随指针的局部高光（官方
+        // InteractiveHighlight）。静止时画面干净，按下才有回应。
+        child: SoftGlassPressHighlight(
+          // 主键用柔光圆岛（MIUI 播放器观感）：半透玻璃 + 上内阴影/
+          // 下内高光/渐边描边。继承式（不自带 backdrop）——控制层浮在
+          // 视频上，再糊一层会把画面吃掉。
+          child: island
+              ? SoftGlassSurface.inherit(
+                  shape: SoftGlassShape.circle,
+                  tint: Colors.white.withValues(alpha: .16),
+                  edgeColor: Colors.white.withValues(alpha: .28),
+                  child: button,
+                )
+              : button,
         ),
       ),
     );
@@ -1322,8 +1574,8 @@ class _PlayerControlsState extends State<PlayerControls> {
                     child: CircularProgressIndicator(strokeWidth: 2),
                   )
                 : link.connection == null
-                    ? AppIcon(AppIcons.playerCast, size: 22)
-                    : AppIcon(AppIcons.playerCastConnected, size: 22),
+                ? AppIcon(AppIcons.playerCast, size: 22)
+                : AppIcon(AppIcons.playerCastConnected, size: 22),
           ),
         );
       },
@@ -1383,9 +1635,9 @@ class _PlayerControlsState extends State<PlayerControls> {
           visualWidth: 36,
           selected: widget.danmakuEnabled,
           onPressed: widget.enabled
-              ? () => _panel(retryable
-                    ? widget.onRetryDanmaku!
-                    : widget.onDanmaku!)
+              ? () => _panel(
+                  retryable ? widget.onRetryDanmaku! : widget.onDanmaku!,
+                )
               : null,
           child: retryable
               ? AppIcon(AppIcons.refresh, size: 21)
@@ -1414,9 +1666,9 @@ class _PlayerControlsState extends State<PlayerControls> {
       mainAxisSize: MainAxisSize.min,
       children: [
         SizedBox(
-          // 与按钮同宽（_toolButton visualWidth 36 → 44），不撑开工具行间距
+          // 与按钮同宽（_toolButton visualWidth 36 → 44），不撑开工具行间距。
+          // 高度交给文字本身：界面缩放 1.3× 时固定 12 会竖向裁掉徽标。
           width: 44,
-          height: 12,
           child: Text(
             badge,
             textAlign: TextAlign.center,
@@ -1464,7 +1716,35 @@ class _PlayerControlsState extends State<PlayerControls> {
   Widget _gestureFeedback() => AnimatedBuilder(
     animation: widget.interactions,
     builder: (context, _) {
-      final feedback = widget.interactions.feedback;
+      final interactions = widget.interactions;
+      // 长按倍速三态走专属胶囊（借鉴 Marco Movie PlayerSpeedCapsule 档位
+      // 设计）：倍速中 / 锁定预备 / 已锁定；其余提示仍走旧文本胶囊。
+      if (interactions.boosting || interactions.speedLocked) {
+        final mode = interactions.speedLocked
+            ? SpeedCapsuleMode.locked
+            : interactions.speedLockReady
+            ? SpeedCapsuleMode.lockReady
+            : SpeedCapsuleMode.boosting;
+        return Align(
+          alignment: Alignment.topCenter,
+          child: SafeArea(
+            bottom: false,
+            child: Padding(
+              padding: const EdgeInsets.only(top: 18),
+              child: PlayerSpeedCapsule(
+                mode: mode,
+                speed: interactions.boostSpeed,
+                // 档位刻度与点亮位置跟随实际换档：此前写死旧档位表和
+                // 固定下标，导致胶囊在换档时纹丝不动（速率其实在变）。
+                detents: interactions.speedDetents,
+                activeDetentIndex: interactions.activeSpeedStep,
+                onUnlockTap: interactions.restoreFromLock,
+              ),
+            ),
+          ),
+        );
+      }
+      final feedback = interactions.feedback;
       if (feedback.isEmpty) return const SizedBox.shrink();
       // 长按倍速这类常驻提示要克制：半透明小胶囊 + 画面正中偏上，
       // 顶部让给手势 HUD 的新细条，避免两者叠在一起。
@@ -1473,7 +1753,7 @@ class _PlayerControlsState extends State<PlayerControls> {
           alignment: const Alignment(0, -.5),
           child: AnimatedOpacity(
             opacity: feedback.contains('松开恢复') ? .72 : .9,
-            duration: const Duration(milliseconds: 180),
+            duration: MotionDurations.quick,
             child: Container(
               margin: const EdgeInsets.all(16),
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -1497,6 +1777,7 @@ class _PlayerControlsState extends State<PlayerControls> {
       );
     },
   );
+
 }
 
 class _TapRipple {
@@ -1504,10 +1785,14 @@ class _TapRipple {
     required this.seq,
     required this.origin,
     required this.forward,
+    required this.label,
   });
   final int seq;
   final Offset origin;
   final bool forward;
+
+  /// 水波纹里的步进文案（连点累计时显示「+30 秒」这类总值）。
+  final String label;
 }
 
 /// 电量图标：外框 + 按电量填充的内条 + 右端小凸起，低电转橙红。

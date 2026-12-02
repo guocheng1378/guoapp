@@ -1,0 +1,62 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_proxy.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-proxy-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortResourceSettingsValidate",
+      "file": "core/portapi_proxy.go",
+      "line": 60,
+      "params": [
+        { "name": "settings", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortResourceSettingsValidate(settings string) string"
+    },
+    {
+      "name": "PortProxyFromEnvironment",
+      "file": "core/portapi_proxy.go",
+      "line": 288,
+      "params": [
+        { "name": "requestJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "envJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "auxJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProxyFromEnvironment(requestJSON, envJSON, auxJSON string) string"
+    },
+    {
+      "name": "PortSystemProxyResolve",
+      "file": "core/portapi_proxy.go",
+      "line": 300,
+      "params": [
+        { "name": "proxyJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "requestJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "envJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "auxJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSystemProxyResolve(proxyJSON, requestJSON, envJSON, auxJSON string) string"
+    }
+  ]
+}

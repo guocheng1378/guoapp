@@ -1,8 +1,10 @@
 package core
 
 import (
+	rustDanmaku "rust-anything.local/portapi_danmaku_rs"
+
 	"regexp"
-	"strings"
+
 )
 
 var danmakuEmoji = map[string]string{
@@ -65,37 +67,14 @@ var danmakuEmoji = map[string]string{
 
 var danmakuShortcode = regexp.MustCompile(`\[[^\[\]\s]{1,10}\]`)
 
-func expandDanmakuEmoji(text string) string {
-	if !strings.Contains(text, "[") {
-		return text
-	}
-	return danmakuShortcode.ReplaceAllStringFunc(text, func(token string) string {
-		if emoji, found := danmakuEmoji[strings.ToLower(token)]; found {
-			return emoji
-		}
-		return token
-	})
+func expandDanmakuEmoji(text string) string{
+	// 已切 Rust（portapi-danmaku-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDanmaku.PortExpandDanmakuEmoji(text)
 }
 
-func trimDanmakuText(text string, limit int) string {
-	runes := []rune(text)
-	if len(runes) <= limit {
-		return text
-	}
-	cut := limit
-	for cut > 0 {
-		retreat := false
-		if cut < len(runes) && danmakuEmojiModifier(runes[cut]) {
-			cut, retreat = cut-1, true
-		}
-		if cut > 0 && danmakuEmojiJoiner(runes[cut-1]) {
-			cut, retreat = cut-1, true
-		}
-		if !retreat {
-			break
-		}
-	}
-	return string(runes[:cut])
+func trimDanmakuText(text string, limit int) string{
+	// 已切 Rust（portapi-danmaku-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustDanmaku.PortTrimDanmakuText(text, limit)
 }
 
 func danmakuEmojiModifier(r rune) bool {

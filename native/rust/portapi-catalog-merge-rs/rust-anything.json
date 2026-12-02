@@ -1,0 +1,131 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_catalog_cache.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-catalog-merge-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortMigrateNativeDrama",
+      "file": "core/portapi_catalog_merge.go",
+      "line": 14,
+      "params": [
+        {
+          "name": "dramaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMigrateNativeDrama(dramaJSON string) string"
+    },
+    {
+      "name": "PortMergeNativeCatalog",
+      "file": "core/portapi_catalog_merge.go",
+      "line": 27,
+      "params": [
+        {
+          "name": "firstJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "secondJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMergeNativeCatalog(firstJSON, secondJSON string) string"
+    },
+    {
+      "name": "PortMergeNativeDrama",
+      "file": "core/portapi_catalog_merge.go",
+      "line": 43,
+      "params": [
+        {
+          "name": "previousJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "freshJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMergeNativeDrama(previousJSON, freshJSON string) string"
+    },
+    {
+      "name": "PortNativeGenericCategory",
+      "file": "core/portapi_catalog_merge.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeGenericCategory(category string) bool"
+    },
+    {
+      "name": "PortCatalogBaseSource",
+      "file": "core/portapi_catalog_merge.go",
+      "line": 64,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCatalogBaseSource(key string) string"
+    }
+  ]
+}

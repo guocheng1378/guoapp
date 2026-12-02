@@ -1,0 +1,180 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_live.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-live-parse-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortParseLiveExtinf",
+      "file": "core/portapi_live_parse.go",
+      "line": 6,
+      "params": [
+        {
+          "name": "rest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[string, string, string, string]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, string, string, string)",
+      "prototype": "func PortParseLiveExtinf(rest string) (string, string, string, string)"
+    },
+    {
+      "name": "PortParseLivePlaylist",
+      "file": "core/portapi_live_parse.go",
+      "line": 10,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseLivePlaylist(body string) string"
+    },
+    {
+      "name": "PortParseLiveJSON",
+      "file": "core/portapi_live_parse.go",
+      "line": 14,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseLiveJSON(body string) string"
+    },
+    {
+      "name": "PortParseLiveM3U",
+      "file": "core/portapi_live_parse.go",
+      "line": 18,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseLiveM3U(body string) string"
+    },
+    {
+      "name": "PortParseLiveTXT",
+      "file": "core/portapi_live_parse.go",
+      "line": 22,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseLiveTXT(body string) string"
+    },
+    {
+      "name": "PortLiveNameFromURL",
+      "file": "core/portapi_live_parse.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLiveNameFromURL(raw string) string"
+    },
+    {
+      "name": "PortFilterLiveChannels",
+      "file": "core/portapi_live_parse.go",
+      "line": 30,
+      "params": [
+        {
+          "name": "channelsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFilterLiveChannels(channelsJSON string) string"
+    },
+    {
+      "name": "PortMergeLiveChannels",
+      "file": "core/portapi_live_parse.go",
+      "line": 38,
+      "params": [
+        {
+          "name": "channelsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortMergeLiveChannels(channelsJSON string) string"
+    }
+  ]
+}

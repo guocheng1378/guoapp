@@ -1,0 +1,152 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "xnet-html-mirror/entity.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-html-entity-rs",
+  "exports": [
+    {
+      "name": "PortHtmlUnescapeString",
+      "file": "core/portapi_html_entity.go",
+      "line": 15,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlUnescapeString(s string) string"
+    },
+    {
+      "name": "PortHtmlEscapeString",
+      "file": "core/portapi_html_entity.go",
+      "line": 18,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlEscapeString(s string) string"
+    },
+    {
+      "name": "PortHtmlUnescape",
+      "file": "core/portapi_html_entity.go",
+      "line": 33,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "attribute",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlUnescape(s string, attribute bool) string"
+    },
+    {
+      "name": "PortHtmlUnescapeEntity",
+      "file": "core/portapi_html_entity.go",
+      "line": 39,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "attribute",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlUnescapeEntity(s string, attribute bool) string"
+    },
+    {
+      "name": "PortHtmlEscapeCommentString",
+      "file": "core/portapi_html_entity.go",
+      "line": 46,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlEscapeCommentString(s string) string"
+    },
+    {
+      "name": "PortHtmlLower",
+      "file": "core/portapi_html_entity.go",
+      "line": 49,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHtmlLower(s string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

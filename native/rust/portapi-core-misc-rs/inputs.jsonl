@@ -1,0 +1,102 @@
+{"fn": "PortM3u8Duration", "args": ["#EXTM3U\n#EXTINF:4.0,\na.ts\n#EXTINF:6.5,b.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF: 1.25 ,\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1,2,3\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:abc\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:-1\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:NaN\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:Inf\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:+Inf\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:-Inf\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1e400\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1e-400\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:0x1p-2\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1_0.5\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:0.1\n#EXTINF:0.2\n#EXTINF:0.3"]}
+{"fn": "PortM3u8Duration", "args": ["  #EXTINF:2.5  \ny.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:92233720368.547758\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1e19\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1.5\n#EXTINF:bad\n#EXTINF:2.5"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:,5\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#extinf:1\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": ["#EXTINF:1.1\r\nx.ts"]}
+{"fn": "PortM3u8Duration", "args": [""]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"b\":{\"c\":1}}}", "[\"a\",\"b\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"b\":5}}", "[\"a\",\"b\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":5}", "[\"a\",\"b\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"b\":{}}}", "[\"a\",\"b\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"b\":null}}", "[\"a\",\"b\"]"]}
+{"fn": "PortNestedMap", "args": ["null", "[\"a\"]"]}
+{"fn": "PortNestedMap", "args": ["5", "[\"a\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":1}", "[]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":1}", "null"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":1}", "[null]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":1}", "[1]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":1}", "\"x\""]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"a\":{\"b\":2}}}", "[\"a\",\"a\"]"]}
+{"fn": "PortNestedMap", "args": ["{\"a\":{\"<b>&\":1}}", "[\"a\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page-a\":{\"x\":1},\"page-b\":{\"y\":2}}}", "[\"page-a\",\"page-b\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page-a\":{\"x\":1},\"page-b\":{\"y\":2}}}", "[\"page-$\",\"other\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page-a\":{\"x\":1},\"ab\":{\"y\":2}}}", "[\"a$\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{}}}", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":null}}", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":null}", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{}", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["null", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "null"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[\"$\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[\"page$\",\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[\"page\",\"page$\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"other\":{\"x\":1}}", "[\"other$\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[\"page\",\"nope\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["5", "[\"page\"]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"page\":{\"x\":1}}}", "[1]"]}
+{"fn": "PortRouterLoaderMap", "args": ["{\"loaderData\":{\"<b>{\":1}}", "[\"<b\"]"]}
+{"fn": "PortParseRouterData", "args": ["window._ROUTER_DATA = {\"loaderData\":{\"a\":1},\"n\":1.5}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1}trailing"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA=[1,2]"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA=null"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA="]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA  =  {\"a\":true}"]}
+{"fn": "PortParseRouterData", "args": ["x_ROUTER_DATA={\"a\":1}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1}_ROUTER_DATA={\"b\":2}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1} garbage"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1,}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":01}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1e400}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"b\":1,\"a\":{\"c\":[1,2.5,null,true,\"s\"]}}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"dup\":1,\"dup\":2}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"<b>&\":\"x\"}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":1e-7}"]}
+{"fn": "PortParseRouterData", "args": ["_ROUTER_DATA={\"a\":123456789012345678901234567890}"]}
+{"fn": "PortAnyList", "args": ["[1,2,3]"]}
+{"fn": "PortAnyList", "args": ["[]"]}
+{"fn": "PortAnyList", "args": ["{\"list\":[1]}"]}
+{"fn": "PortAnyList", "args": ["{\"list\":[],\"items\":[2]}"]}
+{"fn": "PortAnyList", "args": ["{\"list\":[],\"items\":[],\"data\":[3]}"]}
+{"fn": "PortAnyList", "args": ["{\"list\":[]}"]}
+{"fn": "PortAnyList", "args": ["{\"list\":null}"]}
+{"fn": "PortAnyList", "args": ["{\"list\":{\"list\":[1]}}"]}
+{"fn": "PortAnyList", "args": ["{\"items\":{\"data\":[9]}}"]}
+{"fn": "PortAnyList", "args": ["{\"data\":5}"]}
+{"fn": "PortAnyList", "args": ["{\"a\":[1]}"]}
+{"fn": "PortAnyList", "args": ["null"]}
+{"fn": "PortAnyList", "args": ["5"]}
+{"fn": "PortAnyList", "args": ["\"s\""]}
+{"fn": "PortAnyList", "args": ["{\"list\":[],\"list\":[1]}"]}
+{"fn": "PortAnyList", "args": ["{\"<b>\":[1]}"]}
+{"fn": "PortAnyList", "args": ["{\"data\":[],\"list\":[7]}"]}
+{"fn": "PortRecommendationValidate", "args": ["剧情"]}
+{"fn": "PortRecommendationValidate", "args": ["  剧情  "]}
+{"fn": "PortRecommendationValidate", "args": ["   "]}
+{"fn": "PortRecommendationValidate", "args": [""]}
+{"fn": "PortRecommendationValidate", "args": ["\u3000"]}
+{"fn": "PortRecommendationValidate", "args": ["\t\n"]}
+{"fn": "PortWebMediaUserAgent", "args": ["https://example.com/a.m3u8"]}
+{"fn": "PortWebMediaUserAgent", "args": ["  https://example.com  "]}
+{"fn": "PortWebMediaUserAgent", "args": [":://bad url"]}
+{"fn": "PortWebMediaUserAgent", "args": [""]}
+{"fn": "PortWebMediaUserAgent", "args": ["http://[::1]:8080/x"]}

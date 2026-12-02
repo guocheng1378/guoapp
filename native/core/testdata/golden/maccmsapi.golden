@@ -1,0 +1,185 @@
+{
+  "catalogPage": {
+    "err": "",
+    "hasMore": true,
+    "value": [
+      {
+        "id": "yingshigongchanggolden:42",
+        "source": "yingshigongchanggolden",
+        "sourceId": "42",
+        "title": "测试剧",
+        "name": "测试剧",
+        "desc": "简介 正文",
+        "intro": "简介 正文",
+        "cover": "https://img.example/cover.jpg",
+        "coverUrl": "https://img.example/cover.jpg",
+        "cover_url": null,
+        "image": null,
+        "imageUrl": null,
+        "image_url": null,
+        "img": null,
+        "pic": null,
+        "picture": null,
+        "poster": null,
+        "thumb": null,
+        "thumbnail": null,
+        "totalEpisode": null,
+        "total_episode": null,
+        "chapterCount": null,
+        "chapter_count": null,
+        "episodeCount": null,
+        "episode_count": null,
+        "total": null,
+        "episodes": null,
+        "duration": 2712,
+        "channelName": "影视工厂",
+        "category": "",
+        "categoryName": "短剧",
+        "category_name": "",
+        "typeName": "",
+        "type_name": "",
+        "sortName": "",
+        "sort_name": "",
+        "remark": "更新至3集",
+        "score": "8.5",
+        "onlineDate": "2026-05-06",
+        "area": "内地",
+        "year": "2026",
+        "actors": [
+          "演员甲",
+          "演员乙"
+        ]
+      }
+    ]
+  },
+  "categories": {
+    "err": "",
+    "value": [
+      {
+        "id": "",
+        "name": "全部"
+      },
+      {
+        "id": "12",
+        "name": "短剧"
+      },
+      {
+        "id": "13",
+        "name": "动漫"
+      }
+    ]
+  },
+  "detail": {
+    "chapters": [
+      {
+        "id": "yingshigongchanggolden:42:1",
+        "source": "yingshigongchanggolden",
+        "title": "第1集",
+        "videoUrl": "https://cdn.example/a.m3u8",
+        "currentEpisode": 1,
+        "mediaSize": 0,
+        "referer": "https://replay.maccmsapi.test/"
+      },
+      {
+        "id": "yingshigongchanggolden:42:2",
+        "source": "yingshigongchanggolden",
+        "title": "第2集",
+        "videoUrl": "https://cdn.example/b.m3u8",
+        "currentEpisode": 2,
+        "mediaSize": 0,
+        "referer": "https://replay.maccmsapi.test/"
+      }
+    ],
+    "drama": {
+      "id": "yingshigongchanggolden:42",
+      "source": "yingshigongchanggolden",
+      "sourceId": "42",
+      "title": "测试剧",
+      "name": "测试剧",
+      "desc": "简介 正文",
+      "intro": "简介 正文",
+      "cover": "https://img.example/cover.jpg",
+      "coverUrl": "https://img.example/cover.jpg",
+      "cover_url": null,
+      "image": null,
+      "imageUrl": null,
+      "image_url": null,
+      "img": null,
+      "pic": null,
+      "picture": null,
+      "poster": null,
+      "thumb": null,
+      "thumbnail": null,
+      "totalEpisode": null,
+      "total_episode": null,
+      "chapterCount": null,
+      "chapter_count": null,
+      "episodeCount": null,
+      "episode_count": null,
+      "total": null,
+      "episodes": null,
+      "duration": 2712,
+      "channelName": "影视工厂",
+      "category": "",
+      "categoryName": "短剧",
+      "category_name": "",
+      "typeName": "",
+      "type_name": "",
+      "sortName": "",
+      "sort_name": "",
+      "remark": "更新至3集",
+      "score": "8.5",
+      "onlineDate": "2026-05-06",
+      "area": "内地",
+      "year": "2026",
+      "actors": [
+        "演员甲",
+        "演员乙"
+      ]
+    },
+    "err": ""
+  },
+  "search": {
+    "err": "",
+    "value": [
+      {
+        "id": "yingshigongchanggolden:99",
+        "source": "yingshigongchanggolden",
+        "sourceId": "99",
+        "title": "搜索命中",
+        "name": "搜索命中",
+        "desc": "",
+        "intro": "",
+        "cover": "",
+        "coverUrl": "",
+        "cover_url": null,
+        "image": null,
+        "imageUrl": null,
+        "image_url": null,
+        "img": null,
+        "pic": null,
+        "picture": null,
+        "poster": null,
+        "thumb": null,
+        "thumbnail": null,
+        "totalEpisode": null,
+        "total_episode": null,
+        "chapterCount": null,
+        "chapter_count": null,
+        "episodeCount": null,
+        "episode_count": null,
+        "total": null,
+        "episodes": null,
+        "duration": 0,
+        "channelName": "影视工厂",
+        "category": "",
+        "categoryName": "短剧",
+        "category_name": "",
+        "typeName": "",
+        "type_name": "",
+        "sortName": "",
+        "sort_name": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_download_hls.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-download-hls-rs",
+  "exports": [
+    {
+      "name": "PortNativeHLSAttributes",
+      "file": "core/portapi_download_hls.go",
+      "line": 9,
+      "params": [
+        {
+          "name": "line",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeHLSAttributes(line string) string"
+    },
+    {
+      "name": "PortNativeHLSSelect",
+      "file": "core/portapi_download_hls.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "lines",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        },
+        {
+          "name": "quality",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeHLSSelect(lines []string, quality int) string"
+    },
+    {
+      "name": "PortNativeDownloadAssetName",
+      "file": "core/portapi_download_hls.go",
+      "line": 27,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "extension",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDownloadAssetName(address, extension string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

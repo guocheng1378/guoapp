@@ -1,0 +1,381 @@
+{
+ "schema": "rust-anything/bridge@1",
+ "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+ "unit": "core/portapi_misc_small3.go",
+ "language": "go",
+ "kind": "ffi",
+ "crate_name": "portapi-misc-small3-rs",
+ "exports": [
+  {
+   "name": "PortLegacyCoverURL",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortLegacyCoverURL(valueJSON string) string"
+  },
+  {
+   "name": "PortRepairLegacyCoverURL",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg2",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortRepairLegacyCoverURL(id, source, cover string) string"
+  },
+  {
+   "name": "PortNativeCoverReferer",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg2",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg3",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg4",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortNativeCoverReferer(source, address, cloudfrontBase, huangdouHost, sourceBase string) string"
+  },
+  {
+   "name": "PortNewerModuleVersion",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortNewerModuleVersion(candidate, current string) string"
+  },
+  {
+   "name": "PortResolveProviderURL",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortResolveProviderURL(baseURL, ref string) string"
+  },
+  {
+   "name": "PortRehostProviderURL",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortRehostProviderURL(rawURL, mirror string) string"
+  },
+  {
+   "name": "PortUniqueChapters",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortUniqueChapters(chaptersJSON string) string"
+  },
+  {
+   "name": "PortSortProviderChapters",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortSortProviderChapters(chaptersJSON string) string"
+  },
+  {
+   "name": "PortRedactConfiguredString",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg1",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg2",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg3",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg4",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    },
+    {
+     "name": "arg5",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortRedactConfiguredString(text, token, aesKeyHex, interfaceKey, paramKey, paramIV string) string"
+  },
+  {
+   "name": "PortSourcesParseTime",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortSourcesParseTime(raw string) string"
+  },
+  {
+   "name": "PortNativeDNSSuspect",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortNativeDNSSuspect(errText string) string"
+  },
+  {
+   "name": "PortEffectiveJSModuleIndexAddresses",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortEffectiveJSModuleIndexAddresses(override string) string"
+  },
+  {
+   "name": "PortEffectiveJSModuleFileAddresses",
+   "file": "core/portapi_misc_small3.go",
+   "line": 1,
+   "params": [
+    {
+     "name": "arg0",
+     "ts_type": "string",
+     "optional": false,
+     "rest": false,
+     "native_type": "string"
+    }
+   ],
+   "returns": "string",
+   "is_async": false,
+   "is_generator": false,
+   "type_params": [],
+   "uses_instanceof": false,
+   "native_return": "(string)",
+   "prototype": "func PortEffectiveJSModuleFileAddresses(override string) string"
+  }
+ ]
+}

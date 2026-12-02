@@ -1,0 +1,96 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_stream.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-stream-rs",
+  "exports": [
+    {
+      "name": "PortNativePruneAdSegments",
+      "file": "core/portapi_stream.go",
+      "line": 6,
+      "params": [
+        {
+          "name": "lines",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]string)",
+      "prototype": "func PortNativePruneAdSegments(lines []string, base string) []string"
+    },
+    {
+      "name": "PortNativePlaylistGlobalTag",
+      "file": "core/portapi_stream.go",
+      "line": 11,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativePlaylistGlobalTag(text string) bool"
+    },
+    {
+      "name": "PortNativeRenewedURL",
+      "file": "core/portapi_stream.go",
+      "line": 17,
+      "params": [
+        {
+          "name": "mediaURL",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "variantURLs",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]string"
+        },
+        {
+          "name": "oldAddress",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeRenewedURL(mediaURL string, variantURLs []string, oldAddress string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

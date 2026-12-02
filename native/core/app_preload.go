@@ -1,6 +1,8 @@
 package core
 
 import (
+	rustClusterB "rust-anything.local/portapi_cluster_b_rs"
+
 	"bytes"
 	"context"
 	"fmt"
@@ -61,7 +63,8 @@ func (stream *nativeStreamServer) nativePrefetch(ctx context.Context, token, ent
 		}
 		visited[local] = true
 		parsed, err := url.Parse(local)
-		if err != nil || !strings.HasPrefix(local, stream.address+"/"+token+"/") {
+		// 用会话快照的根地址判断：换端口自愈后，旧会话的预读链接仍指向打开时的端口。
+		if err != nil || !strings.HasPrefix(local, session.origin+"/"+token+"/") {
 			return false
 		}
 		id := strings.TrimPrefix(parsed.Path, "/"+token+"/")
@@ -174,15 +177,9 @@ func (stream *nativeStreamServer) nativePrefetch(ctx context.Context, token, ent
 
 var nativeContentRangePattern = regexp.MustCompile(`^bytes ([0-9]+)-([0-9]+)/([0-9]+)$`)
 
-func nativeContentRange(value string) (int64, int64, int64, bool) {
-	match := nativeContentRangePattern.FindStringSubmatch(value)
-	if match == nil {
-		return 0, 0, 0, false
-	}
-	start, first := strconv.ParseInt(match[1], 10, 64)
-	end, second := strconv.ParseInt(match[2], 10, 64)
-	total, third := strconv.ParseInt(match[3], 10, 64)
-	return start, end, total, first == nil && second == nil && third == nil && start >= 0 && end >= start && total > end
+func nativeContentRange(value string) (int64, int64, int64, bool){
+	// 已切 Rust（portapi-cluster-b-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustClusterB.PortNativeContentRange(value)
 }
 
 func (stream *nativeStreamServer) nativeServePrefix(ctx context.Context, writer http.ResponseWriter, request *http.Request, session *nativeStreamSession, asset nativeStreamAsset) bool {

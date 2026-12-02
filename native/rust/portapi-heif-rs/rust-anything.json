@@ -1,0 +1,54 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/image_heif.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-heif-rs",
+  "exports": [
+    {
+      "name": "PortHeicIsImage",
+      "file": "core/portapi_heif.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHeicIsImage(dataHex string) bool"
+    },
+    {
+      "name": "PortHeicExtract",
+      "file": "core/portapi_heif.go",
+      "line": 18,
+      "params": [
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortHeicExtract(dataHex string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

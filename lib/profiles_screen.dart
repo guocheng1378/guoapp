@@ -4,6 +4,8 @@ import 'dart:typed_data';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 
+import 'error_text.dart';
+import 'floating_card.dart';
 import 'glass.dart';
 import 'local_profiles.dart';
 import 'local_store.dart';
@@ -12,6 +14,7 @@ import 'app_build.dart';
 import 'app_layout.dart';
 import 'remote_widgets.dart';
 import 'app_icons.dart';
+import 'motion_tokens.dart';
 
 class ProfilesScreen extends StatefulWidget {
   const ProfilesScreen({super.key, required this.store, this.locked = false});
@@ -40,10 +43,15 @@ class _ProfilesScreenState extends State<ProfilesScreen> {
       if (reload) {
         await widget.store.reload();
       } else if (export) {
+        final pin = await _promptPassword(
+          context,
+          '管理员（当前配置中的密码）',
+        );
+        if (pin == null || !mounted) return;
         await FilePicker.saveFile(
           fileName: '$appSlug-recovery.json',
           bytes: Uint8List.fromList(
-            utf8.encode(widget.store.exportRecoveryData()),
+            utf8.encode(await widget.store.exportRecoveryData(pin: pin)),
           ),
           mimeType: 'application/json',
         );
@@ -54,43 +62,40 @@ class _ProfilesScreenState extends State<ProfilesScreen> {
         );
         if (file == null || !mounted) return;
         final size = await file.length();
-        if (size == null || size > 8 * 1024 * 1024) {
+        if (size == null || size > 64 * 1024 * 1024) {
           throw const FormatException('备份文件过大或无法读取');
         }
         final content = utf8.decode(await file.readAsBytes());
         widget.store.validateBackup(content);
         if (!mounted) return;
-        final accepted = await showDialog<bool>(
+        final accepted = await showFloatingDialog<bool>(
           context: context,
-          builder: (context) => GlassDialogShell(
-            child: AlertDialog(
-              title: const Text('从备份恢复用户与记录？'),
-              content: const Text(
-                '将使用这份备份替换损坏的用户配置、追剧、观看记录和偏好。建议先导出原始配置；已下载视频保留。',
-              ),
-              actions: [
-                TextButton(
-                  onPressed: () => Navigator.pop(context, false),
-                  child: const Text('取消'),
-                ),
-                FilledButton(
-                  onPressed: () => Navigator.pop(context, true),
-                  child: const Text('继续恢复'),
-                ),
-              ],
-            ),
+          barrierLabel: '恢复备份',
+          title: const Text('从备份恢复用户与记录？'),
+          content: const Text(
+            '将使用这份备份替换损坏的用户配置、追剧、观看记录和偏好。建议先导出原始配置；已下载视频保留。',
           ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text('取消'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const Text('继续恢复'),
+            ),
+          ],
         );
         if (accepted != true || !mounted) return;
-        final pin = await showDialog<String>(
-          context: context,
-          builder: (_) => const _PasswordDialog(name: '管理员（原配置或备份中的密码）'),
+        final pin = await _promptPassword(
+          context,
+          '管理员（原配置或备份中的密码）',
         );
         if (pin == null || !mounted) return;
         await widget.store.recoverBackup(content, pin: pin);
       }
     } catch (error) {
-      if (mounted) setState(() => _error = error.toString());
+      if (mounted) setState(() => _error = friendlyError(error));
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -99,10 +104,7 @@ class _ProfilesScreenState extends State<ProfilesScreen> {
   Future<void> _switch(LocalProfile profile) async {
     String pin = '';
     if (profile.protected) {
-      final value = await showDialog<String>(
-        context: context,
-        builder: (_) => _PasswordDialog(name: profile.name),
-      );
+      final value = await _promptPassword(context, profile.name);
       if (value == null || !mounted) return;
       pin = value;
     }
@@ -142,6 +144,45 @@ class _ProfilesScreenState extends State<ProfilesScreen> {
     } finally {
       if (mounted) setState(() => _busy = false);
     }
+  }
+
+  /// 密码输入浮层。
+  ///
+  /// TV/桌面走系统弹窗（玻璃壳 + AlertDialog），遥控焦点导航可靠。
+  /// 手机端自绘浮层：深色遮罩 + 屏幕居中小卡。
+  /// 不用 [showDialog] 的原因有二——它按键盘高度把弹窗顶到屏幕上沿
+  /// （观感像被挤到顶端、下方留大片空白），且遮罩颜色不可控；这里自己
+  /// 控制遮罩与定位，卡片始终停在屏幕中线，键盘升起也不会把它顶走。
+  Future<String?> _promptPassword(BuildContext context, String name) {
+    if (AppLayout.isTelevision(context)) {
+      return showDialog<String>(
+        context: context,
+        builder: (_) => _PasswordDialog(name: name),
+      );
+    }
+    return showGeneralDialog<String>(
+      context: context,
+      barrierDismissible: true,
+      barrierLabel: '登录 $name',
+      barrierColor: Colors.black.withValues(alpha: 0.32),
+      transitionDuration: MotionDurations.dialog,
+      transitionBuilder: (context, animation, secondaryAnimation, child) {
+        final curved = CurvedAnimation(
+          parent: animation,
+          curve: MotionCurves.standard,
+        );
+        return FadeTransition(
+          opacity: curved,
+          child: ScaleTransition(
+            scale: Tween<double>(begin: 0.94, end: 1).animate(curved),
+            alignment: Alignment.center,
+            child: child,
+          ),
+        );
+      },
+      pageBuilder: (dialogContext, animation, secondaryAnimation) =>
+          _PasswordDialog(name: name),
+    );
   }
 
   String _permissionsLabel(LocalProfile profile) {
@@ -317,64 +358,80 @@ class _PasswordDialogState extends State<_PasswordDialog> {
         ),
       );
     }
-    final dark = Theme.of(context).brightness == Brightness.dark;
     final scheme = Theme.of(context).colorScheme;
-    return GlassSurface(
-      radius: 20,
-      topHighlight: true,
-      // 输入面是连续文字+输入框，底色实一档保可读（同关于浮卡口径）。
-      tint: GlassTint.card,
-      child: Material(
-        type: MaterialType.transparency,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 240),
-          child: Padding(
-            padding: const EdgeInsets.all(20),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  '登录 ${widget.name}',
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.w700,
+    // 手机端：整屏浮层内居中的小卡（宽 280）。卡片位置不参与键盘布局，
+    // 键盘升起时仍停在屏幕中线，不会被顶到屏幕上沿。
+    return Stack(
+      children: [
+        Positioned.fill(
+          child: SafeArea(
+            child: Center(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 24),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 280),
+                  child: GlassSurface(
+                    radius: 20,
+                    topHighlight: true,
+                    // 输入面是连续文字+输入框，底色实一档保可读（同关于浮卡口径）。
+                    tint: GlassTint.card,
+                    child: Material(
+                      type: MaterialType.transparency,
+                      child: Padding(
+                        padding: const EdgeInsets.all(20),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '登录 ${widget.name}',
+                              style: Theme.of(context).textTheme.titleMedium
+                                  ?.copyWith(fontWeight: FontWeight.w700),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              '输入密码解锁该用户',
+                              style: Theme.of(context).textTheme.bodySmall
+                                  ?.copyWith(color: scheme.onSurfaceVariant),
+                            ),
+                            const SizedBox(height: 14),
+                            TextField(
+                              controller: _pin,
+                              autofocus: true,
+                              obscureText: true,
+                              decoration: const InputDecoration(
+                                labelText: '密码',
+                              ),
+                              onSubmitted: (value) =>
+                                  Navigator.pop(context, value),
+                            ),
+                            const SizedBox(height: 12),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.end,
+                              children: [
+                                TextButton(
+                                  onPressed: () => Navigator.pop(context),
+                                  child: const Text('取消'),
+                                ),
+                                const SizedBox(width: 4),
+                                FilledButton(
+                                  onPressed: () =>
+                                      Navigator.pop(context, _pin.text),
+                                  child: const Text('登录'),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
                   ),
                 ),
-                const SizedBox(height: 4),
-                Text(
-                  '输入密码解锁该用户',
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-                const SizedBox(height: 14),
-                TextField(
-                  controller: _pin,
-                  autofocus: true,
-                  obscureText: true,
-                  decoration: const InputDecoration(labelText: '密码'),
-                  onSubmitted: (value) => Navigator.pop(context, value),
-                ),
-                const SizedBox(height: 12),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.end,
-                  children: [
-                    TextButton(
-                      onPressed: () => Navigator.pop(context),
-                      child: const Text('取消'),
-                    ),
-                    const SizedBox(width: 4),
-                    FilledButton(
-                      onPressed: () => Navigator.pop(context, _pin.text),
-                      child: const Text('登录'),
-                    ),
-                  ],
-                ),
-              ],
+              ),
             ),
           ),
         ),
-      ),
+      ],
     );
   }
 }
@@ -431,24 +488,21 @@ class _ProfileEditorState extends State<ProfileEditor> {
   }
 
   Future<void> _delete() async {
-    final yes = await showDialog<bool>(
+    final yes = await showFloatingDialog<bool>(
       context: context,
-      builder: (context) => GlassDialogShell(
-        child: AlertDialog(
-          title: const Text('删除此用户？'),
-          content: const Text('会同时删除该用户的追剧和观看记录。下载文件会保留。'),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: const Text('取消'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: const Text('删除'),
-            ),
-          ],
+      barrierLabel: '删除用户',
+      title: const Text('删除此用户？'),
+      content: const Text('会同时删除该用户的追剧和观看记录。下载文件会保留。'),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context, false),
+          child: const Text('取消'),
         ),
-      ),
+        FilledButton(
+          onPressed: () => Navigator.pop(context, true),
+          child: const Text('删除'),
+        ),
+      ],
     );
     if (yes != true || !mounted) return;
     try {
@@ -507,7 +561,12 @@ class _ProfileEditorState extends State<ProfileEditor> {
                   Padding(
                     padding: const EdgeInsets.only(top: 8),
                     child: Text(
-                      category == SourceCategory.shortDrama ? '短剧源' : '视频源',
+                      switch (category) {
+                        SourceCategory.shortDrama => '短剧源',
+                        SourceCategory.local => '本地源',
+                        SourceCategory.adult => '成人源',
+                        SourceCategory.video => '视频源',
+                      },
                       style: Theme.of(context).textTheme.bodyMedium,
                     ),
                   ),

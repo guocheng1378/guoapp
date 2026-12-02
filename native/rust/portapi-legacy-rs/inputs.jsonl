@@ -1,0 +1,130 @@
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[{\"ID\":\"tab1\",\"Name\":\"推荐\"},{\"ID\":\"tab2\",\"Name\":\"热播\"}]"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{\"list\":[{\"ID\":\"a\",\"Name\":\"b\"}]}"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{\"list\":null}"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[]"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["null"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": [""]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[1,2]"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[{\"ID\":1}]"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[{\"iD\":1}]"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{\"list\":5}"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{\"list\":[1]}"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{\"list\":[{\"ID\":1}]}"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["5"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["\"x\""]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["[1,"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["{"]}
+{"fn": "PortLegacyTabListUnmarshal", "args": ["  [ { \"ID\" : \"a\" , \"Name\" : \"b\" } ]  "]}
+{"fn": "PortLegacyAPIHashEnabled", "args": [""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["null"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["true"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["false"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"true\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"false\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"0\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"null\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"FALSE\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"  false  \""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["1"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["{}"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["[]"]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"1\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\"yes\""]}
+{"fn": "PortLegacyAPIHashEnabled", "args": ["\" null \""], "note": "带空格的 null 字面量不等于 null，走字符串路径"}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":\"12\",\"cover\":1.5,\"total\":123,\"vip\":true,\"tags\":\"a,b,,c/ d ，e、f\",\"desc\":\" x \",\"name\":\"n\",\"title\":\"t\",\"chapters\":[{\"id\":\"c1\",\"currentEpisode\":3}],\"remark\":\"r\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":12,\"coverUrl\":{\"z\":1,\"a\":2},\"coverE\":1e2,\"total_episode\":[\"x\",\"y\"],\"vip\":false}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":\"1\",\"releaseStatus\":\"\",\"remark\":\"更新至第10集\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"全24集\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"已完结\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"大结局\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"未完结\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"连载中\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"共 12 集\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"remark\":\"随便什么\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"categoryName\":\"都市\",\"category_name\":\"爱情\",\"typeName\":\"剧\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"views\":99,\"play_count\":7,\"heat\":5,\"onlineDate\":\"2024-01-01\",\"online_date\":\"x\",\"issue_date\":\"y\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"description\":\"d\",\"summary\":\"s\",\"intro\":\"i\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[null,{\"id\":\"c2\"}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":null}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[{\"vip\":true,\"mediaSize\":123,\"pageUrl\":\"p\",\"referer\":\"r\",\"vertical\":true,\"source\":\"s\",\"currentEpisode\":\"第3集\"}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"title\":5}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"name\":true}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":5}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[1]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[{\"ID\":1}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[{\"mediaSize\":1.5}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"chapters\":[{\"vertical\":5}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"title\":\"a\",\"title\":5}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"TITLE\":\"大写\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":\"dup\",\"id\":\"dup2\",\"cover\":\"c1\",\"cover\":\"c2\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["null"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["[1,2]"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["5"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["\"x\""]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"title\":"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"a\":1}x"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"vip\":null,\"tags\":null,\"cover\":null}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"tags\":\"\",\"tags\":\"a,,b\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"tags\":[\"x\",1,true,null,\"y\"]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"tags\":[[\"nested\"],{\"k\":\"v\"}]}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":1.5,\"total\":1e2,\"cover\":-0.25}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":\"<html>&amp;\"}"]}
+{"fn": "PortLegacyDetailUnmarshal", "args": ["{\"id\":\"emoji😀\"}"]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["aGVsbG8=", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["aGVsbG8gd29ybGQ=", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 1]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 8]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 42]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 0]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", -1]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 4096]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 4097]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==", 2147483647]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["abc", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["a", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["abcde", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["a=bc", 16]}
+{"fn": "PortLegacyPkcs7Pad", "args": ["YQ==\n", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["aGVsbG8gd29ybGQGBgYGBgYGBg==", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", 0]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", -1]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", 1]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", 42]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YQ==", 2147483647]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YWJjZGVmZ2hpamtsbW5vcA==", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YWJjZGVmZ2hpamtsbW5vcAE=", 16]}
+{"fn": "PortLegacyPkcs7Unpad", "args": ["YWJjZGVmZ2hpamtsbW5vAw==", 16]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"page\":1,\"size\":20}", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["\"str\"", "0123456789abcdef0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["123", "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["null", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"a\":1}", "short", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"a\":1}", "", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"a\":1}", "0123456789abcdef", "short"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"a\":1}", "short", "short"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"b\":1,\"a\":2,\"b\":3}", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"html\":\"<a>&b\"}", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["[1,2.5,\"x\",null,true]", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"n\":1e2}", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"n\":12345678901234567890}", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["bad json", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacyEncryptParam", "args": ["{\"a\":1}x", "0123456789abcdef", "fedcba9876543210"]}
+{"fn": "PortLegacySHA256", "args": [""]}
+{"fn": "PortLegacySHA256", "args": ["hello"]}
+{"fn": "PortLegacySHA256", "args": ["0123456789abcdef"]}
+{"fn": "PortLegacySHA256", "args": ["emoji😀中文"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YQ==", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpams=", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamts", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamtl", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamtsYQ==", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamtsYQ", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamtsYQ==", "0123456789abcdef0123456789abcdef0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["  YWJjZGVmZ2hpamtsYQ==  ", "0123456789abcdef"]}
+{"fn": "PortLegacyDecryptResponse", "args": ["YWJjZGVmZ2hpamtsYQ==", "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"]}

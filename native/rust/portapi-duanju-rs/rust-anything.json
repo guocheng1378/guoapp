@@ -1,0 +1,226 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_duanju_dispatch.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-duanju-rs",
+  "exports": [
+    {
+      "name": "PortDuanjuSourceSpecFor",
+      "file": "core/portapi_duanju.go",
+      "line": 24,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuSourceSpecFor(source string) string"
+    },
+    {
+      "name": "PortIsDuanjuProviderSource",
+      "file": "core/portapi_duanju.go",
+      "line": 37,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortIsDuanjuProviderSource(source string) bool"
+    },
+    {
+      "name": "PortDuanjuSourceForHost",
+      "file": "core/portapi_duanju.go",
+      "line": 42,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuSourceForHost(host string) string"
+    },
+    {
+      "name": "PortValidDuanjuCategory",
+      "file": "core/portapi_duanju.go",
+      "line": 72,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "moduleCatalog",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidDuanjuCategory(source, category string, moduleCatalog bool) bool"
+    },
+    {
+      "name": "PortDuanjuStaticCategories",
+      "file": "core/portapi_duanju.go",
+      "line": 78,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuStaticCategories() string"
+    },
+    {
+      "name": "PortDuanjuFirstCategory",
+      "file": "core/portapi_duanju.go",
+      "line": 87,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuFirstCategory(source string) string"
+    },
+    {
+      "name": "PortDuanjuQueryEscape",
+      "file": "core/portapi_duanju.go",
+      "line": 92,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDuanjuQueryEscape(value string) string"
+    },
+    {
+      "name": "PortProviderMediaFromResolved",
+      "file": "core/portapi_duanju.go",
+      "line": 99,
+      "params": [
+        {
+          "name": "mediaJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderMediaFromResolved(mediaJSON string) string"
+    },
+    {
+      "name": "PortDuanjuSupportsSearch",
+      "file": "core/portapi_duanju.go",
+      "line": 112,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDuanjuSupportsSearch(source string) bool"
+    },
+    {
+      "name": "PortDuanjuSupportsPaging",
+      "file": "core/portapi_duanju.go",
+      "line": 117,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDuanjuSupportsPaging(source string) bool"
+    }
+  ]
+}

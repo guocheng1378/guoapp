@@ -1,0 +1,1604 @@
+{"args":["a.b.c","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["hello world","rl",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["E","Hello World",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["ns:key.path","ns:key.path",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["{name} has {count} itemsİstanbul","straße",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["日本語のテキストa:b:c","😀",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["HELLO","a.b.c./x/**/*.json",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["Hello World","a:b:ctrailing.",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["Hello World","日本語のテキスト",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["tab\tseparated","﻿bom",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["﻿bom","tab\tseparated",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["src/a/b.ts",":",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["line1\nline2","日本語のテキスト",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["İsta","İstanbul",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["😀","a..bemoji 👍🏽 mix",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["HELLO","ΣΊΣΥΦΟΣ",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["﻿bomHELLO","﻿bom",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["a😀b😀c","",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["./x/**/*.json","a😀b😀c",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["ΣΊΣΥΦΟΣ","HELLO",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["emoji 👍🏽 mix","",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["eading","😀.leading",100],"fn":"PortHongguoV5Iv","ok":"2495449169"}
+{"args":["ΣΊΣΥΦΟΣ","HELLO",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["é","e",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["HELLO","ΣΊΣΥΦΟΣ",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["a😀","é",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["./x/**/*.jsona😀b😀c","İstanbul",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":[".","a.b.c",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["./x/**/*.json","tab\tseparatedtab\tseparated",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["s","src/a/b.ts",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["ab","a:b:c",42],"fn":"PortHongguoV5Iv","ok":"453759261"}
+{"args":["ΣΊΣΥΦΟΣ",":",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["a..b","a😀b😀c",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["a:b:c","ΣΊΣΥΦΟΣ",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["src/a/b.ts","ΣΊΣΥΦΟΣ",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["emoji 👍🏽 mix","🏽 mi",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["a","",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["src/a/b.ts","😀",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["straße","abc",1],"fn":"PortHongguoV5Iv","ok":"4072312279"}
+{"args":["ello","hello",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["./x/**/*.json","{name} has {count} items",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["key_name-1","a..b",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":[".leading","hello",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["é","abc",2147483647],"fn":"PortHongguoV5Iv","ok":"2158333290"}
+{"args":["line1\nline2","a..bHELLO",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["İstanbul","hello",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["İstanbul","İst",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["a😀b😀c","hello",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["me} has {co","{name} has {count} items",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["😀emoji 👍🏽 mix","🏽 mi",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["a:b:cline1\nline2","tab\tseparated",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":[":İstanbul","key_name-1日本語のテキスト",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["abc","abc",2],"fn":"PortHongguoV5Iv","ok":"2380355515"}
+{"args":["{name} has {count} items","",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["ab","Hello World",0],"fn":"PortHongguoV5Iv","ok":"3014296756"}
+{"args":["ΣΊΣΥΦΟΣ","key_name-1abc",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":[".leading","a..b",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["key_name-1","a.b.c",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["o World","Hello World",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["a..b","..B",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["",":",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["./x/**/*.json","/X/**/*.JSON",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["straße","ΣΊΣΥΦΟΣ",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["straße","a",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["emoji 👍🏽 mixns:key.path","Hello World",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["tab\tseparated","ns:key.path",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":[".leading",".leading",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["İstanbul","key_name-1",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["emoji 👍🏽 mix","😀",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["é","ab",42],"fn":"PortHongguoV5Iv","ok":"453759261"}
+{"args":["emoji 👍🏽 mix","ns:key.path",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["😀","😀",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["a..b","straße",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["hello","ns:key.path",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["src/a/b.ts","HELLO",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["a.b.c","A.",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["{count} it","{name} has {count} items",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["a..b",".B",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["a..b","a日本語のテキスト",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["﻿bom","./x/**/*.json😀",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["straße","日本語のテキスト",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["é","{name} has {count} items",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["﻿bom","﻿BOM",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["ab","😀",7],"fn":"PortHongguoV5Iv","ok":"1960491678"}
+{"args":["HELLO","é",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["ΣΊΣΥΦΟΣhello","",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["﻿bom","﻿bom",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["trailing.",".leading日本語のテキスト",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["Hello Worldé","😀",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["a.b.c",".C",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["abc","straße",7],"fn":"PortHongguoV5Iv","ok":"1960491678"}
+{"args":["ΣΊΣΥΦΟΣ","ab",255],"fn":"PortHongguoV5Iv","ok":"2203665061"}
+{"args":["abc","  padded  {name} has {count} items",0],"fn":"PortHongguoV5Iv","ok":"3014296756"}
+{"args":["tab\tseparated","ns:key.pathns:key.path",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["abc","hello world",100],"fn":"PortHongguoV5Iv","ok":"3521754540"}
+{"args":[":","ünïcödé.leading",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["./x/**/*.json","key_name-1",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["Hello World","a.b.c",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["  padded  a..b","a..b",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["{name} has {count} items","  padded  ",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["é","abc",100],"fn":"PortHongguoV5Iv","ok":"3521754540"}
+{"args":["key_name-1","aa:b:c",2],"fn":"PortHongguoV5Iv","ok":"882411508"}
+{"args":["emoji 👍🏽 mixstraße","src/a/b.ts",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["ab.leading",":abc",2],"fn":"PortHongguoV5Iv","ok":"831166067"}
+{"args":["😀straße","./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["é","./x/**/*.json",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["KEY_NAME","key_name-1",2147483647],"fn":"PortHongguoV5Iv","ok":"1245103216"}
+{"args":["a😀b😀c","",2],"fn":"PortHongguoV5Iv","ok":"4212776809"}
+{"args":["  padded  ","ns:key.path",255],"fn":"PortHongguoV5Iv","ok":"1237978047"}
+{"args":["a","src/a/b.ts.leading",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["İstanbul:","﻿bom",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["hello world","emoji 👍🏽 mix./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["é.leading","g",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["straßekey_name-1","emoji 👍🏽 mix",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":[":","😀",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["Hello Worldkey_name-1","key_name-1",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["ΣΊΣΥΦΟΣ","trailing../x/**/*.json",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":[":b","a:b:c",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["İstanbul","abc  padded  ",255],"fn":"PortHongguoV5Iv","ok":"2203665061"}
+{"args":["a.b","a.b.c",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["./x/**/*.json","abc",7],"fn":"PortHongguoV5Iv","ok":"1960491678"}
+{"args":["a:b:c","hello",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["straße","abcemoji 👍🏽 mix",0],"fn":"PortHongguoV5Iv","ok":"4068834108"}
+{"args":["Hello World","{name} has {count} items",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a","😀",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a","a.b.c",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["ΣΊΣΥΦΟΣa","HELLO",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["İstanbulstraße",":",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["HELLO","é",1],"fn":"PortHongguoV5Iv","ok":"942261453"}
+{"args":["﻿bom","ns:key.path",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["İ","İstanbul",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["﻿bom","bom",7],"fn":"PortHongguoV5Iv","ok":"3192517508"}
+{"args":["ab﻿bom","m",1],"fn":"PortHongguoV5Iv","ok":"4072312279"}
+{"args":["line1\nline2","abc.leading",2147483647],"fn":"PortHongguoV5Iv","ok":"2158333290"}
+{"args":["line1\nline2","ünïcödé",42],"fn":"PortHongguoV5Iv","ok":"3516438535"}
+{"args":["héllo wörld","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["👍🏽 thumbs","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["日本語","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["é","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["İstanbul","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["straße","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["ılık ırmak","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["👨‍👩‍👧 family","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a b","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["ΣΊΣΥΦΟΣ","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a😀b","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["﻿bom","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a²b x½ y①","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["aⅠb Ⅻ","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a𐐀b 𝐀bc","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["कि ٣٤","hello./x/**/*.json",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","héllo wörld",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","👍🏽 thumbs",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","日本語",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","é",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","İstanbul",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","straße",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","ılık ırmak",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","👨‍👩‍👧 family",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","a b",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","ΣΊΣΥΦΟΣ",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","a😀b",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","﻿bom",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","a²b x½ y①",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","aⅠb Ⅻ",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","a𐐀b 𝐀bc",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","कि ٣٤",100],"fn":"PortHongguoV5Iv","ok":"461044918"}
+{"args":["a.b.c","hello./x/**/*.json",0],"fn":"PortHongguoV5Iv","ok":"2033831342"}
+{"args":["a.b.c","hello./x/**/*.json",2147483648],"fn":"PortHongguoV5Iv","ok":"2033831214"}
+{"args":["hello","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abc","HELLO",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["helloemoji 👍🏽 mix","😀",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀","ab",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["line1\nline2","abc",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a","a",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[":","a:b:c",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ünïcödésrc/a/b.ts","désrc/a/b.t",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a😀b😀c","a.b.c",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straße","trailing.emoji 👍🏽 mix",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["Hello World","Wor",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abc","a😀b😀c",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","é",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ΣΊΣΥΦΟΣ","a",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","ünïcödé",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["tab\tseparated","é",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ns:key.pathé","ns:key.pathsrc/a/b.ts",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul","",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","{name} has {count} itemstab\tseparated",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["emoji 👍🏽 mix","🏽 m",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["I 👍🏽 M","emoji 👍🏽 mix",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ns:key.patha..b","b",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[":ünïcödé","  padded  ",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["日本語のテキスト","a",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é","",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ünïcödé","a:b:c",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a..b","a:b:ca..b",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abc","abc",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a.b.chello","llo",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","HELLO",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ΣΊΣΥΦΟΣ","a😀b😀c",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["日本語のテキスト","a..b",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a..b",".leading",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straßea😀b😀c","",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","src/a/b.ts",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["emoji 👍🏽 mix","tab\tseparated",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["key_name-1",":",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é{name} has {coun","é{name} has {count} items",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["﻿bom","ab",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a.b.c","straße.leading",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀key_name-1","İstanbul",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["M","﻿bom",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abcİstanbul","é",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  😀","ns:key.path",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["éstraße","key_name-1",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a","ünïcödé",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul","abc",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["helloa😀b😀c","trailing.",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["i","trailing.日本語のテキスト",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["﻿bom","hellotab\tseparated",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[".leading","line1\nline2",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["/*.JSON","./x/**/*.json",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","line1\nline2line1\nline2",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["E2","line1\nline2",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["src/a/b.ts","😀",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["Hello Worldhello","a:b:c",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é{name} has {count} items","ns:key.path😀",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é","ab",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a.b.c","line1\nline2",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[".leading","é",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","o worl",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["HELLO","{name} has {count} itemskey_name-1",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a😀b😀c:",":a😀b😀c",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["tab\tseparated","ns:key.path",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é","  padded  ",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["src/a/b.tsabc","ns:key.path",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["Hello World","ünïcödé",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["{name} has {count} items","HELLOns:key.path",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straße","a",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  ","ed ",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["i 👍🏽 mi","emoji 👍🏽 mix",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a","abc",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀key_name-1","key_name-1",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["line1\nline2","abc",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straße","src/a/b.ts",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul","emoji 👍🏽 mix",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","éa..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["line1\nline2","{name} has {count} items",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","abc",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["́","é",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abc","﻿bom",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["Hello Worldünïcödé","./x/**/*.json",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul",":",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["HELLO","emoji 👍🏽 mixhello",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["emoji 👍🏽 mix","helloab",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[".leading","g",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a😀b😀c","a.b.c",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀","﻿bom",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀","{name} has {count} itemsline1\nline2",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["oji ","emoji 👍🏽 mix",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a.b.ca😀b😀c","straße",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["日本語のテキスト","hello",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["","ns:key.pathkey_name-1",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀ns:key.path","  padded  ",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[".leadingkey_name-1","ab日本語のテキスト",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["É","é",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["日本語のテキスト","src/a/b.ts",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["",":",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["  padded  a.b.c","ns:key.path",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["emoji 👍🏽 mix",":",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["HELLO","LO",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straße","é",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["Hello World","rld",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ab","line1\nline2emoji 👍🏽 mix",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul","u",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","O",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a:b:c","a:b:c",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀","😀",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["emoji 👍🏽 mix","{name} has {count} items",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abcstraße","straße",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["","İstanbul",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello world","straße",1],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ünïcödé","ÏCÖDÉ",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ab","aİstanbul",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a:b:c","hello{name} has {count} items",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ab","﻿bom",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a:b:c","a😀b😀c",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["key_name-1","ünïcödé",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["./x/**/*.json","abc",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a..b","ΣΊΣΥΦΟΣ",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[":İstanbul","hello",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[".leading","a:b:chello",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ünïcödé","ünïcödé",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀:","",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ab","ünïcödé",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["./x/**/*.json","key_name-1",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["abc","a",2],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[" pa","  padded  ",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["EY_NA","key_name-1abc",100],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["./x/**/*.jsona.b.c","HELLO",42],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["😀","{name} has {count} items",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straßeHELLO","  padded  ",255],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["trailing.straße","{name} has {count} items",7],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["héllo wörld","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["👍🏽 thumbs","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["日本語","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["é","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["İstanbul","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["straße","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ılık ırmak","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["👨‍👩‍👧 family","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a b","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["ΣΊΣΥΦΟΣ","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a😀b","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["﻿bom","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a²b x½ y①","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["aⅠb Ⅻ","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["a𐐀b 𝐀bc","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["कि ٣٤","a..b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","héllo wörld",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","👍🏽 thumbs",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","日本語",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","é",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","İstanbul",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","straße",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","ılık ırmak",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","👨‍👩‍👧 family",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","ΣΊΣΥΦΟΣ",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a😀b",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","﻿bom",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a²b x½ y①",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","aⅠb Ⅻ",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a𐐀b 𝐀bc",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","कि ٣٤",2147483647],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a..b",0],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":["hello","a..b",2147483648],"error":"V5 hash requires a 32-byte query hash and a 16-byte body hash","fn":"PortHongguoV5Hash"}
+{"args":[":",".leading","ns:key.path",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["İstanbul","a..b","a..bHELLO",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.","src/a/b.tsa😀b😀c","a.b.c",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a:b:c","a:b:c","key_name-1",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.ns:key.path","abhello world","éstraße",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ΣΊΣΥΦΟΣ  padded  ","hello worldhello world","é",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","Hello World","日本語のテキスト",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello World","abc","./x/**/*.json",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße","﻿bomİstanbul","😀:",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße",".leading","straße",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["  padded  ","Hello World","HELLO",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["orldhello","hello worldhello","a:b:c",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ト","日本語のテキスト","éhello",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ns:key.pathhello","a﻿bom","ns:key.path",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ΣΊΣΥΦΟΣ","","ΥΦ",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a","a","line1\nline2",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.","a","a",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a.b.c","trailing.a..b",":",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world.leading","{name} has {count} items","o w",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキスト","{name} has {count} items","a:b:c",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["line1\nline2","ΣΊΣΥΦΟΣ","Hello World",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["o","﻿bom","{name} has {count} items",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello Worldkey_name-1","trailing.","a",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["raß","{name} has {count} itemsstraße","ab",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello worldemoji 👍🏽 mix","﻿bom","  padded  ",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["line1\nline2",".leading","﻿bom",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello World","  padded  abc","ab",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a:b:c","a:b:ctab\tseparated","emoji 👍🏽 mix",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ng","emoji 👍🏽 mixab",".leading😀",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[":","./x/**/*.jsonstraße","ab",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキスト","a","a",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.","aa😀b😀c","ΣΊΣΥΦΟΣ",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["key_name-1","a","a😀b😀c",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world","ab.leading","",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["é",":","ab",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[".leadingé","Hello World","tab\tseparatedé",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["é",".leading","{name} has {count} items  padded  ",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["  padded  ","Hello World","ns:key.path.leading",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a..bstraße",".bstr",".leading",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","İstanbul","straße",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello World","a..b","tab\tseparatedtab\tseparated",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["HELLO","ΣΊΣΥΦΟΣ","a😀b😀chello world",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a😀b😀c","emoji 👍🏽 mix","İstanbul",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["éstraße","😀","Hello Worldemoji 👍🏽 mix",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["key_name-1",":","emoji 👍🏽 mix",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","a","﻿bom",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["tab\tseparatedline1\nline2","hello","line1\nline2",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hellotab\tseparated","abc","ns:key.path😀",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["abc:","line1\nline2","é",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world","Hello World","{name} has {count} items",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["HELLO","a:b:c","HE",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","abc","﻿boma:b:c",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello","he","{name} has {count} itemshello world",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["emoji 👍🏽 mix","src/a/b.ts"," m",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキスト","ns:key.pathİstanbul","İstanbulhello",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße","./x/**/*.json","  padded  ",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[":straße","src/a/b.ts","./x/**/*.jsonHELLO",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[" W","Hello World","a.b.c",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a.b.c","a.b.c","B.C",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ΣΊΣΥΦΟΣ","line1\nline2","Υ",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello./x/**/*.json","é","a..b",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a😀b😀cemoji 👍🏽 mix","a:b:c","abc./x/**/*.json",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["HELLO","﻿bom","LL",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[":","tab\tseparated","😀HELLO",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[":","ab","a:b:c",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","a😀b😀cns:key.path","a..b",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["","trailing.","a:b:c",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","emoji 👍🏽 mix","😀",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[".leading","İstanbul","ding",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straßetab\tseparated","hello worlda","a:b:c日本語のテキスト",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[".leading","trailing.","ab",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a",".leading","{name} has {count} items",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße","a😀b😀c","straße",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world","ld","😀key_name-1",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["","日本語のテキスト","straße",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a😀b😀c","straße","İstanbul",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a.leading","di","ns:key.path",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello","b","a.b.c",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","a","",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["{name} has {count} items","src/a/b.ts","",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","emoji 👍🏽 mix","hello world",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["on","tab\tseparated","./x/**/*.json",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a.b.c","ns:key.pathabc",".leading",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["line1\nline2","﻿bom","abc",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ello wor","trailing.ab","hello world",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["abc","emoji 👍🏽 mix","emoji 👍🏽 mix",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","hello world","a..b{name} has {count} items",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["﻿bom","","o",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße","key_name-1","{name} has {count} items",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world","d","src/a/b.ts",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["👍","emoji 👍🏽 mix","ns:key.path",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["key_name-1","hello world","src/a/b.ts",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["İstanbul",".leading","line1\nline2src/a/b.ts",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["t","İstanbulé","src/a/b.ts",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ab","﻿bom","straße",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["é","trailing.","﻿bom",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.日本語のテキスト","éa.b.c","﻿bom",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["./","./x/**/*.json","src/a/b.ts",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキスト😀","aa😀b😀c",".leading",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["hello world","{name} has {count} items","İstanbul",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["key_name-1","ns:key.path","trailing.",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","İstanbul","HELLOhello",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","ΣΊΣΥΦΟΣ","﻿bom",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ",".pathΣΊΣΥΦΟΣ",".leading",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a..b./x/**/*.json","Hello World","Hello World",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["straße","a..","a..b",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["{name} has {count} items","İstanbul","a😀b😀ca",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキスト","ΣΊΣΥΦΟΣstraße","src/a/b.tsHello World",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello World",":","😀",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["line1\nline2","ab","",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a.b.c","ab","Hello World",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a😀b😀c","﻿bom","trailing.",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ns:key.path","tab\tseparated","ΣΊΣΥΦΟΣ",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["Hello World","ΣΊΣΥΦΟΣ","aba.b.c",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["emoji 👍🏽 mix","😀","😀",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ab","ünïcödé","straße",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ΣΊΣΥΦΟΣa:b:c","key_name-1","key_name-1",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["emoji 👍🏽 mixİstanbul","{name} has {count} items","a😀b😀c",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a..btab\tseparated","hello world","ΣΊΣΥΦΟΣ",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} items",".leading﻿bom",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a..b","İstanbul","{name} has {count} items",2147483647],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキストHELLO","﻿bomé","hello",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["HELLO","trailing.","İstanbul",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["trailing.","src/a/b.ts",".leading",255],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["😀","abc","éa..b",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["日本語のテキストa..b","emoji 👍🏽 mix","key_name-1",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":[".leading","😀",".leading",100],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a:b:c","HELLOΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ",2],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["line1\nline2","ns:key.path","a😀b😀c",42],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["LO WO","hello worldHELLO","😀",1],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["abc","a","日本語のテキスト",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["abc  padded  ","hello","ded  ",7],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["{name} has {count} itemstab\tseparated","hello world","\tSEPA",0],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["{name} has {count} itemstab\tseparated","hello world","\tSEPA",2147483648],"error":"V5 carrier requires 16-byte key/IV and at least 248 source bytes","fn":"PortHongguoV5Carrier"}
+{"args":["a:b:c","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b","."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[":",":"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ame} has {co","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["b😀ckey_na","a😀b😀ckey_name-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é😀",".leading"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["abc😀","HELLO"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["HELLO","straße😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a","日本語のテキスト"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c","."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語のテキスト",".leadinga.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","a..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[":c",".leadinga:b:c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["straße","abckey_name-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.ts","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..ba:b:c","a..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading",":"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","a😀b😀ca"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","a😀b😀c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["😀line1\nline2","Hello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading","ng"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b日本語のテキスト","./x/**/*.json"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","emoji 👍🏽 mixHello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","./x/**/*.json"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["adde","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["日本語のテキスト",":"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","straße"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["﻿bom","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語のテキストİstanbul","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a","a"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix﻿bom"," 👍🏽"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1","me-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["e","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["line1\nline2","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix",".leadingé"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","Hello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["a😀b😀c","ns:key.pathstraße"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path","Hello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.ts","a/b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello","HELLO"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["trailing.","key_name-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["rld","Hello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["HELLO","HELL"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["﻿bom","a😀b😀c./x/**/*.json"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix","abc"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","*/*.JSON"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","straße"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["b","a.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","key_name-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","*/*.j"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["n","key_name-1./x/**/*.json"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé","日本語のテキスト"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","ns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["﻿bom","a..bstraße"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ΣΊΣΥΦΟΣa","Σ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated","a..btrailing."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["Hello World","日本語のテキストtrailing."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["trailing.","hello worlda😀b😀c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","E"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1","-"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","HELLO"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["ine","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1",":İstanbul"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.ts","abc"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b","Hello World"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path",".leading"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[":","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a..b","ünïcödé"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["Hello World😀","ab"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","src/a/b.ts"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語のテキスト","Hello Worlda.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.ts","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.ts","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語のテキスト","ab"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["{name} has {count} items","{n"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path","a..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello worlda","Hello Worlda"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["abc","C"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["trailing.","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語のテキスト","ス"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","key_name-1"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["1\nlin","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["Ο","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["Hello World","orl"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ΣΊΣΥΦΟΣ","é"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["line1\nline2😀","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","ns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","日本語のテキストns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["HELLOa😀b😀c","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["😀ünïcödé","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mixa😀b😀c","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["straße","TRA"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["😀","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","abc"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["😀{name} has {count} items","İstanbul"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","é"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","a:b:c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","é"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["e","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello","straßesrc/a/b.ts"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[":straße","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mixhello","abns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading","ns:key.patha..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.pathhello","ab"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","́"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","ns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["hello world","a😀b😀c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé","ïcö"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","ab"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [1] with length 1"}
+{"args":["a😀b😀c","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c","ünïcödé"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","./x/**/*.json"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ans:key.path","s:key.pat"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["HELLO","a..bline1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","HELLOline1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.json","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["",":"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated","a:b:c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","src/a/b.tssrc/a/b.ts"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["ng",".leading"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ΣΊΣΥΦΟΣ","HELLO"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","trailing."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["line1\nline2","ab"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","src/a/b.ts"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated","ns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["src/a/b.tstrailing.","a.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a﻿bom","İstanbul"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["","straße﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["abc","emoji 👍🏽 mix"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["emoji 👍🏽 mix","oji 👍🏽 m"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading","a.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated","😀"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["abc","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["ns:key.path","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading","emoji 👍🏽 mixns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a😀b😀c","{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab",".leading"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":[":","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ns:key.path","line1\nline2{name} has {count} items"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparated","Hello World:"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["line1\nline2","2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["Hello Worldabc","a..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ne2","line1\nline2"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[":","a.b.ctab\tseparated"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","d "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["﻿bom","a.b.c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c","tab\tseparated"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["tab\tseparat","tab\tseparated"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ab","hello world"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["{name} has {count} items","abc"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödéa:b:c","déa"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["HELLO","a..b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c","  padded  "],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c",".C"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","a"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["./x/**/*.jsona","straßeΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["İstanbul","U"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["HELLO","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["trailing.tab\tseparated","日本語のテキスト"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé",".leading"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["line1\nline2","HELLO"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ","emoji 👍🏽 mix"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ey","ns:key.path"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["😀C","a😀b😀c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a.b.c","a."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1","ΣΊΣΥΦΟΣünïcödé"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["key_name-1",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","src/a/b.ts"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["trailing.abc","emoji 👍🏽 mix"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ünïcödé",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[".leading","EADIN"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["  padded  ab","a:b:c"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["emoji 👍🏽 mix","İstanbul"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","line1\nline2trailing."],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["{name} has {count} items","UNT"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["abchello",":"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [0] with length 0"}
+{"args":["héllo wörld","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["👍🏽 thumbs","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["日本語","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["é","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["İstanbul","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["straße","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ılık ırmak","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["👨‍👩‍👧 family","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a b","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["ΣΊΣΥΦΟΣ","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a😀b","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["﻿bom","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a²b x½ y①","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["aⅠb Ⅻ","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a𐐀b 𝐀bc","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["कि ٣٤","hello"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","héllo wörld"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","👍🏽 thumbs"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","日本語"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c",""],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","é"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","İstanbul"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","straße"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","ılık ırmak"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","👨‍👩‍👧 family"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","a b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","a😀b"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","﻿bom"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","a²b x½ y①"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","aⅠb Ⅻ"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","a𐐀b 𝐀bc"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":["a:b:c","कि ٣٤"],"fn":"PortHongguoV5Xmxor","panic":"runtime error: index out of range [-1]"}
+{"args":[42,"é"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[255,"src/a/b.ts"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[100,"😀"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[42,""],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[255,"a.b.c"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"emoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"abc"],"fn":"PortHongguoV5Helios","ok":"qzZibgbB/BaA62QZBwlMUe3P6413oU2S6VnHCiFu38PE"}
+{"args":[2,"a"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"日本語のテキスト"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,""],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"a😀b😀c日本語のテキスト"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[42,"ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[1,"src/a/b.ts"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,"Hello World"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[1,"  padded  "],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"éns:key.path"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"é"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[255,"straße"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"tab\tseparated"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"a:b:ca😀b😀c"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"a..bns:key.path"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2147483647,"😀"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[1,"hello world"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"ünïcödétrailing."],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2,"key_name-1"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,"tab\tseparated"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"line1\nline2"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[42,"éHELLO"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[2,"./x/**/*.json"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"HELLO"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"a.b.c"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"line1\nline2  padded  "],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"helloHELLO"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"ünïcödé"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"  padded  "],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,"straße"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,".leading"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"ns:key.pathabc"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[0,"a:b:c"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"ünïcödé"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,"ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,".leading"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"Hello World"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,"İstanbul"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[2,"{name} has {count} items./x/**/*.json"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"﻿bom"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"a"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[7,"trailing."],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"line1\nline2Hello World"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"a😀b😀c"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[2147483647,"{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[1,"a.b.c"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,"emoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[0,"{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"  padded  trailing."],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"abc"],"fn":"PortHongguoV5Helios","ok":"q6fPbbzju/HNam5o/WMQSyVPZ+VMiTmrGS3umPz3BWUy"}
+{"args":[100,"src/a/b.ts"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[100,"Hello Worldİstanbul"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[100,"straße"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[255,"a😀b😀c"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[42,"{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"hello"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[2147483647,"emoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[100,"HELLO"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2147483647,"hello world"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[255,"İstanbul"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2147483647,"İstanbul"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[255,"a..b"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"tab\tseparated{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"İstanbul"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"é"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"é"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[255,"key_name-1"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[42,"src/a/b.tshello"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[255,"é"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[1,"abc"],"fn":"PortHongguoV5Helios","ok":"qxkz86ncq5mZGQBgyWhPw5vP6413oU2S6VnHCiFu38PE"}
+{"args":[100,"ns:key.path"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,"a😀b😀c"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"ns:key.path"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"trailing."],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"hello  padded  "],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[100,"a.b.c"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2147483647,"hello"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[100,"é{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[1,"{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"emoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"ab"],"fn":"PortHongguoV5Helios","ok":"q0lFzMOCFDNrh2yokIH20OcFyLHs+27wzzQ1be/pXm01"}
+{"args":[255,"éHello World"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,":a..b"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"hello world"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"./x/**/*.json"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"tab\tseparated"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[2,"src/a/b.ts"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"a😀b😀cab"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[1,"{name} has {count} itemsHello World"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"trailing."],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2,"😀"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"a"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"tab\tseparatedİstanbul"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[0,"ΣΊΣΥΦΟΣ  padded  "],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483647,"line1\nline2"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[255,"hello﻿bom"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2,"a:b:c"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[100,"tab\tseparated"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[0,"key_name-1"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,":"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[7,"hello world"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"hello"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"./x/**/*.jsonünïcödé"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"straße"],"fn":"PortHongguoV5Helios","ok":"3Dv3GE+e3LbsU2kQZmTbPkJmVofXrDSs8u+5xd9/3qA="}
+{"args":[2,"hello world"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"HELLOemoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2147483647,".leading"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[2,"é"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,"abc"],"fn":"PortHongguoV5Helios","ok":"qxJiWE1ZbTZYYoFt+assyYLrB2cez1kdGnNWDV2jmwPM"}
+{"args":[2147483647,"HELLO"],"fn":"PortHongguoV5Helios","ok":"y7OOpjReFqwh4a5Hi2a/WQr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[7,"abc"],"fn":"PortHongguoV5Helios","ok":"q9W2KKy8tsAGKNv6QOXYTBbP6413oU2S6VnHCiFu38PE"}
+{"args":[0,".leading"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[1,"ab"],"fn":"PortHongguoV5Helios","ok":"qxkz86ncq5mZGQBgyWhPw5vP6413oU2S6VnHCiFu38PE"}
+{"args":[0,"aa"],"fn":"PortHongguoV5Helios","ok":"qv8qXRCgIYfJmb1LUpg7/i6mXuqODiGvgZXX1/fF6Xeo"}
+{"args":[7,"ns:key.path"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"line1\nline2"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[255,"emoji 👍🏽 mix"],"fn":"PortHongguoV5Helios","ok":"9nFO3kNAbXNwpu5G+3nwmOE6INV2z3+wQCUf0OUaRfE="}
+{"args":[7,"a:b:c"],"fn":"PortHongguoV5Helios","ok":"hp/Aa7NF2DF7PrcFwRNR3EJmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,".leadinghello world"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[2,""],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[42,"line1\nline2"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[100,"a..b"],"fn":"PortHongguoV5Helios","ok":"Vgyd24/7yOz+spEdYdDJceE6INV2z3+wQCUf0OUaRfE="}
+{"args":[2,"﻿bom"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2,"emoji 👍🏽 mix./x/**/*.json"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2,":"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"a"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2,"{name} has {count} items"],"fn":"PortHongguoV5Helios","ok":"v3iYcyEmdd80AYvchEvam0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[0,"é"],"fn":"PortHongguoV5Helios","ok":"j5o4RxaX/YnxSSwdp/E1u0JmVofXrDSs8u+5xd9/3qA="}
+{"args":[2147483648,"é"],"fn":"PortHongguoV5Helios","ok":"PBM88p3i2DgoayYIbnw1KAr4byMSDKRmpFHd+wn4Hxs="}
+{"args":[42,"héllo wörld"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"👍🏽 thumbs"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"日本語"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"straße"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"ılık ırmak"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"👨‍👩‍👧 family"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"a b"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"a😀b"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"﻿bom"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"a²b x½ y①"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"aⅠb Ⅻ"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"a𐐀b 𝐀bc"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":[42,"कि ٣٤"],"fn":"PortHongguoV5Helios","ok":"q5pMJQHc3vRe9WlSYhWa5lmnuHiJLOS2wvge1+UOfWE="}
+{"args":["日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello World"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.{name} has {count} items"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ab  padded  "],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a:b:ca"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a:b:c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leading"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[":"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["src/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..ba.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.c日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparated"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.path.leading"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straße"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  "],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.straße"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀c﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..b"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["😀"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.line1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßea.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbul"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..b./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straße:"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparatedab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worldns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbul﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathkey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[""],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßeabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["日本語のテキストns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1ab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bomtrailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[":Hello World"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} items"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  HELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.cİstanbul"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello worlda"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worlda:b:c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["é"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..ba:b:c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀cabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  hello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLOhello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  straße"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ünïcödétab\tseparated"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straße  padded  "],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a:b:c﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..bkey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["helloab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..btrailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worlda"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["astraße"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLOstraße"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leadingHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.cHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello worlda..b"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣ:"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abchello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} itemsabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abca😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["helloİstanbul"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a:b:ca.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello worldhello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leadingtrailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.é"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀cHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbula.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbulabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbula😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["é:"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abcns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1trailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straße﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  trailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worldhello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbulİstanbul"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worldline1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.jsona.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..bns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leading﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀cünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1ünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßehello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abcünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbulΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLOab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b😀cns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1a😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["akey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello worldkey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2ünïcödé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.a"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leading:"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.jsonabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparatedns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLOa😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparated:"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[":a"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["étrailing."],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLOabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßeHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2ns:key.path"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bomkey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["src/a/b.ts.leading"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["éline1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixhello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a:b:c  padded  "],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bomhello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLO日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2a.b.c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a..bhello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straße./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bomline1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparatedHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßehello world"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbula"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[".leadingkey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":[":İstanbul"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["trailing.hello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["src/a/b.tshello"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["straßeab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["aé"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hellosrc/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathsrc/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLO  padded  "],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.patha:b:c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["HELLO./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ns:key.pathHELLO"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hellokey_name-1"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["key_name-1﻿bom"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["日本語のテキストabc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["tab\tseparatedline1\nline2"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  src/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["Hello Worldab"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  abc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["./x/**/*.jsona..b"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} itemsa😀b😀c"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["line1\nline2src/a/b.ts"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["﻿bom日本語のテキスト"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["{name} has {count} items.leading"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["héllo wörld"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["👍🏽 thumbs"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["日本語"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["ılık ırmak"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["👨‍👩‍👧 family"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a b"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a😀b"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a²b x½ y①"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["aⅠb Ⅻ"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["कि ٣٤"],"fn":"PortHongguoV5Proto","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bom","{name} has {count} items",100,"ns:key.pathkey_name-1","line1\nline2","","./x/**/*.json","tab\tseparated",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bom","a..b",2,"./x/**/*.json",".leading","😀","key_name-1","b","HELLO"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bom","absrc/a/b.ts",0,":","te","trailing.","hello world","日本語のテキスト{name} has {count} items","a..b"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bom","line1\nline2",7,"hello",".pat","a..b","{name} has {count} items","src/a/b.ts","HELLOns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["{name} has {count} items","a:b:c",1,"é","hello worlda:b:c","hello","a😀b😀c","{name} has {count} items","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a:b:c","key_name-1",2,"emoji 👍🏽 mix","  padded  ","trailing.","PAD","a😀b😀c",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2😀","ab",1,"PAD","emoji 👍🏽 mix","tab\tseparated  padded  ",":","Hello World","./x/**/*.jsonİstanbul"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a.b.ctab\tseparated","ns:key.path",2147483647,"trailing.","  padded  ","key_name-1","key_name-1","tab\tseparated","HELLO"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World",".leading",2,"Hello Worlda😀b😀c","😀","src/a/b.ts","src/a/b.ts","","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[":KE","﻿bom",100,"trailing..leading","ns:key.path","  padded  ","./x/**/*.json","a😀b😀c",":"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["cH","a..b",255,"tab\tseparatedtrailing.","hello world","HELLO","abcHello World","a😀b😀c",".leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leading.leading","key_name-1",100,"hello world  padded  ",":ns:key.path","ΣΊΣΥΦΟΣstraße","日本語のテキスト","hello worldtab\tseparated","hello world"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a.b.c","{name} has {count} items",255,"","helloa","straße","a..b","A","a"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["日本語のテキスト:","abc",7,"",".leading","emoji 👍🏽 mix","ünïcödé","tab\tseparated","HELLO"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leading","abc",100,"a.b.c","trailing.","a.b.c","a..b","abcstraße","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLOHello World","ns:key.path",255,"ünïcödéΣΊΣΥΦΟΣ","moji ","ab","emoji 👍🏽 mixHello World","tab\tseparatedhello world","emoji 👍🏽 mix"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["emoji 👍🏽 mix","ns:key.path",255,"./x/**/*.jsonstraße","ns:key.pathHELLO","straße","hello world","ünïcödé","日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} items",2147483647,"hello world",".leading","./x/**/*.jsonHELLO","a😀b😀ctrailing.","ΣΊΣΥΦΟΣab","emoji 👍🏽 mix"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["日本語のテキスト","tab\tseparated",42,"a","a😀b😀cé",":a:b:c","abc","HELLOkey_name-1","./x/**/*.json"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["straßeab","a:b:c",42,"hello world","trailing.","a:b:c","hello world","./x/**/*.json","a:b:c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀İstanbul","ab",7,"tab\tseparated","hello","hello","a.b.c","a😀b😀c","﻿bomtab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀straße","ΣΊΣΥΦΟΣ",42,"DI","hello","😀",".leading","key_name-1a","abc"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀c","a",0,"./x/**/*.json","HELLOtrailing.","abc","a","a😀b😀c","HELLOTRA"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2{name} has {count} items","src/a",255,"emoji 👍🏽 mix","HELLO","abc","Hello World","a..b","src/a/b.ts"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ünïcödé","src/a/b.ts",255,"a..b","a.b.c","ns:key.path","a:b:ca:b:c","a","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["tab\tseparated","Hello Worldkey_name-1",42,"İ","ns:key.path","ns:key.path","İstanbul","key_name-1","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["{name} has {count} items","trailing.",2,"a.b.c","EM","tab\tseparated","﻿bom","a.b.c","line1\nline2"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["  padded  ","abc",7,"Hello World",".leading","a:b:c","a..b","src/a/b.ts","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["m","😀",0,"﻿bom","","key_name-1","abc","ünïcödé","Hello World"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a:b:c","😀",7,":","trailing.key_name-1","İstanbul","hello",":",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["trailing.","straße",2,"İstanbulns:key.path","hello","a:b:c","😀","straße","a:b:c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["key_name-1","hello",100,"😀","./x/**/*.jsonemoji 👍🏽 mix","hello","😀","a.b.c","  padded  "],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀c","hello world",0,"emoji 👍🏽 mix","ünïcödé","Hello World","abc./x/**/*.json","a",".leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ns:key.path","key_name-1😀",100,"a.b.cHello World","{name} has {count} items","a.b.c","a..b","trailing.","a"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["  padded  ","",0,"Hello World","ΣΊΣΥΦΟΣ","ns:key.path日本語のテキスト","ΣΊΣΥΦΟΣ","trailing.","Hello World"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a..b","é",42,"{name} has {count} items","{name} has {count} items","é","a:b:c","😀","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","日本語のテキストns:key.path",7,"abc","a",":",":",":","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀","é",1,"a:b:c","hello","","a..ba","İstanbul","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["trailing.","é",1,"Hello World","HELLO","a:b:csrc/a/b.ts","日本語のテキスト","a😀b😀c","ΣΊΣΥΦΟΣİstanbul"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["straße","Hello World",255,"li","a.b.c","ns:key.path","trailing.","a:b:c","  padded  src/a/b.ts"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["abc","a..b",2,"./x/**/*.json","hellokey_name-1","N","straße","tab\tseparated","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLO","ΣΊΣΥΦΟΣ",7,"{name} has {count} items","{name} has {count} items","﻿bom","a😀b😀c","😀ns:key.path",":"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leadinghello","nïcödé",100,"./x/**/*.json  padded  ","src/a/b.ts","a..b","./x/**/*.json","  padded  ns:key.path","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿boma..b","./x/**/*.json",2147483647,"straße","  padded  ","İstanbul","line1\nline2","a😀b😀cline1\nline2","Hello World"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[":","abc",255,"a😀b😀c","tab\tseparated","ΣΊΣΥΦΟΣa:b:c","trailing.key_name-1","日本語のテキスト","{name} has {count} items"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} items",42,"hello world","{name} has {count} items","ünïcödé:","a:b:ca:b:c","line1\nline2","a..b.leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","ab",0,".leading","﻿bom","ΣΊΣΥΦΟΣab","é","ns:key.path",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello world","",1,"abc","﻿bom","trailing.a..b","hello","é","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World","a:b:cHello World",2147483647,"","ab","{name} has {count} items","src/a/b.ts","tab\tseparated","a..b"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a..b","  padded  ",7,"  padded  tab\tseparated","﻿bom",".leading","a","trailing.",":"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["trailing.ns:key.path","aabc",42,"é","tab\tseparated:","./x/**/*.json","{name} has {count} items","emoji 👍🏽 mix","key_name-1"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leading","  padded  ",0,"trailing.","n","key_name-1","日本語のテキスト","İstanbul","trailing..leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a","ab",42,"a","İstanbul","a😀b😀c","straße","tab\tseparated","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["tab\tseparated./x/**/*.json","key_name-1",2147483647,"hello","ns:key.pathkey_name-1","ünïcödé","abc","Hello World","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["tab\tseparated","abc./x/**/*.json",255,"c./x/**/*","a..b","a.leading","line1\nline2","a.b.c","abc"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ünïcödé","straße./x/**/*.json",100,"  padded  key_name-1","ns:key.path","absrc/a/b.ts","Hello World","😀","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a","hello world",42,"  padded  ","HELLO","ünïcödé","a","key_name-1é","{name} has {count} items"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ns:key.path","src/a/b.ts",255,"a:b:c","Hello World","d","😀","{name} has {count} items","a"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ab","{name} has {count} items",1,"Hello World","a","😀key_name-1","tab\tseparated","HELLOtrailing.","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLO","ns:key.path﻿bom",255,"","emoji 👍🏽 mix","straße","hello","abc","﻿boma😀b😀c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World","ΣΊΣΥΦΟΣ",2147483647,"a..b:","hello world","line1\nline2","a.b.c","ΣΊΣΥΦΟΣa..b","trailing.日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World./x/**/*.json","hello",42,"straße","a😀b😀cemoji 👍🏽 mix","Hello World","tab\tseparated","a:b:c","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ab","Σ",1,"straße","é",".leading","ΣΊΣΥΦΟΣ","abc","Hello World"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["key_name-1","a:b:c",2147483647,"キ","line1\nline2","日本語のテキスト","﻿bom","a.b.c","ab"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["./x/**/*.json","ns:key.path",2147483647,"a","İstanbul","emoji 👍🏽 mixab","a😀b😀c","  padded  ","😀İstanbul"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀","😀",0,".leadingemoji 👍🏽 mix","ünïcödé","😀","HELLO","tab\tseparated","日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["straßesrc/a/b.ts","ünïcödé",42,"ünïcödé./x/**/*.json","tab\tseparated",".leading","﻿bom","ünïcödé","a😀b😀c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["İstanbul","line1\nline2",2,"e","日本語のテキスト","{name} has {count} items","ab","straße","a😀b😀c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World","ΣΊΣΥΦΟΣ",100,"hello world","src/a/b.ts",".leading","straße","﻿bom","a😀b😀c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["日本語のテキスト","src/a/b.ts",7,"a:b:c","é","́","ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello world"," PADDED",255,"hello world","a..b  padded  ","ünïcödé","ns:key.path😀","Hello Worldstraße","a"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","a",42,"l","abc","  padded  ","😀","hello world","  padded  "],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","hello",255,"a.b.c","İstanbul","src/a/b.ts","ünïcödé","./x/**/*.json","trailing."],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀c","src/a/b.ts",42,"src/a/b.tsns:key.path","a😀b😀c","日本語のテキスト","﻿bom","  padded  ","  padded  "],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a  padded  ",".leadingHELLO",2147483647,"line1\nline2","key_name-1src/a/b.ts","é","ans:key.path",".leading","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["key_name-1","İstanbulhello",255,"{name} has {count} items","  padded  ","a:b:ca","{name} has {count} items","has {count} it",".leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["./x/**/*.jsonstraße","😀",0,"a:b:c","hello","abc","hello",".leading","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","tab\tseparated",100,"line1\nline2","﻿bom","HELLO","日本語のテキスト","{name} has {count} items",":"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀c","a..ba😀b😀c",2,"emoji 👍🏽 mix","  padded  ","﻿bom","HELLO","hello","B"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a:b:c",":",0,"line1\nline2","key_name-1","a😀b😀cns:key.path","Hello Worldkey_name-1","HELLO","a..bns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["./x/**/*.json",".",1,"﻿bom","a.b.c","HELLO","trailing.","src/a/b.ts","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀c","😀ΣΊΣΥΦΟΣ",2147483647,"日本語のテキスト","😀","emoji 👍🏽 mix.leading","ト","hello world","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀","line1\nline2",0,"HELLOHELLO","Hello World","","helloline1\nline2","LL",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","ab",0,"hello world","  padded  ","a.b.cΣΊΣΥΦΟΣ","","ab","ab"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["./x/**/*.json","a",2,"a😀b😀c","日本語のテキスト","a.b.c","emoji 👍🏽 mix","hello world","hello world"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["tab\tseparatedHello World","a..b",7,"trailing.","abc",":","trailing.","tab\tseparated",".leadinga.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","é",2,"hello","  padded  ","src/a/b.ts","ΣΊΣΥΦΟΣ","straße","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["-","a..b",0,"ab","key_name-1","a..b","./x/**/*.json","emoji 👍🏽 mix","ab"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello world","tab\tseparated",100,"éa:b:c","a..b","line1\nline2😀",":","  padded  ","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["İstanbul","hello",2,"key_name-1","hel","abc","HELLO","abc","hello"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["abc","src/a/b.ts",255,"a..b","İstanbul","ΣΊΣΥΦΟΣ","a","./x/**/*.json","key_name-1"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["tab\tseparated",":é",255,"é","src/a/b.tsa😀b😀c","a.b.c","  padded  ","İstanbul{name} has {count} items","emoji 👍🏽 mix"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello﻿bom",".leading",42,"日本語のテキスト  padded  ","./x/**/*.json","ünïcödé","hello","straße",".leadingé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a..bline1\nline2",":",1,"tab\tseparated","d","😀","a:b:c","trailing.İstanbul","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ab","hello worldHELLO",2,"ünïcödé","日本語のテキスト","ab","trailing.İstanbul","tab\tseparated","日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a","a..b",100,"hello worldHello World","ns:key.path","﻿bom",":","src/a/b.ts  padded  ","emoji 👍🏽 mix"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","Hello World",7,"İstanbul","日本語のテキスト","","a😀b😀cHello World","./x/**/*.json","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLOünïcödé","{name} has {count} items",2147483647,"  padded  ","emoji 👍🏽 mix","ΣΊΣΥΦΟΣ﻿bom","s","hello","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ns:key.path","ünïcödé",7,"./x/**/*.json","abc😀","{name} has {count} items.leading","a..ba😀b😀c","hello","  padded  "],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","a",1,"line1\nline2","a","ns:key.path","a:b:c","ns:key.path",":"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bomHello World","src/a/b.ts",255,"key_name-1","HELLO","trailing.","a  padded  ","key_name-1","﻿bom"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["line1\nline2","﻿bom",1,"日本語のテキスト  padded  ","  padded  Hello World",":","hello日本語のテキスト","bo","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["  padded  a.b.c","Hello World",0,"İstanbul","日本語のテキスト","trailing.","HELLO","日本語のテキスト","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ns:key.path😀","a",0,"é","./x/**/*.json","tab\tseparated","HELLO","﻿bom","trailing.ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["abc","﻿bomab",7,"  padded  ","é",".js","","İstanbul",":./x/**/*.json"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a","{name} has {count} items{name} has {count} items",1,"line1\nline2","abc","hello","  padded  ","line1\nline2straße","{name} has {count} items"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["  padded  ","日本語のテキスト",2,"ab","{name} has {count} items","😀","a..b","} has","﻿bomünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leading","tab\tseparated:",255,"a","in","Hello World","trailing.","line1\nline2","./x/**/*.json"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a:b:c","ns:key.path",1,"a..b","hello","straße","ab","hello","Hello World"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[".leading","﻿bom",0,":","😀","a.b.c","a..b","a😀b😀c","src/a/b.ts  padded  "],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLO","😀",100,"emoji 👍🏽 mix","straße",".leading","hello worldHELLO","./x/**/*.json","a😀b😀c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[":","hello",1,"é","","./x/**/*.json","é","line1\nline2","hello world"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["emoji 👍🏽 mix",".leading",2147483647,"﻿bom","😀","a..b","line1\nline2日本語のテキスト","tab\tseparated","a:b:c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["{name} has {count} items","om😀",42,"﻿bom😀","ünïcödéé","Hello World","src/a/b.ts","ünïcödé","hello world"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["key_name-1","é",2147483647,"é","a..b","﻿bomemoji 👍🏽 mix","a:b:c","ey_nam","Hello World.leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["日本語のテキストemoji 👍🏽 mix","hello world",7,"emoji 👍🏽 mix",":","HELLO","hello",":","./x/**/*.json"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello world",":hello world",42,"{name} has {count} items","line1\nline2é","a.b.c","key_name-1","😀a.b.c","emoji 👍🏽 mix"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["C","a😀b😀c",100,"abc:","./x/**/*.json","ΣΊΣΥΦΟΣabc","a..b",".leading","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a:b:c","line1\nline2tab\tseparated",7,"{name} has {count} items","key_name-1key_name-1","key_name-1","a..b","{name} has {count} items","﻿bom"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["abc","",7,"ünïcödé","src/a/b.ts","HELLO","abc","./x/**/*.json","Hello World日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","a..bns:key.path",42,".leading","😀","tab\tseparated","i","a..b","trailing."],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello Worldkey_name-1","{name} has {count} items{name} has {count} items",1,"﻿B","a😀b😀cİstanbul","﻿bom","﻿bom","﻿bom","src/a/b.ts"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ",100,"abc","İstanbul","İstanbulstraße","a😀b😀c","hello world","ns:key.path"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a..b","  padded  ",255,"a","Hello World","line1\nline2","﻿bom","trailing.","a.b.c"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["{name} has {count} itemsİstanbul","{name} has {count} items",42,"日本語のテキスト日本語のテキスト","ab","HELLO","key_name-1","","hello"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b😀cHELLO","line1\nline2",2147483647,"tab\tseparated","hello world","a","a","tab\tseparated","HELLO"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLO","a..b",1,":","ns:key.path","key_name-1","line1\nline2","ns:key.pathstraße","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":[":",".leadinga",1,"line1\nline2{name} has {count} items","﻿bom","﻿bom",".leading","a:b:chello world","ünïcödé"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["é","é",0,"ns:key.path","ünïcödé","﻿bom","trailing.key_name-1","ns:key.path","́"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["HELLO","line1\nline2",100,"İstanbul","İstanbul","ns:key.pathΣΊΣΥΦΟΣ","key_name-1","HELLO","日本語のテキスト"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["😀","hello world",1,"key_name-1","a.b.c","ünïcödé","  padded  ","日本語のテキスト.leading","./x/**/*.json.leading"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a","hello",2147483647,"日本語のテキスト","{name} has {count} items","{name} has {count} items","hello world","Hello Worlda.b.c","d"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["emoji 👍🏽 mixa","{name} has {count} items",255,"trailing.","a..b",".leading","a:b:c","ns:key.path","key_name-1tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b","src/a/b.ts",7,"日本語のテキスト日本語のテキスト","﻿bom",".leading","src/a/b.ts","a😀b😀c","a"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["abc","  padded  ",255,"a..b","ΣΊΣΥΦΟΣ","Hello World","a","ünïcödé",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["héllo wörld","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["👍🏽 thumbs","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["日本語","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["é","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["İstanbul","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["straße","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ılık ırmak","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["👨‍👩‍👧 family","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a b","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a😀b","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["﻿bom","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a²b x½ y①","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["aⅠb Ⅻ","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["a𐐀b 𝐀bc","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["कि ٣٤","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","héllo wörld",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","👍🏽 thumbs",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","日本語",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","é",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","İstanbul",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","straße",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","ılık ırmak",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","👨‍👩‍👧 family",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","a b",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","ΣΊΣΥΦΟΣ",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","a😀b",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","﻿bom",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","a²b x½ y①",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","aⅠb Ⅻ",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","a𐐀b 𝐀bc",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","कि ٣٤",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",0,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483648,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"héllo wörld","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"👍🏽 thumbs","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"日本語","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"é","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"İstanbul","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"straße","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"ılık ırmak","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"👨‍👩‍👧 family","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"a b","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"ΣΊΣΥΦΟΣ","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"a😀b","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"﻿bom","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"a²b x½ y①","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"aⅠb Ⅻ","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"a𐐀b 𝐀bc","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"कि ٣٤","a:b:c","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","héllo wörld","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","👍🏽 thumbs","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","日本語","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","é","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","İstanbul","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","straße","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","ılık ırmak","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","👨‍👩‍👧 family","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a b","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","ΣΊΣΥΦΟΣ","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a😀b","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","﻿bom","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a²b x½ y①","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","aⅠb Ⅻ","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a𐐀b 𝐀bc","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","कि ٣٤","éabc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","héllo wörld","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","👍🏽 thumbs","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","日本語","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","é","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","İstanbul","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","straße","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","ılık ırmak","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","👨‍👩‍👧 family","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","a b","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","ΣΊΣΥΦΟΣ","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","a😀b","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","﻿bom","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","a²b x½ y①","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","aⅠb Ⅻ","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","a𐐀b 𝐀bc","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","कि ٣٤","ab","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","héllo wörld","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","👍🏽 thumbs","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","日本語","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","é","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","İstanbul","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","straße","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ılık ırmak","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","👨‍👩‍👧 family","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","a b","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ΣΊΣΥΦΟΣ","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","a😀b","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","﻿bom","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","a²b x½ y①","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","aⅠb Ⅻ","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","a𐐀b 𝐀bc","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","कि ٣٤","a😀b😀c","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","héllo wörld","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","👍🏽 thumbs","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","日本語","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","é","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","İstanbul","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","straße","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","ılık ırmak","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","👨‍👩‍👧 family","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a b","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","ΣΊΣΥΦΟΣ","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","﻿bom","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a²b x½ y①","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","aⅠb Ⅻ","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a𐐀b 𝐀bc","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","कि ٣٤","tab\tseparated"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","héllo wörld"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","👍🏽 thumbs"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","日本語"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c",""],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","é"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","İstanbul"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","straße"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","ılık ırmak"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","👨‍👩‍👧 family"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","a b"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","a😀b"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","﻿bom"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","a²b x½ y①"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","aⅠb Ⅻ"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","a𐐀b 𝐀bc"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["hello","{name} has {count} itemsünïcödé",2147483647,"{name} has {count} items","a:b:c","éabc","ab","a😀b😀c","कि ٣٤"],"fn":"PortHongguoV5Medusa","ok":""}
+{"args":["Hello World","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ab","a😀b😀cHello World","",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","日本語のテキスト","本語のテキ",false,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["B","abc","straße",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["{name} has {count} items","emoji 👍🏽 mix","ms",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a..b","a.b.c","",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a.b.c","straße","abca.b.c",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","a😀b😀ca..b","ab",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","Hello World","ΣΊΣΥΦΟΣ",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abtrailing.","ΊΣΥΦ","ΣΊΣΥΦΟΣ",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["AB","ab","日本語のテキスト",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straße","a:b:c",":",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["語","日本語のテキスト","abc",false,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["","trailing.","a😀b😀c日本語のテキスト",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello","","日本語のテキスト",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bomabc","key_name-1","abc",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","ünïcödé","日本語のテキスト",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","{name} has {count} items","H",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","B😀CNS","a😀b😀cns:key.path",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ünïcödé",".leading",".leading",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straße","ünïcödé","﻿bom",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ab","ing",".leading",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[":","hello world","hello",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Wor","Hello World","abc",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello worldsrc/a/b.ts","{name} has {count} items","ünïcödé",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","Hello World","ab",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","HELLO","tab\tseparated",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["{name} has {count} items","ns:key.pathabc","Hello World:",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","emoji 👍🏽 mix","key_name-1a😀b😀c",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["e","é","ΣΊΣΥΦΟΣ",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","日本語のテキスト","abc",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","a:b:c","hello",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ😀","./x/**/*.json","",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","./x/**/*.json","hello world",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b😀c日本語のテキスト","a😀b😀ca.b.c","a.b.c",false,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","é","",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["{name} has {count} items","Hello World","orl",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["o","hello","hello",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leading","NAM","key_name-1",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a.b.c","",":ΣΊΣΥΦΟΣ",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a..b","{name} has {count} items./x/**/*.json","src/a/b.ts",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["d","Hello World","  padded  ",false,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["","😀","straße",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.json","ünïcödé","﻿boma..b",true,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","./x/**/*.json","key_name-1",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ünïcödé","日本語のテキスト","😀",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["{name} has {count} items","a😀b😀cns:key.path","abc",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a..b","trailing.","😀",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","日本語のテキスト","İstanbul﻿bom",true,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abca😀b😀c",":Hello World","ns:key.path",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","a","line1\nline2",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","😀","b:",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leadingünïcödé","hello world","hello world",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","key_name-1","./x/**/*.json",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1","日本語のテキストa.b.c","İstanbul",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["é","  padded  日本語のテキスト","é",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","./x/**/*.json","X/*",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","railing","trailing.",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello world","😀","a😀b😀c",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["line1\nline2","{name} has {count} items","./x/**/*.json",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello world",":","ΣΊΣΥΦΟΣ",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abcé","hello","日本語のテキスト",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1","a.b.c","hello world",false,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","İstanbul","İstanbul",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straßens:key.path","hello world","./x/**/*.json",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İSTANBU","a..bHELLO","İstanbul",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","  padded  ","straße",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["tab\tseparated","a..b","ünïcödé",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["C","a😀b😀c","emoji 👍🏽 mix",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello","HELLO","emoji 👍🏽 mix",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello",".leading","﻿bom",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["{name} has {count} items","a{name} has {count} items","{name} has {count} items",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","日本語のテキスト","a:b:cΣΊΣΥΦΟΣ",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ",":","straße",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","key_name-1","nbul",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello:","a",".leading",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.jsona..b",".leading","İstanbul",false,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["T","src/a/b.ts","",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["aß","{name} has {count} items","straße",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World",".leadinghello","a",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","  padded  ","abc",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.json","  padded  ","trailing.",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["😀","  padded  ","a😀b😀c",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","ns:key.path","ab",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["line1\nline2","tab\tseparated","\nlin",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","a..b","a..b",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["nbu","İstanbul","trailing.",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","hello","😀abc",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["emoji 👍🏽 mix","ns:key.pathab","./x/**/*.json﻿bom",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","ted","tab\tseparated",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leadingİstanbul","İstanbul","bul",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.json","İstanbul","hello world",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ünïcödé","straße","emoji 👍🏽 mix",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straße","İstanbul","日本語のテキスト",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.pathtab\tseparated","tr","straßeé",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[":","a😀b😀c","{name} has {count} items",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1","a..b","İstanbul",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abcHELLO","ns:key.path","y.pat",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["HELLO","./x/**/*.json","  padded  ",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","abckey_name-1","abckey_",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","emoji 👍🏽 mix","Hello World",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","ΣΊΣΥΦΟΣ","line1\nline2",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","  padded  ","a.b.c",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΥΦ","a","ΣΊΣΥΦΟΣ",true,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["emoji 👍🏽 mix","😀","😀",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["src/a/b.ts","./x/**/*.json","key_name-1:",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ab",":","trailing.",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b😀c","日本語のテキスト./x/**/*.json","😀",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a.b.c","abc","é",false,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["emoji 👍🏽 mix"," m","straße",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["tab\tseparatedns:key.path","{name} has {count} items","src/a/b.ts",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["LL","trailing.","HELLO",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","ding","a.leading",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","a.b.c","﻿bom",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","trailing.","hello worldHello World",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","ab","HELLO",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","a.b.c","./x/**/*.json",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:cstraße","  padded  ",".leading",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","hello world","l",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["tab\tseparated","İstanbul","src/a/b.tskey_name-1",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello","src/a/b.ts","İstanbul",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","Hello World","a:b:c",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ab","ünïcödé","ns:key.pathΣΊΣΥΦΟΣ",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul",":",":",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","straße","abc",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ab","a.b.c","Hello World",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["emoji 👍🏽 mix","./x/**/*.json","😀",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[":straße","tab\tseparated","PARAT",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ünïcödé","bc","abc",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","😀","日本語のテキスト",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["trailing.","abc","tab\tseparatedΣΊΣΥΦΟΣ",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["emoji 👍🏽 mix","a😀b😀c","a",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b😀c","c","a:b:c",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","l","hello world",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["line1\nline2","😀","😀",true,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.json","a😀b😀c","src/a/b.ts./x/**/*.json",false,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["b\t","ΣΊΣΥΦΟΣ","tab\tseparated",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","abc","emoji 👍🏽 mix",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["語のテキスト","  padded  ","日本語のテキスト",false,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["name-","😀","key_name-1",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","src/a/b.ts","a:b:c日本語のテキスト",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ünïcödé","cödé","日本語のテキスト",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","tab\tseparated","日本語のテキスト",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","hello world  padded  ",".leading",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["aba😀b😀c","  padded  ","trailing.a.b.c",true,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path{name} has {count} items","key_name-1","ns:key.path",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["tab\tseparateda..b","hello",".leading",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","hello","trailing.",false,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hellosrc/a/b.ts","ns:key.path","key_name-1",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","straße","TRASS",false,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","","😀",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_na","key_name-1",":",false,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["é","日本語のテキスト","hello worldHELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","ΣΊΣΥΦΟΣ","ns:key.path",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["tab\tseparated","a.b.c","straße",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ","./x/**/*.json","key_name-1",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","emoji 👍🏽 mixline1\nline2","a..b",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[":","abc","HELLO",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hellosrc/a/b.ts",":",":",false,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","ünïcödé","src/a/b.tsline1\nline2",false,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[":","a😀b😀c",":",true,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leading","﻿bom","  padded  ",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["i",".leading",".leading",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello world","Hello World","{name} has {count} items",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","ns:key.path","y.pat",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","key_name-1","a",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a..b","./x/**/*.jsonhello world","emoji 👍🏽 mix",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leading","tab\tseparateda","a",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a:b:c","😀","😀",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["","./x/**/*.json","tab\tseparated",true,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","ΣΊΣΥΦΟΣa😀b😀c","line1\nline2",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["O","a:b:c","hello",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello","tab\tseparated","trailing.",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","{name} has {count} items","ab",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["😀","😀","ns:key.path",false,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1ünïcödé","a:b:c",":c",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straße",".leading","{name} has {count} itemsHello World",false,7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["é","  padded  ","a.b.c",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a..b","","trailing.",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","c","日本語のテキスト{name} has {count} items",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b😀c","é","trailing.",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語のテキスト","日本語のテキスト","ΣΊΣΥΦΟΣ",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b😀cé","ΦΟ","src/a/b.tsΣΊΣΥΦΟΣ",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","HELLOstraße","straße",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊ","line1\nline2","ΣΊΣΥΦΟΣ",false,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["  padded  ","Σ","ΣΊΣΥΦΟΣ",true,-2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","ΣΊΣΥΦΟΣ","日本語のテキスト",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","abcΣΊΣΥΦΟΣ","{name} has {count} items",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","src/a/b.ts","trailing.",true,42],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["é","a😀b😀c.leading","́",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a","helloHello World","emoji 👍🏽 mix",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["key_name-1","key_name-1","trailing.",true,255],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["./x/**/*.json","a.b.c","hello",false,-100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","trailing.","src/a/b.ts",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["😀","ns:key.path","line1\nline2line1\nline2",true,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["","key_name-1","ΣΊΣΥΦΟΣ",false,1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":[".leading  padded  ","日本語のテキスト","abc",false,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["hello","a","src/a/b.ts",false,100],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["abc","_name-1","key_name-1",false,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ns:key.path","./x/**/*.json","key_name-1",true,2],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["héllo wörld","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["👍🏽 thumbs","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["日本語","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["é","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["İstanbul","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["straße","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ılık ırmak","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["👨‍👩‍👧 family","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a b","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["ΣΊΣΥΦΟΣ","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a😀b","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["﻿bom","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a²b x½ y①","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["aⅠb Ⅻ","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["a𐐀b 𝐀bc","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["कि ٣٤","lo","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","héllo wörld","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","👍🏽 thumbs","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","日本語","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","é","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","İstanbul","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","straße","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","ılık ırmak","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","👨‍👩‍👧 family","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","a b","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","ΣΊΣΥΦΟΣ","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","a😀b","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","﻿bom","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","a²b x½ y①","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","aⅠb Ⅻ","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","a𐐀b 𝐀bc","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","कि ٣٤","HELLO",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","héllo wörld",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","👍🏽 thumbs",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","日本語",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","é",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","İstanbul",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","straße",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","ılık ırmak",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","👨‍👩‍👧 family",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","a b",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","ΣΊΣΥΦΟΣ",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","a😀b",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","﻿bom",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","a²b x½ y①",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","aⅠb Ⅻ",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","a𐐀b 𝐀bc",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","कि ٣٤",true,2147483647],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,-7],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,-1],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,0],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,2147483648],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,-2147483649],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,9007199254740993],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,9223372036854775807],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}
+{"args":["Hello World","lo","HELLO",true,-9223372036854775808],"error":"V5 签名参数无效","fn":"PortHongguoV5Sign"}

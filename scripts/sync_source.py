@@ -31,6 +31,9 @@ EXCLUDED_NAMES = {
     '.DS_Store', 'Thumbs.db', 'local.properties', 'key.properties',
     '.packages', 'GeneratedPluginRegistrant.java', 'Generated.xcconfig',
     'flutter_export_environment.sh', 'GeneratedPluginRegistrant.h', 'GeneratedPluginRegistrant.m',
+    # 本仓 app_config.json 是遗留样例（build 停在旧值）；线上 live 配置由
+    # guoapp 仓库独立维护，同步会把它覆盖回旧版导致更新弹窗失效，故排除。
+    'app_config.json',
 }
 EXCLUDED_PATTERNS = (
     '.flutter-plugins*', '*.iml', '*.log', '*.pyc', '*.pyo', '*.class',

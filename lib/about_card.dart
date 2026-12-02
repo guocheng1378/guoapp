@@ -8,6 +8,7 @@ import 'glass.dart';
 import 'app_icons.dart';
 import 'folme.dart';
 import 'remote_notice.dart';
+import 'motion_tokens.dart';
 
 /// 手机端「关于」轻量浮卡：屏幕居中的小玻璃信息面——无 barrier 压暗、
 /// 点空白处关闭（与排序筛选浮卡同族，替代居中大玻璃 AboutDialog）。
@@ -50,11 +51,11 @@ Future<void> showAboutCard({
     barrierDismissible: true,
     barrierLabel: '关于$appName',
     barrierColor: Colors.transparent,
-    transitionDuration: const Duration(milliseconds: 170),
+    transitionDuration: MotionDurations.dialog,
     transitionBuilder: (context, animation, secondaryAnimation, child) {
       final curved = CurvedAnimation(
         parent: animation,
-        curve: Curves.easeOutCubic,
+        curve: MotionCurves.standard,
       );
       return FadeTransition(
         opacity: curved,

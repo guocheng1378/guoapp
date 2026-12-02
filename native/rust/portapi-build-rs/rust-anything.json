@@ -1,0 +1,166 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/b1825a3c-973c-4252-af15-78010d277bb3/zhenguojian-private/native",
+  "unit": "core/app_build.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-build-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortNativeSourceAvailable",
+      "file": "core/portapi_build.go",
+      "line": 11,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeSourceAvailable(source string) bool"
+    },
+    {
+      "name": "PortNativeDramaAvailable",
+      "file": "core/portapi_build.go",
+      "line": 16,
+      "params": [
+        {
+          "name": "dramaID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "dramaSource",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeDramaAvailable(dramaID, dramaSource string) bool"
+    },
+    {
+      "name": "PortNativeChapterAvailable",
+      "file": "core/portapi_build.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "dramaID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "dramaSource",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "chapterID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "chapterSource",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeChapterAvailable(dramaID, dramaSource, chapterID, chapterSource string) bool"
+    },
+    {
+      "name": "PortNativeAuthorizeInput",
+      "file": "core/portapi_build.go",
+      "line": 28,
+      "params": [
+        {
+          "name": "action",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "board",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "dramaID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "dramaSource",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "chapterID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "chapterSource",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeAuthorizeInput(action, board, source, dramaID, dramaSource, chapterID, chapterSource string) string"
+    }
+  ]
+}

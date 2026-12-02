@@ -1,0 +1,208 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_hongguo.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-hongguo-rs",
+  "exports": [
+    {
+      "name": "PortHongguoWebMediaUserAgent",
+      "file": "core/portapi_hongguo.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoWebMediaUserAgent(address string) string"
+    },
+    {
+      "name": "PortHongguoPublicVideoPath",
+      "file": "core/portapi_hongguo.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "videoID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoPublicVideoPath(videoID string) string"
+    },
+    {
+      "name": "PortParseHongguoProtectedPlayInfo",
+      "file": "core/portapi_hongguo.go",
+      "line": 31,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PortParseHongguoProtectedPlayInfo(body string) (string, error)"
+    },
+    {
+      "name": "PortHongguoSEOAvailable",
+      "file": "core/portapi_hongguo.go",
+      "line": 44,
+      "params": [
+        {
+          "name": "seoJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortHongguoSEOAvailable(seoJSON string) bool"
+    },
+    {
+      "name": "PortHongguoDramaFromAny",
+      "file": "core/portapi_hongguo.go",
+      "line": 54,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nowJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoDramaFromAny(vJSON, category, nowJSON string) string"
+    },
+    {
+      "name": "PortNestedMap",
+      "file": "core/portapi_hongguo.go",
+      "line": 117,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "keysJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNestedMap(vJSON, keysJSON string) string"
+    },
+    {
+      "name": "PortRouterLoaderMap",
+      "file": "core/portapi_hongguo.go",
+      "line": 129,
+      "params": [
+        {
+          "name": "dataJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "namesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRouterLoaderMap(dataJSON, namesJSON string) string"
+    },
+    {
+      "name": "PortAnyList",
+      "file": "core/portapi_hongguo.go",
+      "line": 141,
+      "params": [
+        {
+          "name": "vJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortAnyList(vJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

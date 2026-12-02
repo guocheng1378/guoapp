@@ -8,22 +8,26 @@ import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'admin_pin_dialog.dart';
 import 'core_bridge.dart';
 import 'activation/activation_flow.dart';
 import 'activation/license.dart';
-import 'glass.dart';
-import 'glass_preferences.dart';
-import 'app_theme.dart';
+import 'usage_stats.dart';
 import 'app_layout.dart';
 import 'background_downloads.dart';
+import 'floating_card.dart';
+import 'glass.dart';
+import 'js_module_screen.dart';
 import 'local_store.dart';
 import 'profiles_screen.dart';
 import 'remote_widgets.dart';
-import 'sources_screen.dart';
 import 'widgets.dart';
 import 'resource_settings_screen.dart';
 import 'lan_screen.dart';
 import 'app_icons.dart';
+import 'bug_report.dart';
+import 'cloud_backup_screen.dart';
+import 'personalization_screen.dart';
 
 String storageSize(int bytes) {
   if (bytes < 0) return '暂不可用';
@@ -83,9 +87,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   /// 用户管理入口：未激活设备先弹激活页，激活成功（或本已激活）才放行。
   Future<void> _openUserManagement() async {
-    final activated =
-        await activationActive() || await showActivationPage(context);
-    if (!mounted || !activated) return;
+    if (!await activationActive()) {
+      if (!mounted) return;
+      final ok = await showActivationPage(context);
+      if (!mounted || !ok) return;
+    }
+    if (!mounted) return;
     Navigator.push(
       context,
       MaterialPageRoute<void>(
@@ -101,63 +108,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (record.isPermanent) return '永久授权';
     final remaining = record.remainingDays(DateTime.now());
     return '剩余 $remaining 天 · 到期后续费';
-  }
-
-  Future<void> _chooseTheme() async {
-    if (AppLayout.isTelevision(context)) {
-      final selected = await showDialog<String>(
-        context: context,
-        builder: (_) => TelevisionActionDialog(
-          title: '外观主题',
-          options: [
-            for (final mode in ['light', 'dark', 'system'])
-              TelevisionAction(
-                value: mode,
-                label: AppTheme.label(mode),
-                description: mode == 'system' ? '随设备的深色模式自动切换' : null,
-                icon: AppIcon(AppIcons.brightness),
-              ),
-          ],
-        ),
-      );
-      if (selected != null && mounted) {
-        await saveUserChange(
-          context,
-          () => widget.store.setThemeMode(selected),
-        );
-      }
-      return;
-    }
-    final selected = await showDialog<String>(
-      context: context,
-      builder: (context) => GlassDialogShell(
-        child: SimpleDialog(
-          title: const Text('外观主题'),
-          children: [
-            RadioGroup<String>(
-              groupValue: widget.store.themeMode,
-              onChanged: (value) => Navigator.pop(context, value),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  for (final mode in ['light', 'dark', 'system'])
-                    RadioListTile<String>(
-                      value: mode,
-                      title: Text(AppTheme.label(mode)),
-                      subtitle: mode == 'system'
-                          ? const Text('随设备的深色模式自动切换')
-                          : null,
-                    ),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-    if (selected != null && mounted) {
-      await saveUserChange(context, () => widget.store.setThemeMode(selected));
-    }
   }
 
   Future<void> _backup(bool restore) async {
@@ -182,7 +132,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         );
         if (file == null || !mounted) return;
         final size = await file.length();
-        if (size == null || size > 8 * 1024 * 1024) {
+        if (size == null || size > 64 * 1024 * 1024) {
           throw const FormatException('备份文件过大或无法读取');
         }
         final content = utf8.decode(await file.readAsBytes());
@@ -210,33 +160,35 @@ class _SettingsScreenState extends State<SettingsScreen> {
               'restore';
         } else {
           accepted =
-              await showDialog<bool>(
+              await showFloatingDialog<bool>(
                 context: context,
-                builder: (context) => GlassDialogShell(
-                  child: AlertDialog(
-                    title: const Text('恢复备份？'),
-                    content: Text(summary),
-                    actions: [
-                      TextButton(
-                        onPressed: () => Navigator.pop(context, false),
-                        child: const Text('取消'),
-                      ),
-                      FilledButton(
-                        onPressed: () => Navigator.pop(context, true),
-                        child: const Text('恢复'),
-                      ),
-                    ],
+                barrierLabel: '恢复备份',
+                title: const Text('恢复备份？'),
+                content: Text(summary),
+                actions: [
+                  TextButton(
+                    onPressed: () => Navigator.pop(context, false),
+                    child: const Text('取消'),
                   ),
-                ),
+                  FilledButton(
+                    onPressed: () => Navigator.pop(context, true),
+                    child: const Text('恢复'),
+                  ),
+                ],
               ) ??
               false;
         }
         if (!accepted || !mounted) return;
-        await widget.store.importBackup(content);
+        final pin = await showAdminPinDialog(
+          context,
+          message: '恢复备份会替换本机全部用户、追剧与设置，请输入管理员密码。',
+        );
+        if (pin == null || !mounted) return;
+        await widget.store.importBackup(content, pin: pin);
         if (mounted) Navigator.of(context).popUntil((route) => route.isFirst);
       }
     } catch (error) {
-      if (mounted) setState(() => _message = error.toString());
+      if (mounted) setState(() => _message = friendlyError(error));
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -249,7 +201,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       }
       await widget.store.setAutoExport(!widget.store.autoExport);
     } catch (error) {
-      if (mounted) setState(() => _message = error.toString());
+      if (mounted) setState(() => _message = friendlyError(error));
     }
   }
 
@@ -258,8 +210,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
     () => widget.store.setExportPosters(!widget.store.exportPosters),
   );
 
+  // 设置页分组标题（用户 2026-11-28 要求归归类）：账号与激活 / 备份与同步 /
+  // 外观与显示 / 播放 / 站源与下载 / 关于与反馈；电视端条目顺序同口径。
+  Widget _sectionHeader(String title) => Padding(
+    padding: const EdgeInsets.fromLTRB(16, 24, 16, 4),
+    child: Text(
+      title,
+      style: Theme.of(context).textTheme.titleSmall?.copyWith(
+        color: Theme.of(context).colorScheme.primary,
+      ),
+    ),
+  );
+
   List<({String id, Widget icon, String title, String subtitle, VoidCallback? onPressed})>
   _televisionEntries() => [
+    (
+      id: 'personalization',
+      icon: AppIcon(AppIcons.tune),
+      title: '个性化',
+      subtitle: '看剧习惯、播放器手势、分源定制与外观',
+      onPressed: () => Navigator.push(
+        context,
+        MaterialPageRoute<void>(
+          builder: (_) => PersonalizationScreen(store: widget.store),
+        ),
+      ),
+    ),
     (
       id: 'activation',
       icon: AppIcon(AppIcons.checkCircle),
@@ -268,53 +244,64 @@ class _SettingsScreenState extends State<SettingsScreen> {
       onPressed: _openActivation,
     ),
     (
+      id: 'profiles',
+      icon: AppIcon(AppIcons.people),
+      title: '用户管理',
+      subtitle: '当前：${widget.store.profile.name}',
+      onPressed: _openUserManagement,
+    ),
+    (
       id: 'lan',
       icon: AppIcon(AppIcons.devices),
       title: '设备互联',
       subtitle: '局域网自动同步追剧与推送播放',
       onPressed: () => openLanSync(context),
     ),
-    if (widget.repository.supportsSourceManagement)
-      (
-        id: 'sources',
-        icon: AppIcon(AppIcons.dns),
-        title: '站源管理',
-        subtitle: '独立更新、连接与播放检测',
-        onPressed: () => Navigator.push(
-          context,
-          MaterialPageRoute<void>(
-            builder: (_) => SourcesScreen(
-              repository: widget.repository,
-              store: widget.store,
-            ),
+    (
+      id: 'cloud-backup',
+      icon: AppIcon(AppIcons.cloud),
+      title: '云备份',
+      subtitle: 'WebDAV 网盘备份，可自动恢复追剧记录',
+      onPressed: () => Navigator.push(
+        context,
+        MaterialPageRoute<void>(
+          builder: (_) => CloudBackupScreen(
+            repository: widget.repository,
+            store: widget.store,
           ),
         ),
       ),
-    (
-      id: 'theme',
-      icon: AppIcon(AppIcons.palette),
-      title: '外观主题',
-      subtitle: AppTheme.label(widget.store.themeMode),
-      onPressed: _chooseTheme,
     ),
+    if (widget.store.profile.admin) ...[
+      (
+        id: 'backup',
+        icon: AppIcon(AppIcons.backup),
+        title: '导出配置备份',
+        subtitle: '包含本地用户、追剧、历史和设置，不含视频文件',
+        onPressed: _busy ? null : () => _backup(false),
+      ),
+      (
+        id: 'restore',
+        icon: AppIcon(AppIcons.restore),
+        title: '恢复配置备份',
+        subtitle: '从备份文件恢复用户与设置',
+        onPressed: _busy ? null : () => _backup(true),
+      ),
+    ],
     (
-      id: 'glass-effect',
-      icon: AppIcon(AppIcons.blur),
-      title: '玻璃效果',
-      subtitle: GlassPreferences.enabled.value
-          ? '已开启：瓷面浮层质感'
-          : '已关闭：不透明浮层（低端设备更流畅）',
-      onPressed: () {
-        unawaited(GlassPreferences.setEnabled(!GlassPreferences.enabled.value));
-        setState(() {});
-      },
-    ),
-    (
-      id: 'profiles',
-      icon: AppIcon(AppIcons.people),
-      title: '用户管理',
-      subtitle: '当前：${widget.store.profile.name}',
-      onPressed: _openUserManagement,
+      id: 'js-modules',
+      icon: AppIcon(AppIcons.tune),
+      title: '站源模块',
+      subtitle: '内置站源的更新与检测、自定义直播源、模块安装都在这里',
+      onPressed: () => Navigator.push(
+        context,
+        MaterialPageRoute<void>(
+          builder: (_) => JsModuleScreen(
+            repository: widget.repository,
+            store: widget.store,
+          ),
+        ),
+      ),
     ),
     if (widget.store.canDownload)
       (
@@ -379,21 +366,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
             : '已关闭 · 只写海报 URL',
         onPressed: _busy ? null : _toggleExportPosters,
       ),
-      (
-        id: 'backup',
-        icon: AppIcon(AppIcons.backup),
-        title: '导出配置备份',
-        subtitle: '包含本地用户、追剧、历史和设置，不含视频文件',
-        onPressed: _busy ? null : () => _backup(false),
-      ),
-      (
-        id: 'restore',
-        icon: AppIcon(AppIcons.restore),
-        title: '恢复配置备份',
-        subtitle: '从备份文件恢复用户与设置',
-        onPressed: _busy ? null : () => _backup(true),
-      ),
     ],
+    (
+      id: 'bug-report',
+      icon: AppIcon(AppIcons.edit),
+      title: '反馈 Bug',
+      subtitle: '前往网页反馈区或复制给开发者',
+      onPressed: () => showBugReportCard(context),
+    ),
   ];
 
   @override
@@ -414,7 +394,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     return RemoteList(
                       key: _listKey,
                       itemKeys: [for (final entry in entries) entry.id],
-                      itemExtent: RemoteListTile.extent,
+                      itemExtent: RemoteListTile.extentFor(context),
                       padding: const EdgeInsets.fromLTRB(12, 8, 12, 24),
                       autofocus: true,
                       itemBuilder: (_, index, node, onFocus) => RemoteListTile(
@@ -431,6 +411,22 @@ class _SettingsScreenState extends State<SettingsScreen> {
               : ListView(
             padding: const EdgeInsets.all(16),
             children: [
+              _sectionHeader('个性化'),
+              ListTile(
+                key: const ValueKey('personalization-setting'),
+                leading: const AppIcon(AppIcons.tune),
+                title: const Text('个性化'),
+                subtitle: const Text('看剧习惯、播放器手势、分源定制与外观'),
+                trailing: AppIcon(AppIcons.chevronRight),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                    builder: (_) =>
+                        PersonalizationScreen(store: widget.store),
+                  ),
+                ),
+              ),
+              _sectionHeader('账号与激活'),
               ListTile(
                 key: const ValueKey('activation-setting'),
                 leading: AppIcon(AppIcons.checkCircle),
@@ -440,6 +436,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 onTap: _openActivation,
               ),
               ListTile(
+                leading: AppIcon(AppIcons.people),
+                title: const Text('用户管理'),
+                subtitle: Text('当前：${widget.store.profile.name}'),
+                onTap: _openUserManagement,
+              ),
+              _sectionHeader('备份与同步'),
+              ListTile(
                 key: const ValueKey('lan-settings'),
                 leading: AppIcon(AppIcons.devices),
                 title: const Text('设备互联'),
@@ -447,51 +450,73 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 trailing: AppIcon(AppIcons.chevronRight),
                 onTap: () => openLanSync(context),
               ),
-              if (widget.repository.supportsSourceManagement)
-                ListTile(
-                  leading: AppIcon(AppIcons.dns),
-                  title: const Text('站源管理'),
-                  subtitle: const Text('独立更新、连接与播放检测'),
-                  trailing: AppIcon(AppIcons.chevronRight),
-                  onTap: () => Navigator.push(
-                    context,
-                    MaterialPageRoute<void>(
-                      builder: (_) => SourcesScreen(
-                        repository: widget.repository,
-                        store: widget.store,
-                      ),
+              ListTile(
+                key: const ValueKey('cloud-backup-setting'),
+                leading: AppIcon(AppIcons.cloud),
+                title: const Text('WebDAV 云备份'),
+                subtitle: const Text('备份到自己的网盘，可自动恢复追剧记录'),
+                trailing: AppIcon(AppIcons.chevronRight),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                    builder: (_) => CloudBackupScreen(
+                      repository: widget.repository,
+                      store: widget.store,
                     ),
                   ),
                 ),
-              ListTile(
-                key: const ValueKey('theme-setting'),
-                leading: AppIcon(AppIcons.palette),
-                title: const Text('外观主题'),
-                subtitle: Text(AppTheme.label(widget.store.themeMode)),
-                trailing: AppIcon(AppIcons.chevronRight),
-                onTap: _chooseTheme,
               ),
-              ValueListenableBuilder<bool>(
-                valueListenable: GlassPreferences.enabled,
-                builder: (context, glass, _) => SwitchListTile(
-                  key: const ValueKey('glass-setting'),
-                  value: glass,
-                  title: const Text('玻璃效果'),
-                  // 副标题反映当前开关状态（与电视端 _televisionEntries 同口径）：
-                  // 静态文案曾让用户无法从设置页判断雾面为何消失。
-                  subtitle: Text(
-                    glass ? '已开启：瓷面浮层质感' : '已关闭：不透明浮层（低端设备更流畅）',
+              if (widget.store.profile.admin) ...[
+                ListTile(
+                  leading: AppIcon(AppIcons.backup),
+                  title: const Text('导出配置备份'),
+                  subtitle: const Text('包含本地用户、追剧、历史和设置，不含视频文件'),
+                  onTap: _busy ? null : () => _backup(false),
+                ),
+                ListTile(
+                  leading: AppIcon(AppIcons.restore),
+                  title: const Text('恢复配置备份'),
+                  onTap: _busy ? null : () => _backup(true),
+                ),
+              ],
+              // 外观与播放显示项已迁入「个性化」页（PersonalizationScreen）。
+              _sectionHeader('站源与下载'),
+              ListTile(
+                key: const ValueKey('js-modules-setting'),
+                leading: const AppIcon(AppIcons.tune),
+                title: const Text('站源模块'),
+                subtitle: const Text('在线仓库、zip 或地址安装模块；内置源开关与检测也在里面'),
+                trailing: AppIcon(AppIcons.chevronRight),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                    builder: (_) => JsModuleScreen(
+                      repository: widget.repository,
+                      store: widget.store,
+                    ),
                   ),
-                  onChanged: (value) =>
-                      saveUserChange(context, () => GlassPreferences.setEnabled(value)),
                 ),
               ),
-              ListTile(
-                leading: AppIcon(AppIcons.people),
-                title: const Text('用户管理'),
-                subtitle: Text('当前：${widget.store.profile.name}'),
-                onTap: _openUserManagement,
-              ),
+              if (widget.store.profile.admin)
+                SwitchListTile(
+                  key: const ValueKey('dongpiandi-official-only'),
+                  value: widget.store.dongpiandiOfficialOnly,
+                  title: const Text('真果·鉴只播官方线路'),
+                  subtitle: Text(
+                    widget.store.dongpiandiOfficialOnly
+                        ? '已开启：第三方线路不参与，没有官方线路的集会提示不可播'
+                        : '已关闭：官方线路优先，不可用时自动切第三方线路',
+                  ),
+                  onChanged: _busy
+                      ? null
+                      : (value) => saveUserChange(context, () async {
+                          await widget.store.setDongpiandiOfficialOnly(value);
+                          await widget.repository.setDongpiandiOfficialOnly(
+                            value,
+                          );
+                          if (mounted) setState(() {});
+                        }),
+                ),
               if (widget.store.canDownload)
                 ListTile(
                   leading: AppIcon(AppIcons.download),
@@ -553,7 +578,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             await widget.store.setAutoExport(value);
                           } catch (error) {
                             if (mounted) {
-                              setState(() => _message = error.toString());
+                              setState(() => _message = friendlyError(error));
                             }
                           }
                         },
@@ -569,18 +594,30 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           () => widget.store.setExportPosters(value),
                         ),
                 ),
-                ListTile(
-                  leading: AppIcon(AppIcons.backup),
-                  title: const Text('导出配置备份'),
-                  subtitle: const Text('包含本地用户、追剧、历史和设置，不含视频文件'),
-                  onTap: _busy ? null : () => _backup(false),
-                ),
-                ListTile(
-                  leading: AppIcon(AppIcons.restore),
-                  title: const Text('恢复配置备份'),
-                  onTap: _busy ? null : () => _backup(true),
-                ),
               ],
+              _sectionHeader('关于与反馈'),
+              ListTile(
+                key: const ValueKey('bug-report-setting'),
+                leading: AppIcon(AppIcons.edit),
+                title: const Text('反馈 Bug'),
+                subtitle: const Text('前往网页反馈区或复制给开发者'),
+                trailing: AppIcon(AppIcons.chevronRight),
+                onTap: () => showBugReportCard(context),
+              ),
+              SwitchListTile(
+                key: const ValueKey('usage-stats-setting'),
+                value: widget.store.usageStatsEnabled,
+                title: const Text('匿名使用统计'),
+                subtitle: Text(
+                  widget.store.usageStatsEnabled
+                      ? '已开启：按天上报模块使用次数与设备码（不看内容、不记搜索词），用于改进模块与防盗'
+                      : '已关闭：不统计、不上报任何数据',
+                ),
+                onChanged: (value) => saveUserChange(context, () {
+                  UsageStats.enabled = value;
+                  return widget.store.setUsageStatsEnabled(value);
+                }),
+              ),
               if (Platform.isIOS)
                 const Padding(
                   padding: EdgeInsets.all(16),
@@ -632,7 +669,7 @@ class _StorageScreenState extends State<StorageScreen> {
         });
       }
     } catch (error) {
-      if (mounted) setState(() => _error = error.toString());
+      if (mounted) setState(() => _error = friendlyError(error));
     }
   }
 
@@ -653,45 +690,54 @@ class _StorageScreenState extends State<StorageScreen> {
         directories[documents.path] = '文件 App 可见目录';
       }
       if (!mounted) return;
-      parent = await showDialog<String>(
-        context: context,
-        builder: (context) => GlassDialogShell(
-          child: SimpleDialog(
-            title: const Text('选择下载位置'),
-            children: [
-              for (final entry in directories.entries)
-                SimpleDialogOption(
-                  onPressed: () => Navigator.pop(context, entry.key),
-                  child: Text(entry.value),
-                ),
-            ],
-          ),
-        ),
-      );
+      // 电视端遥控无法操作 SimpleDialog 的触摸选项，改走焦点系统对话框。
+      parent = AppLayout.isTelevision(context)
+          ? await showDialog<String>(
+              context: context,
+              builder: (context) => TelevisionActionDialog(
+                title: '选择下载位置',
+                options: [
+                  for (final entry in directories.entries)
+                    TelevisionAction(value: entry.key, label: entry.value),
+                ],
+              ),
+            )
+          : await showFloatingDialog<String>(
+              context: context,
+              barrierLabel: '选择下载位置',
+              title: const Text('选择下载位置'),
+              content: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  for (final entry in directories.entries)
+                    FloatingOptionRow(
+                      label: entry.value,
+                      onTap: () => Navigator.pop(context, entry.key),
+                    ),
+                ],
+              ),
+            );
     } else {
       parent = await FilePicker.getDirectoryPath(dialogTitle: '选择下载保存位置');
     }
     if (parent == null || !mounted) return;
-    final yes = await showDialog<bool>(
+    final yes = await showFloatingDialog<bool>(
       context: context,
-      builder: (context) => GlassDialogShell(
-        child: AlertDialog(
-          title: const Text('迁移已下载内容？'),
-          content: Text(
-            '将视频、合并成品及导出内容迁移到：\n$parent\n\n下载会先暂停，复制成功后清理旧目录。请保证目标有足够空间，并在完成后继续下载。',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: const Text('取消'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: const Text('迁移'),
-            ),
-          ],
-        ),
+      barrierLabel: '迁移已下载内容',
+      title: const Text('迁移已下载内容？'),
+      content: Text(
+        '将视频、合并成品及导出内容迁移到：\n$parent\n\n下载会先暂停，复制成功后清理旧目录。请保证目标有足够空间，并在完成后继续下载。',
       ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context, false),
+          child: const Text('取消'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(context, true),
+          child: const Text('迁移'),
+        ),
+      ],
     );
     if (yes != true || !mounted) return;
     setState(() {
@@ -702,7 +748,7 @@ class _StorageScreenState extends State<StorageScreen> {
       await widget.repository.moveDownloads(parent);
       await _refresh();
     } catch (error) {
-      if (mounted) setState(() => _error = error.toString());
+      if (mounted) setState(() => _error = friendlyError(error));
     } finally {
       if (mounted) setState(() => _busy = false);
     }

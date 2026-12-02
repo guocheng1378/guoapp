@@ -1,6 +1,8 @@
 package core
 
 import (
+	rustMiscSmall "rust-anything.local/portapi_misc_small_rs"
+
 	"bytes"
 	"context"
 	"duanjuapp/native/provider"
@@ -9,7 +11,6 @@ import (
 	"io"
 	"net/http"
 	"net/url"
-	"strconv"
 	"strings"
 	"time"
 )
@@ -100,12 +101,9 @@ func (d *Downloader) duanjuDo(ctx context.Context, request duanjuRequest) ([]byt
 	return payload, nil
 }
 
-func duanjuHostOf(address string) string {
-	parsed, err := url.Parse(address)
-	if err != nil {
-		return ""
-	}
-	return parsed.Hostname()
+func duanjuHostOf(address string) string{
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall.PortDuanjuHostOf(address)
 }
 
 func (d *Downloader) duanjuJSON(ctx context.Context, request duanjuRequest) (map[string]any, error) {
@@ -160,36 +158,22 @@ func duanjuReleaseStatus(raw string, total, current int) string {
 	return provider.ReleaseStatus(raw, total, current)
 }
 
-func duanjuEpisodeNumber(raw string, fallback int) int {
-	raw = strings.TrimSpace(raw)
-	if number := episodeIndex(raw, 0); number > 0 {
-		return number
-	}
-	if number, err := strconv.Atoi(raw); err == nil && number > 0 {
-		return number
-	}
-	if fallback > 0 {
-		return fallback
-	}
-	return 1
+func duanjuEpisodeNumber(raw string, fallback int) int{
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall.PortDuanjuEpisodeNumber(raw, fallback)
 }
 
 func duanjuChapter(source, sourceID string, number int, title, videoURL, pageURL, referer string) Chapter {
-	if number <= 0 {
-		number = 1
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	out := rustMiscSmall.PortDuanjuChapter(source, sourceID, number, title, videoURL, pageURL, referer)
+	var chapter Chapter
+	if err := json.Unmarshal([]byte(out), &chapter); err != nil {
+		return Chapter{}
 	}
-	if strings.TrimSpace(title) == "" {
-		title = "第" + strconv.Itoa(number) + "集"
-	}
-	return Chapter{
-		ID:             providerChapterID(source, sourceID, strconv.Itoa(number)),
-		Source:         source,
-		Title:          truncate(title, 256),
-		CurrentEpisode: rawEpisode(number),
-		VideoURL:       strings.TrimSpace(videoURL),
-		PageURL:        strings.TrimSpace(pageURL),
-		Referer:        strings.TrimSpace(referer),
-	}
+	return chapter
 }
 
-func duanjuChapterKey(number int) string { return strconv.Itoa(number) }
+func duanjuChapterKey(number int) string{
+	// 已切 Rust（portapi-misc-small-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustMiscSmall.PortDuanjuChapterKey(number)
+}

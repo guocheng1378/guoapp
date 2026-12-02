@@ -1,0 +1,859 @@
+{"args":["ab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語のテキスト"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello world"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bom"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["./x/**/*.json"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparated"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing."],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello worldkey_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["./x/**/*.jsonab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello Worldİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["é"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["HELLO"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:b:chello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["helloünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[""],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1ab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ab:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["straßeİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["straße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing.hello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1é"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.ts:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing.a:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["straßehello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.cİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["😀line1\nline2"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello worldHELLO"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀cab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  a:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  ab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadingstraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tsstraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":hello world"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀ctrailing."],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":line1\nline2"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1ünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing.ab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tshello world"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["é{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tsé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":a:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["key_name-1straße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語のテキスト:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing.a😀b😀c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.c{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":trailing."],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.c  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["astraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["é.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語のテキストünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:b:ctab\tseparated"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ésrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["aba..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a..b.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul﻿bom"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello WorldHELLO"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tssrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["éabc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["HELLOtab\tseparated"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ns:key.pathHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a..bab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2a..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödéline1\nline2"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2a:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["./x/**/*.json  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:b:cstraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tsİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2ab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leading﻿bom"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["aabc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödéİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello worldhello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödéabc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣabc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abkey_name-1"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["helloa"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mix:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["HELLOa..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello World.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["éa:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello worlda..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hellons:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödé😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} items.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  ünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["😀src/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.ca..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tshello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a.b.csrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a..bé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bom.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödé{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbula"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a..bİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbulHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["😀hello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["helloa😀b😀c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ab  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["éns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abcHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀cemoji 👍🏽 mix"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["HELLO.leading"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2ünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["é  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b😀cünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["./x/**/*.jsonhello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a:b:cİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbultrailing."],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["  padded  :"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadingns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bomab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abca😀b😀c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["éHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語のテキストa.b.c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hello worldİstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["hellosrc/a/b.ts"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ünïcödéa..b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbul:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ns:key.pathab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadingünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadinga:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bom  padded  "],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["﻿bom😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["abünïcödé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["İstanbulns:key.path"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["😀:"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ab😀"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadinghello"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tsa:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["HELLOhello world"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["src/a/b.tsab"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedé"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[".leadingHello World"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["trailing.tab\tseparated"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ns:key.patha:b:c"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Hello World{name} has {count} items"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[":İstanbul"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["tab\tseparatedhello world"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["héllo wörld"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["👍🏽 thumbs"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["日本語"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ılık ırmak"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["👨‍👩‍👧 family"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a😀b"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a²b x½ y①"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["aⅠb Ⅻ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["कि ٣٤"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["Iı İi"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["K K k"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ſ s S"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["x‍y 👨‍👩‍👧"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["a b c　d"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["١٢٣ ٤٥"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["𝟘𝟙 ²³"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["snake_case foo-bar o'neil"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ǅungla Ǆ"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["one\r\ntwo\u2028threefour"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["café café"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["ΣΑΣ σας ς"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[-1],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-1]"}
+{"args":[255],"fn":"PortHongguoSearchChineseSeason","ok":"二百五十五"}
+{"args":[42],"fn":"PortHongguoSearchChineseSeason","ok":"四十二"}
+{"args":[2],"fn":"PortHongguoSearchChineseSeason","ok":"二"}
+{"args":[100],"fn":"PortHongguoSearchChineseSeason","ok":"一百"}
+{"args":[-2147483648],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-2147483648]"}
+{"args":[2147483647],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [21474836] with length 10"}
+{"args":[7],"fn":"PortHongguoSearchChineseSeason","ok":"七"}
+{"args":[9223372036854775807],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [92233720368547758] with length 10"}
+{"args":[1],"fn":"PortHongguoSearchChineseSeason","ok":"一"}
+{"args":[-100],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-100]"}
+{"args":[0],"fn":"PortHongguoSearchChineseSeason","ok":"零"}
+{"args":[-7],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-7]"}
+{"args":[2147483648],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [21474836] with length 10"}
+{"args":[-2147483649],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-2147483649]"}
+{"args":[9007199254740993],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [90071992547409] with length 10"}
+{"args":[-9223372036854775808],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-9223372036854775808]"}
+{"args":["key_name-1","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["./x/**/*.json","/*."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '/' looking for beginning of value"}
+{"args":["ns:key.pathhello world","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["﻿bom","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straße.leading","a:b:ctab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["l","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["hello","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bom","bo"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'b' looking for beginning of value"}
+{"args":["tab\tseparated","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["","src/a/b.ts"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[".leading","I"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'I' looking for beginning of value"}
+{"args":["aß","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a.b.cΣΊΣΥΦΟΣ","ΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["aline1\nline2","a😀b😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json﻿bom",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["テキスト","日本語のテキスト"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["e2","emoji 👍🏽 mixline1\nline2"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["src/a/b.ts","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLO","trailing."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["  padded  ","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["Hello World","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["abc","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["abcabc","😀hello"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a:b:c","line1\nline2"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["hello","a.b.chello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße","a.b.c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["﻿bom","HELLO"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["a.b.c","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","Hello Worldtab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["src/a/b.ts",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ünïcödé","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a:b:c﻿bom","b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'b' looking for beginning of value"}
+{"args":["😀","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀c","ünïcödéΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["  padded  ","  p"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["Hello World","日本語のテキスト"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["﻿bom﻿bom","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello Worldab","trailing."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["EY.","ns:key.path"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["straße","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["line1\nline2","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a.b.c","A."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'A' looking for beginning of value"}
+{"args":["é","ns:key.path"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["./x/**/*.json","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a😀b😀c",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["{name} has {count} items","a:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json","HELLO"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["İstanbul","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a","A"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'A' looking for beginning of value"}
+{"args":["a:b:c","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straße  padded  ","R"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'R' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","tab\tseparated﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["src/a/b.ts","line1\nline2"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":[":","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["SSE./X/**/*.JSON","straße./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["./x/**/*.json","/X/"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '/' looking for beginning of value"}
+{"args":["line1\nline2","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["日本語のテキスト","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1","name-1"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal null (expecting 'u')"}
+{"args":["{name} has {count} items","ha"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["abc","b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'b' looking for beginning of value"}
+{"args":["ünïcödé","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a😀b😀c","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["é","́"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '́' looking for beginning of value"}
+{"args":["src/a/b.tshello","a  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀ünïcödé",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["😀﻿bom",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbulHello World","hello"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["straße","a:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c","a:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[".leadingline1\nline2","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ünïcödéa:b:c","ünïcödéa:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a😀b😀c","😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["src/a/b.ts","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["é","a.b.ca..b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.ts","SRC/A/"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'S' looking for beginning of value"}
+{"args":["hello world","ünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["a😀b😀c","a😀b😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["n","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["tab\tseparated","{name} has {count} items"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["emoji 👍🏽 mix","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a..b","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a","straße  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["hello world","Hello World"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["abc﻿bom","a"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leading","i"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'i' looking for beginning of value"}
+{"args":["",""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":[":","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hello world","key_name-1"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["src/a/b.ts",".t"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hellohello","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["b","a..b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","a.b.c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["tab\tseparated  padded  ","ed"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["straße.leading","ünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["İstanbul","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.","G."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'G' looking for beginning of value"}
+{"args":["a..b","  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[".leadinga","key_name-1"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["tab\tseparated","hello"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["日本語のテキスト","  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["src/a/b.ts","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["😀","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["a.b.cns:key.path",""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":[":trailing.","src/a/b.ts"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ns:key.path","abkey_name-1"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.ts:",".TS"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["line1\nline2","hello"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["trailing.HELLO",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a😀b😀cabc","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["{name} has {count} items","ünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["tab\tseparated","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["tab\tseparated","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["ns:key.path","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["  padded  ","ed"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ab","  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["{name} has {count} items","﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ns:key.path","a.b.c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abhello world","r"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'r' looking for beginning of value"}
+{"args":["ab","a:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト","hello worldé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["HELLO😀",""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":["a😀b😀c﻿bom","a😀b😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparated","ünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","ünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["key_name-1abc","B"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'B' looking for beginning of value"}
+{"args":["hello world","ns:key.path"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["abc","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["trailing.","tab\tseparated"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["́","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["trailing.","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ÜNÏCÖD","emoji 👍🏽 mixünïcödé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ns:key.path",".p"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["HELLO","﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ATH","ns:key.path"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["./x/**/*.json","a"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["{name} has {count} items😀","OU"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'O' looking for beginning of value"}
+{"args":["key_name-1","HELLO"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿B","  padded  ﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[".leading","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparated","\ts"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[".le",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["LE",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["Hello World",".leading"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["B","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abc",":Hello World"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["  padded  ","HELLO"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["HELLO😀","a:b:c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödé","  padded  "],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["trailing.a:b:c","﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["a😀b😀c","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["İstanbul","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ","Hello World"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["line1\nline2","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2İstanbul","a.b.c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  ","src/a/b.ts./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["","a"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello","a😀b😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿BOM","😀﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["helloİstanbul",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["aé","aé"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.path","h"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["é","line1\nline2"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["ns:key.path{name} has {count} items",""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":["Hello Worldhello world","Hello World"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ünïcödé","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["tab\tseparated","a.b.c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","a"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["HELLO","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["./x/**/*.json😀","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["é","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["","abc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["{name} has {count} items","{COUNT} I"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'C' looking for beginning of object key string"}
+{"args":["😀","日本語のテキスト"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["hello","ab"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","line1\nline2"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["em","ünïcödéemoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":[":",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":[" 👍🏽 mi","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["aİstanbul","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a:b:cünïcödé","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["ng.","trailing."],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a😀b😀ctrailing.","😀"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["hello worldsrc/a/b.ts","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["src/a/b.ts","./x/**/*.json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["hello","hello"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["",".leadinga😀b😀c"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟ","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["ns:key.path",":"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["héllo wörld","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👍🏽 thumbs","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["日本語","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["é","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["İstanbul","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["straße","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ılık ırmak","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👨‍👩‍👧 family","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a b","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a😀b","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["﻿bom","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a²b x½ y①","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["aⅠb Ⅻ","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a𐐀b 𝐀bc","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["कि ٣٤","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["Iı İi","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["K K k","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ſ s S","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["x‍y 👨‍👩‍👧","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["a b c　d","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["١٢٣ ٤٥","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["𝟘𝟙 ²³","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["snake_case foo-bar o'neil","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ǅungla Ǆ","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["one\r\ntwo\u2028threefour","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["café café","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ΣΑΣ σας ς","hello world"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["key_name-1","héllo wörld"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["key_name-1","👍🏽 thumbs"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '👍' looking for beginning of value"}
+{"args":["key_name-1","日本語"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["key_name-1",""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":["key_name-1","é"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["key_name-1","İstanbul"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["key_name-1","straße"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1","ılık ırmak"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ı' looking for beginning of value"}
+{"args":["key_name-1","👨‍👩‍👧 family"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '👨' looking for beginning of value"}
+{"args":["key_name-1","a b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["key_name-1","a😀b"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","﻿bom"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["key_name-1","a²b x½ y①"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","aⅠb Ⅻ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","a𐐀b 𝐀bc"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","कि ٣٤"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'क' looking for beginning of value"}
+{"args":["key_name-1","Iı İi"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'I' looking for beginning of value"}
+{"args":["key_name-1","K K k"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'K' looking for beginning of value"}
+{"args":["key_name-1","ſ s S"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ſ' looking for beginning of value"}
+{"args":["key_name-1","x‍y 👨‍👩‍👧"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'x' looking for beginning of value"}
+{"args":["key_name-1","a b c　d"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","١٢٣ ٤٥"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '١' looking for beginning of value"}
+{"args":["key_name-1","𝟘𝟙 ²³"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character '𝟘' looking for beginning of value"}
+{"args":["key_name-1","snake_case foo-bar o'neil"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["key_name-1","ǅungla Ǆ"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'ǅ' looking for beginning of value"}
+{"args":["key_name-1","one\r\ntwo\u2028threefour"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'o' looking for beginning of value"}
+{"args":["key_name-1","café café"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'c' looking for beginning of value"}
+{"args":["key_name-1","ΣΑΣ σας ς"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["trailing.﻿bom","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["emoji 👍🏽 mix","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["日本語のテキスト","テキス"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["trailing.","😀straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["abc","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1./x/**/*.json","a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["éstraße","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ab","straßesrc/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab\tsep","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json:","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["  padded  ","a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["l","éhello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":[".","a..b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["./x/**/*.json","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["  padded  ","😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["ello","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["İstanbul","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["{name} has {count} items",":abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":[".leading😀","a😀b😀c日本語のテキスト"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a😀b😀c","b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json","json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a..b","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","Hello World"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a:b:c","a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["x/**/*.j","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'x' looking for beginning of value"}
+{"args":["ab日本語のテキスト","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":[".leading","line1\nline2"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["😀","{name} has {count} items"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["Hello World","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["json","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'j' looking for beginning of value"}
+{"args":[":",":"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a.b.ctrailing.",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.emoji 👍🏽 mix","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["  padded  ","ab"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["İstanbulİstanbul","  padded  "],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["lead",".leading"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["😀","HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["HELLO","LLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿bom","a"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["ab","a..bHELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["key_name-1","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["ns:key.pathsrc/a/b.ts","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["İstanbulns:key.path","straße:"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["  padded  ","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["tab\tseparated","ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["HELLOünïcödé","key_name-1"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["helloa","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["u","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'u' looking for beginning of value"}
+{"args":["hello world","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["src/a/b.ts","hello:"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["日本語のテキスト","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["a😀b😀c","a"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["日本語のテキスト","a😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["İstanbul","a😀b😀cHELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["a..b","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["É","é"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'E' looking for beginning of value"}
+{"args":["HEL","HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["﻿bom","key_name-1"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["{name} has {count} items","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":[".leading",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["src/a/b.ts","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["a😀b😀c","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["﻿bom","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["c","a😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'c' looking for beginning of value"}
+{"args":["","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["ünïcödéab","éab"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["bc","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'b' looking for beginning of value"}
+{"args":["hello","LO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ΊΣ","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Ί' looking for beginning of value"}
+{"args":["a:b:cns:key.path","ey"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello world","straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["HELLO","ΣΊΣΥΦΟΣa.b.c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["straße","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["tems","abc{name} has {count} items"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' in literal true (expecting 'r')"}
+{"args":["ns:key.path","KEY."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["a😀b😀c","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","line1\nline2Hello World"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["😀","😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["a:b:c","b:"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀c","a.b.c./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.a😀b😀c","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["ΦΟ","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Φ' looking for beginning of value"}
+{"args":["ns:key.path","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["","a😀b😀cline1\nline2"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["helloa😀b😀c","a..b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":[":key_name-1","1"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["line1\nline2","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["R","straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'R' looking for beginning of value"}
+{"args":["./x/**/*.json","a..b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["﻿bomstraße","é"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["tab\tseparated","abctrailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["trailing.","a"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["a.b.c","a..b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["abcline1\nline2","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["s","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["trailing.","emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["A:B:C","a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'A' looking for beginning of value"}
+{"args":["  padded  ","a"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":[".leading","lea"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["  padded  ","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["😀","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '😀' looking for beginning of value"}
+{"args":["  padded  "," "],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["ab","trailing.a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["é","a.b.c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["é","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["hello","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ:","key_name-1"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["﻿bomsrc/a/b.ts","src/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["e","line1\nline2"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ünïcödé","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["abc","a😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","ab"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab","abc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a:b:c",":"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ns:key.path","ath"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["a","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello World",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["é",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":[".leading","hello worlda😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["abc","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ünïcödé","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["key_name-1","hello world"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["","ns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["./x/**/*.json","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":[":","straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["İstanbul","  padded  "],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[":","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a:b:c","HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a","a"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ab","a:b:c日本語のテキスト"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀c😀","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["hello world","key_name-1"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["é","e"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello World","😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":[".leading","é"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul","STA"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["","Hello World"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["a..bé",".leading"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json","İstanbula😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["straße","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["d","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'd' looking for beginning of value"}
+{"args":["h","src/a/b.tsns:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["HELLO","abca:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["key_name-1",".leading"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'k' looking for beginning of value"}
+{"args":["c","日本語のテキストa.b.c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'c' looking for beginning of value"}
+{"args":["hello world./x/**/*.json","HELLOa:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["Hello World","ünïcödé"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","  padded  HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["é","É"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["abab","HELLO😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["./x/**/*.json","a😀b😀c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["İstanbul",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":[":","a:b:c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character ':' looking for beginning of value"}
+{"args":["a😀b😀c","😀b😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße{name} has {count} items","e} "],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["","tab\tseparated"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["straße","ße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["aΣΊΣΥΦΟΣ","line1\nline2"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a😀b😀c","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["straße","é"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ns:key.path","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["a","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["trailing.emoji 👍🏽 mix","日本語のテキスト"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["ΣΊΣΥΦΟΣ",":"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a..b","."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2","😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["日本語のテキスト","ト"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ","a:b:cünïcödé"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["hello","HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix","x"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["a:b:c","trailing.emoji 👍🏽 mix"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a.b.c","c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["src/a/b.ts","./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["straße","SSE"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":[".leading","a.b.c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix"," m"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["./x/**/*.json","a.b.c"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["日本語のテキスト","straße./x/**/*.json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["  padded  ","src/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["straßeΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["{name} has {count} items","straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'n' looking for beginning of object key string"}
+{"args":["﻿bomkey_name-1","src/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '\\ufeff' looking for beginning of value"}
+{"args":["./x/**/*.json","j"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '.' looking for beginning of value"}
+{"args":["a.b.c","aline1\nline2"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["line1\nline2","hellons:key.path"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'l' looking for beginning of value"}
+{"args":["tab\tseparated","src/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'r')"}
+{"args":["ünïcödé","trailing."],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ü' looking for beginning of value"}
+{"args":["ab","😀"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["  padded  key_name-1","HELLO"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'p' looking for beginning of value"}
+{"args":["n","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["ns:key.path","src/a/b.ts"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' in literal null (expecting 'u')"}
+{"args":["ÏCÖDÉ","ünïcödé"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Ï' looking for beginning of value"}
+{"args":["ab","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["Hello Worlda","Hello World"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'H' looking for beginning of value"}
+{"args":["emoji 👍🏽 mix"," 👍🏽 mix"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["ell","hello"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["héllo wörld","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'h' looking for beginning of value"}
+{"args":["👍🏽 thumbs","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '👍' looking for beginning of value"}
+{"args":["日本語","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '日' looking for beginning of value"}
+{"args":["","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:unexpected end of JSON input"}
+{"args":["é","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'e' looking for beginning of value"}
+{"args":["İstanbul","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'İ' looking for beginning of value"}
+{"args":["ılık ırmak","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ı' looking for beginning of value"}
+{"args":["👨‍👩‍👧 family","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '👨' looking for beginning of value"}
+{"args":["a b","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["ΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["a😀b","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a²b x½ y①","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["aⅠb Ⅻ","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["a𐐀b 𝐀bc","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["कि ٣٤","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'क' looking for beginning of value"}
+{"args":["Iı İi","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'I' looking for beginning of value"}
+{"args":["K K k","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'K' looking for beginning of value"}
+{"args":["ſ s S","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ſ' looking for beginning of value"}
+{"args":["x‍y 👨‍👩‍👧","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'x' looking for beginning of value"}
+{"args":["a b c　d","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' looking for beginning of value"}
+{"args":["١٢٣ ٤٥","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '١' looking for beginning of value"}
+{"args":["𝟘𝟙 ²³","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character '𝟘' looking for beginning of value"}
+{"args":["snake_case foo-bar o'neil","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 's' looking for beginning of value"}
+{"args":["ǅungla Ǆ","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'ǅ' looking for beginning of value"}
+{"args":["one\r\ntwo\u2028threefour","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'o' looking for beginning of value"}
+{"args":["café café","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'c' looking for beginning of value"}
+{"args":["ΣΑΣ σας ς","﻿bom"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'Σ' looking for beginning of value"}
+{"args":["trailing.﻿bom","héllo wörld"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","👍🏽 thumbs"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","日本語"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom",""],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","é"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","İstanbul"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","straße"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","ılık ırmak"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","👨‍👩‍👧 family"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","a b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","ΣΊΣΥΦΟΣ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","a😀b"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","a²b x½ y①"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","aⅠb Ⅻ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","a𐐀b 𝐀bc"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","कि ٣٤"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","Iı İi"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","K K k"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","ſ s S"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","x‍y 👨‍👩‍👧"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","a b c　d"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","١٢٣ ٤٥"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","𝟘𝟙 ²³"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","snake_case foo-bar o'neil"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","ǅungla Ǆ"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","one\r\ntwo\u2028threefour"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","café café"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["trailing.﻿bom","ΣΑΣ σας ς"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'a' in literal true (expecting 'u')"}
+{"args":["庆余年第2季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":["庆余年第10部"],"fn":"PortHongguoSearchSeason","ok":["庆余年","10","部","10"]}
+{"args":["庆余年第十二季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","12","季","十二"]}
+{"args":["庆余年第两季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","两"]}
+{"args":["庆余年第兩季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","兩"]}
+{"args":["庆余年第〇季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第零季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第十季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","10","季","十"]}
+{"args":["庆余年第十五季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","15","季","十五"]}
+{"args":["庆余年第二十季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","20","季","二十"]}
+{"args":["庆余年第二十一季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","21","季","二十一"]}
+{"args":["庆余年第百季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","100","季","百"]}
+{"args":["庆余年第两百季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","200","季","两百"]}
+{"args":["庆余年第三百零一季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第百零五季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","105","季","百零五"]}
+{"args":["庆余年第2十季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第千季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第201季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第200季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","200","季","200"]}
+{"args":["第2季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第0季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第001季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","1","季","001"]}
+{"args":["庆余年第２季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":["庆余年！第2季！！！"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":["庆余年 第 2 季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":["庆余年。第2部。"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","部","2"]}
+{"args":["庆余年第2季 "],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":[" 庆余年第2季"],"fn":"PortHongguoSearchSeason","ok":["庆余年","2","季","2"]}
+{"args":["庆余年第二季啊"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":[""],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["第"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第ABC季"],"fn":"PortHongguoSearchSeason","ok":["","0","",""]}
+{"args":["庆余年第2季第3季"],"fn":"PortHongguoSearchSeason","ok":["庆余年第2季","3","季","3"]}
+{"args":[0],"fn":"PortHongguoSearchChineseSeason","ok":"零"}
+{"args":[1],"fn":"PortHongguoSearchChineseSeason","ok":"一"}
+{"args":[5],"fn":"PortHongguoSearchChineseSeason","ok":"五"}
+{"args":[9],"fn":"PortHongguoSearchChineseSeason","ok":"九"}
+{"args":[10],"fn":"PortHongguoSearchChineseSeason","ok":"十"}
+{"args":[15],"fn":"PortHongguoSearchChineseSeason","ok":"十五"}
+{"args":[19],"fn":"PortHongguoSearchChineseSeason","ok":"十九"}
+{"args":[20],"fn":"PortHongguoSearchChineseSeason","ok":"二十"}
+{"args":[21],"fn":"PortHongguoSearchChineseSeason","ok":"二十一"}
+{"args":[99],"fn":"PortHongguoSearchChineseSeason","ok":"九十九"}
+{"args":[100],"fn":"PortHongguoSearchChineseSeason","ok":"一百"}
+{"args":[101],"fn":"PortHongguoSearchChineseSeason","ok":"一百零一"}
+{"args":[105],"fn":"PortHongguoSearchChineseSeason","ok":"一百零五"}
+{"args":[110],"fn":"PortHongguoSearchChineseSeason","ok":"一百一十"}
+{"args":[115],"fn":"PortHongguoSearchChineseSeason","ok":"一百一十五"}
+{"args":[119],"fn":"PortHongguoSearchChineseSeason","ok":"一百一十九"}
+{"args":[120],"fn":"PortHongguoSearchChineseSeason","ok":"一百二十"}
+{"args":[200],"fn":"PortHongguoSearchChineseSeason","ok":"二百"}
+{"args":[205],"fn":"PortHongguoSearchChineseSeason","ok":"二百零五"}
+{"args":[255],"fn":"PortHongguoSearchChineseSeason","ok":"二百五十五"}
+{"args":[999],"fn":"PortHongguoSearchChineseSeason","ok":"九百九十九"}
+{"args":[-1],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-1]"}
+{"args":[-100],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [-100]"}
+{"args":[1000],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [10] with length 10"}
+{"args":[2147483647],"fn":"PortHongguoSearchChineseSeason","panic":"runtime error: index out of range [21474836] with length 10"}
+{"args":["庆余年","[{\"title\":\"庆余年\"},{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[1 2 4]|[2=2 4=4]|4"}
+{"args":["庆余年","[{\"name\":\"庆余年第1季\"},{\"name\":\"庆余年第3季\"},{\"title\":\"庆余年第5季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[1 3 5]|[1=1 3=3 5=5]|5"}
+{"args":["庆余年","[{\"title\":\"庆余年第1季\"},{\"title\":\"庆余年第1季\"},{\"title\":\"庆余年第2季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年第1部\"},{\"title\":\"庆余年第2部\"},{\"title\":\"庆余年第4部\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|部|[1 2 4]|[1=1 2=2 4=4]|4"}
+{"args":["庆余年第2季","[{\"title\":\"庆余年第1季\"},{\"title\":\"庆余年第2季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","null"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年\",\"name\":\"庆余年第2季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{},{}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第2部\"},{\"title\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"},{\"title\":\"庆余年之第2季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["庆余年","[{\"TiTle\":\"庆余年第2季\"},{\"t-i-t-l-e\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"tags\":\"abc\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal string into Go struct field .tags of type []string"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"tags\":[\"a\",1]}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal number into .tags.1 of type string"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"vip\":1}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal number into Go struct field .vip of type bool"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"vip\":null}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"sortMetadata\":{\"version\":\"x\"}}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal string into Go struct field .sortMetadata.version of type int"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\",\"sortMetadata\":null}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","[\"abc\"]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal string into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["庆余年","[123]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal number into Go value of type struct { Actors jsontext.Value \"json:\\\"actors\\\"\"; *provider.alias }"}
+{"args":["庆余年","{}"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal object into Go value of type []provider.Drama"}
+{"args":["庆余年","\"str\""],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal string into Go value of type []provider.Drama"}
+{"args":["庆余年","[{\"title\":123}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:json: cannot unmarshal number into Go struct field .title of type string"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\"},{\"actors\":[{\"name\":\"张三\"}]},{\"actors\":\"bad\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["庆余年","not json"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:invalid character 'o' in literal null (expecting 'u')"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\"}"],"fn":"PortHongguoSearchSeriesGroups","ok":"ERR:unexpected end of JSON input"}
+{"args":["庆余年","[{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"},{\"title\":\"其他第3季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["庆","[{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["","[{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["{}","{}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["{\"title\":\"庆余年\",\"maximum\":5,\"known\":{\"1\":true}}","{\"庆余年第2季\":true}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["{\"maximum\":\"x\"}","{}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["[]","{}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal array into Go value of type core.hongguoSearchSeries"}
+{"args":["null","{}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["{}","[]"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal array into Go value of type map[string]bool"}
+{"args":["{}","null"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["{}","{\"a\":true,\"b\":false}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["not json","{}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'o' in literal null (expecting 'u')"}
+{"args":["{}","not json"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:invalid character 'o' in literal null (expecting 'u')"}
+{"args":["{\"known\":[1,2]}","{\"x\":1}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal number into Go struct field .x of type bool"}
+{"args":["庆余年","[null,{\"title\":\"庆余年第2季\"},{\"title\":\"庆余年第4季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":"庆余年|庆余年|季|[2 4]|[2=2 4=4]|4"}
+{"args":["庆余年","[{\"title\":null,\"name\":\"庆余年第2季\"}]"],"fn":"PortHongguoSearchSeriesGroups","ok":""}
+{"args":["null","{\"x\":null,\"y\":true}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":""}
+{"args":["{}","{\"x\":\"str\"}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal string into Go struct field .x of type bool"}
+{"args":["{}","{\"x\":[]}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal array into Go struct field .x of type bool"}
+{"args":["{\"x\":1}","{\"a\":true,\"b\":1}"],"fn":"PortHongguoSearchSeriesNextQuery","ok":"ERR:json: cannot unmarshal number into Go struct field .b of type bool"}

@@ -7,7 +7,6 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
-	"strconv"
 	"strings"
 	"sync"
 	"time"
@@ -29,32 +28,8 @@ func defaultResourceSettings() nativeResourceSettings {
 }
 
 func (settings nativeResourceSettings) validate() error {
-	if settings.CatalogConcurrency < 1 || settings.CatalogConcurrency > 6 ||
-		settings.CatalogIntervalMS < 0 || settings.CatalogIntervalMS > 5000 ||
-		settings.DownloadConcurrency < 1 || settings.DownloadConcurrency > 6 {
-		return errors.New("并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒")
-	}
-	if settings.ProxyMode != "auto" && settings.ProxyMode != "direct" && settings.ProxyMode != "manual" {
-		return errors.New("代理模式无效")
-	}
-	if settings.ProxyMode == "manual" || settings.ProxyURL != "" {
-		if len(settings.ProxyURL) > 2048 {
-			return errors.New("代理地址过长")
-		}
-		parsed, err := url.Parse(settings.ProxyURL)
-		if err != nil || parsed.Hostname() == "" || parsed.Fragment != "" || parsed.RawQuery != "" ||
-			(parsed.Path != "" && parsed.Path != "/") ||
-			(parsed.Scheme != "http" && parsed.Scheme != "https" && parsed.Scheme != "socks5" && parsed.Scheme != "socks5h") {
-			return errors.New("请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址")
-		}
-		if port := parsed.Port(); port != "" {
-			number, err := strconv.Atoi(port)
-			if err != nil || number < 1 || number > 65535 {
-				return errors.New("代理端口无效")
-			}
-		}
-	}
-	return nil
+	// 校验主体自第 78 单元起搬入 portapi_misc_small4.go（包装文件 gate 口径）。
+	return nativeResourceSettingsValidateBody(settings)
 }
 
 type proxyRouter struct {
@@ -105,12 +80,16 @@ func (engine *nativeEngine) loadResourceSettings() {
 }
 
 func (engine *nativeEngine) resourceSettings() nativeResourceSettings {
+	engine.ensureSettingsLoaded()
 	engine.settingsMu.Lock()
 	defer engine.settingsMu.Unlock()
 	if engine.settings.ProxyMode == "" {
 		return defaultResourceSettings()
 	}
 	settings := engine.settings
+	if engine.downloader == nil || engine.downloader.proxyRouter == nil {
+		return settings
+	}
 	system := engine.downloader.proxyRouter.systemSettings()
 	settings.SystemProxyStatus = "自动读取系统静态代理及环境变量"
 	if system.PAC && system.HTTP == "" && system.HTTPS == "" {
@@ -122,17 +101,22 @@ func (engine *nativeEngine) resourceSettings() nativeResourceSettings {
 }
 
 func (engine *nativeEngine) applyResourceSettings(settings nativeResourceSettings) {
-	router := engine.downloader.proxyRouter
+	if engine.downloader == nil {
+		return
+	}
 	manual, _ := url.Parse(settings.ProxyURL)
-	router.mu.Lock()
-	router.mode, router.manual = settings.ProxyMode, manual
-	router.mu.Unlock()
-	limiter := engine.downloader.limiter
-	limiter.mu.Lock()
-	limiter.concurrency = settings.CatalogConcurrency
-	limiter.interval = time.Duration(settings.CatalogIntervalMS) * time.Millisecond
-	limiter.notifyLocked()
-	limiter.mu.Unlock()
+	if router := engine.downloader.proxyRouter; router != nil {
+		router.mu.Lock()
+		router.mode, router.manual = settings.ProxyMode, manual
+		router.mu.Unlock()
+	}
+	if limiter := engine.downloader.limiter; limiter != nil {
+		limiter.mu.Lock()
+		limiter.concurrency = settings.CatalogConcurrency
+		limiter.interval = time.Duration(settings.CatalogIntervalMS) * time.Millisecond
+		limiter.notifyLocked()
+		limiter.mu.Unlock()
+	}
 	if engine.downloads != nil {
 		engine.downloads.mu.Lock()
 		engine.downloads.concurrency = settings.DownloadConcurrency
@@ -143,6 +127,7 @@ func (engine *nativeEngine) applyResourceSettings(settings nativeResourceSetting
 }
 
 func (engine *nativeEngine) saveResourceSettings(settings nativeResourceSettings) (nativeResourceSettings, error) {
+	engine.ensureSettingsLoaded()
 	settings.ProxyURL = strings.TrimSpace(settings.ProxyURL)
 	settings.Warning = ""
 	settings.SystemProxyStatus = ""

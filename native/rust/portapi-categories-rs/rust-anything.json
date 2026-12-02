@@ -1,0 +1,75 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_categories.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-categories-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortNormalizeNativeSort",
+      "file": "core/portapi_categories.go",
+      "line": 11,
+      "params": [
+        {"name": "sortArg", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNormalizeNativeSort(sortArg string) string"
+    },
+    {
+      "name": "PortNativeCatalogKey",
+      "file": "core/portapi_categories.go",
+      "line": 16,
+      "params": [
+        {"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "category", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "sortArg", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeCatalogKey(source, category, sortArg string) string"
+    },
+    {
+      "name": "PortValidNativeCategory",
+      "file": "core/portapi_categories.go",
+      "line": 21,
+      "params": [
+        {"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "category", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidNativeCategory(source, category string) bool"
+    },
+    {
+      "name": "PortFilterDuanjuCategories",
+      "file": "core/portapi_categories.go",
+      "line": 27,
+      "params": [
+        {"name": "categoriesJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFilterDuanjuCategories(categoriesJSON string) string"
+    }
+  ]
+}

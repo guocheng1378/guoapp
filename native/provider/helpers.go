@@ -1,6 +1,8 @@
 package provider
 
 import (
+	rustRuntime "rust-anything.local/portapi_runtime_rs"
+		rustHelpers "rust-anything.local/portapi_helpers_rs"
 	"context"
 	"crypto/md5"
 	"encoding/hex"
@@ -29,29 +31,12 @@ var (
 )
 
 func NativeText(value any) string {
-	switch v := value.(type) {
-	case string:
-		return strings.TrimSpace(v)
-	case map[string]any:
-		for _, key := range []string{"url", "src", "cover", "image", "pic"} {
-			if text := NativeText(v[key]); text != "" {
-				return text
-			}
-		}
-	case []any:
-		for _, entry := range v {
-			if text := NativeText(entry); text != "" {
-				return text
-			}
-		}
-	case json.Number:
-		return string(v)
-	case float64:
-		return strconv.Itoa(int(v))
-	case int:
-		return strconv.Itoa(v)
+	// 已切 Rust（portapi-runtime-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	raw, err := json.Marshal(value)
+	if err != nil {
+		return ""
 	}
-	return ""
+	return rustRuntime.PortNativeText(string(raw))
 }
 
 func FirstNonEmpty(values ...string) string {
@@ -106,35 +91,62 @@ func RedactErrorString(s string) string {
 	})
 }
 
-func FindString(node map[string]any, keys ...string) string {
-	for _, key := range keys {
-		if value, found := node[key]; found {
-			if text := NativeText(value); text != "" {
-				return text
-			}
+// friendlyErrorHints 把 Go 底层的原始网络报错翻译成用户能看懂的中文。
+// 顺序即匹配优先级；匹配用大小写敏感的原文包含判断——网络报错的关键词
+// 大小写固定（dial 类全小写、EOF/Client.Timeout 带大写），敏感匹配可避免
+// 误伤恰好含同形子串的站点自定义文案。
+var friendlyErrorHints = []struct {
+	hint string
+	text string
+}{
+	{"no such host", "域名无法解析，站点可能已更换地址或下线"},
+	{"connection refused", "站点拒绝连接，服务可能已下线"},
+	{"connection reset", "连接被站点重置，请稍后重试"},
+	{"connection timed out", "连接超时，站点响应缓慢或不可达"},
+	{"timeout awaiting response headers", "连接超时，站点响应缓慢或不可达"},
+	{"context deadline exceeded", "连接超时，站点响应缓慢或不可达"},
+	{"Client.Timeout", "连接超时，站点响应缓慢或不可达"},
+	{"i/o timeout", "连接超时，站点响应缓慢或不可达"},
+	{"network is unreachable", "网络不可达，请检查设备网络后重试"},
+	{"no route to host", "网络不可达，请检查设备网络后重试"},
+	{"tls:", "安全连接验证失败，站点证书异常"},
+	{"x509:", "安全连接验证失败，站点证书异常"},
+	{"EOF", "连接被中断，请稍后重试"},
+	{"broken pipe", "连接被中断，请稍后重试"},
+}
+
+// FriendlyError 返回面向用户的中文报错文案；识别不了的错误保留脱敏后的
+// 原文，便于用户反馈时附带原始信息排查。与 Dart 侧 friendlyError 的分工：
+// 这里只覆盖 Go 核心直出的底层报错（检测详情、站源任务失败等）。
+func FriendlyError(err error) string {
+	if err == nil {
+		return ""
+	}
+	text := RedactErrorString(err.Error())
+	for _, item := range friendlyErrorHints {
+		if strings.Contains(text, item.hint) {
+			return item.text
 		}
 	}
-	return ""
+	return text
+}
+
+func FindString(node map[string]any, keys ...string) string {
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return ""
+	}
+	return rustHelpers.PortFindString(string(nodeJSON), keys)
 }
 
 func FindInt(node map[string]any, keys ...string) int {
-	for _, key := range keys {
-		if value, found := node[key]; found {
-			switch typed := value.(type) {
-			case json.Number:
-				if number, err := typed.Int64(); err == nil {
-					return int(number)
-				}
-			case float64:
-				return int(typed)
-			case string:
-				if number, err := ParseNumber(typed); err == nil {
-					return number
-				}
-			}
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return 0
 	}
-	return 0
+	return rustHelpers.PortFindInt(string(nodeJSON), keys)
 }
 
 func ParseNumber(value string) (int, error) {
@@ -157,60 +169,63 @@ type numberError struct{}
 func (*numberError) Error() string { return "不是数字" }
 
 func FindMap(node map[string]any, keys ...string) map[string]any {
-	for _, key := range keys {
-		if value, found := node[key]; found {
-			if mapped, ok := value.(map[string]any); ok {
-				return mapped
-			}
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return nil
 	}
-	return nil
+	outJSON := rustHelpers.PortFindMap(string(nodeJSON), keys)
+	if outJSON == "" {
+		return nil
+	}
+	var out map[string]any
+	if err := json.Unmarshal([]byte(outJSON), &out); err != nil {
+		return nil
+	}
+	return out
 }
 
 func FindList(node map[string]any, keys ...string) []any {
-	for _, key := range keys {
-		if value, found := node[key]; found {
-			if listed, ok := value.([]any); ok {
-				return listed
-			}
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return nil
 	}
-	return nil
+	outJSON := rustHelpers.PortFindList(string(nodeJSON), keys)
+	if outJSON == "" {
+		return nil
+	}
+	var out []any
+	if err := json.Unmarshal([]byte(outJSON), &out); err != nil {
+		return nil
+	}
+	return out
 }
 
 func MapList(value any) []map[string]any {
-	listed, ok := value.([]any)
-	if !ok {
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	valueJSON, err := json.Marshal(value)
+	if err != nil {
 		return nil
 	}
-	rows := make([]map[string]any, 0, len(listed))
-	for _, entry := range listed {
-		if mapped, ok := entry.(map[string]any); ok {
-			rows = append(rows, mapped)
-		}
+	outJSON := rustHelpers.PortMapList(string(valueJSON))
+	if outJSON == "" {
+		return nil
 	}
-	return rows
+	var out []map[string]any
+	if err := json.Unmarshal([]byte(outJSON), &out); err != nil {
+		return nil
+	}
+	return out
 }
 
 func StringList(value any) []string {
-	listed, ok := value.([]any)
-	if !ok {
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	valueJSON, err := json.Marshal(value)
+	if err != nil {
 		return nil
 	}
-	values := make([]string, 0, len(listed))
-	for _, entry := range listed {
-		switch typed := entry.(type) {
-		case string:
-			if text := strings.TrimSpace(typed); text != "" {
-				values = append(values, text)
-			}
-		case map[string]any:
-			if text := FindString(typed, "name", "title", "class_name"); text != "" {
-				values = append(values, text)
-			}
-		}
-	}
-	return values
+	return rustHelpers.PortStringList(string(valueJSON))
 }
 
 func CSV(values []string) string {
@@ -218,35 +233,12 @@ func CSV(values []string) string {
 }
 
 func CoverAddress(value any, pageURL string) string {
-	switch item := value.(type) {
-	case []any:
-		for _, value := range item {
-			if address := CoverAddress(value, pageURL); address != "" {
-				return address
-			}
-		}
-	case map[string]any:
-		for _, key := range []string{"url", "contentUrl", "thumbnailUrl"} {
-			if address := CoverAddress(item[key], pageURL); address != "" {
-				return address
-			}
-		}
-	case string:
-		if strings.TrimSpace(item) == "" {
-			return ""
-		}
-		address, err := url.Parse(strings.TrimSpace(item))
-		if err != nil {
-			return ""
-		}
-		if base, err := url.Parse(pageURL); err == nil && base.IsAbs() {
-			address = base.ResolveReference(address)
-		}
-		if ValidCoverURL(address) {
-			return address.String()
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	valueJSON, err := json.Marshal(value)
+	if err != nil {
+		return ""
 	}
-	return ""
+	return rustHelpers.PortCoverAddress(string(valueJSON), pageURL)
 }
 
 func ValidCoverURL(address *url.URL) bool {
@@ -254,28 +246,17 @@ func ValidCoverURL(address *url.URL) bool {
 }
 
 func Cover(base string, node map[string]any, keys ...string) string {
-	for _, key := range keys {
-		if address := CoverAddress(node[key], base); address != "" {
-			return address
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return ""
 	}
-	return ""
+	return rustHelpers.PortCover(base, string(nodeJSON), keys)
 }
 
 func ReleaseStatus(raw string, total, current int) string {
-	switch strings.ToLower(strings.TrimSpace(raw)) {
-	case "over", "finished", "completed", "2", "已完结", "完结":
-		return "finished"
-	case "ongoing", "serializing", "1", "连载中", "更新中":
-		return "ongoing"
-	}
-	if total > 0 && current >= total {
-		return "finished"
-	}
-	if current > 0 {
-		return "ongoing"
-	}
-	return ""
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustHelpers.PortReleaseStatus(raw, total, current)
 }
 
 func PlainText(raw string) string {
@@ -293,7 +274,8 @@ func DramaID(source, sourceID string) string {
 }
 
 func ChapterID(source, sourceID, chapterKey string) string {
-	return source + ":" + strings.TrimSpace(sourceID) + ":" + strings.TrimSpace(chapterKey)
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	return rustHelpers.PortChapterID(source, sourceID, chapterKey)
 }
 
 func SplitDramaID(id string) (source, sourceID string, ok bool) {
@@ -313,19 +295,12 @@ func SourceFromDramaID(id string) string {
 }
 
 func FindBool(node map[string]any, keys ...string) bool {
-	for _, key := range keys {
-		if value, found := node[key]; found {
-			switch typed := value.(type) {
-			case bool:
-				return typed
-			case string:
-				return typed == "true" || typed == "1"
-			case float64:
-				return typed != 0
-			}
-		}
+	// 已切 Rust（portapi-helpers-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	nodeJSON, err := json.Marshal(node)
+	if err != nil {
+		return false
 	}
-	return false
+	return rustHelpers.PortFindBool(string(nodeJSON), keys)
 }
 
 func MD5(value string) string {

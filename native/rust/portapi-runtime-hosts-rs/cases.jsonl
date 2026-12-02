@@ -1,0 +1,501 @@
+{"args":["HELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["trailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'u')",false]}
+{"args":[""],"fn":"PortSanitizeProviderHosts","ok":["ERR:unexpected end of JSON input",false]}
+{"args":["src/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["abca..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[":"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["Hello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["é"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["İstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["  padded  a:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["a..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["atab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["ünïcödéstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["ns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["a..b{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["a:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["hello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["a😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ns:key.path:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["日本語のテキストé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["a.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["﻿bomtab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["line1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["straße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["helloİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["line1\nline2{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["Hello World.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["a"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["straßea.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["abc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["key_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["a.b.cé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["tab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["hello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["straße日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["tab\tseparated﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["  padded  HELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ünïcödéİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["straße  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":[".leadinghello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":[".leading./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["src/a/b.ts😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["line1\nline2hello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["straße./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["abtrailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["tab\tseparated:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["abcünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a:b:c日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["src/a/b.tsns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["HELLO:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":[":  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":[".leadinga..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["{name} has {count} items:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":[".leadinga:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["hellostraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["aİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[":日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["line1\nline2abc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["line1\nline2a😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["src/a/b.tshello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["é:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["helloHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["a:b:ca:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["hello worldHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":[":a..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":[":a"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["HELLOhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["﻿bomhello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["ab﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["line1\nline2hello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["a:b:cHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[":﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":[".leading😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["HELLO日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["hello worlda😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["abckey_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["straßehello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["﻿bomé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["😀a:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["İstanbulstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["abc./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["😀.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["key_name-1hello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["日本語のテキスト  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["a😀b😀cstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["hello world😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["😀a"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["a.b.cstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["abc  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["helloa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["a:b:ca😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["aba😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["İstanbula"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["hello worldab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["﻿boma.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["./x/**/*.jsona:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["😀{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["src/a/b.ts.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["ünïcödé:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["a./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["ünïcödéa😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a:b:ca.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["aa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a:b:cline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["asrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["line1\nline2:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["ésrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["HELLO  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["Hello Worldünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":[".leadingline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["é./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["key_name-1a..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["straßea"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mix﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["aHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsa:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["hello worldabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["straße{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["a😀b😀ca"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixhello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["key_name-1.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["abctab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["﻿bomtrailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["hello worldİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["key_name-1é"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":[":😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["İstanbul:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["straßeemoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["a.b.c日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a:b:chello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["éhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["a..b日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["key_name-1﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["😀a😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["abca😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a😀b😀csrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["aabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["😀straße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["tab\tseparated  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["abchello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["{name} has {count} itemshello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["trailing../x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'u')",false]}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["{name} has {count} itemsab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["helloa"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["ans:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a..bab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["key_name-1tab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["😀😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["﻿bom﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["abc日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["HELLO{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ünïcödé😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["aa.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a😀b😀ckey_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a..ba:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["😀Hello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["﻿bomline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["﻿bom  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["Hello Worldkey_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["abünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["😀HELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":[".leadingtrailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["straßehello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["日本語のテキスト😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["Hello Worlda:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["hello worlda"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["hello worldkey_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["trailing.a"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'u')",false]}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["İstanbulhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["hello worldhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["a.b.c😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a..bHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ünïcödéé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["日本語のテキストabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["İstanbul日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["ünïcödéns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["atrailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["trailing.ns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'u')",false]}
+{"args":["a日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a.b.cİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["ünïcödé{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["日本語のテキストns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["aab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["helloa😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":[".leadingünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["a😀b😀c﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["éİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":[":é"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["a😀b😀cé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":[".leadingsrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["Hello World./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["😀ns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":[".leading:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["İstanbul./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":[".leading日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":[".leadingé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["key_name-1ab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["😀./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["::"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["helloa:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixa.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["straßeab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":[":trailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["hellons:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["﻿bom./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["tab\tseparatedünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["abcHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["hello worlda..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["line1\nline2.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["日本語のテキストstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["a😀b😀ca:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["abHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leadingab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["tab\tseparatedHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["a.b.cline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["﻿bom:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["a.b.c:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["Hello Worldsrc/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["line1\nline2ns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["a..ba..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["straße﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["key_name-1line1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["line1\nline2straße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["HELLOa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["line1\nline2src/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["line1\nline2Hello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["src/a/b.tsab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":[":src/a/b.ts"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["key_name-1İstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["éa"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsa😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["﻿bomHELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":[":İstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":[".leadingstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["tab\tseparatedline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["helloé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["İstanbulé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["line1\nline2tab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["key_name-1trailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["helloHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["日本語のテキストa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["hello﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["a..ba"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leadinga.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["./x/**/*.json  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["a:b:c  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leadingabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["line1\nline2HELLO"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["  padded  key_name-1"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["tab\tseparated{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["ns:key.pathhello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["a:b:cns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["İstanbula..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["ns:key.pathHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["  padded  line1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["a..ba😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["tab\tseparatedhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["日本語のテキストab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["helloabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["éa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["﻿bomab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["HELLOabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a.b.chello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leadingHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣ:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["tab\tseparatedé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["hello world./x/**/*.json"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["key_name-1{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["a😀b😀cünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a..b:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["line1\nline2  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["straßeline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["hellohello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["İstanbul😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["src/a/b.tsa"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["  padded  a.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["HELLOa.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["  padded  é"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["src/a/b.tsabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["src/a/b.ts{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["line1\nline2ab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["  padded  😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["Hello WorldHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["a.b.ctab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["ab  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["key_name-1straße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["ns:key.path  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' in literal null (expecting 'u')",false]}
+{"args":["hello worldtab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["hello worldns:key.path"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["tab\tseparatedabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["{name} has {count} itemsa..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":["😀  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["hello world{name} has {count} items"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["aline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.json😀"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["straße:"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 's' looking for beginning of value",false]}
+{"args":["  padded  İstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["trailing.ünïcödé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'u')",false]}
+{"args":["a.b.cabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":[".leading  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["ünïcödéhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ü' looking for beginning of value",false]}
+{"args":["Hello World  padded  "],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["😀日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["İstanbula.b.c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'İ' looking for beginning of value",false]}
+{"args":["a..bHello World"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["HELLO﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["a.b.ca..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["line1\nline2日本語のテキスト"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'l' looking for beginning of value",false]}
+{"args":["{name} has {count} itemsé"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'n' looking for beginning of object key string",false]}
+{"args":[".leadinga"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["😀trailing."],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '😀' looking for beginning of value",false]}
+{"args":["abline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["hello world﻿bom"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["  padded  :"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":["Hello Worldhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["Hello Worlda"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'H' looking for beginning of value",false]}
+{"args":["a:b:ca"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["./x/**/*.jsonhello"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '.' looking for beginning of value",false]}
+{"args":["  padded  a..b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'p' looking for beginning of value",false]}
+{"args":[":a:b:c"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character ':' looking for beginning of value",false]}
+{"args":["tab\tseparatedab"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' in literal true (expecting 'r')",false]}
+{"args":["﻿bomabc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '\\ufeff' looking for beginning of value",false]}
+{"args":["a😀b😀cİstanbul"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'Σ' looking for beginning of value",false]}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'e' looking for beginning of value",false]}
+{"args":["hellotab\tseparated"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["日本語のテキストhello world"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["key_name-1a"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["key_name-1abc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'k' looking for beginning of value",false]}
+{"args":["héllo wörld"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'h' looking for beginning of value",false]}
+{"args":["👍🏽 thumbs"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '👍' looking for beginning of value",false]}
+{"args":["日本語"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '日' looking for beginning of value",false]}
+{"args":["ılık ırmak"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'ı' looking for beginning of value",false]}
+{"args":["👨‍👩‍👧 family"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character '👨' looking for beginning of value",false]}
+{"args":["a b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a😀b"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a²b x½ y①"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["aⅠb Ⅻ"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'a' looking for beginning of value",false]}
+{"args":["कि ٣٤"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'क' looking for beginning of value",false]}
+{"args":["{}"],"fn":"PortSanitizeProviderHosts","ok":["{}",true]}
+{"args":["null"],"fn":"PortSanitizeProviderHosts","ok":["{}",true]}
+{"args":["[]"],"fn":"PortSanitizeProviderHosts","ok":["ERR:json: cannot unmarshal array into Go value of type map[string]interface {}",false]}
+{"args":["\"x\""],"fn":"PortSanitizeProviderHosts","ok":["ERR:json: cannot unmarshal string into Go value of type map[string]interface {}",false]}
+{"args":["123"],"fn":"PortSanitizeProviderHosts","ok":["ERR:json: cannot unmarshal number into Go value of type map[string]interface {}",false]}
+{"args":["true"],"fn":"PortSanitizeProviderHosts","ok":["ERR:json: cannot unmarshal bool into Go value of type map[string]interface {}",false]}
+{"args":["{bad"],"fn":"PortSanitizeProviderHosts","ok":["ERR:invalid character 'b' looking for beginning of object key string",false]}
+{"args":["{\"hongguo\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com/\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com//\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com/\"}",true]}
+{"args":["{\"hongguo\":\"  https://a.com  \"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"hongguo\":\"http://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"http://a.com\"}",true]}
+{"args":["{\"hongguo\":\"ftp://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"https://\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"not a url\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":123}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":null}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":true}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":[\"https://a.com\"]}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":{\"u\":\"https://a.com\"}}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"红果\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguoduanju.com\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"  hongguo  \":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"HONGGUO\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\"}",true]}
+{"args":["{\"huangdou\":\"https://hd.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"huangdou\":\"https://hd.example.com\"}",true]}
+{"args":["{\"HUANGDOU\":\"https://hd.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"yeguo\":\"https://yg.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"YEGUO\":\"https://yg.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"yeguodj.com\":\"https://yg.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"unknown\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"   \":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"maoguo\":\"https://m.example.com\",\"qimao\":\"https://q.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"maoguo\":\"https://q.example.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com\",\"maoguo\":\"https://b.com\",\"heguo\":\"https://c.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"heguo\":\"https://c.com\",\"hongguo\":\"https://a.com\",\"maoguo\":\"https://b.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com\",\"bad\":\"x\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"https://a.com\",\"yeguo\":\"https://b.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"https://a.com\u003ch1\u003e\u0026amp;\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com\\u003ch1\\u003e\\u0026amp;\"}",true]}
+{"args":["{\"a\u003cb\u003e\":\"https://a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"heitao\":\"https://t.example.com\",\"beabox\":\"https://bb.example.com\",\"yunzhui\":\"https://yz.example.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"beabox\":\"https://bb.example.com\",\"heitao\":\"https://t.example.com\",\"yunzhui\":\"https://yz.example.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com\",\"huangju\":\"https://b.com\",\"huangguo\":\"https://c.com\",\"heitao\":\"https://d.com\",\"hanxiaoquan\":\"https://e.com\",\"jinguoduanju\":\"https://f.com\",\"beabox\":\"https://g.com\",\"cloudfront\":\"https://h.com\",\"yaguo\":\"https://i.com\",\"maoguo\":\"https://j.com\",\"fanguo\":\"https://k.com\",\"heguo\":\"https://l.com\",\"xingguo\":\"https://m.com\",\"huaguo\":\"https://n.com\",\"wangguo\":\"https://o.com\",\"faguo\":\"https://p.com\",\"wuguo\":\"https://q.com\",\"yingshigongchang\":\"https://r.com\",\"360zy\":\"https://s.com\",\"modu\":\"https://t.com\",\"dytt\":\"https://u.com\",\"shandian\":\"https://v.com\",\"hongniu\":\"https://w.com\",\"niuniuzy\":\"https://x.com\",\"wsyzy\":\"https://y.com\",\"yunzhui\":\"https://z.com\",\"zy155\":\"https://aa.com\",\"yutu\":\"https://ab.com\",\"fanhao\":\"https://ac.com\",\"lsbzy\":\"https://ad.com\",\"hsck\":\"https://ae.com\",\"danaizi\":\"https://af.com\",\"jkun\":\"https://ag.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"https://a.com\",\"huangju\":\"https://b.com\",\"huangguo\":\"https://c.com\",\"heitao\":\"https://d.com\",\"hanxiaoquan\":\"https://e.com\",\"jinguoduanju\":\"https://f.com\",\"beabox\":\"https://g.com\",\"cloudfront\":\"https://h.com\",\"yaguo\":\"https://i.com\",\"maoguo\":\"https://j.com\",\"fanguo\":\"https://k.com\",\"heguo\":\"https://l.com\",\"xingguo\":\"https://m.com\",\"huaguo\":\"https://n.com\",\"wangguo\":\"https://o.com\",\"faguo\":\"https://p.com\",\"wuguo\":\"https://q.com\",\"yingshigongchang\":\"https://r.com\",\"360zy\":\"https://s.com\",\"modu\":\"https://t.com\",\"dytt\":\"https://u.com\",\"shandian\":\"https://v.com\",\"hongniu\":\"https://w.com\",\"niuniuzy\":\"https://x.com\",\"wsyzy\":\"https://y.com\",\"yunzhui\":\"https://z.com\",\"zy155\":\"https://aa.com\",\"yutu\":\"https://ab.com\",\"fanhao\":\"https://ac.com\",\"lsbzy\":\"https://ad.com\",\"hsck\":\"https://ae.com\",\"danaizi\":\"https://af.com\",\"jkun\":\"https://ag.com\",\"lebo\":\"https://ah.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{\"hongguo\":\"https://a.com/x?y=1#z\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com/x?y=1#z\"}",true]}
+{"args":["{\"hongguo\":\"https://user:pass@a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://user:pass@a.com\"}",true]}
+{"args":["{\"hongguo\":\"https://a.com:8080\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"https://a.com:8080\"}",true]}
+{"args":["{\"hongguo\":\"HTTPS://A.COM\"}"],"fn":"PortSanitizeProviderHosts","ok":["{\"hongguo\":\"HTTPS://A.COM\"}",true]}
+{"args":["{\"hongguo\":\"//a.com\"}"],"fn":"PortSanitizeProviderHosts","ok":["null",false]}
+{"args":["{}",1],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["null",1],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["[]",1],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal array into Go value of type provider.Task"}
+{"args":["\"x\"",1],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go value of type provider.Task"}
+{"args":["123",1],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go value of type provider.Task"}
+{"args":["{bad}",1],"fn":"PortNativeResolveCacheKey","ok":"ERR:invalid character 'b' looking for beginning of object key string"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://cdn.com/v.mp4|0|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":3}",0],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://cdn.com/v.mp4|3|0"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":-5}",2],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://cdn.com/v.mp4|-5|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":0}",-1],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://cdn.com/v.mp4|0|-1"}
+{"args":["{\"dramaId\":\"yunzhui:9\",\"chapter\":{\"id\":\"yunzhui:9:2\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":"yunzhui:9|yunzhui:9:2|1|2"}
+{"args":["{\"dramaId\":\"云追:9\",\"chapter\":{\"id\":\"yunzhui:9:2\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":"云追:9|yunzhui:9:2|1|2"}
+{"args":["{\"dramaId\":\"douban:9\",\"chapter\":{\"id\":\"dongpiandi:9:2\",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":"douban:9|https://cdn.com/v.mp4|1|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"dongpiandi:9:2\",\"videoUrl\":\"\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"chapter\":{\"videoUrl\":\"https://cdn.com/v.mp4\"}}",2],"fn":"PortNativeResolveCacheKey","ok":"|https://cdn.com/v.mp4|0|2"}
+{"args":["{\"dramaId\":\"\u003cb\u003e\u0026amp;|x\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a|b\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"\u003cb\u003e\u0026amp;|x|https://a|b|0|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"  yunzhui:9:2  \",\"videoUrl\":\"https://cdn.com/v.mp4\"},\"index\":1}",2],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|  yunzhui:9:2  |1|2"}
+{"args":["{\"dramaId\":5,\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a.com\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.dramaId of type string"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":5,\"videoUrl\":\"https://a.com\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.chapter.id of type string"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"videoUrl\":5},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.chapter.videoUrl of type string"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"vip\":5},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.chapter.vip of type bool"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"mediaSize\":\"x\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go struct field Task.chapter.mediaSize of type int64"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"vertical\":5},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.chapter.vertical of type bool"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"vertical\":true},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"currentEpisode\":{\"a\":1}},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":5,\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.chapter of type provider.Chapter"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":null,\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":""}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":\"x\",\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go struct field Task.chapter of type provider.Chapter"}
+{"args":["{\"index\":\"x\"}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go struct field Task.index of type int"}
+{"args":["{\"total\":\"x\"}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go struct field Task.total of type int"}
+{"args":["{\"downloadQuality\":\"x\"}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal string into Go struct field Task.downloadQuality of type int"}
+{"args":["{\"outPath\":5}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.outPath of type string"}
+{"args":["{\"releaseStatus\":5}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.releaseStatus of type string"}
+{"args":["{\"dramaTitle\":5}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number into Go struct field Task.dramaTitle of type string"}
+{"args":["{\"index\":1.5}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number 1.5 into Go struct field Task.index of type int"}
+{"args":["{\"index\":1e400}",2],"fn":"PortNativeResolveCacheKey","ok":"ERR:json: cannot unmarshal number 1e400 into Go struct field Task.index of type int"}
+{"args":["{\"unknown\":1,\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a.com\"},\"index\":7}",2],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://a.com|7|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"dramaId\":\"hongguo:2\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a.com\"},\"index\":0}",2],"fn":"PortNativeResolveCacheKey","ok":"hongguo:2|https://a.com|0|2"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a.com\"},\"index\":0,\"extra\":true}",999999],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://a.com|0|999999"}
+{"args":["{\"dramaId\":\"hongguo:1\",\"chapter\":{\"id\":\"hongguo:1:1\",\"videoUrl\":\"https://a.com\"},\"index\":0}",9223372036854775807],"fn":"PortNativeResolveCacheKey","ok":"hongguo:1|https://a.com|0|9223372036854775807"}

@@ -1,0 +1,145 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_drpy_source.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-drpy-source-rs",
+  "exports": [
+    {
+      "name": "PortDrpySourceNormalizeScript",
+      "file": "core/portapi_drpy_source.go",
+      "line": 18,
+      "params": [
+        {
+          "name": "script",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySourceNormalizeScript(script string) string"
+    },
+    {
+      "name": "PortDrpySourceGunzipScript",
+      "file": "core/portapi_drpy_source.go",
+      "line": 24,
+      "params": [
+        {
+          "name": "dataHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySourceGunzipScript(dataHex string) string"
+    },
+    {
+      "name": "PortDrpySourceIsFuncStyleScript",
+      "file": "core/portapi_drpy_source.go",
+      "line": 41,
+      "params": [
+        {
+          "name": "script",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDrpySourceIsFuncStyleScript(script string) bool"
+    },
+    {
+      "name": "PortDrpySourceVodsToDramas",
+      "file": "core/portapi_drpy_source.go",
+      "line": 48,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "vodsJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySourceVodsToDramas(source, vodsJSON string) string"
+    },
+    {
+      "name": "PortDrpySourceChapters",
+      "file": "core/portapi_drpy_source.go",
+      "line": 62,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "base",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "sourceID",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "vodJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDrpySourceChapters(source, base, sourceID, vodJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

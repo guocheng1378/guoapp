@@ -1,0 +1,96 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_stream_diagnostics.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-stream-diag-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortStreamID",
+      "file": "core/portapi_stream_diag.go",
+      "line": 20,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortStreamID(value string) string"
+    },
+    {
+      "name": "PortStreamTarget",
+      "file": "core/portapi_stream_diag.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortStreamTarget(address string) string"
+    },
+    {
+      "name": "PortStreamError",
+      "file": "core/portapi_stream_diag.go",
+      "line": 45,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortStreamError(kind string) string"
+    },
+    {
+      "name": "PortPlaylistKind",
+      "file": "core/portapi_stream_diag.go",
+      "line": 85,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortPlaylistKind(body string) string"
+    }
+  ]
+}

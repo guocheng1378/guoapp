@@ -1,0 +1,8 @@
+{"fn": "PortSanitizeText", "args": ["\u4e2d\u6587&amp;x"]}
+{"fn": "PortSanitizeText", "args": ["\u65e5\u672c\u8a9e&lt;a&gt;\u4e16\u754c"]}
+{"fn": "PortSanitizeText", "args": ["caf\u00e9&nbsp;r\u00e9sum\u00e9 &amp; more"]}
+{"fn": "PortSanitizeText", "args": ["&amp;\u4e2d&amp;\u6587"]}
+{"fn": "PortSanitizeText", "args": ["\u4f60\u597d<script>alert(1)</script>&quot;\u5f15\u53f7&quot;"]}
+{"fn": "PortSanitizeText", "args": ["emoji \ud83d\ude00&amp;\ud83d\ude00 &lt;b&gt;"]}
+{"fn": "PortSanitizeText", "args": ["&#20013;&#25991; \u6570\u5b57\u5b9e\u4f53"]}
+{"fn": "PortSanitizeText", "args": ["&#x4E2D;&#x6587; hex \u5b9e\u4f53"]}

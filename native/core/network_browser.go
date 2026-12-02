@@ -1,6 +1,8 @@
 package core
 
 import (
+	"encoding/json"
+	rustNetMisc "rust-anything.local/portapi_net_misc_rs"
 	"crypto/tls"
 	"duanjuapp/native/provider"
 	"fmt"
@@ -25,7 +27,6 @@ type browserHTTPClient interface {
 type huangguoBrowserTransport struct {
 	base      http.RoundTripper
 	router    *proxyRouter
-	hosts     map[string]bool
 	insecure  bool
 	record    func(diagnosticEvent)
 	mu        sync.Mutex
@@ -35,26 +36,12 @@ type huangguoBrowserTransport struct {
 
 func newHuangguoBrowserTransport(base http.RoundTripper, downloader *Downloader) *huangguoBrowserTransport {
 	transport := &huangguoBrowserTransport{
-		base: base, router: downloader.proxyRouter, hosts: browserTransportHosts(),
+		base: base, router: downloader.proxyRouter,
 		insecure: downloader.cfg.InsecureTLS, record: downloader.recordDiagnostic,
 		clients: make(map[string]browserHTTPClient),
 	}
 	transport.newClient = transport.createClient
 	return transport
-}
-
-func browserTransportHosts() map[string]bool {
-	hosts := map[string]bool{}
-	for _, entry := range provider.All() {
-		spec := entry.Spec()
-		if !spec.Browser {
-			continue
-		}
-		if parsed, err := url.Parse(spec.Base); err == nil && parsed.Host != "" {
-			hosts[strings.ToLower(parsed.Host)] = true
-		}
-	}
-	return hosts
 }
 
 // browserTransportSuffixes：按域名后缀强制走浏览器指纹的主机。豆瓣图床
@@ -76,17 +63,73 @@ func browserTransportMatchesHost(host string) bool {
 	return false
 }
 
-func (transport *huangguoBrowserTransport) matches(request *http.Request) bool {
-	if request.Method != http.MethodGet && request.Method != http.MethodHead {
-		return false
+// browserTransportSourceMatches 按当前已注册站源实时匹配浏览器指纹范围：
+// baseUrl / referer / 模块清单声明的 hosts。每次请求现查注册表，
+// 模块安装、升级、卸载后即时生效——传输层创建早于模块注册，
+// 一次性快照永远看不到模块（对齐上游「指纹从未生效」的修复）。
+func browserTransportSourceMatches(address *url.URL) bool {
+	host, hostname := strings.ToLower(address.Host), strings.ToLower(address.Hostname())
+	for _, entry := range provider.All() {
+		spec := entry.Spec()
+		if !spec.Browser {
+			continue
+		}
+		for _, raw := range []string{spec.Base, spec.Referer} {
+			if parsed, err := url.Parse(raw); err == nil && parsed.Host != "" {
+				if parsedHost := strings.ToLower(parsed.Host); parsedHost == host || parsedHost == hostname {
+					return true
+				}
+			}
+		}
+		if module, ok := entry.(*jsModuleProvider); ok {
+			for _, name := range module.manifest.Hosts {
+				if matched := strings.ToLower(name); matched == host || matched == hostname {
+					return true
+				}
+			}
+		}
 	}
+	return false
+}
+
+// browserTransportModuleHostMatches 只匹配模块清单声明的 hosts（不含
+// 硬编码后缀），用于决定 POST 是否走浏览器指纹：范围收窄到模块自己
+// 声明要通信的主机，避免把内置源的 POST 一并改道。
+func browserTransportModuleHostMatches(address *url.URL) bool {
+	host, hostname := strings.ToLower(address.Host), strings.ToLower(address.Hostname())
+	for _, entry := range provider.All() {
+		module, ok := entry.(*jsModuleProvider)
+		if !ok || !module.manifest.BrowserFingerprint {
+			continue
+		}
+		for _, name := range module.manifest.Hosts {
+			if matched := strings.ToLower(name); matched == host || matched == hostname {
+				return true
+			}
+		}
+	}
+	return false
+}
+
+// matches：GET/HEAD 沿用原范围；POST 仅对模块清单 hosts 放行——红果弹幕
+// 等接口只收 POST body，而核心对 commentapi 的 POST 落在 Go 原生 TLS 指纹
+// 上被风控（GET+Chrome 指纹的播放/搜索正常，换域名无效，沙箱不可复现）。
+// fhttp 客户端本身支持带 body 转发（RoundTrip 已透传 Body/ContentLength/
+// GetBody），此前只卡在 method 白名单。
+func (transport *huangguoBrowserTransport) matches(request *http.Request) bool {
 	if request.URL.Scheme != "http" && request.URL.Scheme != "https" {
 		return false
 	}
-	if transport.hosts[strings.ToLower(request.URL.Host)] || transport.hosts[strings.ToLower(request.URL.Hostname())] {
+	if request.Method == http.MethodPost {
+		return browserTransportModuleHostMatches(request.URL)
+	}
+	if request.Method != http.MethodGet && request.Method != http.MethodHead {
+		return false
+	}
+	if browserTransportMatchesHost(strings.ToLower(request.URL.Hostname())) {
 		return true
 	}
-	return browserTransportMatchesHost(strings.ToLower(request.URL.Hostname()))
+	return browserTransportSourceMatches(request.URL)
 }
 
 func (transport *huangguoBrowserTransport) createClient(proxy string) (browserHTTPClient, error) {
@@ -141,38 +184,18 @@ func (transport *huangguoBrowserTransport) client(request *http.Request) (browse
 }
 
 func huangguoBrowserHeaders(request *http.Request) fhttp.Header {
-	headers := fhttp.Header{
-		"sec-ch-ua":                 {`"Chromium";v="150", "Google Chrome";v="150", "Not_A Brand";v="24"`},
-		"sec-ch-ua-mobile":          {"?0"},
-		"sec-ch-ua-platform":        {`"macOS"`},
-		"upgrade-insecure-requests": {"1"},
-		"user-agent":                {"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"},
-		"accept":                    {"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8"},
-		"sec-fetch-site":            {"same-origin"},
-		"sec-fetch-mode":            {"navigate"},
-		"sec-fetch-user":            {"?1"},
-		"sec-fetch-dest":            {"document"},
-		"accept-language":           {"zh-CN,zh;q=0.9"},
-		fhttp.HeaderOrderKey:        {"sec-ch-ua", "sec-ch-ua-mobile", "sec-ch-ua-platform", "upgrade-insecure-requests", "user-agent", "accept", "sec-fetch-site", "sec-fetch-mode", "sec-fetch-user", "sec-fetch-dest", "referer", "accept-encoding", "accept-language", "cookie"},
+	// 已切 Rust（portapi-net-misc-rs）：行为以迁移期对拍用例为准；Go 原实现随切换删除。
+	headersJSON, err := json.Marshal(map[string][]string(request.Header))
+	if err != nil {
+		return nil
 	}
-	if mode := request.Header.Get("Sec-Fetch-Mode"); mode != "" && mode != "navigate" {
-		headers["accept"] = []string{firstNonEmpty(request.Header.Get("Accept"), "*/*")}
-		headers["sec-fetch-mode"] = []string{mode}
-		headers["sec-fetch-dest"] = []string{firstNonEmpty(request.Header.Get("Sec-Fetch-Dest"), "empty")}
-		delete(headers, "upgrade-insecure-requests")
-		delete(headers, "sec-fetch-user")
+	out := rustNetMisc.PortHuangguoBrowserHeaders(string(headersJSON), request.Host)
+	if strings.HasPrefix(out, "ERR:") {
+		return nil
 	}
-	for key, values := range request.Header {
-		lower := strings.ToLower(key)
-		if _, fixed := headers[lower]; fixed || lower == "host" || lower == "connection" {
-			continue
-		}
-		headers[lower] = append([]string(nil), values...)
-	}
-	if referer := request.Header.Get("Referer"); referer == "" {
-		headers["sec-fetch-site"] = []string{"none"}
-	} else if parsed, err := url.Parse(referer); err == nil && !strings.EqualFold(parsed.Host, request.URL.Host) {
-		headers["sec-fetch-site"] = []string{"cross-site"}
+	var headers fhttp.Header
+	if err := json.Unmarshal([]byte(out), &headers); err != nil {
+		return nil
 	}
 	return headers
 }
@@ -196,6 +219,18 @@ func (transport *huangguoBrowserTransport) RoundTrip(request *http.Request) (*ht
 	upstream, err := fhttp.NewRequestWithContext(request.Context(), request.Method, request.URL.String(), request.Body)
 	if err != nil {
 		return nil, err
+	}
+	// POST 模拟浏览器 fetch()：默认固定头是导航形态（sec-fetch-mode:
+	// navigate），带 body 的导航 POST 会被风控盯上；未显式声明时改写为
+	// cors/empty，Rust 头构造会同步改写 accept 并剔除 upgrade-insecure-
+	// requests 与 sec-fetch-user。
+	if request.Method == http.MethodPost {
+		if request.Header.Get("Sec-Fetch-Mode") == "" {
+			request.Header.Set("Sec-Fetch-Mode", "cors")
+		}
+		if request.Header.Get("Sec-Fetch-Dest") == "" {
+			request.Header.Set("Sec-Fetch-Dest", "empty")
+		}
 	}
 	upstream.Header = huangguoBrowserHeaders(request)
 	upstream.Host = request.Host

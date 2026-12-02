@@ -16,6 +16,11 @@ func publicError(err error) error {
 	return provider.PublicError(err)
 }
 
+// friendlyErrorText 把底层报错翻译成用户能看懂的中文（识别不了保留脱敏原文）。
+func friendlyErrorText(err error) string {
+	return provider.FriendlyError(err)
+}
+
 func redactErrorString(s string) string {
 	return provider.RedactErrorString(s)
 }

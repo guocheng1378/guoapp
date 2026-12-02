@@ -7,7 +7,11 @@
 //	licensegen pub      打印公钥（base64，用于回填 App 端常量）
 //	licensegen gen -device ZGJ-XXXXX-XXXXX -type permanent|d30|d90|d365 [-days N]
 //
-// 授权码格式: base32( payload || ed25519签名64B )，payload = "ZGJV1|{设备码10位}|{天数0=永久}"
+// 授权码格式: base32( payload || ed25519签名64B )
+// V1 payload = "ZGJV1|{设备码10位}|{天数0=永久}"（历史格式，兼容保留）
+// V2 payload = "ZGJV2|{设备码10位}|{天数0=永久}|{签发日期YYYYMMDD}"——
+// 到期 = 签发日期 + 天数，与买家何时激活脱钩：晚激活照样到期、
+// 清数据重放同码得到相同到期时间、改本地记录翻不动。
 package main
 
 import (
@@ -23,9 +27,16 @@ import (
 	"regexp"
 	"strconv"
 	"strings"
+	"time"
 )
 
 const payloadVersion = "ZGJV1"
+
+// payloadVersionV2 V2 载荷版本：末段为签发日期 YYYYMMDD。
+const payloadVersionV2 = "ZGJV2"
+
+// issueDateLayout 签发日期格式。
+const issueDateLayout = "20060102"
 
 const keyFileName = "licensegen.private.key"
 
@@ -33,6 +44,9 @@ const keyFileName = "licensegen.private.key"
 var b32 = base32.StdEncoding.WithPadding(base32.NoPadding)
 
 var deviceRe = regexp.MustCompile(`^[A-Z2-7]{10}$`)
+
+// issueDateRe 签发日期格式校验（具体日历合法性在 VerifyLicense 里回读比对）。
+var issueDateRe = regexp.MustCompile(`^\d{8}$`)
 
 var typeDurations = map[string]int{
 	"permanent": 0,
@@ -73,7 +87,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "  licensegen        交互模式（双击 exe 即此模式）")
 	fmt.Fprintln(os.Stderr, "  licensegen init   初始化密钥对（首次运行）")
 	fmt.Fprintln(os.Stderr, "  licensegen pub    打印公钥 base64（回填 App 端 license_pubkey.dart）")
-	fmt.Fprintln(os.Stderr, "  licensegen gen -device ZGJ-XXXXX-XXXXX -type permanent|d30|d90|d365 [-days N]")
+	fmt.Fprintln(os.Stderr, "  licensegen gen -device ZGJ-XXXXX-XXXXX -type permanent|d30|d90|d365 [-days N] [-date YYYYMMDD]")
 }
 
 func fail(err error) {
@@ -158,6 +172,8 @@ func cmdGen(args []string) error {
 	kind := fs.String("type", "", "卡类型: permanent / d30 / d90 / d365")
 	days := fs.Int("days", 0, "自定义天数（覆盖 -type，>0 生效）")
 	raw := fs.Bool("raw", false, "输出不带连字符的整行授权码（便于复制）")
+	// V2：签发日期进码，到期 = 签发日期 + 天数；默认今天（工具本地时区）。
+	date := fs.String("date", time.Now().Format(issueDateLayout), "签发日期 YYYYMMDD（默认今天）")
 	if err := fs.Parse(args); err != nil {
 		return err
 	}
@@ -181,7 +197,7 @@ func cmdGen(args []string) error {
 	if err != nil {
 		return err
 	}
-	code, err := SignLicense(priv, dev, duration)
+	code, err := SignLicenseV2(priv, dev, duration, *date)
 	if err != nil {
 		return err
 	}
@@ -193,7 +209,14 @@ func cmdGen(args []string) error {
 	if duration > 0 {
 		label = fmt.Sprintf("%d 天卡", duration)
 	}
-	fmt.Printf("设备 %s · %s\n", FormatDevice(dev), label)
+	fmt.Printf("设备 %s · %s · 签发日期 %s\n", FormatDevice(dev), label, *date)
+	if duration > 0 {
+		// 提示买家侧到期口径：签发日期 + 天数（UTC 当天零点），与何时激活无关。
+		if t, perr := time.Parse(issueDateLayout, *date); perr == nil {
+			expiry := t.AddDate(0, 0, duration).Format("2006-01-02")
+			fmt.Printf("到期日期 %s（按签发日期算，买家晚激活不延期）\n", expiry)
+		}
+	}
 	fmt.Println("授权码（整行复制发给买家）:")
 	fmt.Println(FormatCode(code))
 	return nil
@@ -221,12 +244,20 @@ func ParseDevice(s string) (string, error) {
 	return dev, nil
 }
 
-// BuildPayload 构造待签载荷: "ZGJV1|{设备码}|{天数}"
+// BuildPayload 构造 V1 待签载荷: "ZGJV1|{设备码}|{天数}"（仅为兼容保留）。
 func BuildPayload(dev string, durationDays int) string {
 	return payloadVersion + "|" + dev + "|" + strconv.Itoa(durationDays)
 }
 
-// SignLicense 签发授权码 = base32(payload || sig64)。
+// BuildPayloadV2 构造 V2 待签载荷: "ZGJV2|{设备码}|{天数}|{签发日期YYYYMMDD}"。
+func BuildPayloadV2(dev string, durationDays int, issueDate string) (string, error) {
+	if !issueDateRe.MatchString(issueDate) {
+		return "", fmt.Errorf("签发日期格式错误（应为 YYYYMMDD）: %s", issueDate)
+	}
+	return payloadVersionV2 + "|" + dev + "|" + strconv.Itoa(durationDays) + "|" + issueDate, nil
+}
+
+// SignLicense 签发 V1 授权码 = base32(payload || sig64)（历史格式，兼容保留）。
 func SignLicense(priv ed25519.PrivateKey, dev string, durationDays int) (string, error) {
 	if len(priv) != ed25519.PrivateKeySize {
 		return "", errors.New("私钥长度异常")
@@ -242,32 +273,70 @@ func SignLicense(priv ed25519.PrivateKey, dev string, durationDays int) (string,
 	return b32.EncodeToString(append([]byte(payload), sig...)), nil
 }
 
+// SignLicenseV2 签发 V2 授权码：到期 = 签发日期 + 天数，与激活时刻脱钩。
+func SignLicenseV2(priv ed25519.PrivateKey, dev string, durationDays int, issueDate string) (string, error) {
+	if len(priv) != ed25519.PrivateKeySize {
+		return "", errors.New("私钥长度异常")
+	}
+	if !deviceRe.MatchString(dev) {
+		return "", errors.New("设备码格式错误")
+	}
+	if durationDays < 0 {
+		return "", errors.New("天数不能为负")
+	}
+	payload, err := BuildPayloadV2(dev, durationDays, issueDate)
+	if err != nil {
+		return "", err
+	}
+	sig := ed25519.Sign(priv, []byte(payload))
+	return b32.EncodeToString(append([]byte(payload), sig...)), nil
+}
+
 // VerifyLicense 工具侧自验（与 App 端算法一致，用于自检/测试）。
-func VerifyLicense(pub ed25519.PublicKey, code string) (dev string, durationDays int, err error) {
+// V1 码 issueDate 返回 ""；V2 码返回签发日期 YYYYMMDD。
+func VerifyLicense(pub ed25519.PublicKey, code string) (dev string, durationDays int, issueDate string, err error) {
 	raw, err := b32.DecodeString(normalizeCode(code))
 	if err != nil {
-		return "", 0, fmt.Errorf("授权码编码非法: %w", err)
+		return "", 0, "", fmt.Errorf("授权码编码非法: %w", err)
 	}
 	if len(raw) <= ed25519.SignatureSize {
-		return "", 0, errors.New("授权码过短")
+		return "", 0, "", errors.New("授权码过短")
 	}
 	split := len(raw) - ed25519.SignatureSize
 	payload, sig := raw[:split], raw[split:]
 	if !ed25519.Verify(pub, payload, sig) {
-		return "", 0, errors.New("签名校验失败")
+		return "", 0, "", errors.New("签名校验失败")
 	}
 	parts := strings.Split(string(payload), "|")
-	if len(parts) != 3 || parts[0] != payloadVersion {
-		return "", 0, errors.New("载荷版本不识别")
-	}
 	if !deviceRe.MatchString(parts[1]) {
-		return "", 0, errors.New("载荷中设备码非法")
+		return "", 0, "", errors.New("载荷中设备码非法")
 	}
 	days, convErr := strconv.Atoi(parts[2])
 	if convErr != nil || days < 0 {
-		return "", 0, errors.New("载荷中天数非法")
+		return "", 0, "", errors.New("载荷中天数非法")
 	}
-	return parts[1], days, nil
+	// V1：三段，无签发日期。
+	if len(parts) == 3 && parts[0] == payloadVersion {
+		return parts[1], days, "", nil
+	}
+	// V2：四段，末段为签发日期，需为合法日历日期（拒绝 20260230 溢出）。
+	if len(parts) == 4 && parts[0] == payloadVersionV2 {
+		if !issueDateRe.MatchString(parts[3]) {
+			return "", 0, "", errors.New("载荷中签发日期格式非法")
+		}
+		y, e1 := strconv.Atoi(parts[3][:4])
+		m, e2 := strconv.Atoi(parts[3][4:6])
+		d, e3 := strconv.Atoi(parts[3][6:8])
+		if e1 != nil || e2 != nil || e3 != nil {
+			return "", 0, "", errors.New("载荷中签发日期非法")
+		}
+		t := time.Date(y, time.Month(m), d, 0, 0, 0, 0, time.UTC)
+		if t.Year() != y || int(t.Month()) != m || t.Day() != d {
+			return "", 0, "", errors.New("载荷中签发日期不存在")
+		}
+		return parts[1], days, parts[3], nil
+	}
+	return "", 0, "", errors.New("载荷版本不识别")
 }
 
 // normalizeCode 去掉展示用连字符与空白、转大写。

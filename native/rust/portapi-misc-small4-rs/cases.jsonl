@@ -1,0 +1,941 @@
+{"args":[],"fn":"PortDefaultResourceSettings","ok":"{\"proxyMode\":\"auto\",\"proxyUrl\":\"\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2,\"downloadBySource\":false}"}
+{"args":["  padded  Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[""],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingabc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1a😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["é"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:ctrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..b:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadinga..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abchello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abcHELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aba.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀ca..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßesrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.cHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hellokey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello world:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀ca😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßea..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:ca.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsa"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ans:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsoné"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbula..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello World.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2a.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.path:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキスト{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.hello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tstab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキスト.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀ctrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  tab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aba:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.json.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1hello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloa"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbultrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.a.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2a"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:cΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ünïcödéab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["éa😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leading日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloa😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbul.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello world日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..ba.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  .leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsa..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leading.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abc.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßea"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  a😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLO😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worldİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":ΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀é"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  ab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.pathstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.ts日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.pathemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.ts  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.ts.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀chello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1ab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leading{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello worlda..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hellotab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abchello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..b  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.tab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.pathé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:c日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキスト😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..b{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.ca"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomkey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßestraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.path﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} items﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":a😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..ba:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣkey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbul😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixa:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.pathHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":hello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1a"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tshello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparateda"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aba"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["éemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  hello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀straße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abcé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worldhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.c😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} itemshello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aa..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abcHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀key_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストa:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.ctrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["é.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀ca:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ab😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello world😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.json﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.cHELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":HELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello worldtrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixa..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tshello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello WorldHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded    padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbula"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worldünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbula.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:c  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadinghello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.ünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  a..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOa😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2src/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßetrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["absrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["é日本語のテキスト"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ünïcödéns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":trailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["é{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worldhello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1a..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2ab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿boma😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOa.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello World{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2straße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1line1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:cline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストhello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["éstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":key_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2tab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2hello world"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  ﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abc./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bom﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abc😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.pathİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2hello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ab  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingsrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßehello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.cünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.path{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aa.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.hello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀a:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストa"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["src/a/b.tsünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀ctab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1é"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßeHELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßeline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsonstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{name} has {count} itemsa"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worlda:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀hello"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1HELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ünïcödé:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straßens:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.c./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLO.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abca"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1key_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello worldHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.path./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":İstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparated﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキスト﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.patha:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀emoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["straße:"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLO./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbul﻿bom"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":line1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.ca.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloa:b:c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aba..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadinga.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:csrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀Hello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a:b:c😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOabc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worldstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bΣΊΣΥΦΟΣ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..babc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿boma..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["helloabc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語のテキストa.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b😀cemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a./x/**/*.json"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.ca😀b😀c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a..bHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.key_name-1"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abünïcödé"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀ns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[":  padded  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["line1\nline2.leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["😀a..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1😀"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abline1\nline2"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hellosrc/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulHELLO"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing.a..b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello worldİstanbul"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["İstanbulns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["abcemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a.b.cab"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[".leadingstraße"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ns:key.patha"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["﻿bomns:key.path"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["key_name-1tab\tseparated"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a{name} has {count} items"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  padded  src/a/b.ts"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["Hello Worlda.b.c"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["trailing..leading"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["héllo wörld"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["👍🏽 thumbs"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["日本語"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ılık ırmak"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a😀b"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a²b x½ y①"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["aⅠb Ⅻ"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["कि ٣٤"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["ab","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abc","ünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"abc尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":ünïcödé",":",false],"fn":"PortNativeSaveErrorMessage","ok":":ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello World","src/a/b.ts",false],"fn":"PortNativeSaveErrorMessage","ok":"Hello World尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀hello world","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["HELLO./x/**/*.json","abc",false],"fn":"PortNativeSaveErrorMessage","ok":"HELLO./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","😀",false],"fn":"PortNativeSaveErrorMessage","ok":"😀尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","hello",false],"fn":"PortNativeSaveErrorMessage","ok":"😀尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello world{name} has {count} items",".leading",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbultrailing.","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","ünïcödé日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path😀","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path😀尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","t",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[".leading","日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["tab\tseparated","ab",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["src/a/b.ts","key_name-1key_name-1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","trailing.key_name-1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"hello尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[".leading","G",false],"fn":"PortNativeSaveErrorMessage","ok":".leading尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..b","{name} has {count} items",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["./x/**/*.json","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["*/*.jso","./x/**/*.jsona.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["日本語のテキスト","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[":",":",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","atrailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"İstanbul尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparateda","a",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparateda尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","{name} has {count} items😀",false],"fn":"PortNativeSaveErrorMessage","ok":"Hello World尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bomstraße","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"straße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["HELLO","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","e",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","hello world",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["",".leading",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","trailing.key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bomhello","hello world",false],"fn":"PortNativeSaveErrorMessage","ok":"﻿bomhello尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["trailing.","./x/**/*.json",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["😀","",false],"fn":"PortNativeSaveErrorMessage","ok":"😀尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","a..b",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ED","atab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"ED尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":b:c","a:b:c日本語のテキスト",false],"fn":"PortNativeSaveErrorMessage","ok":":b:c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2","ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[":",":",false],"fn":"PortNativeSaveErrorMessage","ok":":尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","é",false],"fn":"PortNativeSaveErrorMessage","ok":"a:b:c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom","M",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bom","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","{name} has {count} items",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["m","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abckey_name-1","trailing.a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","./x/**/*.json",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["éa..b","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello日本語のテキスト","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"hello日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"emoji 👍🏽 mixemoji 👍🏽 mix尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","a..b",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["line1\nline2","a",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:chello world","日本語のテキスト",false],"fn":"PortNativeSaveErrorMessage","ok":"a:b:chello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":","key_name-1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1.leading","İstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"key_name-1.leading尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[":ab","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","hello",false],"fn":"PortNativeSaveErrorMessage","ok":"straße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[":","hello world",false],"fn":"PortNativeSaveErrorMessage","ok":":尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello Worldhello","h",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","emoji 👍🏽 mix﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["😀","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","emoji 👍🏽 mixhello world",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","A:B",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["emoji 👍🏽 mix","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straßeab","HELLOa",false],"fn":"PortNativeSaveErrorMessage","ok":"straßeab尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbul","日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","{name} has {count} items",false],"fn":"PortNativeSaveErrorMessage","ok":"é尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bomkey_name-1","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","ns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1",".leading日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["eparate","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["aba😀b😀c",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["HELLO","日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  ","ab﻿bom",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","ab",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["trailing.",":",false],"fn":"PortNativeSaveErrorMessage","ok":"trailing.尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","n",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1","1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello Worldünïcödé","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["trailing.","ra",false],"fn":"PortNativeSaveErrorMessage","ok":"trailing.尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2","trailing.",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","emoji 👍🏽 mix",false],"fn":"PortNativeSaveErrorMessage","ok":"İstanbul尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ns:key.path","Hello World",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[".leading","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","﻿bomΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","a..b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abc","{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","trailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","straße",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2","İstanbul﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["trailing.","a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","line1\nline2tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[".leading","a",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["tab\tseparated","😀",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","a😀b😀cline1\nline2",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["RAILING","trailing.a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"RAILING尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","ΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.jsona😀b😀c","./x/**/*.json",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.jsona😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["/*","./x/**/*.json",false],"fn":"PortNativeSaveErrorMessage","ok":"/*尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","a😀b😀chello world",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","./x/**/*.json",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1","a..b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["trailing.","ling",false],"fn":"PortNativeSaveErrorMessage","ok":"trailing.尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbul","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","ünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["b😀c","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["src/a/b.ts","src/a/b.ts😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world  padded  ","key_name-1Hello World",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello","Hello Worldns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"hello尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","HELLO",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a","日本語のテキスト",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  ","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","straße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["😀","Hello World",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["öd","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","S",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello","﻿bom:",false],"fn":"PortNativeSaveErrorMessage","ok":"hello尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["é","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"é尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["HELLO","",false],"fn":"PortNativeSaveErrorMessage","ok":"HELLO尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbulemoji 👍🏽 mix","trailing.",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","ab",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","İstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a:b:c","a",false],"fn":"PortNativeSaveErrorMessage","ok":"a:b:c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbulstraße","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["😀ca.","a😀b😀ca..b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","ünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","ünïcödéab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","a..b😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","a:b:c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["aba😀b😀c","é",false],"fn":"PortNativeSaveErrorMessage","ok":"aba😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom","straße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul日本語のテキスト","",false],"fn":"PortNativeSaveErrorMessage","ok":"İstanbul日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["line1\nline2日本語のテキスト","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[".leading","./x/**/*.json",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abcabc","line1\nline2",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","straße",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["src/a/b.ts","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..b","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["trailing.","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","key_name-1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","😀",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","テキス",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello","./x/**/*.jsonab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello Worldhello world","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["emoji 👍🏽 mix","oji 👍🏽 mi",false],"fn":"PortNativeSaveErrorMessage","ok":"emoji 👍🏽 mix尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["IN","abcline1\nline2",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello","trailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"hello尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ing",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["e","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"e尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ns:key.path",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..b","a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["😀b","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  ","日本語のテキストhello",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c",".C",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","./x/**/*.json",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  straße","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  straße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2",".leading",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","./x/**/*.json",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["src/a/b.ts","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[".leading","  padded  ",false],"fn":"PortNativeSaveErrorMessage","ok":".leading尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","src/a/b.ts",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","dded ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbultab\tseparated","hello world",false],"fn":"PortNativeSaveErrorMessage","ok":"İstanbultab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["HELLO","abcünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["O","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","a..b",false],"fn":"PortNativeSaveErrorMessage","ok":"ab尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom","a:b:c",false],"fn":"PortNativeSaveErrorMessage","ok":"﻿bom尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":","trailing.",false],"fn":"PortNativeSaveErrorMessage","ok":":尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","item",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world","日本語のテキスト",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","name} has ",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","abc",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.json","é",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀cns:key.path","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["line1\nline2","a..b",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":","straße",false],"fn":"PortNativeSaveErrorMessage","ok":":尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿boma.b.c","a",false],"fn":"PortNativeSaveErrorMessage","ok":"﻿boma.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  HELLO","ΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..bkey_name-1","ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"a..bkey_name-1尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c",":",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["tab\tseparated","é",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","a:b:c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.json","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..babc","hello",false],"fn":"PortNativeSaveErrorMessage","ok":"a..babc尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a.b.c","日本語のテキスト",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a","hello world",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödéns:key.path","{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ΣΊΣΥΦΟΣ","emoji 👍🏽 mixns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"ΣΊΣΥΦΟΣ尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello world","HELLO",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","trailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"abc尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","Hello Worldİstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["İstanbul","a😀b😀cline1\nline2",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.json","a😀b😀cΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","trailing.",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..b","Hello World",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["é","Hello World",false],"fn":"PortNativeSaveErrorMessage","ok":"é尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[".leading","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bomhello","l",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["É","ünïcödé",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","😀",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..b","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bom","HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1","straße.leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bom","ünïcödéhello world",false],"fn":"PortNativeSaveErrorMessage","ok":"﻿bom尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","ünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[".leading","hello",false],"fn":"PortNativeSaveErrorMessage","ok":".leading尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2","ΣΊΣΥΦΟΣ😀",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","hello worlda",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["日本語のテキスト","語の",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello world"," WORLD",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello World","İstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"Hello World尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line","line1\nline2",false],"fn":"PortNativeSaveErrorMessage","ok":"line尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["./x/**/*.json","  padded  ",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","line1\nline2{name} has {count} items",false],"fn":"PortNativeSaveErrorMessage","ok":"日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","line1\nline2",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbula:b:c","ab",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","a",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c.leading","",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c.leading尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["é",":",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","{name} has {count} items",false],"fn":"PortNativeSaveErrorMessage","ok":"Hello World尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1","emoji 👍🏽 mix",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  ","{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","́",false],"fn":"PortNativeSaveErrorMessage","ok":"é尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello World","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","helloa",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","ns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix",":",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["World","Hello World",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["d  ","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.cstraße","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.cstraße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello Worlda😀b😀c","😀b😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abns:key.path","hello world",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[" 👍🏽 m","emoji 👍🏽 mix",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1","nam",false],"fn":"PortNativeSaveErrorMessage","ok":"key_name-1尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["straße","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"straße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[":","a😀b😀c日本語のテキスト",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["trailing.","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","helloHELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["emoji 👍🏽 mixHello World","src/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["LO","HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","HELLOİstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"straße尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["é","ab",false],"fn":"PortNativeSaveErrorMessage","ok":"é尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c{name} has {count} items","ns:key.pathtrailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello world","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul",":HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello","HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ns:key.path","HELLO",false],"fn":"PortNativeSaveErrorMessage","ok":"ns:key.path尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","a:b:c",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["","Hello World",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["tab\tseparated","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["hello world",":",false],"fn":"PortNativeSaveErrorMessage","ok":"hello world尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"abc尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["src/a/b.ts日本語のテキスト","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"src/a/b.ts日本語のテキスト尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","trailing.",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a:b:ca.b.c","a:b:ca.b.",false],"fn":"PortNativeSaveErrorMessage","ok":"a:b:ca.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"abc尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","a:b:c",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[".leading","ns:key.pathsrc/a/b.ts",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["line1\nline2","a.b.c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bom","hello world",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a:b:csrc/a/b.ts","a:b:c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","{name} has {count} itemsa:b:c",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["line1\nline2","./x/**/*.jsonHELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["aba..b","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","trailing.",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["abcé","abc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a:b:c","ΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["tab\tseparated","İstanbul",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparated尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello world","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ΟΣ","ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"ΟΣ尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["straße","{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","😀",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","İstanbulkey_name-1",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","Hello World",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix","ünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"emoji 👍🏽 mix尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a.b.c","ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"a.b.c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキストa.b.c","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["tab\tseparatedsrc/a/b.ts","parat",false],"fn":"PortNativeSaveErrorMessage","ok":"tab\tseparatedsrc/a/b.ts尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["﻿bom","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.jsona","src/a/b.tssrc/a/b.ts",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.jsona尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ns:key.path","key_name-1a😀b😀c",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["  padded  ","hello world",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["abc","src/a/b.ts:",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ünïcödé","emoji 👍🏽 mix",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} itemssrc/a/b.ts",".leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[":","hello world:",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["emoji 👍🏽 mix"," 👍🏽 mix",false],"fn":"PortNativeSaveErrorMessage","ok":"emoji 👍🏽 mix尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  ","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a..bé","key_name-1",false],"fn":"PortNativeSaveErrorMessage","ok":"a..bé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ab","a",false],"fn":"PortNativeSaveErrorMessage","ok":"ab尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["HELLO",":",false],"fn":"PortNativeSaveErrorMessage","ok":"HELLO尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["src/a/b.ts","é",false],"fn":"PortNativeSaveErrorMessage","ok":"src/a/b.ts尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["😀","  padded  ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["{name} has {count} items","ns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","HELLO",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a","a..b",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a","tab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"a尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Hello World","a",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","ns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["e","straße",false],"fn":"PortNativeSaveErrorMessage","ok":"e尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c﻿bom","a:b:c",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c﻿bom尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ΣΊΣΥΦΟΣ:","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ello Wo","Hello Worldünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"ello Wo尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","ns:key.path",false],"fn":"PortNativeSaveErrorMessage","ok":"a:b:c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["  padded  ","a:b:ctab\tseparated",false],"fn":"PortNativeSaveErrorMessage","ok":"  padded  尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["X","a:b:cemoji 👍🏽 mix",false],"fn":"PortNativeSaveErrorMessage","ok":"X尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["d","tab\tseparated",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","a😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"İstanbul尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items","é",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["ünïcödé","{name} has {count} items﻿bom",false],"fn":"PortNativeSaveErrorMessage","ok":"ünïcödé尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["HELLO","HELLOa😀b😀c",false],"fn":"PortNativeSaveErrorMessage","ok":"HELLO尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["","emoji 👍🏽 mix",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":[" p","  padded  ",false],"fn":"PortNativeSaveErrorMessage","ok":" p尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["rail","😀trailing.",false],"fn":"PortNativeSaveErrorMessage","ok":"rail尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["L","HELLO",false],"fn":"PortNativeSaveErrorMessage","ok":"L尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["Ο","ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"Ο尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a😀b😀c","éa..b",false],"fn":"PortNativeSaveErrorMessage","ok":"a😀b😀c尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix","hello world.leading",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a","abc:",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","straße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["日本語のテキスト","İstanbulHello World",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b😀c","a",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["line1\nline2","",false],"fn":"PortNativeSaveErrorMessage","ok":"line1\nline2尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["{name} has {count} items./x/**/*.json",":",false],"fn":"PortNativeSaveErrorMessage","ok":"{name} has {count} items./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a:b:c","😀",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","d",false],"fn":"PortNativeSaveErrorMessage","ok":"Hello World尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["key_name-1","straße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ΣΊΣΥΦΟΣ","aünïcödé",false],"fn":"PortNativeSaveErrorMessage","ok":"ΣΊΣΥΦΟΣ尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["emoji 👍🏽 mix","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","HELLO",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.json","HELLOhello world",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["日本語のテキスト","日本語のテキストstraße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","emoji 👍🏽 mix",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["HELLO","./x/**/*.json",false],"fn":"PortNativeSaveErrorMessage","ok":"HELLO尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["a..b","﻿bom",false],"fn":"PortNativeSaveErrorMessage","ok":"a..b尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["H","hello",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["./x/**/*.json","😀ΣΊΣΥΦΟΣ",false],"fn":"PortNativeSaveErrorMessage","ok":"./x/**/*.json尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["é","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","﻿bom{name} has {count} items",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["Hello World","Hello World",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["key_name-1","e-1",false],"fn":"PortNativeSaveErrorMessage","ok":"key_name-1尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["hello","a..b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a.b.c","emoji 👍🏽 mix",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","straße",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["héllo wörld","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["👍🏽 thumbs","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["日本語","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["é","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["İstanbul","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["straße","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ılık ırmak","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["👨‍👩‍👧 family","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a b","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ΣΊΣΥΦΟΣ","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a😀b","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["﻿bom","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a²b x½ y①","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["aⅠb Ⅻ","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["a𐐀b 𝐀bc","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["कि ٣٤","ns:key.path",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","héllo wörld",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","👍🏽 thumbs",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","日本語",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","é",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","İstanbul",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","straße",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","ılık ırmak",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","👨‍👩‍👧 family",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","a b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","ΣΊΣΥΦΟΣ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","a😀b",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","﻿bom",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","a²b x½ y①",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","aⅠb Ⅻ",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","a𐐀b 𝐀bc",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["ab","कि ٣٤",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":[],"fn":"PortDefaultResourceSettings","ok":"{\"proxyMode\":\"auto\",\"proxyUrl\":\"\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2,\"downloadBySource\":false}"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 1, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 6, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 0, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 7, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": -1, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 0, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 5000, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": -1, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 5001, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 1}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 6}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 0}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 7}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"direct\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"bogus\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理模式无效"}
+{"args":["{\"proxyMode\": \"\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理模式无效"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"https://example.com/\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"https://example.com/\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5://1.2.3.4:1080\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5://1.2.3.4:1080\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5h://host:65535\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5h://host:65535\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://host:1\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://host:1\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://[::1]:8080\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://[::1]:8080\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://[::1]\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://[::1]\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"HTTP://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"HTTP://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://user:pass@example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://user:pass@example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"https://example.com/\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"https://example.com/\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks5://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com/#x\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com/?a=1\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com/a\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"ftp://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http:///path\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:0\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理端口无效"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:65536\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理端口无效"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:99999\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理端口无效"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://example.com:abc\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"://x\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"not a url\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"socks4://example.com\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"manual\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"proxyUrl\": \"http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"PROXYMODE\": \"direct\", \"CATALOGCONCURRENCY\": 3, \"CATALOGINTERVALMS\": 250, \"DOWNLOADCONCURRENCY\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"ProxyMode\": \"direct\", \"CatalogConcurrency\": 3, \"CatalogIntervalMs\": 250, \"DownloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyurl\": \"http://example.com\", \"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"catalogConcurrency\": 6, \"proxyMode\": \"auto\", \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"catalogConcurrency\": 1, \"proxyMode\": \"auto\", \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"direct\", \"proxymode\": \"bogus\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":"代理模式无效"}
+{"args":["null"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["[]"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["\"x\""],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["123"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":[""],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["  "],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["true"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"proxyMode\": 123}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"catalogConcurrency\": \"3\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"catalogConcurrency\": 3.0}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"catalogConcurrency\": 3.5}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"downloadBySource\": \"yes\"}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"catalogIntervalMs\": 1.5}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["[1, 2]"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"catalogConcurrency\": true}"],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["{\"proxyMode\": null, \"catalogConcurrency\": null, \"catalogIntervalMs\": null, \"downloadConcurrency\": null}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"foo\": 1, \"bar\": {\"x\": 2}, \"proxyMode\": \"direct\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"downloadBySource\": true}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{\"proxyMode\": \"auto\", \"catalogConcurrency\": 3, \"catalogIntervalMs\": 250, \"downloadConcurrency\": 2, \"downloadBySource\": false}"],"fn":"PortNativeResourceSettingsValidate","ok":""}
+{"args":["{}"],"fn":"PortNativeResourceSettingsValidate","ok":"并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["\"{\\\"proxyMode\\\": \\\"direct\\\", \\\"catalogConcurrency\\\": 3, \\\"catalogIntervalMs\\\": 250, \\\"downloadConcurrency\\\": 2}\""],"fn":"PortNativeResourceSettingsValidate","ok":"设置解析失败"}
+{"args":["剧库","boom",false],"fn":"PortNativeSaveErrorMessage","ok":"剧库尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["","",false],"fn":"PortNativeSaveErrorMessage","ok":"尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["站源","disk full",false],"fn":"PortNativeSaveErrorMessage","ok":"站源尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}
+{"args":["x","剧库超过本地保存上限，新内容尚未保存，已暂停继续加载",true],"fn":"PortNativeSaveErrorMessage","ok":"剧库超过本地保存上限，新内容尚未保存，已暂停继续加载"}
+{"args":["x","站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["x","anything",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["x","",true],"fn":"PortNativeSaveErrorMessage","ok":"站源任务记录超过本地保存上限（4 MiB），最新记录尚未保存"}
+{"args":["标签:测试","cause\nwith\nnewlines",false],"fn":"PortNativeSaveErrorMessage","ok":"标签:测试尚未保存，最新结果仅在本次运行中保留；请检查剩余空间和存储权限后重试保存"}

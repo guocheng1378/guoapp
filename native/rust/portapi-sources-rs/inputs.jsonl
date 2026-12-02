@@ -1,0 +1,98 @@
+{"fn": "PortSourceRecordRestore", "args": ["{}"]}
+{"fn": "PortSourceRecordRestore", "args": ["null"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"operation\":\"update\",\"running\":false,\"stage\":\"已完成\",\"completed\":3,\"total\":10,\"added\":2}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"operation\":\"update\",\"running\":true,\"stage\":\"查找新剧\",\"completed\":1,\"total\":10}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"operation\":\"more\",\"running\":true,\"needsSave\":true,\"stage\":\"补齐剧集资料\"}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"needsSave\":true,\"stage\":\"x\"}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"yeguo\":{\"operation\":\"update\",\"running\":true},\"hongguo\":{\"running\":true},\"huangju\":{\"needsSave\":true}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"unknown\":{\"running\":true},\"yaguo\":{\"running\":true},\"maoguo\":{\"needsSave\":true}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"completed\":\"x\"}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"startedAt\":\"bad-time\"}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"health\":\"x\"}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"metadataChecked\":{\"a\":\"2026-01-01T00:00:00Z\",\"b\":null},\"metadataRetryAt\":null}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"metadataChecked\":[1]}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"HEALTH\":{\"state\":\"ok\",\"steps\":[{\"name\":\"catalog\",\"elapsedMs\":12}]},\"StartedAt\":\"2026-01-01T08:00:00.5+08:00\"}}"]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{}", "[]", "", 0]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"operation\":\"update\",\"running\":true,\"stage\":\"查找新剧\",\"completed\":2,\"total\":9,\"added\":1,\"startedAt\":\"2026-01-01T00:00:00Z\"}", "{\"page\":3,\"hasMore\":true,\"updatedAt\":\"2026-01-01T01:00:00Z\",\"found\":true}", "[]", "", 42]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"stage\":\"已完成\"}", "{\"page\":0,\"found\":true}", "[]", "", 7]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"stage\":\"已完成\"}", "{\"page\":0,\"found\":true}", "[]", "磁盘空间不足", 7]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"stage\":\"已完成\",\"running\":true}", "{\"page\":0,\"found\":true}", "[]", "磁盘空间不足", 7]}
+{"fn": "PortSourceStatus", "args": ["huangdou", "{}", "{\"page\":-5,\"found\":false}", "[true,false,true]", "", 3]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{\"page\":-5,\"found\":false}", "[true,false,true]", "", 3]}
+{"fn": "PortSourceStatus", "args": ["hongguoduanju.com", "{}", "{}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["HUANGJU", "{}", "{}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"health\":{\"checkedAt\":\"2026-01-01T00:00:00Z\",\"state\":\"ok\",\"steps\":null}}", "{}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"error\":\"boom\",\"metadataCursor\":\"hongguo:9\"}", "{}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{\"page\":\"x\"}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{}", "[\"x\"]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{\"startedAt\":5}", "{}", "[]", "", 1]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "more", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "metadata", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "check", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "checkCatalog", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "retrySave", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "bogus", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["yeguo", "update", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["douban", "update", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["huangdou", "vipMetadata", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "vipMetadata", "", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "hongguo:123", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "hongguo:123", "hongguo", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "huangdou:1", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "hongguo:123", "huangdou", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "bad-id", "", "", ""]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "2026-01-01T00:00:30Z", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "2026-01-01T00:00:30.5Z", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "2026-01-01T00:00:00.999Z", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "2025-12-31T23:00:00Z", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourceStartGate", "args": ["hongguo", "update", "", "", "2026-01-01T00:01:00+08:00", "2025-12-31T16:00:00Z"]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "none", "", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{\"operation\":\"update\",\"running\":true,\"stage\":\"查找新剧\"}", "none", "", "2026-01-01T12:00:00+08:00", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "canceled", "", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "deadline", "", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "persistence", "站源目录", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "persistence", "站源目录", "2026-01-01T00:00:00Z", "", true]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "persistence_canceled", "站源目录", "2026-01-01T00:00:00Z", "", true]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "persistence_deadline", "站源目录", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "backoff", "", "2026-01-01T00:00:00Z", "2026-01-01T01:00:00Z", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "backoff", "", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "dial tcp: connection refused", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "Get \\\"https://api.example.com/v1/list?token=abc#frag\\\": EOF", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "socks5://user:pass@proxy.internal:1080 no such host", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "HTTP://CDN.Example.COM/a?x=1: broken pipe", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "http://[::1]:8080/x timeout awaiting response headers", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "http://bad:port x509:", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{}", "generic", "普通业务错误", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{\"needsSave\":true,\"health\":{\"state\":\"ok\"}}", "none", "", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{\"metadataChecked\":{\"a\":\"2026-01-01T00:00:00Z\"}}", "generic", "boom", "2026-01-01T00:00:00Z", "", false]}
+{"fn": "PortSourceTaskFinish", "args": ["{\"startedAt\":\"bad\"}", "none", "", "", "", false]}
+{"fn": "PortSourcePendingMetadata", "args": ["null", "", "{}", "{}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[]", "", "{}", "{}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"episodes\":0},{\"id\":\"h:2\",\"description\":\"\"},{\"id\":\"h:3\",\"episodes\":9,\"description\":\"有\"}]", "", "{}", "{}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"episodes\":9,\"description\":\"有\"},{\"id\":\"h:2\",\"episodes\":9,\"description\":\"有\"}]", "", "{\"h:1\":\"2025-12-31T23:00:00Z\",\"h:2\":\"2025-12-30T00:00:00Z\"}", "{}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\"},{\"id\":\"h:2\"},{\"id\":\"h:3\"}]", "", "{}", "{\"h:2\":\"2026-01-01T00:00:01Z\"}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"vip\":true},{\"id\":\"h:2\",\"vip\":false},{\"id\":\"h:3\"}]", "", "{}", "{}", "vipMetadata", "huangdou", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"vip\":true},{\"id\":\"h:2\"}]", "", "{}", "{}", "metadata", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"vip\":null},{\"id\":\"h:2\",\"vip\":null}]", "", "{}", "{}", "update", "huangdou", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"vip\":true},{\"id\":\"h:2\",\"vip\":null}]", "", "{}", "{}", "update", "huangdou", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"a\"},{\"id\":\"b\"},{\"id\":\"c\"},{\"id\":\"d\"}]", "b", "{}", "{}", "metadata", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"a\"},{\"id\":\"b\"},{\"id\":\"c\"},{\"id\":\"d\"},{\"id\":\"e\"},{\"id\":\"f\"},{\"id\":\"g\"},{\"id\":\"h\"},{\"id\":\"i\"},{\"id\":\"j\"}]", "", "{}", "{}", "metadata", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"a\"},{\"id\":\"b\"}]", "zzz-missing", "{}", "{}", "metadata", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\"}]", "", "{}", "{}", "update", "hongguo", "2026-01-01T00:00:00Z"]}
+{"fn": "PortSourcePendingMetadata", "args": ["{\"x\":1}", "", "{}", "{}", "update", "hongguo", ""]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\",\"episodes\":\"x\"}]", "", "{}", "{}", "update", "hongguo", ""]}
+{"fn": "PortSourcePendingMetadata", "args": ["[{\"id\":\"h:1\"}]", "", "{\"h:1\":5}", "{}", "update", "hongguo", ""]}
+{"fn": "PortSourceNextPage", "args": [5, false, 10]}
+{"fn": "PortSourceNextPage", "args": [5, true, 10]}
+{"fn": "PortSourceNextPage", "args": [0, true, 0]}
+{"fn": "PortSourceNextPage", "args": [999999, true, 5]}
+{"fn": "PortSourceNextPage", "args": [1000000, true, 5]}
+{"fn": "PortSourceNextPage", "args": [-1, true, 3]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"metadataChecked\":{\"a\":5}}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"health\":{\"steps\":[{\"elapsedMs\":\"x\"}]}}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"health\":{\"checkedAt\":5}}}"]}
+{"fn": "PortSourceRecordRestore", "args": ["{\"hongguo\":{\"health\":[1]}}"]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{\"updatedAt\":5}", "[]", "", 1]}
+{"fn": "PortSourceStatus", "args": ["hongguo", "{}", "{}", "[false,\"x\"]", "", 1]}

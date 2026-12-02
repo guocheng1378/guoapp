@@ -1,0 +1,56 @@
+{"fn":"PortPlayerURL","args":["<script>player_aaaa={\"url\":\"http:\\/\\/x.com\\/a.m3u8\"}</script>"]}
+{"fn":"PortPlayerURL","args":["player_aaaa= {\"url\":\"a.mp4\"} </script>"]}
+{"fn":"PortPlayerURL","args":["$.url=\"http://x.com/b.m3u8\""]}
+{"fn":"PortPlayerURL","args":["{\"url\":\"http://x.com/c.mp4\"}"]}
+{"fn":"PortPlayerURL","args":["play http://x.com/d.m3u8?tok=1 end"]}
+{"fn":"PortPlayerURL","args":["play http://x.com/page end"]}
+{"fn":"PortPlayerURL","args":["PLAYER_AAAA={\"URL\":\"http://x.com/e.mp4\"}</script>"]}
+{"fn":"PortPlayerURL","args":["player_aaaa={\"url\":\"\"}</script>"]}
+{"fn":"PortPlayerURL","args":["no match"]}
+{"fn":"PortPlayerURL","args":["player_aaaa={\"url\":\"x\"} junk </script> more {\"url\":\"y.m3u8\"}"]}
+{"fn":"PortNormalizePlaybackURL","args":["  http:\\/\\/x.com\\/a.m3u8  "]}
+{"fn":"PortNormalizePlaybackURL","args":["http://x.com/a.m3u8。，;；,\\"]}
+{"fn":"PortNormalizePlaybackURL","args":["http://p.x.com/v/\\u4e2d\\u6587/index.m3u8"]}
+{"fn":"PortNormalizePlaybackURL","args":["http://c1.x.com/v/\\u0041\\u0042/index.m3u8"]}
+{"fn":"PortNormalizePlaybackURL","args":["http://p.x.com/v/folder/index.m3u8"]}
+{"fn":"PortNormalizePlaybackURL","args":["http://p.x.com/a/b"]}
+{"fn":"PortNormalizePlaybackURL","args":["  "]}
+{"fn":"PortNormalizePlaybackURL","args":["p.x.com"]}
+{"fn":"PortDecodeUnicode","args":["\\u4e2d\\u6587"]}
+{"fn":"PortDecodeUnicode","args":["u0041"]}
+{"fn":"PortDecodeUnicode","args":["\\u00d800"]}
+{"fn":"PortDecodeUnicode","args":["\\ud83d\\ude00"]}
+{"fn":"PortDecodeUnicode","args":["\\uZZZZ"]}
+{"fn":"PortDecodeUnicode","args":["a\\u0041b"]}
+{"fn":"PortDecodeUnicode","args":["\\\\u0041"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:1.5,\na\n#EXTINF:2,\nb\n"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:10.5,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:abc,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:-1,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:NaN,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:Inf,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF:1e2,x"]}
+{"fn":"PortM3U8Duration","args":["#EXTINF: 3.25 , x"]}
+{"fn":"PortM3U8Duration","args":[""]}
+{"fn":"PortAbsolute","args":["http://base.com/a/b","img/x.jpg"]}
+{"fn":"PortAbsolute","args":["http://base.com/a/b","//cdn.com/i.png"]}
+{"fn":"PortAbsolute","args":["http://base.com/a/b","https://o.com/p"]}
+{"fn":"PortAbsolute","args":["http://base.com/a/b",""]}
+{"fn":"PortAbsolute","args":["http://base.com/a/b/","../up.jpg"]}
+{"fn":"PortAbsolute","args":["not a url","x.jpg"]}
+{"fn":"PortAbsolute","args":["http://base.com/a/","a b.jpg"]}
+{"fn":"PortAbsolute","args":["http://base.com","/root.jpg"]}
+{"fn":"PortEpisodeNumber","args":["第3集",7]}
+{"fn":"PortEpisodeNumber","args":["第 12 话",7]}
+{"fn":"PortEpisodeNumber","args":["更新至45集",7]}
+{"fn":"PortEpisodeNumber","args":["共 08 集",7]}
+{"fn":"PortEpisodeNumber","args":["全0集",7]}
+{"fn":"PortEpisodeNumber","args":["Episode # 21",7]}
+{"fn":"PortEpisodeNumber","args":["EP5",7]}
+{"fn":"PortEpisodeNumber","args":["episode 100",7]}
+{"fn":"PortEpisodeNumber","args":["nothing",7]}
+{"fn":"PortEpisodeNumber","args":["nothing",0]}
+{"fn":"PortEpisodeNumber","args":["12",7]}
+{"fn":"PortEpisodeNumber","args":["  34  ",7]}
+{"fn":"PortEpisodeNumber","args":["第99999999999999999999集",7]}
+{"fn":"PortEpisodeNumber","args":["第0集",7]}

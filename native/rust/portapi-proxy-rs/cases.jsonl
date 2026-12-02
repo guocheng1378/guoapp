@@ -1,0 +1,874 @@
+{"args":["a😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[""],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ünïcödé"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[":"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bom😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ab"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a..b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["::"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["İstanbul"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["é"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[".leading"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bom"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} itemsabc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparated"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["src/a/b.ts"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1tab\tseparated"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOa😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["é:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bomkey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["aa😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語のテキストa"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ab:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOabc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLO😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["Hello Worldünïcödé"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:ca"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["Hello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.path😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["straße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語のテキスト"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.patha..b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOa"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2a:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:cabc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abtrailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1é"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b😀chello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.c﻿bom"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abcHELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語のテキストHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bomstraße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOtrailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} itemsstraße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ünïcödé./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a..bab"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello world./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparatedkey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["straßeHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ünïcödéns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿boma"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a..bünïcödé"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparateda😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing.trailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOé"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsonhello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["İstanbulHELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿boma:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["aHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2a"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:cns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[":a:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hellohello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["helloHELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abca.b.c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abcstraße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello worldİstanbul"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["Hello World.leading"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparatedhello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLO﻿bom"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bomHELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[".leadingsrc/a/b.ts"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abc{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ans:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["İstanbul:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["😀.leading"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1trailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsona"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing.a"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1abc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2hello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a..bkey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOkey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["straßestraße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["  padded  tab\tseparated"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.ctab\tseparated"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsonHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hellohello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} itemsns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} items{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b😀c﻿bom"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b😀cHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["İstanbul{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["😀İstanbul"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:ca..b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["src/a/b.ts.leading"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["😀a:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hellons:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2key_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a..bHELLO"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[".leadingab"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.cemoji 👍🏽 mix"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["HELLOHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["éİstanbul"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣé"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語のテキストline1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsonabc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparated😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.chello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello日本語のテキスト"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a.b.ca.b.c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} itemshello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abc日本語のテキスト"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ünïcödé:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparateda"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b😀cns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ékey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["src/a/b.tshello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing.line1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["﻿bom  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["aab"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello.leading"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["😀src/a/b.ts"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing.Hello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ab  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsonhello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["  padded  ns:key.path"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1line1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abca"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[":straße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a:b:c./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["  padded  ab"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.path:"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["İstanbul  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[":  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["absrc/a/b.ts"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ns:key.pathhello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing.😀"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["Hello World{name} has {count} items"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1src/a/b.ts"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["hello worldabc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abcHello World"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["key_name-1straße"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["abchello world"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{name} has {count} itemsa.b.c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語のテキストa:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["trailing../x/**/*.json"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2line1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["line1\nline2a.b.c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ünïcödéİstanbul"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["straßea:b:c"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[":line1\nline2"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["héllo wörld"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["👍🏽 thumbs"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["日本語"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["ılık ırmak"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a😀b"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a²b x½ y①"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["aⅠb Ⅻ"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["कि ٣٤"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","e",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["﻿bom","a.b.c","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキストemoji 👍🏽 mix","line1\nline2","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c","abc","日本語のテキストline1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","straße","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["éline1\nline2","ne","./x/**/*.json"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc","emoji 👍🏽 mix",":"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a","./x/**/*.json","hello"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","_name-1","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["﻿bom","ünïcödé","﻿BOM"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.path","  padded  ","HELLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","src/a/b.ts","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀cHELLO","trailing.","ΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["́","","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello","./x/**/*.json","{name} has {count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","line1\nline2","İstanbul"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","a..bhello",":"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ab","abc","ΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","hello world","İstanbul:"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","./x/**/*.json😀","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["C/A/B.","src/a/b.ts","abcstraße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","﻿bom",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a.b.c","./x/**/*.json","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{name} has {count} items","p","ns:key.path"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","hello world","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c  padded  ","ünïcödéns:key.path","d "],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a.b.cline1\nline2","a.b.c{name} has {count} items","count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","line1\nline2ns:key.path","{name} has {count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","  padded  ","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["line1\nline2","/x/**/*.j","./x/**/*.jsoné"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","abc","line1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["key_name-1","ns:key.path","a..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","ns:key.path","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["key_name-1","abc","abc"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c",".leading",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ünïcödé","  padded  ﻿bom","emoji 👍🏽 mixstraße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","line1\nline2","a..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..b","tab\tseparated","ünïcödé./x/**/*.json"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello","src/a/b.ts","ab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..b","abc","key_name-1hello world"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..b","ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","😀","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":a..b",":","ΣΊΣΥΦΟΣ:"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a","Hello World","ns:key.path"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.","emoji 👍🏽 mix",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀😀","line1\nline2","İstanbul"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.","trailing.","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.path","key_name-1","ΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["HELLO","́","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["﻿bom","key_name-1","ΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a","{name} has {count} items","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","src/a/b.ts","ΣΊΣΥΦΟΣhello world"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["HELLO:","","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.ΣΊΣΥΦΟΣ","Hello World","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["as {count} item","{name} has {count} items","{name} has {count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["  padded  ","ünïcödé","Hello World"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["l","hello world","line1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello World"," W","Hello World"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["aline1\nline2"," W","hello world"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc",".leading","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["./x/**/*.json","hello world","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","ns:key.path","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","emoji 👍🏽 mix","hellostraße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".leadingΣΊΣΥΦΟΣ","ïcö","ünïcödé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello Worldabc","ns:key.pathline1\nline2","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello","x","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["  padded  ","trailing.","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello","hello world","ab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.path","a😀b😀c","a😀b😀c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["line1\nline2","日本語のテキストstraße","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["lea","a",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a.b.c","hello","l"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.","  padded  ","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["  padded  ","HELLO","./x/**/*.json"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.path","ns:key.path","h"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","İstanbul","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["aünïcödé","ünïcödéé","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["﻿bom","emoji 👍🏽 mix","a.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["tab\tseparated","./x/**/*.json",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.","é","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ","hello  padded  ","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","padded ","  padded  "],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc日本語のテキスト","日本語のテキストa","Hello World"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","😀","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ünïcödé","ns:key.path","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀cab","ns:key.path",":"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c","line1\nline2","Hello World"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","emoji 👍🏽 mix","ns:key.path.leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ß","hello","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","日本語のテキスト","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[" World","Hello World","src/a/b.ts"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["BC","abc","étab\tseparated"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ΥΦ","ΣΊΣΥΦΟΣ","a.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["","ns:key.path","Hello World"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ","hello"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".leading","i","trailing."],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","emoji 👍🏽 mix","tab\tseparated"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","a😀b😀c","ab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..ba😀b😀c","./x/**/*.json","﻿bomΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀hello","a..b","a.b.ca.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","a","HELLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a","trailing.","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["","src/a/b.ts","abc"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","😀","日本語のテキスト"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a",".","trailing."],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["key_name-1","a","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","straße","ns:key.path"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","ab","abc日本語のテキスト"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ab","  padded  a😀b😀c","b😀c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","é","﻿bomünïcödé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["tab\tseparated","emoji 👍🏽 mix","tab\tseparatedsrc/a/b.ts"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a:b:c","X","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","ΣΊΣΥΦΟΣ😀","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ésrc/a/b.ts","é","ΣΊΣΥΦΟΣab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["tab\tseparated","hello world",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello World","a.b.c","aemoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbulΣΊΣΥΦΟΣ","*.j","😀./x/**/*.json"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","a:b:c","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix",".leading","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","ns:key.path",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","./x/**/*.json日本語のテキスト","straße{name} has {count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello","trailing.","abc日本語のテキスト"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc","a.b.ctrailing.","a😀b😀c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é",".leading",".lead"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["./x/**/*.json","😀","a.b.cİstanbul"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["s:key.pa","ns:key.path","{name} has {count} itemskey_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","hello world","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.pathhello","a😀b😀cns:key.path",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c","😀Hello World","a.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["dé","ΣΊΣΥΦΟΣünïcödé","HELLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","","a..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello WorldHello World","hello","d"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".leadinga..b","{name} has {count} items","src/a/b.ts"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","{name} has {count} items","line1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a:b:c","日本語のテキスト","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","ji 👍🏽 mix","hello"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["key_name-1","aba..b","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello World",":","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ns:key.path","HELLO","LLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","a.b.c日本語のテキスト","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","hello","{name} has {count} items"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","a😀b😀c","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","a","line1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..","line1\nline2","a..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["m","key_name-1","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{name} has {count} items","trailing..leading","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a:b:c","ns:key.path","HELLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","a😀b😀c","s"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","abc","a😀b😀cab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","aabc","a..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","ns:key.path","a.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","line1\nline2","abc"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["S","straße","line1\nline2"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a:","","hello"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".TS","key_name-1😀","src/a/b.ts"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc","ns:key.path{name} has {count} items","ns:key.path"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hellons:key.path","ünïcödéab","ab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","straße","ünïcödé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ab","./x/**/*.json","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","  padded  ","a.b.c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","BO","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{name} has {count} itemskey_name-1",".leading","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ame","ünïcödékey_name-1","ns:key.path"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","Hello World","st"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","日本語のテキス","aba..b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[":","ΣΊΣΥΦΟΣ","ΦΟ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["hello world","hello",":tab\tseparated"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["","a","src/a/b.ts"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ünïcödé",".leading","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a:b:c","日本語のテキスト日本語のテキスト","a..b😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","line1\nline2ΣΊΣΥΦΟΣ","HELLO"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..b","  padded  ","a:b:c"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語のテキスト","line1\nline2",":"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{name} has {count} items","ns:key.path","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","HELLO","RC/A/B."],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ΣΥΦΟΣ","ΣΊΣΥΦΟΣ","line1\nline2a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".LIN","trailing.line1\nline2","{name} has {count} itemsé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["TAB\tSEPARAT","key_name-1","tab\tseparated"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b😀c","a..b",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["😀","é","😀"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["HELLO日本語のテキスト","tab\tseparated﻿bom","ünïcödé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a..b","a","A"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["trailing.","hello",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["Hello World","{name} has {count} items","trailing."],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a.b.c",".leadingabc","a"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["","emoji 👍🏽 mix","İstanbul"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".leading","./x/**/*.json",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["スト","日本語のテキスト","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","日本語のテキスト","key_name-1"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","tab\tseparated","emoji 👍🏽 mix"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ey","straße","ns:key.pathünïcödé"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["src/a/b.ts","key_name-1","hello world"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":[".leading","a..btab\tseparated","TAB\tSEPA"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["abc","hello world","./x/**/*.jsonab"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{name} has {count} items",":","hello world"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","é","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["  padded  ","é",".leading"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["./x/**/*.json","a.b.cns:key.path",":"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["O","hello","日本語のテキスト"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["héllo wörld","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["👍🏽 thumbs","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["日本語","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["é","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["İstanbul","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["straße","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ılık ırmak","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["👨‍👩‍👧 family","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a b","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a😀b","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["﻿bom","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a²b x½ y①","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["aⅠb Ⅻ","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["a𐐀b 𝐀bc","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["कि ٣٤","{name} has {count} itemsΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","héllo wörld","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","👍🏽 thumbs","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","日本語","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","é","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","İstanbul","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","straße","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","ılık ırmak","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","👨‍👩‍👧 family","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","a b","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","ΣΊΣΥΦΟΣ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","a😀b","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","﻿bom","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","a²b x½ y①","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","aⅠb Ⅻ","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","a𐐀b 𝐀bc","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","कि ٣٤","﻿bom"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","héllo wörld"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","👍🏽 thumbs"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","日本語"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ",""],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","é"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","İstanbul"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","straße"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","ılık ırmak"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","👨‍👩‍👧 family"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","a b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","a😀b"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","a²b x½ y①"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","aⅠb Ⅻ"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","a𐐀b 𝐀bc"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{CO","{name} has {count} itemsΣΊΣΥΦΟΣ","कि ٣٤"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abc","ünïcödé﻿bom","tab\tseparated","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hel","hello world",".leading./x/**/*.json","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.jsontab\tseparated","./x/**/*.json",".leading","x/**/*."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abc","bc","","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","abc","a..b","trailing.key_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","a:b:c","trailing.","ns:key.pathabc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","İstanbul","{name} has {count} items","key_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["line1\nline2","key_name-1","akey_name-1","ame-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","","😀",":"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","straße","😀","line1\nline2ab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","é","key_name-1","a..b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ab","﻿bom","﻿","﻿bomstraße"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","日本語のテキスト{name} has {count} items","line1\nline2","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["src/a/b.ts","straße:","key_name-1ns:key.path",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["\nline2é","{name} has {count} items","日本語のテキスト","line1\nline2é"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ab","😀","ΣΊΣΥΦΟΣ./x/**/*.json",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b😀c","src/a/b.ts","tab\tseparatedünïcödé","hello"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","hello world","ΣΊΣΥΦΟΣ","é"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","ns:key.path","a:b:c","b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","a..b","  padded  ","ab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["src/a/b.tstrailing.",":","SRC/A/B.","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["trailing.hello","日本語のテキスト","ab","a..b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","a.b.c  padded  ","﻿bom","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.json","ünïcödé","abc","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a:b:c","Hello World","straße{name} has {count} items"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","  padded  ","ns:key.path","line1\nline2ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:cHello World","ΣΊΣΥΦΟΣ","emoji 👍🏽 mix","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path",".pat","{name} has {count} items","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["line1\nline2","abc","hello","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["tab\tseparated","hello worldemoji 👍🏽 mix",".leading","ns:key.path"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","日本語のテキスト","のテキス","日本語のテキスト"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["",":",":","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","  padded  ","ab{name} has {count} items","a:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","src/a/b.ts","hello","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["trailing..leading","ab","./x/**/*.json",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading","hello worldtrailing.","key_name-1",":😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["BO","./x/**/*.json","﻿bom","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["b","é","abc","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..b","abc","a:b:c","{name} has {count} items"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["aa:b:c","abca.b.c"," ","  padded  "],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abc","ab","trailing.","  padded  "],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO","a:b:c","hello","L"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","line1\nline2","{coun","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","abc","BC","emoji 👍🏽 mixkey_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b😀cemoji 👍🏽 mix","a","absrc/a/b.ts","a"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading{name} has {count} items","trailing.abc","Hello World日本語のテキスト","日本語のテキストa😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path","abc","line1\nline2","at"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","a:b:c","HELLOHello World","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","日本語のテキスト﻿bom","Hello World﻿bom","BO"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a","  padded  ","ab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","./x/**/*.json./x/**/*.json","abc","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ünïcödé","a:b:c","éé",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path",".leading","﻿bom","﻿bom"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","./x/**/*.json","","line1\nline2"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","ab","\tsep","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  abc","HELLO","  padded  ","é"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","HELLOünïcödé","é","  padded  "],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path","hello worlda","Hello World","日本語のテキスト"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO","Σ",".leading","ΣΊΣΥΦΟΣhello"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["tab\tseparated","tab\tseparated","é","İstanbula.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["m","emoji 👍🏽 mix","﻿bom","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json","ne2","line1\nline2","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading","src/a/b.ts","a.b.c","RC/A/B"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","a😀b😀c","ns:key.path","😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["key_name-1","a..b","",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["é","a😀b😀ckey_name-1","a","ab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..b","trailing.tab\tseparated","key_name-1a..b",":tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["é","İstanbul","key_name-1./x/**/*.json","﻿bomabc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.pathab","😀","ns:key.path","HELLO"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","  padded  ","ΣΊΣΥΦΟΣ","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO./x/**/*.json","./x/**/*.jsonΣΊΣΥΦΟΣ","a..b","key_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO","﻿bom","ünïcödé日本語のテキスト","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","key_name-1HELLO","abc","ns:key.pathab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","./x/**/*.jsona..b","é","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ING.","key_name-1","aHello World","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbulHello World","ünïcödé","{name} has {count} items","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","🏽 mi","emoji 👍🏽 mix","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","ünïcödé","😀","😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキストtab\tseparated"," ","Hello World","  padded  "],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO","İstanbul","ΣΊΣΥΦΟΣ","abc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","hello world","a:b:c日本語のテキスト","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","straße","straße","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom",".leading","M","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","😀","aa..b","src/a/b.tsstraße"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["é","line1\nline2HELLO","straße😀","abc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","ΦΟΣ","ab","ΣΊΣΥΦΟΣ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","","ded","😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","a.b.c","a","a"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","﻿bomemoji 👍🏽 mix","🏽 mix","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading","hello  padded  ",".leading","le"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix","mi",".leading",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World",":"," WORL","hello"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","line1\nline2  padded  ","é","hello"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abc","src/a/b.ts","tab\tseparated",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["tab\tseparated","é","d","a"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.ca:b:c","./x/**/*.json","a:b:c","./x/**/*"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..b","key_name-1","tab\tseparated","  padded  {name} has {count} items"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","","😀","a..b:"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","tab\tseparated","a.b.c",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","  padded  ","key_name-1","./x/**/*.jsona.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:c","tab\tseparatedé","tab\tseparated","emoji 👍🏽 mix"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[":","日本語のテキスト","a:b:c",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","src/a/b.ts","ns:key.path","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:c","trailing.","src/a/b.tsHello World","﻿bom"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ultrailing.","a","a..bé","İstanbultrailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["tab\tseparatedhello","ΣΊΣΥΦΟΣ","😀",":"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","hello world",":","ünïcödétab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ab","{name} has {count} items","hello world","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","HELLOtrailing.","a.b.c","straße"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀","","Hello World",":"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abab","ns:key.path","a.b.ca..b","y.pa"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","hello world","src/a/b.ts","İstanbul"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","c","line1\nline2","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abcns:key.path","a:b:c",".","key_name-1ΣΊΣΥΦΟΣ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","src/a/b.ts","src/a/b.ts","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..b","{name} has {count} items","ab","hellotab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:c","a..b","  padded  ","a:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","ünïcödé","src/a/b.ts","a:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello Worlda.b.c","a😀b😀c","😀","ello Worlda.b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello","hello world","﻿bom:",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading","ünïcödéa..b","ΣΊΣΥΦΟΣ","line1\nline2"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","hello","hello world","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße",".leading","line1\nline2","E"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b😀c","{name} has {count} items","","abc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path","Hello World","é","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b😀c",".leading","tab\tseparated","HELLO"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items  padded  ","İstanbul","trailing.","a:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix.leading","abΣΊΣΥΦΟΣ","x.leadi","ΣΊΣΥΦΟΣ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","😀","a..b","İstanbul"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","😀","a..b","a.b.c﻿bom"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.json","ab","ünïcödé","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["nïcö","ünïcödé","{name} has {count} items","😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","HELLO","abc","Σ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:chello world","abca:b:c","HELLO","key_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","src/a/b.ts","trailing.","emoji 👍🏽 mix{name} has {count} items"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["key_name-1","tab\tseparatedsrc/a/b.ts",".leading","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","line1\nline2","has {count}","日本語のテキスト"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["trailing.","hello worldtab\tseparated","emoji 👍🏽 mixhello",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  a.b.c","a","a","HELLO"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","src/a/b.tsHello World","Hello Worldsrc/a/b.ts","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["key_name-1a:b:c","😀","y_","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom","tab\tseparated","ünïcödéHELLO","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["tab\tseparated","","","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","","Σ",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["src/a/b.ts","emoji 👍🏽 mix","hello world","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["é","straße","  padded  ","./x/**/*.jsoné"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom","é  padded  ","😀line1\nline2","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.json","src/a/b.ts","b.t","src/a/b.tsab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".leading","ns:key.pathsrc/a/b.ts","hello world","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bomns:key.path","﻿bo","","日本語のテキスト"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","😀","ns:key.path","O"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","a.b.c","hello","ünïcödé"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLO","a😀","é","Hello World"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","b😀ca","emoji 👍🏽 mix","a😀b😀cabc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[".pat","ns:key.path","😀","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","é","DDED ","  padded  "],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣé",".leading","straße","ns:key.pathkey_name-1"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキストemoji 👍🏽 mix","IX","İstanbul","line1\nline2😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ünïcödéabc","src/a/b.ts","","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.json","abc","İstanbul","stanb"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b😀c","hello","é","ns:key.path"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["src/a/b.ts","a😀b😀c","key_name-1","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[":","","hellons:key.path","  padded  :"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","ünïcödéHello World","key_name-1emoji 👍🏽 mix","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items./x/**/*.json","trailing.src/a/b.ts","tab\tseparated","ab"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","ns:key.pathünïcödé","a😀b😀c","tab\tseparatedline1\nline2"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["😀ab",".leading","abc","./x/**/*.json:"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello World","straße","orl","İstanbul"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","tab\tseparated","line1\nline2","a:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom","{name} has {count} items","hello","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello Worldİstanbul","hello world😀","日本語のテキスト","Hello Worlda:b:c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["NE1","{name} has {count} items","","line1\nline2"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbulline1\nline2",":﻿bom","ab","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..b","..b","ΣΊΣΥΦΟΣ","abc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[":",":","a","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["hello world","a.b.c","src/a/b.tskey_name-1",".leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  ","tab\tseparated","hello world","ns:key.path"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["./x/**/*.json","line1\nline2","HELLO","line1\nline2"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["abcns:key.path","a:b:c","straße","./x/**/*.json"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{name} has {count} items","﻿bom","tab\tseparated","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","ünïcödé","hello worldHELLO","😀"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path","a..b﻿bom","hello world",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["Hello Worldab","emoji 👍🏽 mix","trailing.","abc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","é","tab\tseparated","a😀b😀c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["rate","tab\tseparated","﻿bom","hello"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["  padded  é","p","ns:key.path","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["C","ünïcödé","é","a.b.c"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":[" wo","hello worldabc","😀","日本語のテキスト.leading"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom","a..b",":","ns:key.path"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["trailing.","hello world",".leadingtrailing.","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語のテキスト","ns:key.path","emoji 👍🏽 mix","trailing."],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a.b.c","key_name-1","a","HELLO"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a","o","hello","{name} has {count} items"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a..btrailing.","src/a/b.ts","Hello World","ünïcödé日本語のテキスト"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ns:key.path","a😀b😀c","a.b.c","ns:key.path"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ab","src/a/b.ts","  padded  ","a:b:ca"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ount} it","{name} has {count} items","日本語のテキスト","tab\tseparated"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["HELLOünïcödé","HELLO","  padded  ","src/a/b.ts"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a:b:c","HELLO","a😀b😀c","emoji 👍🏽 mixhello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["héllo wörld","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["👍🏽 thumbs","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["日本語","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["é","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["İstanbul","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["straße","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ılık ırmak","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["👨‍👩‍👧 family","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a b","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["ΣΊΣΥΦΟΣ","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a😀b","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["﻿bom","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a²b x½ y①","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["aⅠb Ⅻ","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["a𐐀b 𝐀bc","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["कि ٣٤","  padded  ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","héllo wörld","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","👍🏽 thumbs","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","日本語","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","é","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","İstanbul","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","straße","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","ılık ırmak","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","👨‍👩‍👧 family","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a b","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a😀b","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","﻿bom","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a²b x½ y①","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","aⅠb Ⅻ","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","a𐐀b 𝐀bc","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","कि ٣٤","m","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","héllo wörld","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","👍🏽 thumbs","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","日本語","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","é","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","İstanbul","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","straße","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","ılık ırmak","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","👨‍👩‍👧 family","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","a b","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","ΣΊΣΥΦΟΣ","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","a😀b","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","﻿bom","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","a²b x½ y①","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","aⅠb Ⅻ","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","a𐐀b 𝐀bc","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","कि ٣٤","hello world"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","héllo wörld"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","👍🏽 thumbs"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","日本語"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m",""],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","é"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","İstanbul"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","straße"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","ılık ırmak"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","👨‍👩‍👧 family"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","a b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","ΣΊΣΥΦΟΣ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","a😀b"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","﻿bom"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","a²b x½ y①"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","aⅠb Ⅻ"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","a𐐀b 𝐀bc"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["emoji 👍🏽 mix","  padded  ","m","कि ٣٤"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\":\"auto\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"catalogConcurrency\":0,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"catalogConcurrency\":1,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"catalogConcurrency\":6,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"catalogConcurrency\":7,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":-1,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":0,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":5000,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":5001,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":0}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":6}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":7}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\":\"direct\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"manual\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"Auto\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"proxyMode\":\"\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"proxyMode\":\"bogus\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理模式无效"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://proxy.example.com\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"socks5://1.2.3.4:1080\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"socks5h://host\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"HTTP://proxy.example.com\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"ftp://x\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x#f\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x?a=b\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x/path\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x/\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x:0\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理端口无效"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x:65535\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x:65536\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理端口无效"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x:99999999999999999999\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:代理端口无效"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://x:\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://[::1]:8080\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://\" + \"a\"*2040 + \".com\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyUrl\":\"http://\" + \"a\"*2041 + \".com\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"proxyMode\":\"manual\",\"proxyUrl\":\"not a url\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:请输入有效的 HTTP、HTTPS 或 SOCKS5 代理地址"}
+{"args":["{\"catalogConcurrency\":\"3\",\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"catalogConcurrency\":1.5,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"catalogConcurrency\":1.0,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"downloadBySource\":\"yes\"}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"proxyMode\":123}"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"proxyMode\":null,\"catalogConcurrency\":null}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"proxyMode\":\"auto\",\"proxyMode\":\"bogus\"}"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["{\"ProxyMode\":\"auto\",\"CATALOGCONCURRENCY\":3,\"catalogintervalms\":250,\"DownloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["{\"warning\":\"w\",\"systemProxyStatus\":\"s\",\"proxyMode\":\"auto\",\"catalogConcurrency\":3,\"catalogIntervalMs\":250,\"downloadConcurrency\":2}"],"fn":"PortResourceSettingsValidate","ok":"OK"}
+{"args":["null"],"fn":"PortResourceSettingsValidate","ok":"ERR:并发应为 1 至 6，请求间隔应为 0 至 5000 毫秒"}
+{"args":["[]"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["\"auto\""],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":[""],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"proxyMode\":\"auto\"} trailing"],"fn":"PortResourceSettingsValidate","ok":"ERR:设置解码失败"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"https://proxy:8443\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"https://proxy:8443"}
+{"args":["{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"socks5\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"ftp\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"proxy\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"socks5://p:1080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"socks5://p:1080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://http://"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"://\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://://"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://[::1]:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://[::1]:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": true}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"ERR:refusing to use HTTP_PROXY value in CGI environment; see golang.org/s/cgihttpproxy"}
+{"args":["{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": true}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": true}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"*\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"a.example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \".example.com\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"*.example.com\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"EXAMPLE.COM\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \" example.com , other.com \", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com:8080\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com:80\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"10.1.2.3\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.0.0.0/8\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"10.1.2.3\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.1.2.3\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"10.1.2.3:8080\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.1.2.3:8080\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"10.1.2.3:9999\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.1.2.3:8080\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"[::1]\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"::1\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"[2001:db8::1]\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"2001:db8::/32\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"192.168.1.1\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"0.0.0.0/0\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"192.168.1.1\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"::/0\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"192.168.1.1\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.0.0.0/33\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"192.168.1.1\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.0.0.0/024\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.0.0.0:80/8\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"10.0.0.0\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"localhost\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"127.0.0.1\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"[::1]\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"[::ffff:127.0.0.1]\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"LOCALHOST\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com:80\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"https://proxy:8443\", \"noProxy\": \"example.com:443\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"socks5\", \"host\": \"example.com\"}","{\"httpProxy\": \"socks5://proxy:1080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com:1080\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"\\u4f8b\\u3048.jp\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": true, \"hostValue\": \"xn--wgv71a.jp\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"\\u4f8b\\u3048.jp\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"\\u4f8b\\u3048.jp\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\\u4f8b\\u3048.jp\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {\".\\u4f8b\\u3048.jp\": \".xn--wgv71a.jp\"}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"http://proxy:8080"}
+{"args":["{\"scheme\": \"http\", \"host\": \"\\u4f8b\\u3048.jp\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\\u4f8b\\u3048.jp\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{bad json","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"ERR:环境解码失败"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{"],"fn":"PortProxyFromEnvironment","ok":"ERR:辅助解码失败"}
+{"args":["{\"scheme\":\"http\",\"host\":123}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"ERR:请求解码失败"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"cgi\":\"yes\"}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"ERR:环境解码失败"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\":true,\"idnaMap\":[]}"],"fn":"PortProxyFromEnvironment","ok":"ERR:辅助解码失败"}
+{"args":["null","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"scheme\": \"http\", \"host\": \"example.com\"}","null","null"],"fn":"PortProxyFromEnvironment","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"\u003clocal\u003e\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"myhost\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"\u003clocal\u003e\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"myhost.example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"\u003clocal\u003e\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"127.0.0.1\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"\u003cLOCAL\u003e\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"myhost\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"*.example.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"a.example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"*.example.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"*.example.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"sub.a.example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"example.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"EXAMPLE.COM\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"  example.com  \"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"ex?mple.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"ex*mple.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"[a-z]xample.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"[^a]xample.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"bxample.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"[\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"a.*.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"a.example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"example.com\", \"*.example.com\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"a.example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"*\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [\"example.com/\"], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": true}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:系统使用自动代理脚本，请在网络设置中配置手动代理或选择直连"}
+{"args":["{\"http\": \"http://static:8080\", \"https\": \"\", \"bypass\": [], \"pac\": true}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:"}
+{"args":["{\"http\": \"http://static:8080\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": true, \"url\": \"http://static:8080\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"http://static:8080"}
+{"args":["{\"http\": \"http://static:8080\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\\u89e3\\u6790\\u5931\\u8d25\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:解析失败"}
+{"args":["{\"http\": \"\", \"https\": \"https://static:8443\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": true, \"url\": \"https://static:8443\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"https://static:8443"}
+{"args":["{\"http\": \"\", \"https\": \"https://static:8443\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"https\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": true, \"url\": \"http://wrong\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"https \\u89e3\\u6790\\u5931\\u8d25\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:https 解析失败"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"http://proxy:8080"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"example.com\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"http://proxy:8080\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": true}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:refusing to use HTTP_PROXY value in CGI environment; see golang.org/s/cgihttpproxy"}
+{"args":["{bad","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{bad","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:请求解码失败"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{bad","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:环境解码失败"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{bad"],"fn":"PortSystemProxyResolve","ok":"ERR:辅助解码失败"}
+{"args":["{\"bypass\":\"x\"}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{\"bypass\":[1]}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"ERR:系统代理解码失败"}
+{"args":["{\"bypass\":[null,\"a\"]}","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["null","{\"scheme\": \"http\", \"host\": \"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}
+{"args":["{\"http\": \"\", \"https\": \"\", \"bypass\": [], \"pac\": false}","{\"scheme\":\"https\",\"host\":\"example.com\"}","{\"httpProxy\": \"\", \"httpsProxy\": \"\", \"noProxy\": \"\", \"cgi\": false}","{\"hostOk\": false, \"hostValue\": \"\", \"idnaMap\": {}, \"httpParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}, \"httpsParse\": {\"ok\": false, \"url\": \"\", \"err\": \"\"}}"],"fn":"PortSystemProxyResolve","ok":"null"}

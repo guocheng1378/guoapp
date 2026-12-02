@@ -1,0 +1,65 @@
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[]", ""]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[]", "http://cdn.example.com/old.MP4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.MP4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4?token=1", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4#frag", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/x/a.b.c", "[]", "http://cdn.example.com/old.b.c"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.b/c", "[]", "http://cdn.example.com/old.c"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a/", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://cdn.example.com/a.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["//cdn.example.com/a.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["/a.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["https://user:pass@cdn.example.com/a.mp4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.m3u8", "[\"http://v1.example.com/x.m3u8\",\"http://v2.example.com/y.m3u8\"]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[\"http://v1.example.com/x.m3u8\",\"http://v2.example.com/y.m3u8\"]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[\"ftp://v1.example.com/x.m3u8\",\"http://v2.example.com/y.m3u8\"]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[\"ftp://v1.example.com/x.m3u8\",\"http://v2.example.com/y.mp4\"]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[\"http://v1.example.com/x.mp4\"]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[]", "http://cdn.example.com/old.m3u8"]}
+{"fn": "PortNativeRenewedURL", "args": ["ftp://x/a.m3u8", "[]", "::::bad-url"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[]", "http://[::1]:8080/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["HTTP://CDN.Example.COM/A.MP4", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["  http://cdn.example.com/a.mp4  ", "[]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[\"\"]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativeRenewedURL", "args": ["http://cdn.example.com/a.mp4", "[\"http://v.example.com/b.mp4?sig=2\",\"http://v.example.com/c.mp4\"]", "http://cdn.example.com/old.mp4"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXTM3U"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-KEY:METHOD=AES-128"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXTINF:10,"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-MAP:URI=a.mp4"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-ENDLIST"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-UNKNOWN"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-DISCONTINUITY"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-DISCONTINUITY-SEQUENCE:3"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-DISCONTINUITY-SEQ:3"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-SESSION-KEY:METHOD=NONE"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-INDEPENDENT-SEGMENTS"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-START:TIME-OFFSET=0"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-ALLOW-CACHE:YES"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-PLAYLIST-TYPE:VOD"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-TARGETDURATION:10"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-MEDIA-SEQUENCE:1"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-VERSION:3"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXT-X-VERSION"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["#EXTM3U:extra"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": ["no-colon"]}
+{"fn": "PortNativePlaylistGlobalTag", "args": [""]}
+{"fn": "PortNativePlaylistGlobalTag", "args": [":weird"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXT-X-TARGETDURATION:10\",\"#EXTINF:10,\",\"http://cdn.example.com/seg1.ts\",\"#EXTINF:10,\",\"http://ad.example.com/ad1.ts\",\"#EXT-X-KEY:METHOD=AES-128,URI=\\\"http://ad.example.com/key\\\"\",\"#EXTINF:10,\",\"http://cdn.example.com/seg2.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/seg1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/ads/ad1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/seg2.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://ad.example.com/ad1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/seg1.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXTINF:10,\",\"http://ad.example.com/a2.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\",\"#EXTINF:10,\",\"http://ad.example.com/a3.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/c.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXT-X-KEY:METHOD=AES-128,URI=\\\"http://ad.example.com/k1\\\"\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXT-X-DISCONTINUITY\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXT-X-DISCONTINUITY\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/ads/a1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/ads/a2.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/ads/a3.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/ads/a4.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXTINF:10,\",\"http://other.example.com/a1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\",\"#EXTINF:10,\",\"http://other.example.com/a2.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/c.ts\",\"#EXTINF:10,\",\"http://other.example.com/a3.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/d.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"not-a-url\"]", "::::bad-base"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"\",\"   \",\"#EXT-X-ENDLIST\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXT-X-DISCONTINUITY\",\"#EXT-X-DISCONTINUITY\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXT-X-DISCONTINUITY\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXT-X-KEY:METHOD=NONE\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXT-X-KEY:METHOD=AES-128,URI=\\\"http://cdn.example.com/main\\\"\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXT-X-KEY:METHOD=AES-128,URI=\\\"http://ad.example.com/ad\\\"\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}
+{"fn": "PortNativePruneAdSegments", "args": ["[\"#EXTM3U\",\"#EXTINF:10,\",\"http://cdn.example.com/a.ts\",\"#EXTINF:10,\",\"http://ad.example.com/a1.ts\",\"#EXT-X-MAP:URI=\\\"init.mp4\\\"\",\"#EXTINF:10,\",\"http://cdn.example.com/b.ts\"]", "http://cdn.example.com/list.m3u8"]}

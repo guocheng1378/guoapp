@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_xbpq.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-xbpq-dom-rs",
+  "exports": [
+    {
+      "name": "PortXbpqParseSelector",
+      "file": "core/portapi_xbpq_dom.go",
+      "line": 46,
+      "params": [
+        {"name": "pattern", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqParseSelector(pattern string) string"
+    },
+    {
+      "name": "PortXbpqParseSelectorPart",
+      "file": "core/portapi_xbpq_dom.go",
+      "line": 67,
+      "params": [
+        {"name": "token", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqParseSelectorPart(token string) string"
+    },
+    {
+      "name": "PortXbpqSelectorStrings",
+      "file": "core/portapi_xbpq_dom.go",
+      "line": 76,
+      "params": [
+        {"name": "sourceHTML", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "pattern", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSelectorStrings(sourceHTML, pattern string) string"
+    },
+    {
+      "name": "PortXbpqSelectorFirstString",
+      "file": "core/portapi_xbpq_dom.go",
+      "line": 86,
+      "params": [
+        {"name": "sourceHTML", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "pattern", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortXbpqSelectorFirstString(sourceHTML, pattern string) string"
+    },
+    {
+      "name": "PortHTMLText",
+      "file": "core/portapi_xbpq_dom.go",
+      "line": 91,
+      "params": [
+        {"name": "pageHTML", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHTMLText(pageHTML string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

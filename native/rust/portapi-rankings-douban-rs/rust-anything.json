@@ -1,0 +1,103 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_rankings_douban.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-rankings-douban-rs",
+  "exports": [
+    {
+      "name": "PortParseDoubanRanking",
+      "file": "core/portapi_rankings_douban.go",
+      "line": 12,
+      "params": [
+        {
+          "name": "body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseDoubanRanking(body string, page int) string"
+    },
+    {
+      "name": "PortDoubanCardSubtitleYear",
+      "file": "core/portapi_rankings_douban.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "subtitle",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDoubanCardSubtitleYear(subtitle string) string"
+    },
+    {
+      "name": "PortDoubanCountLabel",
+      "file": "core/portapi_rankings_douban.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "count",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDoubanCountLabel(count int) string"
+    },
+    {
+      "name": "PortDoubanStatusRetryable",
+      "file": "core/portapi_rankings_douban.go",
+      "line": 31,
+      "params": [
+        {
+          "name": "code",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "bool",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortDoubanStatusRetryable(code int) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -22,8 +22,7 @@ func TestLiveProviderCatalogRankingDetailAndPlaybackSmoke(t *testing.T) {
 	for _, scenario := range []struct {
 		source string
 	}{
-		{source: sourceHuangju},
-		{source: sourceYeguo},
+		// 剧果/野果站源已物理删除，由在线 JS 模块提供，不再有内置 live 冒烟场景。
 	} {
 		t.Run(scenario.source, func(t *testing.T) {
 			dramas, more, err := fetchLiveCatalogPage(ctx, engine.downloader, scenario.source)
@@ -92,10 +91,6 @@ func TestLiveProviderCatalogRankingDetailAndPlaybackSmoke(t *testing.T) {
 
 func fetchLiveCatalogPage(ctx context.Context, d *Downloader, source string) ([]Drama, bool, error) {
 	switch source {
-	case sourceHuangju:
-		return d.fetchHuangjuCatalogPage(ctx, 1, "", "")
-	case sourceYeguo:
-		return d.fetchYeguoCatalogPage(ctx, 1, "", "")
 	default:
 		return nil, false, errNativeBuildSource
 	}
@@ -103,10 +98,6 @@ func fetchLiveCatalogPage(ctx context.Context, d *Downloader, source string) ([]
 
 func fetchLiveDetail(ctx context.Context, d *Downloader, source, sourceID string) (Drama, []Chapter, error) {
 	switch source {
-	case sourceHuangju:
-		return d.fetchHuangjuDetail(ctx, sourceID)
-	case sourceYeguo:
-		return d.fetchYeguoDetail(ctx, sourceID)
 	default:
 		return Drama{}, nil, errNativeBuildSource
 	}

@@ -56,13 +56,49 @@ class DeviceIdentity {
     return null;
   }
 
-  /// 设备码：sha256('ZGJ-DEVICE-v1|' + rawId) 前 6 字节 → base32 10 位。
-  Future<String> deviceCode() async {
+  /// 旧设备码算法（2026-11-24 之前签发的卡使用）：仅 ANDROID_ID/MachineGuid。
+  /// 保留用于兼容老卡——老卡 payload.device 是旧码，必须仍可比对通过。
+  Future<String> legacyDeviceCode() async {
     var raw = await rawId();
     if (raw == null || raw.isEmpty) raw = await _fallbackId();
     final digest = sha256.convert(utf8.encode('ZGJ-DEVICE-v1|$raw'));
     final encoded = LicenseCodec.base32Encode(digest.bytes.sublist(0, 6));
     return encoded.substring(0, LicenseCodec.deviceCodeLength);
+  }
+
+  /// 设备码（当前算法）：sha256('ZGJ-DEVICE-v2|' + 强化指纹) 前 6 字节 → base32 10 位。
+  ///
+  /// v2 指纹 = ANDROID_ID + SERIAL + MODEL + BRAND（原生层拼接），
+  /// 解决 v1 仅用 ANDROID_ID 导致的模拟器/克隆机/固定 ID 撞码问题。
+  /// 取不到强化指纹时降级回 v1（保证 Windows/测试环境行为不变）。
+  Future<String> deviceCode() async {
+    var fingerprint = await _deviceFingerprint();
+    if (fingerprint != null && fingerprint.isNotEmpty) {
+      final digest = sha256.convert(utf8.encode('ZGJ-DEVICE-v2|$fingerprint'));
+      final encoded = LicenseCodec.base32Encode(digest.bytes.sublist(0, 6));
+      return encoded.substring(0, LicenseCodec.deviceCodeLength);
+    }
+    return legacyDeviceCode();
+  }
+
+  /// 该设备所有可接受的码：[新码, 旧码]（去重）。
+  /// 验签时用候选集比对，老卡（绑旧码）和新卡（绑新码）都能通过。
+  Future<List<String>> deviceCodes() async {
+    final next = await deviceCode();
+    final old = await legacyDeviceCode();
+    return next == old ? [next] : [next, old];
+  }
+
+  Future<String?> _deviceFingerprint() async {
+    if (_rawIdProvider != null) return null; // 测试注入只走 v1
+    try {
+      if (Platform.isAndroid) {
+        return await _channel.invokeMethod<String>('deviceFingerprint');
+      }
+    } on Object {
+      // 平台能力缺失时降级 v1
+    }
+    return null;
   }
 
   Future<String> _fallbackId() async {

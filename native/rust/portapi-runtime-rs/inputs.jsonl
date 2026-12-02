@@ -1,0 +1,176 @@
+{"fn":"PortFlexDurationSeconds","args":["45"]}
+{"fn":"PortFlexDurationSeconds","args":["45.5"]}
+{"fn":"PortFlexDurationSeconds","args":["1e400"]}
+{"fn":"PortFlexDurationSeconds","args":["1e309"]}
+{"fn":"PortFlexDurationSeconds","args":["1e-400"]}
+{"fn":"PortFlexDurationSeconds","args":["-5"]}
+{"fn":"PortFlexDurationSeconds","args":["0"]}
+{"fn":"PortFlexDurationSeconds","args":["12345678901234567890"]}
+{"fn":"PortFlexDurationSeconds","args":["\"45:12\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1:05:30\""]}
+{"fn":"PortFlexDurationSeconds","args":["\" 45 : 12 \""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1:2:3:4\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"abc\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"  \""]}
+{"fn":"PortFlexDurationSeconds","args":["\"  7  \""]}
+{"fn":"PortFlexDurationSeconds","args":["\"007\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1:05:30.5\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"60:60\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1.5:30\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"12:\""]}
+{"fn":"PortFlexDurationSeconds","args":["\":12\""]}
+{"fn":"PortFlexDurationSeconds","args":["\":\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"::\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1:-2\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"inf\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"Inf:30\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"NaN\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"0x1p2\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1_000.5\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1e2\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1e400\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"1e-400\""]}
+{"fn":"PortFlexDurationSeconds","args":["null"]}
+{"fn":"PortFlexDurationSeconds","args":["true"]}
+{"fn":"PortFlexDurationSeconds","args":["false"]}
+{"fn":"PortFlexDurationSeconds","args":["[]"]}
+{"fn":"PortFlexDurationSeconds","args":["{}"]}
+{"fn":"PortFlexDurationSeconds","args":["1e2"]}
+{"fn":"PortFlexDurationSeconds","args":["0.1"]}
+{"fn":"PortFlexDurationSeconds","args":["-0"]}
+{"fn":"PortFlexDurationSeconds","args":["1 2"]}
+{"fn":"PortFlexDurationSeconds","args":["1}"]}
+{"fn":"PortFlexDurationSeconds","args":[""]}
+{"fn":"PortFlexDurationSeconds","args":["   "]}
+{"fn":"PortFlexDurationSeconds","args":["{"]}
+{"fn":"PortFlexDurationSeconds","args":["[1,2"]}
+{"fn":"PortFlexDurationSeconds","args":["\"45:12\"extra"]}
+{"fn":"PortFlexDurationSeconds","args":["\"１２３\""]}
+{"fn":"PortFlexDurationSeconds","args":["\"２:３０\""]}
+{"fn":"PortNativeText","args":["\"  hi  \""]}
+{"fn":"PortNativeText","args":["\"\""]}
+{"fn":"PortNativeText","args":["\"　全角空格　\""]}
+{"fn":"PortNativeText","args":["123"]}
+{"fn":"PortNativeText","args":["123.7"]}
+{"fn":"PortNativeText","args":["-3.9"]}
+{"fn":"PortNativeText","args":["0"]}
+{"fn":"PortNativeText","args":["1e21"]}
+{"fn":"PortNativeText","args":["999999999999999953"]}
+{"fn":"PortNativeText","args":["12345678901234567890"]}
+{"fn":"PortNativeText","args":["-12345678901234567890"]}
+{"fn":"PortNativeText","args":["1e400"]}
+{"fn":"PortNativeText","args":["-1e400"]}
+{"fn":"PortNativeText","args":["1e309"]}
+{"fn":"PortNativeText","args":["1e-400"]}
+{"fn":"PortNativeText","args":["4.9e-324"]}
+{"fn":"PortNativeText","args":["null"]}
+{"fn":"PortNativeText","args":["true"]}
+{"fn":"PortNativeText","args":["false"]}
+{"fn":"PortNativeText","args":["{\"url\":\"  u  \",\"src\":\"s\"}"]}
+{"fn":"PortNativeText","args":["{\"pic\":\"p\",\"url\":\"u\"}"]}
+{"fn":"PortNativeText","args":["{\"a\":1}"]}
+{"fn":"PortNativeText","args":["{\"URL\":\"upper\"}"]}
+{"fn":"PortNativeText","args":["{\"url\":\"\",\"src\":\"  \",\"cover\":\"c\"}"]}
+{"fn":"PortNativeText","args":["{\"url\":null,\"src\":{\"image\":\"deep\"}}"]}
+{"fn":"PortNativeText","args":["{\"url\":123}"]}
+{"fn":"PortNativeText","args":["{\"url\":{\"src\":{\"pic\":\"nested\"}}}"]}
+{"fn":"PortNativeText","args":["{\"url\":[\"  arr  \"]}"]}
+{"fn":"PortNativeText","args":["{\"url\":[]}"]}
+{"fn":"PortNativeText","args":["{\"url\":{}}"]}
+{"fn":"PortNativeText","args":["{\"url\":true}"]}
+{"fn":"PortNativeText","args":["{\"url\":\"a\",\"url\":\"b\"}"]}
+{"fn":"PortNativeText","args":["[[\"  x  \"],null]"]}
+{"fn":"PortNativeText","args":["[]"]}
+{"fn":"PortNativeText","args":["[null,false,[]]"]}
+{"fn":"PortNativeText","args":["[1e400]"]}
+{"fn":"PortNativeText","args":["[{\"a\":1e400}]"]}
+{"fn":"PortNativeText","args":["{\"a\":{\"b\":{\"c\":1e400}}}"]}
+{"fn":"PortNativeText","args":["{\"a\":1e400}"]}
+{"fn":"PortNativeText","args":["[1e400,2e400]"]}
+{"fn":"PortNativeText","args":["[1e-400]"]}
+{"fn":"PortNativeText","args":["{}"]}
+{"fn":"PortNativeText","args":["5"]}
+{"fn":"PortNativeText","args":["\"x\""]}
+{"fn":"PortNativeText","args":["true"]}
+{"fn":"PortNativeText","args":[""]}
+{"fn":"PortNativeText","args":["  "]}
+{"fn":"PortNativeText","args":["{"]}
+{"fn":"PortNativeText","args":["1 2"]}
+{"fn":"PortNativeText","args":["[1]x"]}
+{"fn":"PortNativeText","args":["\"x\" 1e400"]}
+{"fn":"PortNativeText","args":["[1,2"]}
+{"fn":"PortNativeText","args":["nul"]}
+{"fn":"PortNativeText","args":["\"\\u0000\""]}
+{"fn":"PortNativeText","args":["\"line1\\nline2\""]}
+{"fn":"PortNativeText","args":["\"<b>&amp;\""]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\",\"https://a.com/\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\",5]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"  https://a.com  \",\"https://a.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com//\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com//\",\"https://a.com/\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"ftp://a.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[null]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\",null,\"https://b.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["null"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["{}"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["5"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["\"x\""]}
+{"fn":"PortSanitizeSourceMirrorList","args":["true"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[1e400]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\",1e400]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[{\"b\":1e400}]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[1e-400]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"http://a.com\",\"https://b.com\",\"http://c.com\",\"https://d.com\",\"http://e.com\",\"https://f.com\",\"http://g.com\",\"https://h.com\",\"http://i.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com/?x=1&y=2\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com/<tag>\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"HTTP://A.COM\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"http://a b\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"http://[::1]\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"http://:8080\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://用户.cn\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"  \"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"/\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[\"https://a.com\",\"https://a.com\",\"https://a.com\"]"]}
+{"fn":"PortSanitizeSourceMirrorList","args":[""]}
+{"fn":"PortSanitizeSourceMirrorList","args":["[1,2"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["https://a.com/x?y=1#z"]}
+{"fn":"PortValidSourceBaseURL","args":["HTTP://A.com"]}
+{"fn":"PortValidSourceBaseURL","args":["https://"]}
+{"fn":"PortValidSourceBaseURL","args":["ftp://a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["//a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["http://:8080"]}
+{"fn":"PortValidSourceBaseURL","args":["http://[::1]:80"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a b"]}
+{"fn":"PortValidSourceBaseURL","args":[" http://a.com "]}
+{"fn":"PortValidSourceBaseURL","args":[""]}
+{"fn":"PortValidSourceBaseURL","args":["  "]}
+{"fn":"PortValidSourceBaseURL","args":["https://a.com:0"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com:99999"]}
+{"fn":"PortValidSourceBaseURL","args":["https://用户.cn"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com/path with space"]}
+{"fn":"PortValidSourceBaseURL","args":["http://[::1"]}
+{"fn":"PortValidSourceBaseURL","args":["%zz"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com%2f"]}
+{"fn":"PortValidSourceBaseURL","args":["hTtP://x"]}
+{"fn":"PortValidSourceBaseURL","args":["https://a.com/#/route"]}
+{"fn":"PortValidSourceBaseURL","args":["mailto:a@b"]}
+{"fn":"PortValidSourceBaseURL","args":["http:/a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["http:a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["://x"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com#%zz"]}
+{"fn":"PortValidSourceBaseURL","args":["http://user:pass@a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a%zz.com"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com\\x"]}
+{"fn":"PortValidSourceBaseURL","args":["1x://a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["x.1://a.com"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com?x=1&y=2"]}
+{"fn":"PortValidSourceBaseURL","args":["https://a.com:65535"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com:65536"]}
+{"fn":"PortValidSourceBaseURL","args":["*"]}
+{"fn":"PortValidSourceBaseURL","args":["http://a.com/../../.."]}

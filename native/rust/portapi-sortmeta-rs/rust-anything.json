@@ -1,0 +1,82 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_sort_metadata.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-sortmeta-rs",
+  "exports": [
+    {
+      "name": "PortHongguoHeatScore",
+      "file": "core/portapi_sortmeta.go",
+      "line": 9,
+      "params": [
+        {
+          "name": "score",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoHeatScore(score string) string"
+    },
+    {
+      "name": "PortHongguoHeatText",
+      "file": "core/portapi_sortmeta.go",
+      "line": 14,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoHeatText(text string) string"
+    },
+    {
+      "name": "PortHongguoLabelDate",
+      "file": "core/portapi_sortmeta.go",
+      "line": 20,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "nowOffsetSec",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoLabelDate(label string, nowOffsetSec int64) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

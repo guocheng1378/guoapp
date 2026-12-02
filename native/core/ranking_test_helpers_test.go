@@ -27,12 +27,7 @@ func rankingTestDownloader(t *testing.T, fn func(*http.Request) (*http.Response,
 	t.Helper()
 	d := &Downloader{cfg: defaultConfig()}
 	d.cfg.dataDir = t.TempDir()
-	d.client = &http.Client{Transport: rankingTransport(func(request *http.Request) (*http.Response, error) {
-		if strings.Contains(request.URL.Host, "snssdk.com") {
-			return rankingHTTPResponse(request, 200, hongguoTestRegisteredDevice), nil
-		}
-		return fn(request)
-	})}
+	d.client = &http.Client{Transport: rankingTransport(fn)}
 	d.limiter = newRequestLimiter(8, time.Nanosecond)
 	d.loadRankingCache()
 	return d

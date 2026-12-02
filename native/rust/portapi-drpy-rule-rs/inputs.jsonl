@@ -1,0 +1,47 @@
+{"args": ["src", "[{\"title\": \"剧名\", \"url\": \"ep1\", \"img\": \"http://c/1.jpg\", \"desc\": \"备注\"}, {\"vod_name\": \"名2\", \"vod_id\": \"id2\", \"vod_pic\": \"p2\", \"vod_remarks\": \"更2\"}, {\"title\": \"  \", \"url\": \"x\"}, {\"title\": \"t2\", \"url\": \"  \"}, \"not-a-map\", {\"title\": \"t3\", \"url\": \"u3\", \"desc\": 123}, {\"title\": \"t4\", \"url\": \"u4\", \"extra\": 1}]"], "fn": "PortDrpyRuleVodsToDramas", "ok": null}
+{"args": ["src", "not-json"], "fn": "PortDrpyRuleVodsToDramas", "ok": "[]"}
+{"args": ["src", "[]"], "fn": "PortDrpyRuleVodsToDramas", "ok": "[]"}
+{"args": ["src", "[1,2]"], "fn": "PortDrpyRuleVodsToDramas", "ok": "[]"}
+{"args": ["a$b"], "fn": "PortDrpySplitDetailID", "ok": ["b", "", ""]}
+{"args": ["a$b@@t@@p"], "fn": "PortDrpySplitDetailID", "ok": ["b", "t", "p"]}
+{"args": ["x@@t"], "fn": "PortDrpySplitDetailID", "ok": ["x", "t", ""]}
+{"args": ["x@@t@@p@@more"], "fn": "PortDrpySplitDetailID", "ok": ["x", "t", "p@@more"]}
+{"args": ["@@t"], "fn": "PortDrpySplitDetailID", "ok": ["", "t", ""]}
+{"args": ["http://x.com/v.m3u8?token=1"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["HTTP://X.COM/V.MP4"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["http://x.com/v.m3u8x"], "fn": "PortDrpyIsDirectMedia", "ok": false}
+{"args": ["a.M3U8"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": [""], "fn": "PortDrpyIsDirectMedia", "ok": false}
+{"args": ["x.mkv?y"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["x.mp3"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["x.aac"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["x.ts"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["x.flv"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["x.m4a"], "fn": "PortDrpyIsDirectMedia", "ok": true}
+{"args": ["var rule ="], "fn": "PortDrpyIsRuleStyleScript", "ok": true}
+{"args": ["var  rule="], "fn": "PortDrpyIsRuleStyleScript", "ok": true}
+{"args": ["varrule="], "fn": "PortDrpyIsRuleStyleScript", "ok": false}
+{"args": ["xvar rule =y"], "fn": "PortDrpyIsRuleStyleScript", "ok": true}
+{"args": ["VAR rule ="], "fn": "PortDrpyIsRuleStyleScript", "ok": false}
+{"args": ["  a\nb\tc  "], "fn": "PortDrpyCleanText", "ok": "abc"}
+{"args": ["\n\tx\n\t"], "fn": "PortDrpyCleanText", "ok": "x"}
+{"args": [""], "fn": "PortDrpyCleanText", "ok": ""}
+{"args": ["  "], "fn": "PortDrpyCleanText", "ok": ""}
+{"args": ["(\\d+)", "id=42"], "fn": "PortDrpyRegexGroup", "ok": "42"}
+{"args": ["\\d+", "id=42"], "fn": "PortDrpyRegexGroup", "ok": "id=42"}
+{"args": ["(", "x"], "fn": "PortDrpyRegexGroup", "ok": "x"}
+{"args": ["(a)(b)", "ab"], "fn": "PortDrpyRegexGroup", "ok": "a"}
+{"args": ["^\\s*(.*?)\\s*$", "  x  "], "fn": "PortDrpyRegexGroup", "ok": "x"}
+{"args": ["<script>var u=\"https://cdn.x.com/v.m3u8?t=1\";</script>"], "fn": "PortDrpySniffMedia", "ok": "https://cdn.x.com/v.m3u8?t=1"}
+{"args": ["no link here"], "fn": "PortDrpySniffMedia", "ok": ""}
+{"args": ["\"http://a.com/x.mp4\" and \"http://b.com/y.m3u8\""], "fn": "PortDrpySniffMedia", "ok": "http://a.com/x.mp4"}
+{"args": ["https://a.com/x.M3U8"], "fn": "PortDrpySniffMedia", "ok": "https://a.com/x.M3U8"}
+{"args": ["https://a.com/x[fyclass].html", "movie", 1], "fn": "PortDrpyBuildPageURL", "ok": null}
+{"args": ["https://a.com/x[fyclass].html", "movie", 2], "fn": "PortDrpyBuildPageURL", "ok": null}
+{"args": ["/list/fyclass/fyfilter/page/fypage.html", "drama", 3], "fn": "PortDrpyBuildPageURL", "ok": null}
+{"args": ["{{fl}}/x.html", "m", 1], "fn": "PortDrpyBuildPageURL", "ok": null}
+{"args": ["/p/fypage.html", 2], "fn": "PortDrpyExpandPage", "ok": "/p/2.html"}
+{"args": ["/p/(fypage+1).html", 2], "fn": "PortDrpyExpandPage", "ok": "/p/3.html"}
+{"args": ["/p/(fypage*2).html", 3], "fn": "PortDrpyExpandPage", "ok": "/p/6.html"}
+{"args": ["/p/fypage.html", 1], "fn": "PortDrpyExpandPage", "ok": "/p/1.html"}
+{"args": ["no-placeholder", 5], "fn": "PortDrpyExpandPage", "ok": "no-placeholder"}

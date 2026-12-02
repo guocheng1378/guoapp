@@ -1,0 +1,117 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_lan.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-lan-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortLANPrivate",
+      "file": "core/portapi_lan.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortLANPrivate(host string) bool"
+    },
+    {
+      "name": "PortLANShareableAddress",
+      "file": "core/portapi_lan.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortLANShareableAddress(host string) bool"
+    },
+    {
+      "name": "PortLANAddress",
+      "file": "core/portapi_lan.go",
+      "line": 33,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLANAddress(address string) string"
+    },
+    {
+      "name": "PortLANFingerprint",
+      "file": "core/portapi_lan.go",
+      "line": 41,
+      "params": [
+        {
+          "name": "certHex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLANFingerprint(certHex string) string"
+    },
+    {
+      "name": "PortLANValidateConfig",
+      "file": "core/portapi_lan.go",
+      "line": 51,
+      "params": [
+        {
+          "name": "configJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortLANValidateConfig(configJSON string) string"
+    }
+  ]
+}

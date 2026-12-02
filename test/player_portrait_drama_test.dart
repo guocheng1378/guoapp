@@ -39,6 +39,7 @@ void main() {
   Future<({ScriptedPlayer player, RouteRepository repo})> mount(
     WidgetTester tester, {
     Drama drama = shortDrama,
+    DramaDetail? detail,
   }) async {
     debugDefaultTargetPlatformOverride = TargetPlatform.android;
     // SystemChannels.platform（锁向/沉浸模式）出站消息在 flutter_tester 里
@@ -59,12 +60,12 @@ void main() {
     final store = LocalStore(await SharedPreferences.getInstance());
     final platform = ScriptedPlayer();
     final repo = RouteRepository();
-    final detail = await repo.detail(drama);
+    final resolved = detail ?? await repo.detail(drama);
     await tester.pumpWidget(
       MaterialApp(
         theme: ThemeData.dark(),
         home: PlayerScreen(
-          detail: detail,
+          detail: resolved,
           initialIndex: 0,
           initialPosition: 7,
           repository: repo,
@@ -231,6 +232,64 @@ void main() {
     await unmount(tester, session.player);
   });
 
+  testWidgets('切集遇到横屏素材集不再退回半屏（自动回落只判首集一次）', (
+    tester,
+  ) async {
+    final session = await mount(tester);
+    expect(inFullscreen(tester), isTrue, reason: '短剧进入即竖屏全屏');
+
+    // 首集是竖屏素材（180x320）→ 不触发自动回落。
+    session.player.videoSize(180, 320);
+    await settle(tester);
+    expect(inFullscreen(tester), isTrue);
+
+    // 切到下一集（横屏素材 320x180）：形态保持竖屏全屏，不再被踢回半屏。
+    await dragVertically(tester, .30);
+    await settle(tester);
+    session.player.videoSize(320, 180);
+    await settle(tester);
+    expect(
+      inFullscreen(tester),
+      isTrue,
+      reason: '自动回落只判首集一次：切集到横屏素材不再退半屏',
+    );
+    await unmount(tester, session.player);
+  });
+
+  testWidgets('整剧聚合竖屏标记：当前集非竖屏但其它集竖屏，仍走竖屏全屏', (
+    tester,
+  ) async {
+    const drama = Drama(
+      id: 'hongguo:301',
+      source: 'hongguo',
+      title: '竖屏短剧',
+      episodes: 2,
+      // 整剧信号说长剧，但官方竖屏标记说竖屏 → 标记优先（切集不翻转）。
+      contentKind: 'long',
+    );
+    final detail = DramaDetail(drama, [
+      Episode({
+        'id': '1',
+        'title': '第1集',
+        'currentEpisode': 1,
+        'vertical': false,
+      }, 1),
+      Episode({
+        'id': '2',
+        'title': '第2集',
+        'currentEpisode': 2,
+        'vertical': true,
+      }, 2),
+    ]);
+    final session = await mount(tester, detail: detail);
+    expect(
+      inFullscreen(tester),
+      isTrue,
+      reason: '整剧聚合：任一集带竖屏标记即整剧按短剧处理',
+    );
+    await unmount(tester, session.player);
+  });
+
   testWidgets('短剧竖屏全屏支持水平滑动快进快退，与长剧一致', (tester) async {
     var session = await mount(tester);
     expect(
@@ -302,4 +361,30 @@ void main() {
     );
     await unmount(tester, session.player);
   });
+
+  testWidgets(
+    '竖屏沉浸：控制栏可见时从底部控制带竖滑也能立刻切集',
+    (tester) async {
+      final session = await mount(tester);
+      final area = gestureArea(tester);
+      // 进入播放器时控制栏先亮一次；settle 只推进 120ms，仍在 2.5s
+      // 自动隐藏窗口内，此时底部 26% 属于「控制带」。
+      // 旧实现会在 pointerDown 处整片吞掉手势，必须等 HUD 完全消失
+      // 才能切下一集；这里要求不等待、直接起手就能换集。
+      // 起手取控制带内、但落在按钮行上方的空白区（按钮自身的 hitTest
+      // 归控件处理，不属于这次要放行的手势区）。
+      final gesture = await tester.startGesture(
+        Offset(area.width * .30, area.bottom - area.height * .18),
+      );
+      await gesture.moveBy(Offset(0, -area.height * .28));
+      await gesture.up();
+      await settle(tester);
+      expect(
+        session.repo.requestedEpisodes,
+        contains(2),
+        reason: '控制栏可见时也不该挡住竖滑切集',
+      );
+      await unmount(tester, session.player);
+    },
+  );
 }

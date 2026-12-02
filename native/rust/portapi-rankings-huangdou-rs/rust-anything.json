@@ -1,0 +1,166 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_huangdou.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-rankings-huangdou-rs",
+  "exports": [
+    {
+      "name": "PortParseHuangdouRanking",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 15,
+      "params": [
+        {
+          "name": "decodedJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseHuangdouRanking(decodedJSON string, page int) string"
+    },
+    {
+      "name": "PortHuangdouDramaFromMap",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 30,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouDramaFromMap(itemJSON string) string"
+    },
+    {
+      "name": "PortHuangdouVIPFlag",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 45,
+      "params": [
+        {
+          "name": "itemJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangdouVIPFlag(itemJSON string) string"
+    },
+    {
+      "name": "PortNormalizeViews",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 60,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNormalizeViews(s string) string"
+    },
+    {
+      "name": "PortRankingReleaseDate",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 63,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRankingReleaseDate(value string) string"
+    },
+    {
+      "name": "PortNormalizeDate",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 66,
+      "params": [
+        {
+          "name": "s",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNormalizeDate(s string) string"
+    },
+    {
+      "name": "PortReleaseStatusFromRemark",
+      "file": "core/portapi_rankings_huangdou.go",
+      "line": 69,
+      "params": [
+        {
+          "name": "remark",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortReleaseStatusFromRemark(remark string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

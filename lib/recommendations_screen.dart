@@ -1,15 +1,16 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import 'catalog_filters.dart';
 import 'app_layout.dart';
 import 'core_bridge.dart';
 import 'featured_catalog.dart';
+import 'folme.dart';
 import 'glass.dart';
 import 'local_store.dart';
 import 'models.dart';
+import 'motion_tokens.dart';
 import 'playback_launch_screen.dart';
 import 'remote_widgets.dart';
 import 'widgets.dart';
@@ -36,12 +37,13 @@ class RecommendationsScreen extends StatefulWidget {
 
 class _RecommendationsScreenState extends State<RecommendationsScreen> {
   static const _genres = [
-    CatalogCategory('short_play', '真人剧'),
-    CatalogCategory('comic_series', '漫剧'),
-    CatalogCategory('ai_series', 'AI 剧'),
+    // 只保留推荐页独有的两档信息流。题材分类（真人剧/漫剧/AI剧）由首页
+    // 分类栏提供，这里再列一遍会与上方分类栏重复。
+    CatalogCategory('home_feed', '为你推荐'),
+    CatalogCategory('find_drama', '发现'),
   ];
   final _scroll = ScrollController();
-  String _genre = 'short_play';
+  String _genre = 'home_feed';
   List<Drama> _items = [];
   bool _loading = false;
   bool _more = false;
@@ -150,6 +152,8 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
                       key: ValueKey('featured-${drama.id}'),
                       drama: drama,
                       repository: widget.repository,
+                      // 海报信息层：观看进度由调用方查 store 传入。
+                      watched: widget.store.watched(drama.id),
                       onTap: () => unawaited(
                         openPlaybackDirectly(
                           context,
@@ -230,7 +234,18 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
   }
 
   void _select(String genre) {
-    if (_genre == genre) return;
+    if (_genre == genre) {
+      // 再点当前分类回到顶部（上游 #55）：已经贴顶就不动，避免无意义的动画。
+      if (!_scroll.hasClients || _scroll.offset <= 0) return;
+      unawaited(
+        _scroll.animateTo(
+          0,
+          duration: MotionDurations.page,
+          curve: MotionCurves.standard,
+        ),
+      );
+      return;
+    }
     setState(() {
       _genre = genre;
       _items = [];
@@ -338,6 +353,8 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
                             key: ValueKey(drama.id),
                             drama: drama,
                             repository: widget.repository,
+                            // 海报信息层：观看进度由调用方查 store 传入。
+                            watched: widget.store.watched(drama.id),
                             focusNode: node,
                             onFocus: onFocus,
                             onTap: () => unawaited(
@@ -352,13 +369,12 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
                         },
                       );
                     }
-                    return RefreshIndicator(
-                    onRefresh: () {
-                      HapticFeedback.mediumImpact();
-                      return _load(force: true);
-                    },
-                    // anywhere：与首页下拉手感一致（顶部边缘之外起手也计刷新）。
-                    triggerMode: RefreshIndicatorTriggerMode.anywhere,
+                    return FogRefresh(
+                    onRefresh: () => _load(force: true),
+                    refreshFailed: () => _error != null,
+                    // 胶囊停在视口顶 6px：独立页视口在顶栏之下、内嵌主页时
+                    // 在分类条之下，视口顶都已是内容上缘，小间隙即可。
+                    displacement: 6,
                     child: CustomScrollView(
                       controller: _scroll,
                       physics: const AlwaysScrollableScrollPhysics(),
@@ -380,6 +396,8 @@ class _RecommendationsScreenState extends State<RecommendationsScreen> {
                                 key: ValueKey(drama.id),
                                 drama: drama,
                                 repository: widget.repository,
+                                // 海报信息层：观看进度由调用方查 store 传入。
+                                watched: widget.store.watched(drama.id),
                                 onTap: () => unawaited(
                                   openPlaybackDirectly(
                                     context,

@@ -1,0 +1,39 @@
+{"fn": "PortNativeHLSAttributes", "args": ["#EXT-X-STREAM-INF:BANDWIDTH=1280000,RESOLUTION=1920x1080"]}
+{"fn": "PortNativeHLSAttributes", "args": ["#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=g1,NAME=jpn,DEFAULT=YES,URI=\"audio/zh.m3u8\""]}
+{"fn": "PortNativeHLSAttributes", "args": ["URI=\"a,b.mp4\",X=1"]}
+{"fn": "PortNativeHLSAttributes", "args": ["KEY=,NEXT=x"]}
+{"fn": "PortNativeHLSAttributes", "args": ["A==b"]}
+{"fn": "PortNativeHLSAttributes", "args": ["abcDEF=1"]}
+{"fn": "PortNativeHLSAttributes", "args": ["A=1,A=2"]}
+{"fn": "PortNativeHLSAttributes", "args": ["URI=\"abc"]}
+{"fn": "PortNativeHLSAttributes", "args": ["A=\"\"x\"\""]}
+{"fn": "PortNativeHLSAttributes", "args": ["hello world"]}
+{"fn": "PortNativeHLSAttributes", "args": [""]}
+{"fn": "PortNativeHLSAttributes", "args": ["A=1,,B=2"]}
+{"fn": "PortNativeHLSAttributes", "args": ["A=值"]}
+{"fn": "PortNativeHLSAttributes", "args": ["X=<b>&y"]}
+{"fn": "PortNativeHLSAttributes", "args": ["9-X=1,A-B=2"]}
+{"fn": "PortNativeHLSSelect", "args": [null, 5]}
+{"fn": "PortNativeHLSSelect", "args": [[], 5]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1920x1080","http://x/hi.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360","http://x/lo.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=200,RESOLUTION=1920x1080","http://x/hi.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360","http://x/lo.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=200,RESOLUTION=1920x1080","http://x/hi.m3u8"], 360]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360","http://x/lo.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=200,RESOLUTION=1920x1080","http://x/hi.m3u8"], 720]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360","http://x/a.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=200,RESOLUTION=640x360","http://x/b.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:RESOLUTION=1920","http://x/a.m3u8","#EXT-X-STREAM-INF:RESOLUTION=axb","http://x/b.m3u8","#EXT-X-STREAM-INF:RESOLUTION=1920x1080x2","http://x/c.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=99999999999999999999,RESOLUTION=1x2","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=abc,RESOLUTION=1x2","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360","  ","#comment","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=640x360"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a1,NAME=x,DEFAULT=YES","  #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a1,NAME=y","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1,AUDIO=a1","http://x/a.m3u8","#EXT-X-I-FRAME-STREAM-INF:BANDWIDTH=100,URI=i.m3u8","#EXT-X-SESSION-DATA:ID=d"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a1,NAME=x","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a1,NAME=y,DEFAULT=YES","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1,AUDIO=a1","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a2,NAME=x","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1,AUDIO=a1","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a1,NAME=x","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXTM3U","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1,AUDIO=a1","http://x/a.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1,AUDIO=a2","http://x/b.m3u8","#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=a2,NAME=x"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["  #EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1","http://x/a.m3u8"], 0]}
+{"fn": "PortNativeHLSSelect", "args": [["#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=1x1","http://x/a.m3u8","#EXT-X-STREAM-INF:BANDWIDTH=100,RESOLUTION=2x2","http://x/b.m3u8"], -1]}
+{"fn": "PortNativeDownloadAssetName", "args": ["", ".ts"]}
+{"fn": "PortNativeDownloadAssetName", "args": ["http://example.com/a.mp4", ".mp4"]}
+{"fn": "PortNativeDownloadAssetName", "args": ["http://example.com/a.mp4?token=1", ""]}
+{"fn": "PortNativeDownloadAssetName", "args": ["剧集/第一集", ".m4s"]}

@@ -1,0 +1,99 @@
+{"fn": "PortWebdavLoopbackHost", "args": ["localhost"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["LOCALHOST"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["LocalHost"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["localhost "]}
+{"fn": "PortWebdavLoopbackHost", "args": ["127.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["127.1.2.3"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["127.255.255.255"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["128.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::2"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["0:0:0:0:0:0:0:1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::ffff:127.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::ffff:128.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["[::1]"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["fe80::1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["fe80::1%eth0"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["example.com"]}
+{"fn": "PortWebdavLoopbackHost", "args": [""]}
+{"fn": "PortWebdavLoopbackHost", "args": ["0.0.0.0"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["127.0.0.256"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["127.00.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["1.2.3.4"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::0.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::ffff:0:127.0.0.1"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["0000:0000:0000:0000:0000:0000:0000:0001"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::01"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::1:"]}
+{"fn": "PortWebdavLoopbackHost", "args": [":::1"]}
+{"fn": "PortWebdavLoopbackHost", "args": [":::"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["1::2::3"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["12345::"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::1.2.3.4"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["::ffff:1.2.3.4"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["1.2.3"]}
+{"fn": "PortWebdavLoopbackHost", "args": ["..."]}
+{"fn": "PortWebdavLoopbackHost", "args": ["-1"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/dav/backup/file.bak"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/dav"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/dav/"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/"]}
+{"fn": "PortWebdavParentDirs", "args": ["http://example.com/a/b/c/d.txt"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://user:pass@example.com:8443/dav/a"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a%20b/c"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b?query=1"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b#frag"]}
+{"fn": "PortWebdavParentDirs", "args": ["ftp://example.com/a/b"]}
+{"fn": "PortWebdavParentDirs", "args": ["example.com/a/b"]}
+{"fn": "PortWebdavParentDirs", "args": ["//example.com/a/b"]}
+{"fn": "PortWebdavParentDirs", "args": ["/a/b"]}
+{"fn": "PortWebdavParentDirs", "args": [""]}
+{"fn": "PortWebdavParentDirs", "args": ["https://[::1]:5006/dav/x"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a//b/c"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b/../c"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b/"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/.."]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/..%2F"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/%2f"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a%2Fb/c"]}
+{"fn": "PortWebdavParentDirs", "args": ["HTTPS://EXAMPLE.COM/a"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com:8080/x/y"]}
+{"fn": "PortWebdavParentDirs", "args": ["http://127.0.0.1:5244/dav/backup.json"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b/c/d/e/f/g"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/中文/备份"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com/a/b#c/d"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://example.com?x=1"]}
+{"fn": "PortWebdavParentDirs", "args": ["mailto:a@b.com"]}
+{"fn": "PortWebdavParentDirs", "args": ["https://exa_mple.com/a"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["", "", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["5L2g5aW977yM5LiW55WM", "密码123", "ffff0000ffff0000ffff0000ffff0000", "0102030405060708090a0b0c"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "zzzz", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f", "zzzz"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b0c"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f00", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b0c0d"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0g", "000102030405060708090a0b"]}
+{"fn": "PortWebdavSeal", "args": ["aGVsbG8=", "pw1", "000102030405060708090a0b0c0d0e0f", "000102030405060708090a0b"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "wrong-password"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwEboamjD7Jo8oWaFEZtjFAeolfU52EA+KhsMMiuV3Cwx7jBEmURDrjDLDVWxw==", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwFwzeHDYjdkpu95JMoepAIgTLnQOridtVaEdLpyOKXHxjlc8v/HVewj8n706pNYsrYrHb18dUuh0cNpdoUAvtVqi9+1WBR7EtwBvxgXNoQkvA==", "密码123"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwEPyYhj8pcZS9/jxZtWJ3LZpH9WUvXLT1du07NcxoQuKQH/WbsgsLw7sbReMqSzJOgEdsBrGkBDQ5GJBAq0ILxmULetNGsKBSA=", "p"]}
+{"fn": "PortWebdavOpen", "args": ["", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSw", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paq", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRsREpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["WFhYWhE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSww1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwH1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqRs", ""]}
+{"fn": "PortWebdavOpen", "args": ["!!!not-base64!!!", "pw1"]}
+{"fn": "PortWebdavOpen", "args": ["REpCSwE1ui9KEjzFXHNnLZX71HmJyv+IilmtShEzraDs8c+RNYNu+kEOvaWSHeM6ov+paqR=", "pw1"]}
+{"fn": "PortWebdavEnvelopeHead", "args": []}

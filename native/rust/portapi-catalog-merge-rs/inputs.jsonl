@@ -1,0 +1,186 @@
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"huangdou\", \"vip\": false}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"huangdou\", \"vip\": true}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"huangdou\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"huangdou\", \"vip\": null}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 1, \"source\": \"huangdou\", \"vip\": false}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 2, \"source\": \"huangdou\", \"vip\": false}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"dongpiandi\", \"vip\": false}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"HUANGDOU\", \"vip\": false}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"dongpiandi\", \"episodes\": 1150}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 1, \"source\": \"dongpiandi\", \"episodes\": 1150}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 2, \"source\": \"dongpiandi\", \"episodes\": 1150}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": -1, \"source\": \"dongpiandi\", \"episodes\": 7}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"huangdou\", \"episodes\": 1150}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"DONGPIANDI\", \"episodes\": 1150}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 99, \"id\": \"x\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"source\": \"dongpiandi\", \"vip\": false, \"episodes\": 5, \"id\": \"both\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"id\": \"a<b&c>d\", \"title\": \"标题\", \"description\": \"描述\", \"cover\": \"http://x/c.jpg\", \"category\": \"电影\", \"heat\": \"1\", \"views\": \"2\", \"onlineDate\": \"2026-01-02\", \"area\": \"大陆\", \"year\": \"2026\", \"duration\": 1.5, \"score\": \"8.5\", \"tags\": [\"t1\", \"t2\"], \"actors\": [\"a1\"], \"releaseStatus\": \"ended\", \"contentKind\": \"tv\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"duration\": -0.0}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"duration\": 0.5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"duration\": 1e+308}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"duration\": -2.5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"tags\": [], \"actors\": []}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"tags\": [\"\"]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\": 0, \"episodes\": -5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\":1.5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\":1e400}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"metadataSchema\":9223372036854775808}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"episodes\":1e2}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"episodes\":\"5\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"episodes\":true}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"duration\":1e400}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"duration\":\"x\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"duration\":true}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"vip\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"vip\":\"x\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"vip\":[]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"tags\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"tags\":\"x\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"tags\":[\"a\",5]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"tags\":[null]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"tags\":{}}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"actors\":[5]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"actors\":[true]}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"id\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"id\":null}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"title\":{}}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"EPISODES\":\"x\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"Id\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"TAGS\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"VIP\":5}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"ID\":\"x\",\"Id\":\"y\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"id\":\"a\",\"id\":\"b\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"nope\":5,\"id\":\"k\"}"]}
+{"fn": "PortMigrateNativeDrama", "args": ["5"]}
+{"fn": "PortMigrateNativeDrama", "args": ["[]"]}
+{"fn": "PortMigrateNativeDrama", "args": ["\"s\""]}
+{"fn": "PortMigrateNativeDrama", "args": ["true"]}
+{"fn": "PortMigrateNativeDrama", "args": ["null"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{"]}
+{"fn": "PortMigrateNativeDrama", "args": ["{}x"]}
+{"fn": "PortMigrateNativeDrama", "args": [""]}
+{"fn": "PortMigrateNativeDrama", "args": ["  "]}
+{"fn": "PortMigrateNativeDrama", "args": ["{\"id\":\"a\"} trailing"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"title\": \"旧\"}", "{\"id\": \"b\", \"title\": \"新\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"\"}", "{\"id\": \"b\", \"title\": \"新\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"source\": \"huangdou\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"source\": \"x\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"source\": \"huangdou\"}", "{\"id\": \"a\", \"source\": \"x\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"sourceId\": \"sid1\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"sourceId\": \"sid2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"sourceId\": \"sid1\"}", "{\"id\": \"a\", \"sourceId\": \"sid2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"title\": \"正剧\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"title\": \"短剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"title\": \"正剧\"}", "{\"id\": \"a\", \"title\": \"短剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"description\": \"旧描述\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"description\": \"新描述\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"description\": \"旧描述\"}", "{\"id\": \"a\", \"description\": \"新描述\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"cover\": \"old.jpg\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"cover\": \"new.jpg\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"cover\": \"old.jpg\"}", "{\"id\": \"a\", \"cover\": \"new.jpg\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"episodes\": 12}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"episodes\": 34}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"episodes\": 12}", "{\"id\": \"a\", \"episodes\": 34}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"heat\": \"热1\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"heat\": \"热2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"heat\": \"热1\"}", "{\"id\": \"a\", \"heat\": \"热2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"views\": \"播1\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"views\": \"播2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"views\": \"播1\"}", "{\"id\": \"a\", \"views\": \"播2\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"onlineDate\": \"01-01\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"onlineDate\": \"01-02\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"onlineDate\": \"01-01\"}", "{\"id\": \"a\", \"onlineDate\": \"01-02\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"area\": \"大陆\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"area\": \"港台\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"area\": \"大陆\"}", "{\"id\": \"a\", \"area\": \"港台\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"year\": \"2025\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"year\": \"2026\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"year\": \"2025\"}", "{\"id\": \"a\", \"year\": \"2026\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"score\": \"8.1\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"score\": \"9.9\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"score\": \"8.1\"}", "{\"id\": \"a\", \"score\": \"9.9\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"releaseStatus\": \"ended\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"releaseStatus\": \"unknown\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"releaseStatus\": \"ended\"}", "{\"id\": \"a\", \"releaseStatus\": \"unknown\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"contentKind\": \"tv\"}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"contentKind\": \"movie\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"contentKind\": \"tv\"}", "{\"id\": \"a\", \"contentKind\": \"movie\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"category\": \"电影\"}", "{\"id\": \"a\", \"category\": \"短剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"category\": \"短剧\"}", "{\"id\": \"a\", \"category\": \"漫剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"category\": \"短剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"category\": \"短剧\"}", "{\"id\": \"a\", \"category\": \"电影\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"category\": \"AI 剧\"}", "{\"id\": \"a\", \"category\": \"AI短剧\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"vip\": true}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"vip\": false}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"vip\": true}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"vip\": false}", "{\"id\": \"a\", \"vip\": true}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"tags\": [\"t\"]}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"tags\": [\"t\"]}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"tags\": [\"t\"]}", "{\"id\": \"a\", \"tags\": [\"f\"]}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"tags\": []}", "{\"id\": \"a\", \"tags\": [\"f\"]}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"actors\": [\"p\"]}", "{\"id\": \"a\", \"actors\": []}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"duration\": 3.5}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\": \"a\", \"duration\": 3.5}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"duration\": 3.5}", "{\"id\": \"a\", \"duration\": 0.5}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"metadataSchema\": 0, \"source\": \"huangdou\", \"vip\": false, \"episodes\": 9}", "{\"id\": \"a\", \"metadataSchema\": 0, \"source\": \"dongpiandi\", \"episodes\": 7}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\", \"metadataSchema\": 0, \"source\": \"dongpiandi\", \"episodes\": 9}", "{\"id\": \"a\", \"metadataSchema\": 0, \"source\": \"huangdou\", \"vip\": false}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\":5}", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"id\":5}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeDrama", "args": ["{\"id\": \"a\"}", "{\"episodes\":1.5}"]}
+{"fn": "PortMergeNativeDrama", "args": ["[]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["null", "null"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[]", "{\"id\": \"b\", \"title\": \"新\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{\"id\": \"a\", \"title\": \"旧\"}", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{\"id\": \"a\", \"title\": \"旧\"}", "{\"id\": \"a\", \"title\": \"新\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{\"id\": \"a\"}", "{\"id\": \"b\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[\"{\\\"id\\\": \\\"a\\\", \\\"episodes\\\": 1}\", \"{\\\"id\\\": \\\"a\\\", \\\"episodes\\\": 2}\"]", "{\"id\": \"a\", \"episodes\": 3}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{\"id\": \"\"}", "{\"id\": \"\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{\"id\": \"\"}", "{\"id\": \"x\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[\"{\\\"id\\\": \\\"a\\\", \\\"source\\\": \\\"dongpiandi\\\", \\\"metadataSchema\\\": 0, \\\"episodes\\\": 5}\"]", "{\"id\": \"a\"}"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[\"{\\\"id\\\": \\\"a\\\"}\", \"{\\\"id\\\": \\\"b\\\"}\"]", "[\"{\\\"id\\\": \\\"b\\\", \\\"title\\\": \\\"B\\\"}\", \"{\\\"id\\\": \\\"c\\\"}\"]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[5]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[null]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[{\"id\":5}]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[{\"tags\":[5]}]", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[]", "[5]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["5", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["\"x\"", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["{", "[]"]}
+{"fn": "PortMergeNativeCatalog", "args": ["[]", "{"]}
+{"fn": "PortNativeGenericCategory", "args": ["短剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["真人剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["漫剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI 剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI短剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI 短剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI漫剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI 漫剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["电影"]}
+{"fn": "PortNativeGenericCategory", "args": ["短剧 "]}
+{"fn": "PortNativeGenericCategory", "args": [" 短剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["ai剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["Ai剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["短劇"]}
+{"fn": "PortNativeGenericCategory", "args": [""]}
+{"fn": "PortNativeGenericCategory", "args": ["连续剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["纪录片"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI  剧"]}
+{"fn": "PortNativeGenericCategory", "args": ["短剧\u0000"]}
+{"fn": "PortNativeGenericCategory", "args": ["AI剧\n"]}
+{"fn": "PortCatalogBaseSource", "args": ["huangdou|分类"]}
+{"fn": "PortCatalogBaseSource", "args": ["huangdou"]}
+{"fn": "PortCatalogBaseSource", "args": [""]}
+{"fn": "PortCatalogBaseSource", "args": ["|x"]}
+{"fn": "PortCatalogBaseSource", "args": ["a|b|c"]}
+{"fn": "PortCatalogBaseSource", "args": ["||"]}
+{"fn": "PortCatalogBaseSource", "args": ["a|"]}
+{"fn": "PortCatalogBaseSource", "args": ["|"]}
+{"fn": "PortCatalogBaseSource", "args": ["站源|分类|更多"]}
+{"fn": "PortCatalogBaseSource", "args": ["huangdou|a|b"]}
+{"fn": "PortCatalogBaseSource", "args": ["\n|x"]}

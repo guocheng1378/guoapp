@@ -1,0 +1,42 @@
+{"fn": "PortNativeDownloadID", "args": ["", 0]}
+{"fn": "PortNativeDownloadID", "args": ["", 1]}
+{"fn": "PortNativeDownloadID", "args": ["测试剧", 3]}
+{"fn": "PortNativeDownloadID", "args": ["测试剧", -3]}
+{"fn": "PortNativeDownloadID", "args": ["测试剧", 2147483647]}
+{"fn": "PortNativeDownloadID", "args": ["测试剧", -2147483648]}
+{"fn": "PortNativeDownloadID", "args": ["a\u0000b", 0]}
+{"fn": "PortNativeDownloadID", "args": ["😀", 42]}
+{"fn": "PortNativeDownloadVersion", "args": [0, 0, 0, 0]}
+{"fn": "PortNativeDownloadVersion", "args": [1700000000000, 123456789, 1080, 0]}
+{"fn": "PortNativeDownloadVersion", "args": [1700000000000, 123456789, 1080, 1]}
+{"fn": "PortNativeDownloadVersion", "args": [1700000000000, 123456789, 1080, -1]}
+{"fn": "PortNativeDownloadVersion", "args": [-1, -1, -1, 9223372036854775807]}
+{"fn": "PortNativeDownloadVersion", "args": [9223372036854775807, 9223372036854775807, 2147483647, 5]}
+{"fn": "PortNativeDownloadFolderSafe", "args": [""]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["."]}
+{"fn": "PortNativeDownloadFolderSafe", "args": [".."]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["../a"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/../b"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/../../b"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["/abs/path"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["rel/path"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["rel//path"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["rel/./path"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a..b"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/..b"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/../.."]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/.."]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["..a/"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/..."]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["./"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["//"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a\\..\\b"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["中/文/目录"]}
+{"fn": "PortNativeDownloadFolderSafe", "args": ["a/b/../c/./d"]}
+{"fn": "PortNativeDownloadError", "args": [0]}
+{"fn": "PortNativeDownloadError", "args": [200]}
+{"fn": "PortNativeDownloadError", "args": [404]}
+{"fn": "PortNativeDownloadError", "args": [500]}
+{"fn": "PortNativeDownloadError", "args": [-1]}
+{"fn": "PortNativeDownloadError", "args": [999999]}

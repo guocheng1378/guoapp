@@ -1,0 +1,96 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_runtime.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-runtime-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortFlexDurationSeconds",
+      "file": "core/portapi_runtime.go",
+      "line": 14,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "float64",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(float64)",
+      "prototype": "func PortFlexDurationSeconds(valueJSON string) float64"
+    },
+    {
+      "name": "PortNativeText",
+      "file": "core/portapi_runtime.go",
+      "line": 26,
+      "params": [
+        {
+          "name": "valueJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeText(valueJSON string) string"
+    },
+    {
+      "name": "PortSanitizeSourceMirrorList",
+      "file": "core/portapi_runtime.go",
+      "line": 36,
+      "params": [
+        {
+          "name": "listJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[string, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, bool)",
+      "prototype": "func PortSanitizeSourceMirrorList(listJSON string) (string, bool)"
+    },
+    {
+      "name": "PortValidSourceBaseURL",
+      "file": "core/portapi_runtime.go",
+      "line": 50,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidSourceBaseURL(text string) bool"
+    }
+  ]
+}

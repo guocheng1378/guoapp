@@ -8,6 +8,7 @@ import (
 	"io"
 	"strconv"
 	"strings"
+	"time"
 )
 
 // errQuit 用户在交互模式里主动退出。
@@ -143,7 +144,9 @@ func issueOnce(r *bufio.Reader, out io.Writer, priv ed25519.PrivateKey) (string,
 	if err != nil {
 		return "", err
 	}
-	code, err := SignLicense(priv, dev, duration)
+	// V2：签发日期进码，到期 = 签发日期 + 天数；默认今天（工具本地时区）。
+	issueDate := time.Now().Format(issueDateLayout)
+	code, err := SignLicenseV2(priv, dev, duration, issueDate)
 	if err != nil {
 		return "", err
 	}
@@ -151,7 +154,7 @@ func issueOnce(r *bufio.Reader, out io.Writer, priv ed25519.PrivateKey) (string,
 	if duration > 0 {
 		label = fmt.Sprintf("%d 天卡", duration)
 	}
-	fmt.Fprintf(out, "✓ 设备 %s · %s", FormatDevice(dev), label)
+	fmt.Fprintf(out, "✓ 设备 %s · %s · 签发日期 %s", FormatDevice(dev), label, issueDate)
 	return code, nil
 }
 

@@ -1,0 +1,434 @@
+{"args":["😀"],"fn":"PortExpandDanmakuEmoji","ok":"😀"}
+{"args":["HELLO"],"fn":"PortExpandDanmakuEmoji","ok":"HELLO"}
+{"args":["Hello WorldHELLO"],"fn":"PortExpandDanmakuEmoji","ok":"Hello WorldHELLO"}
+{"args":["ab"],"fn":"PortExpandDanmakuEmoji","ok":"ab"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bomΣΊΣΥΦΟΣ"}
+{"args":["ns:key.path"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.path"}
+{"args":["日本語のテキスト"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキスト"}
+{"args":["﻿bom"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bom"}
+{"args":["İstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"İstanbul"}
+{"args":["trailing."],"fn":"PortExpandDanmakuEmoji","ok":"trailing."}
+{"args":["key_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"key_name-1"}
+{"args":[":"],"fn":"PortExpandDanmakuEmoji","ok":":"}
+{"args":["a:b:c"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:c"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣ"}
+{"args":["ünïcödé"],"fn":"PortExpandDanmakuEmoji","ok":"ünïcödé"}
+{"args":["tab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"tab\tseparated"}
+{"args":["a.b.c"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.c"}
+{"args":["abemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"abemoji 👍🏽 mix"}
+{"args":["{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} items"}
+{"args":["trailing.tab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.tab\tseparated"}
+{"args":["src/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.ts"}
+{"args":["{name} has {count} items.leading"],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} items.leading"}
+{"args":["straße"],"fn":"PortExpandDanmakuEmoji","ok":"straße"}
+{"args":["./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"./x/**/*.json"}
+{"args":[".leading"],"fn":"PortExpandDanmakuEmoji","ok":".leading"}
+{"args":["a..b"],"fn":"PortExpandDanmakuEmoji","ok":"a..b"}
+{"args":[":key_name-1"],"fn":"PortExpandDanmakuEmoji","ok":":key_name-1"}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"  padded  ΣΊΣΥΦΟΣ"}
+{"args":["ns:key.pathabc"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathabc"}
+{"args":["emoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mix"}
+{"args":["a😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"a😀b😀c"}
+{"args":[".leading😀"],"fn":"PortExpandDanmakuEmoji","ok":".leading😀"}
+{"args":["a:b:chello"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:chello"}
+{"args":["  padded  "],"fn":"PortExpandDanmakuEmoji","ok":"  padded  "}
+{"args":["  padded  key_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"  padded  key_name-1"}
+{"args":["Hello World"],"fn":"PortExpandDanmakuEmoji","ok":"Hello World"}
+{"args":["Hello World日本語のテキスト"],"fn":"PortExpandDanmakuEmoji","ok":"Hello World日本語のテキスト"}
+{"args":["é"],"fn":"PortExpandDanmakuEmoji","ok":"é"}
+{"args":["abc"],"fn":"PortExpandDanmakuEmoji","ok":"abc"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"hello worldΣΊΣΥΦΟΣ"}
+{"args":[""],"fn":"PortExpandDanmakuEmoji","ok":""}
+{"args":["a:b:c{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:c{name} has {count} items"}
+{"args":["a"],"fn":"PortExpandDanmakuEmoji","ok":"a"}
+{"args":["日本語のテキストkey_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストkey_name-1"}
+{"args":["line1\nline2"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2"}
+{"args":[":abc"],"fn":"PortExpandDanmakuEmoji","ok":":abc"}
+{"args":["hello worldİstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"hello worldİstanbul"}
+{"args":[":emoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":":emoji 👍🏽 mix"}
+{"args":["hello"],"fn":"PortExpandDanmakuEmoji","ok":"hello"}
+{"args":["hello./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"hello./x/**/*.json"}
+{"args":["line1\nline2./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2./x/**/*.json"}
+{"args":["ünïcödéa..b"],"fn":"PortExpandDanmakuEmoji","ok":"ünïcödéa..b"}
+{"args":["Hello World  padded  "],"fn":"PortExpandDanmakuEmoji","ok":"Hello World  padded  "}
+{"args":["é﻿bom"],"fn":"PortExpandDanmakuEmoji","ok":"é﻿bom"}
+{"args":["a..b  padded  "],"fn":"PortExpandDanmakuEmoji","ok":"a..b  padded  "}
+{"args":["hello world"],"fn":"PortExpandDanmakuEmoji","ok":"hello world"}
+{"args":["HELLOa"],"fn":"PortExpandDanmakuEmoji","ok":"HELLOa"}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mix./x/**/*.json"}
+{"args":["﻿boma.b.c"],"fn":"PortExpandDanmakuEmoji","ok":"﻿boma.b.c"}
+{"args":["éstraße"],"fn":"PortExpandDanmakuEmoji","ok":"éstraße"}
+{"args":["straßeHello World"],"fn":"PortExpandDanmakuEmoji","ok":"straßeHello World"}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"HELLOΣΊΣΥΦΟΣ"}
+{"args":["./x/**/*.json  padded  "],"fn":"PortExpandDanmakuEmoji","ok":"./x/**/*.json  padded  "}
+{"args":["straßetrailing."],"fn":"PortExpandDanmakuEmoji","ok":"straßetrailing."}
+{"args":["a😀b😀cstraße"],"fn":"PortExpandDanmakuEmoji","ok":"a😀b😀cstraße"}
+{"args":["日本語のテキストhello world"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストhello world"}
+{"args":["a.b.cünïcödé"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.cünïcödé"}
+{"args":["tab\tseparated😀"],"fn":"PortExpandDanmakuEmoji","ok":"tab\tseparated😀"}
+{"args":["hello worlda"],"fn":"PortExpandDanmakuEmoji","ok":"hello worlda"}
+{"args":["  padded  ./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"  padded  ./x/**/*.json"}
+{"args":["a:b:c.leading"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:c.leading"}
+{"args":["src/a/b.tskey_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.tskey_name-1"}
+{"args":["trailing.hello"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.hello"}
+{"args":["ns:key.pathline1\nline2"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathline1\nline2"}
+{"args":["a:b:cab"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:cab"}
+{"args":["{name} has {count} itemsHELLO"],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} itemsHELLO"}
+{"args":["{name} has {count} items  padded  "],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} items  padded  "}
+{"args":["line1\nline2İstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2İstanbul"}
+{"args":["helloİstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"helloİstanbul"}
+{"args":["İstanbulstraße"],"fn":"PortExpandDanmakuEmoji","ok":"İstanbulstraße"}
+{"args":["tab\tseparated./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"tab\tseparated./x/**/*.json"}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣsrc/a/b.ts"}
+{"args":["src/a/b.ts.leading"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.ts.leading"}
+{"args":["trailing.straße"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.straße"}
+{"args":["a.b.cHello World"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.cHello World"}
+{"args":["key_name-1a..b"],"fn":"PortExpandDanmakuEmoji","ok":"key_name-1a..b"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mix{name} has {count} items"}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"}
+{"args":["helloa:b:c"],"fn":"PortExpandDanmakuEmoji","ok":"helloa:b:c"}
+{"args":["日本語のテキスト{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキスト{name} has {count} items"}
+{"args":["a:b:ctrailing."],"fn":"PortExpandDanmakuEmoji","ok":"a:b:ctrailing."}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mixHello World"}
+{"args":[":日本語のテキスト"],"fn":"PortExpandDanmakuEmoji","ok":":日本語のテキスト"}
+{"args":["abca.b.c"],"fn":"PortExpandDanmakuEmoji","ok":"abca.b.c"}
+{"args":["helloa..b"],"fn":"PortExpandDanmakuEmoji","ok":"helloa..b"}
+{"args":["straßens:key.path"],"fn":"PortExpandDanmakuEmoji","ok":"straßens:key.path"}
+{"args":["ns:key.pathsrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathsrc/a/b.ts"}
+{"args":["HELLO😀"],"fn":"PortExpandDanmakuEmoji","ok":"HELLO😀"}
+{"args":["ns:key.pathtab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathtab\tseparated"}
+{"args":["./x/**/*.jsontrailing."],"fn":"PortExpandDanmakuEmoji","ok":"./x/**/*.jsontrailing."}
+{"args":["a.b.ca.b.c"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.ca.b.c"}
+{"args":["日本語のテキストé"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストé"}
+{"args":["  padded  Hello World"],"fn":"PortExpandDanmakuEmoji","ok":"  padded  Hello World"}
+{"args":["hello worldkey_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"hello worldkey_name-1"}
+{"args":["a😀b😀cHello World"],"fn":"PortExpandDanmakuEmoji","ok":"a😀b😀cHello World"}
+{"args":[":src/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":":src/a/b.ts"}
+{"args":["a..b😀"],"fn":"PortExpandDanmakuEmoji","ok":"a..b😀"}
+{"args":["﻿bomtab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bomtab\tseparated"}
+{"args":["﻿bom﻿bom"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bom﻿bom"}
+{"args":["line1\nline2ns:key.path"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2ns:key.path"}
+{"args":["﻿bomemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bomemoji 👍🏽 mix"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"Hello Worldemoji 👍🏽 mix"}
+{"args":["İstanbulHello World"],"fn":"PortExpandDanmakuEmoji","ok":"İstanbulHello World"}
+{"args":["aba..b"],"fn":"PortExpandDanmakuEmoji","ok":"aba..b"}
+{"args":["trailing.:"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.:"}
+{"args":["😀src/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"😀src/a/b.ts"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mixsrc/a/b.ts"}
+{"args":["src/a/b.ts😀"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.ts😀"}
+{"args":["日本語のテキストa"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストa"}
+{"args":["İstanbulemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"İstanbulemoji 👍🏽 mix"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"straßeΣΊΣΥΦΟΣ"}
+{"args":["a.b.cline1\nline2"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.cline1\nline2"}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"ünïcödésrc/a/b.ts"}
+{"args":["trailing.ünïcödé"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.ünïcödé"}
+{"args":["trailing.{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"trailing.{name} has {count} items"}
+{"args":["key_name-1.leading"],"fn":"PortExpandDanmakuEmoji","ok":"key_name-1.leading"}
+{"args":["日本語のテキストünïcödé"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストünïcödé"}
+{"args":["a..b:"],"fn":"PortExpandDanmakuEmoji","ok":"a..b:"}
+{"args":["a.b.ckey_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.ckey_name-1"}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"helloΣΊΣΥΦΟΣ"}
+{"args":["src/a/b.tsemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.tsemoji 👍🏽 mix"}
+{"args":["ns:key.path日本語のテキスト"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.path日本語のテキスト"}
+{"args":["a.b.c:"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.c:"}
+{"args":[".leading  padded  "],"fn":"PortExpandDanmakuEmoji","ok":".leading  padded  "}
+{"args":[".leadingé"],"fn":"PortExpandDanmakuEmoji","ok":".leadingé"}
+{"args":["﻿bom:"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bom:"}
+{"args":["a😀b😀ctrailing."],"fn":"PortExpandDanmakuEmoji","ok":"a😀b😀ctrailing."}
+{"args":["a..b.leading"],"fn":"PortExpandDanmakuEmoji","ok":"a..b.leading"}
+{"args":["ahello world"],"fn":"PortExpandDanmakuEmoji","ok":"ahello world"}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.ts./x/**/*.json"}
+{"args":["line1\nline2😀"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2😀"}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣhello"}
+{"args":["straßehello"],"fn":"PortExpandDanmakuEmoji","ok":"straßehello"}
+{"args":["::"],"fn":"PortExpandDanmakuEmoji","ok":"::"}
+{"args":["straßeİstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"straßeİstanbul"}
+{"args":["tab\tseparatedhello world"],"fn":"PortExpandDanmakuEmoji","ok":"tab\tseparatedhello world"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mixemoji 👍🏽 mix"}
+{"args":["line1\nline2Hello World"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2Hello World"}
+{"args":["aa:b:c"],"fn":"PortExpandDanmakuEmoji","ok":"aa:b:c"}
+{"args":["Hello World:"],"fn":"PortExpandDanmakuEmoji","ok":"Hello World:"}
+{"args":["😀trailing."],"fn":"PortExpandDanmakuEmoji","ok":"😀trailing."}
+{"args":["ab{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"ab{name} has {count} items"}
+{"args":["straßea😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"straßea😀b😀c"}
+{"args":["aemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"aemoji 👍🏽 mix"}
+{"args":["line1\nline2straße"],"fn":"PortExpandDanmakuEmoji","ok":"line1\nline2straße"}
+{"args":["ab日本語のテキスト"],"fn":"PortExpandDanmakuEmoji","ok":"ab日本語のテキスト"}
+{"args":["😀:"],"fn":"PortExpandDanmakuEmoji","ok":"😀:"}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.tsa😀b😀c"}
+{"args":["trailing.trailing."],"fn":"PortExpandDanmakuEmoji","ok":"trailing.trailing."}
+{"args":["ns:key.pathstraße"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathstraße"}
+{"args":["HELLOa..b"],"fn":"PortExpandDanmakuEmoji","ok":"HELLOa..b"}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"﻿bomsrc/a/b.ts"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"hello worldemoji 👍🏽 mix"}
+{"args":["étrailing."],"fn":"PortExpandDanmakuEmoji","ok":"étrailing."}
+{"args":["ns:key.patha"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.patha"}
+{"args":["abc.leading"],"fn":"PortExpandDanmakuEmoji","ok":"abc.leading"}
+{"args":["abhello world"],"fn":"PortExpandDanmakuEmoji","ok":"abhello world"}
+{"args":["Hello World﻿bom"],"fn":"PortExpandDanmakuEmoji","ok":"Hello World﻿bom"}
+{"args":["abc﻿bom"],"fn":"PortExpandDanmakuEmoji","ok":"abc﻿bom"}
+{"args":["ns:key.pathİstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.pathİstanbul"}
+{"args":["ékey_name-1"],"fn":"PortExpandDanmakuEmoji","ok":"ékey_name-1"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.cΣΊΣΥΦΟΣ"}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣa"}
+{"args":["Hello Worlda😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"Hello Worlda😀b😀c"}
+{"args":["a😀b😀ca😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"a😀b😀ca😀b😀c"}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mixtrailing."}
+{"args":["straßetab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"straßetab\tseparated"}
+{"args":["a:b:cabc"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:cabc"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mixline1\nline2"}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} itemstab\tseparated"}
+{"args":["src/a/b.tsab"],"fn":"PortExpandDanmakuEmoji","ok":"src/a/b.tsab"}
+{"args":[":.leading"],"fn":"PortExpandDanmakuEmoji","ok":":.leading"}
+{"args":["日本語のテキストemoji 👍🏽 mix"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストemoji 👍🏽 mix"}
+{"args":["😀line1\nline2"],"fn":"PortExpandDanmakuEmoji","ok":"😀line1\nline2"}
+{"args":["HELLO{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"HELLO{name} has {count} items"}
+{"args":["日本語のテキストabc"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストabc"}
+{"args":["absrc/a/b.ts"],"fn":"PortExpandDanmakuEmoji","ok":"absrc/a/b.ts"}
+{"args":["a.b.cİstanbul"],"fn":"PortExpandDanmakuEmoji","ok":"a.b.cİstanbul"}
+{"args":["straßehello world"],"fn":"PortExpandDanmakuEmoji","ok":"straßehello world"}
+{"args":["tab\tseparateda:b:c"],"fn":"PortExpandDanmakuEmoji","ok":"tab\tseparateda:b:c"}
+{"args":["{name} has {count} items:"],"fn":"PortExpandDanmakuEmoji","ok":"{name} has {count} items:"}
+{"args":["ns:key.path.leading"],"fn":"PortExpandDanmakuEmoji","ok":"ns:key.path.leading"}
+{"args":["helloünïcödé"],"fn":"PortExpandDanmakuEmoji","ok":"helloünïcödé"}
+{"args":["emoji 👍🏽 mix😀"],"fn":"PortExpandDanmakuEmoji","ok":"emoji 👍🏽 mix😀"}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣstraße"}
+{"args":["HELLOhello"],"fn":"PortExpandDanmakuEmoji","ok":"HELLOhello"}
+{"args":["a:b:ca.b.c"],"fn":"PortExpandDanmakuEmoji","ok":"a:b:ca.b.c"}
+{"args":["日本語のテキストa😀b😀c"],"fn":"PortExpandDanmakuEmoji","ok":"日本語のテキストa😀b😀c"}
+{"args":["hello world{name} has {count} items"],"fn":"PortExpandDanmakuEmoji","ok":"hello world{name} has {count} items"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"fn":"PortExpandDanmakuEmoji","ok":"ΣΊΣΥΦΟΣtrailing."}
+{"args":["héllo wörld"],"fn":"PortExpandDanmakuEmoji","ok":"héllo wörld"}
+{"args":["👍🏽 thumbs"],"fn":"PortExpandDanmakuEmoji","ok":"👍🏽 thumbs"}
+{"args":["日本語"],"fn":"PortExpandDanmakuEmoji","ok":"日本語"}
+{"args":["ılık ırmak"],"fn":"PortExpandDanmakuEmoji","ok":"ılık ırmak"}
+{"args":["👨‍👩‍👧 family"],"fn":"PortExpandDanmakuEmoji","ok":"👨‍👩‍👧 family"}
+{"args":["a b"],"fn":"PortExpandDanmakuEmoji","ok":"a b"}
+{"args":["a😀b"],"fn":"PortExpandDanmakuEmoji","ok":"a😀b"}
+{"args":["a²b x½ y①"],"fn":"PortExpandDanmakuEmoji","ok":"a²b x½ y①"}
+{"args":["aⅠb Ⅻ"],"fn":"PortExpandDanmakuEmoji","ok":"aⅠb Ⅻ"}
+{"args":["a𐐀b 𝐀bc"],"fn":"PortExpandDanmakuEmoji","ok":"a𐐀b 𝐀bc"}
+{"args":["कि ٣٤"],"fn":"PortExpandDanmakuEmoji","ok":"कि ٣٤"}
+{"args":["abc",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":[".leading",9223372036854775807],"fn":"PortTrimDanmakuText","ok":".leading"}
+{"args":["a.b.cab",42],"fn":"PortTrimDanmakuText","ok":"a.b.cab"}
+{"args":["{name} has {count} items",255],"fn":"PortTrimDanmakuText","ok":"{name} has {count} items"}
+{"args":["./x/**/*.json",1],"fn":"PortTrimDanmakuText","ok":"."}
+{"args":["emoji 👍🏽 mix",255],"fn":"PortTrimDanmakuText","ok":"emoji 👍🏽 mix"}
+{"args":["abc",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["src/a/b.tsHELLO",42],"fn":"PortTrimDanmakuText","ok":"src/a/b.tsHELLO"}
+{"args":["  padded  ",7],"fn":"PortTrimDanmakuText","ok":"  padde"}
+{"args":["./x/**/*.json",2147483647],"fn":"PortTrimDanmakuText","ok":"./x/**/*.json"}
+{"args":["tab\tseparated",255],"fn":"PortTrimDanmakuText","ok":"tab\tseparated"}
+{"args":["src/a/b.tsns:key.path",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["é",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["",2147483647],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["a:b:c",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"a:b:c"}
+{"args":["ΣΊΣΥΦΟΣ",2],"fn":"PortTrimDanmakuText","ok":"ΣΊ"}
+{"args":["日本語のテキスト",7],"fn":"PortTrimDanmakuText","ok":"日本語のテキス"}
+{"args":["./x/**/*.json",100],"fn":"PortTrimDanmakuText","ok":"./x/**/*.json"}
+{"args":["a",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["line1\nline2",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["{name} has {count} items",7],"fn":"PortTrimDanmakuText","ok":"{name} "}
+{"args":["Hello World",255],"fn":"PortTrimDanmakuText","ok":"Hello World"}
+{"args":["hello world",42],"fn":"PortTrimDanmakuText","ok":"hello world"}
+{"args":["ns:key.patha",100],"fn":"PortTrimDanmakuText","ok":"ns:key.patha"}
+{"args":["a:b:c",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["Hello World{name} has {count} items",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["src/a/b.ts",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["HELLO",100],"fn":"PortTrimDanmakuText","ok":"HELLO"}
+{"args":["tab\tseparateda..b",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a.b.ca..b",2147483647],"fn":"PortTrimDanmakuText","ok":"a.b.ca..b"}
+{"args":["trailing.",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["ΣΊΣΥΦΟΣ",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["a.b.c",100],"fn":"PortTrimDanmakuText","ok":"a.b.c"}
+{"args":["HELLO",2147483647],"fn":"PortTrimDanmakuText","ok":"HELLO"}
+{"args":[":",9223372036854775807],"fn":"PortTrimDanmakuText","ok":":"}
+{"args":["trailing.emoji 👍🏽 mix",42],"fn":"PortTrimDanmakuText","ok":"trailing.emoji 👍🏽 mix"}
+{"args":[":{name} has {count} items",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["hello",255],"fn":"PortTrimDanmakuText","ok":"hello"}
+{"args":["src/a/b.ts",100],"fn":"PortTrimDanmakuText","ok":"src/a/b.ts"}
+{"args":["straße",255],"fn":"PortTrimDanmakuText","ok":"straße"}
+{"args":["",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["line1\nline2",7],"fn":"PortTrimDanmakuText","ok":"line1\nl"}
+{"args":["line1\nline2",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["",255],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["HELLO",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["日本語のテキスト",1],"fn":"PortTrimDanmakuText","ok":"日"}
+{"args":["é",42],"fn":"PortTrimDanmakuText","ok":"é"}
+{"args":["HELLO.leading",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"HELLO.leading"}
+{"args":["İstanbul😀",100],"fn":"PortTrimDanmakuText","ok":"İstanbul😀"}
+{"args":["é",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["a.b.chello world",100],"fn":"PortTrimDanmakuText","ok":"a.b.chello world"}
+{"args":["line1\nline2",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["😀src/a/b.ts",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["﻿bomİstanbul",255],"fn":"PortTrimDanmakuText","ok":"﻿bomİstanbul"}
+{"args":["日本語のテキスト",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["trailing.",1],"fn":"PortTrimDanmakuText","ok":"t"}
+{"args":["hello world",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["😀",42],"fn":"PortTrimDanmakuText","ok":"😀"}
+{"args":["key_name-1",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["hello worldünïcödé",100],"fn":"PortTrimDanmakuText","ok":"hello worldünïcödé"}
+{"args":["key_name-1",100],"fn":"PortTrimDanmakuText","ok":"key_name-1"}
+{"args":["trailing.",255],"fn":"PortTrimDanmakuText","ok":"trailing."}
+{"args":["a.b.c",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["tab\tseparated﻿bom",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["",7],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["./x/**/*.json﻿bom",7],"fn":"PortTrimDanmakuText","ok":"./x/**/"}
+{"args":["ünïcödé./x/**/*.json",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["emoji 👍🏽 mix",7],"fn":"PortTrimDanmakuText","ok":"emoji 👍"}
+{"args":["emoji 👍🏽 mix",42],"fn":"PortTrimDanmakuText","ok":"emoji 👍🏽 mix"}
+{"args":["./x/**/*.json",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["a😀b😀c",2],"fn":"PortTrimDanmakuText","ok":"a😀"}
+{"args":["a😀b😀c",1],"fn":"PortTrimDanmakuText","ok":"a"}
+{"args":["{name} has {count} items",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["a",1],"fn":"PortTrimDanmakuText","ok":"a"}
+{"args":[".leading",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["HELLO",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a😀b😀c",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["{name} has {count} items",2147483647],"fn":"PortTrimDanmakuText","ok":"{name} has {count} items"}
+{"args":[":",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["ΣΊΣΥΦΟΣa:b:c",1],"fn":"PortTrimDanmakuText","ok":"Σ"}
+{"args":["日本語のテキスト",2],"fn":"PortTrimDanmakuText","ok":"日本"}
+{"args":["😀",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["  padded  ",2],"fn":"PortTrimDanmakuText","ok":"  "}
+{"args":["İstanbul",255],"fn":"PortTrimDanmakuText","ok":"İstanbul"}
+{"args":["tab\tseparated",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["日本語のテキスト",42],"fn":"PortTrimDanmakuText","ok":"日本語のテキスト"}
+{"args":["key_name-1",7],"fn":"PortTrimDanmakuText","ok":"key_nam"}
+{"args":["hello world",1],"fn":"PortTrimDanmakuText","ok":"h"}
+{"args":[".leading",255],"fn":"PortTrimDanmakuText","ok":".leading"}
+{"args":["ab",2],"fn":"PortTrimDanmakuText","ok":"ab"}
+{"args":["a:b:c日本語のテキスト",42],"fn":"PortTrimDanmakuText","ok":"a:b:c日本語のテキスト"}
+{"args":["  padded  ",42],"fn":"PortTrimDanmakuText","ok":"  padded  "}
+{"args":["a..b",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["{name} has {count} itemsa.b.c",7],"fn":"PortTrimDanmakuText","ok":"{name} "}
+{"args":["ns:key.pathtrailing.",7],"fn":"PortTrimDanmakuText","ok":"ns:key."}
+{"args":["",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["abhello",42],"fn":"PortTrimDanmakuText","ok":"abhello"}
+{"args":["hello worldns:key.path",7],"fn":"PortTrimDanmakuText","ok":"hello w"}
+{"args":["a..b﻿bom",42],"fn":"PortTrimDanmakuText","ok":"a..b﻿bom"}
+{"args":["ab",7],"fn":"PortTrimDanmakuText","ok":"ab"}
+{"args":["İstanbul",42],"fn":"PortTrimDanmakuText","ok":"İstanbul"}
+{"args":["é",2],"fn":"PortTrimDanmakuText","ok":"é"}
+{"args":["ns:key.path",42],"fn":"PortTrimDanmakuText","ok":"ns:key.path"}
+{"args":["",9223372036854775807],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["ab",1],"fn":"PortTrimDanmakuText","ok":"a"}
+{"args":["",1],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["﻿bomHello World",255],"fn":"PortTrimDanmakuText","ok":"﻿bomHello World"}
+{"args":["a😀b😀c",42],"fn":"PortTrimDanmakuText","ok":"a😀b😀c"}
+{"args":["a:b:c",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["😀",7],"fn":"PortTrimDanmakuText","ok":"😀"}
+{"args":["a",255],"fn":"PortTrimDanmakuText","ok":"a"}
+{"args":["İstanbul",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["İstanbul",2147483647],"fn":"PortTrimDanmakuText","ok":"İstanbul"}
+{"args":["{name} has {count} itemsHELLO",2],"fn":"PortTrimDanmakuText","ok":"{n"}
+{"args":["a.b.ca:b:c",100],"fn":"PortTrimDanmakuText","ok":"a.b.ca:b:c"}
+{"args":["a:b:cab",100],"fn":"PortTrimDanmakuText","ok":"a:b:cab"}
+{"args":[".leading",42],"fn":"PortTrimDanmakuText","ok":".leading"}
+{"args":["ünïcödé",100],"fn":"PortTrimDanmakuText","ok":"ünïcödé"}
+{"args":[":",2],"fn":"PortTrimDanmakuText","ok":":"}
+{"args":["a..b",42],"fn":"PortTrimDanmakuText","ok":"a..b"}
+{"args":["hello world",2147483647],"fn":"PortTrimDanmakuText","ok":"hello world"}
+{"args":["{name} has {count} items",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":[".leadingHello World",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["key_name-1",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["a.b.c",2147483647],"fn":"PortTrimDanmakuText","ok":"a.b.c"}
+{"args":["tab\tseparated",2147483647],"fn":"PortTrimDanmakuText","ok":"tab\tseparated"}
+{"args":["  padded  ",100],"fn":"PortTrimDanmakuText","ok":"  padded  "}
+{"args":["hello world",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["éabc",7],"fn":"PortTrimDanmakuText","ok":"éabc"}
+{"args":["é",1],"fn":"PortTrimDanmakuText","ok":"e"}
+{"args":["ΣΊΣΥΦΟΣ",42],"fn":"PortTrimDanmakuText","ok":"ΣΊΣΥΦΟΣ"}
+{"args":["hello",2],"fn":"PortTrimDanmakuText","ok":"he"}
+{"args":["﻿boma:b:c",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a.b.c",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["tab\tseparated﻿bom",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["./x/**/*.json",7],"fn":"PortTrimDanmakuText","ok":"./x/**/"}
+{"args":["日本語のテキスト",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["ΣΊΣΥΦΟΣ",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["a",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["abc",7],"fn":"PortTrimDanmakuText","ok":"abc"}
+{"args":["a.b.c日本語のテキスト",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["",2],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["日本語のテキスト",2147483647],"fn":"PortTrimDanmakuText","ok":"日本語のテキスト"}
+{"args":["abc",2],"fn":"PortTrimDanmakuText","ok":"ab"}
+{"args":["  padded  ",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"  padded  "}
+{"args":["ns:key.path./x/**/*.json",2147483647],"fn":"PortTrimDanmakuText","ok":"ns:key.path./x/**/*.json"}
+{"args":["./x/**/*.jsonHello World",42],"fn":"PortTrimDanmakuText","ok":"./x/**/*.jsonHello World"}
+{"args":[".leading",2147483647],"fn":"PortTrimDanmakuText","ok":".leading"}
+{"args":["İstanbul",1],"fn":"PortTrimDanmakuText","ok":"İ"}
+{"args":["😀",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"😀"}
+{"args":["./x/**/*.jsonhello",255],"fn":"PortTrimDanmakuText","ok":"./x/**/*.jsonhello"}
+{"args":["./x/**/*.json",42],"fn":"PortTrimDanmakuText","ok":"./x/**/*.json"}
+{"args":["ünïcödé",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["src/a/b.ts",255],"fn":"PortTrimDanmakuText","ok":"src/a/b.ts"}
+{"args":["ns:key.path{name} has {count} items",2],"fn":"PortTrimDanmakuText","ok":"ns"}
+{"args":["ünïcödé",2],"fn":"PortTrimDanmakuText","ok":"ün"}
+{"args":["a😀b😀c  padded  ",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["ns:key.path",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["ns:key.pathabc",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"ns:key.pathabc"}
+{"args":["a:b:c",255],"fn":"PortTrimDanmakuText","ok":"a:b:c"}
+{"args":["İstanbul.leading",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"İstanbul.leading"}
+{"args":["trailing.",7],"fn":"PortTrimDanmakuText","ok":"trailin"}
+{"args":["key_name-1",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["ns:key.path",1],"fn":"PortTrimDanmakuText","ok":"n"}
+{"args":["./x/**/*.jsonabc",2],"fn":"PortTrimDanmakuText","ok":"./"}
+{"args":["HELLO",1],"fn":"PortTrimDanmakuText","ok":"H"}
+{"args":["HELLO",42],"fn":"PortTrimDanmakuText","ok":"HELLO"}
+{"args":["a.b.c",255],"fn":"PortTrimDanmakuText","ok":"a.b.c"}
+{"args":["trailing.ΣΊΣΥΦΟΣ",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["ab",100],"fn":"PortTrimDanmakuText","ok":"ab"}
+{"args":["ns:key.path",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"ns:key.path"}
+{"args":["  padded  ",1],"fn":"PortTrimDanmakuText","ok":" "}
+{"args":["a😀b😀c﻿bom",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["straßesrc/a/b.ts",7],"fn":"PortTrimDanmakuText","ok":"straßes"}
+{"args":["ns:key.path",2],"fn":"PortTrimDanmakuText","ok":"ns"}
+{"args":[":",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["trailing.",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["ünïcödéHELLO",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["straße",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["key_name-1",1],"fn":"PortTrimDanmakuText","ok":"k"}
+{"args":["Hello World",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["a.b.cline1\nline2",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"a.b.cline1\nline2"}
+{"args":["a.b.c",2],"fn":"PortTrimDanmakuText","ok":"a."}
+{"args":[".leading",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["日本語のテキスト﻿bom",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"日本語のテキスト﻿bom"}
+{"args":["😀",1],"fn":"PortTrimDanmakuText","ok":"😀"}
+{"args":["İstanbul./x/**/*.json",-2147483648],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483648]"}
+{"args":["trailing.",2],"fn":"PortTrimDanmakuText","ok":"tr"}
+{"args":["HELLO",2],"fn":"PortTrimDanmakuText","ok":"HE"}
+{"args":["ünïcödé",42],"fn":"PortTrimDanmakuText","ok":"ünïcödé"}
+{"args":["﻿bom",2],"fn":"PortTrimDanmakuText","ok":"﻿b"}
+{"args":["hello😀",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"hello😀"}
+{"args":["a😀b😀c",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"a😀b😀c"}
+{"args":["HELLO",255],"fn":"PortTrimDanmakuText","ok":"HELLO"}
+{"args":["hello world",255],"fn":"PortTrimDanmakuText","ok":"hello world"}
+{"args":["tab\tseparateda",2],"fn":"PortTrimDanmakuText","ok":"ta"}
+{"args":["a",100],"fn":"PortTrimDanmakuText","ok":"a"}
+{"args":["a:b:c",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["Hello World",-1],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-1]"}
+{"args":["Hello Worldhello world",1],"fn":"PortTrimDanmakuText","ok":"H"}
+{"args":["héllo wörld",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["👍🏽 thumbs",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["日本語",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["é",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["İstanbul",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["straße",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["ılık ırmak",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["👨‍👩‍👧 family",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a b",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["ΣΊΣΥΦΟΣ",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a😀b",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["﻿bom",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a²b x½ y①",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["aⅠb Ⅻ",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["a𐐀b 𝐀bc",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["कि ٣٤",-100],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-100]"}
+{"args":["abc",-7],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-7]"}
+{"args":["abc",0],"fn":"PortTrimDanmakuText","ok":""}
+{"args":["abc",2147483648],"fn":"PortTrimDanmakuText","ok":"abc"}
+{"args":["abc",-2147483649],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-2147483649]"}
+{"args":["abc",9007199254740993],"fn":"PortTrimDanmakuText","ok":"abc"}
+{"args":["abc",9223372036854775807],"fn":"PortTrimDanmakuText","ok":"abc"}
+{"args":["abc",-9223372036854775808],"fn":"PortTrimDanmakuText","panic":"runtime error: slice bounds out of range [:-9223372036854775808]"}

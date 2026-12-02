@@ -1,0 +1,110 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/provider_hongguo_search_seasons.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-hongguo-search-seasons-rs",
+  "exports": [
+    {
+      "name": "PortHongguoSearchSeason",
+      "file": "core/provider_hongguo_search_seasons.go",
+      "line": 7,
+      "params": [
+        {
+          "name": "title",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]string)",
+      "prototype": "func PortHongguoSearchSeason(title string) []string"
+    },
+    {
+      "name": "PortHongguoSearchChineseSeason",
+      "file": "core/provider_hongguo_search_seasons.go",
+      "line": 13,
+      "params": [
+        {
+          "name": "number",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoSearchChineseSeason(number int) string"
+    },
+    {
+      "name": "PortHongguoSearchSeriesGroups",
+      "file": "core/provider_hongguo_search_seasons.go",
+      "line": 19,
+      "params": [
+        {
+          "name": "keyword",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "dramasJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoSearchSeriesGroups(keyword string, dramasJSON string) string"
+    },
+    {
+      "name": "PortHongguoSearchSeriesNextQuery",
+      "file": "core/provider_hongguo_search_seasons.go",
+      "line": 46,
+      "params": [
+        {
+          "name": "seriesJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "attemptedJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoSearchSeriesNextQuery(seriesJSON, attemptedJSON string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

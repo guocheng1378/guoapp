@@ -1,0 +1,87 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/app_covers.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-cover-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortValidNativeCoverURL",
+      "file": "core/portapi_cover.go",
+      "line": 16,
+      "params": [
+        {"name": "rawURL", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortValidNativeCoverURL(rawURL string) bool"
+    },
+    {
+      "name": "PortNativeDecodeCover",
+      "file": "core/portapi_cover.go",
+      "line": 26,
+      "params": [
+        {"name": "dataB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDecodeCover(dataB64 string) string"
+    },
+    {
+      "name": "PortDecodeBeaboxDataURLCover",
+      "file": "core/portapi_cover.go",
+      "line": 36,
+      "params": [
+        {"name": "dataB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDecodeBeaboxDataURLCover(dataB64 string) string"
+    },
+    {
+      "name": "PortNativeIsCoverImage",
+      "file": "core/portapi_cover.go",
+      "line": 50,
+      "params": [
+        {"name": "dataB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func PortNativeIsCoverImage(dataB64 string) bool"
+    },
+    {
+      "name": "PortHongguoCoverAddress",
+      "file": "core/portapi_cover.go",
+      "line": 60,
+      "params": [
+        {"name": "valuesJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHongguoCoverAddress(valuesJSON string) string"
+    }
+  ]
+}

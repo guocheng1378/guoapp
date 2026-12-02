@@ -2,63 +2,11 @@ package core
 
 import (
 	"context"
-	"errors"
-	"fmt"
 	"net/http"
 	"strings"
 	"testing"
 )
 
-func TestNativeCategoryPaginationStaysIndependent(t *testing.T) {
-	engine := sourceFixtureEngine(t, func(request *http.Request) (*http.Response, error) {
-		if !strings.HasPrefix(request.URL.Path, "/ai-duanju") && !strings.HasPrefix(request.URL.Path, "/ai-manju") {
-			return nil, errors.New("unexpected path: " + request.URL.Path)
-		}
-		page := 1
-		if strings.Contains(strings.Trim(request.URL.Path, "/"), "/") {
-			page = 2
-		}
-		count := 35
-		if page != 1 {
-			count = 1
-		}
-		var cards []string
-		for index := 0; index < count; index++ {
-			id := fmt.Sprintf("fixture-p%d-%d", page, index)
-			title := "合成分类剧集"
-			cards = append(cards, fmt.Sprintf(`<article class="o5-card"><a href="https://huangguoai.com/d/%s/" class="o5-card__poster"><img src="https://example.test/cover"/></a><div class="o5-card__body"><h3><a href="https://huangguoai.com/d/%s/" class="o5-card__title">%s</a></h3><span class="o5-card__ep">全</span></div></article>`, id, id, title))
-		}
-		body := "<html><body><div class='o5-grid'>" + strings.Join(cards, "") + "</div></body></html>"
-		return sourceFixtureResponse(request, 200, body), nil
-	})
-	for _, input := range []nativeInput{
-		{Source: sourceHuangguoAI, Category: "ai-duanju", Page: 1},
-		{Source: sourceHuangguoAI, Category: "ai-duanju", Page: 2},
-		{Source: sourceHuangguoAI, Category: "ai-manju", Page: 1},
-	} {
-		if _, err := engine.nativeCatalog(context.Background(), input); err != nil {
-			t.Fatal(err)
-		}
-	}
-	short := engine.nativeCached(nativeCatalogKey(sourceHuangguoAI, "ai-duanju", ""))
-	comic := engine.nativeCached(nativeCatalogKey(sourceHuangguoAI, "ai-manju", ""))
-	if short.Page != 2 || short.HasMore || len(short.Items) != 36 || comic.Page != 1 || !comic.HasMore || len(comic.Items) != 35 {
-		t.Fatal("category cursors or entries leaked", short.Page, short.HasMore, len(short.Items), comic.Page, comic.HasMore, len(comic.Items))
-	}
-	for _, row := range comic.Items {
-		if !strings.Contains(row.ID, "ai-manju") && !strings.Contains(row.SourceID, "fixture") {
-			t.Fatal("another category was merged into the selected list")
-		}
-	}
-	if len(engine.nativeCached(sourceHuangguoAI).Items) != 36 {
-		t.Fatal("source management lost categorized titles")
-	}
-	restored := &nativeEngine{directory: engine.directory, catalogs: map[string][]nativeDrama{}, catalogStates: map[string]nativeCatalogState{}}
-	restored.loadCatalogCache()
-	if restored.nativeCached(nativeCatalogKey(sourceHuangguoAI, "ai-duanju", "")).Page != 2 {
-		t.Fatal("category position was not persisted")
-	}
-}
 
 func TestNativeCategoryDiscoveryUsesSourceLinks(t *testing.T) {
 	for _, source := range []string{sourceHongguo, sourceHuangdou, sourceHuangguoAI, sourceCloudFront} {
@@ -91,5 +39,25 @@ func TestLegacyResource404KeepsHealthyEndpoint(t *testing.T) {
 	var tabs legacyTabList
 	if err := d.fetchAPI(context.Background(), "/api/app/playlet-tab/all", nil, &tabs); err != nil || len(tabs) != 1 {
 		t.Fatal("catalog did not remain usable", err)
+	}
+}
+
+// 模块只返回一条空 id「全部」（maccmsweb 模板模块的常见行为）时：
+// 过滤后只剩预置项不算错误，且该结果要进缓存，下次不再重复拉取。
+func TestModuleCategoriesEmptyIDFilteredAndCached(t *testing.T) {
+	filtered := filterDuanjuCategories([]nativeCategory{
+		{ID: "", Name: "全部"},
+		{ID: "1", Name: "都市"},
+		{ID: "1", Name: "重复分类"},
+		{ID: " 2 ", Name: ""},
+	})
+	if len(filtered) != 2 {
+		t.Fatal("empty or duplicate categories were not filtered", filtered)
+	}
+	if filtered[0].ID != "1" || filtered[0].Name != "都市" {
+		t.Fatal("first category changed", filtered[0])
+	}
+	if filtered[1].ID != "2" || filtered[1].Name != "2" {
+		t.Fatal("missing name should fall back to id", filtered[1])
 	}
 }

@@ -20,10 +20,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 const fixtureBase = String.fromEnvironment('FIXTURE_BASE_URL');
 
+// 2026-11 审查修复：此处的辅助函数残片（class 声明被写坏）会让整个
+// integration_test 无法编译、CI 的 flutter analyze 永久红；残片正文已删除。
 class DeviceFixtureRepository extends AppRepository {
   final native = NativeRepository();
   final resolved = <int>[];
   final released = <String>[];
+  final selected = <int>[];
   static const drama = Drama(
     id: 'hongguo:700001',
     source: 'hongguo',
@@ -89,6 +92,13 @@ class DeviceFixtureRepository extends AppRepository {
   @override
   Future<PlaybackPlan> fallback(PlaybackPlan current) =>
       native.fallback(current);
+
+  /// 线路切换：设备集成测试不做桩，直接走真实核心（与 fallback 同口径）。
+  @override
+  Future<PlaybackPlan> selectPlayback(PlaybackPlan current, int route) async {
+    selected.add(route);
+    return native.selectPlayback(current, route);
+  }
 
   @override
   Future<void> cancelPlayback() => native.cancelPlayback();

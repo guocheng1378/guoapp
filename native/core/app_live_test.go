@@ -332,6 +332,41 @@ func TestLiveChannelsUnknownList(t *testing.T) {
 	}
 }
 
+// TestLiveBuiltInListsXingweiFirst 星微精选必须排在内置列表首位（数组首位即 app 默认
+// 列表，nativeLive 空 ListID 时回落 liveBuiltInLists[0]），且候选为仓库自托管订阅的
+// jsdelivr + gh-proxy 双镜像。
+func TestLiveBuiltInListsXingweiFirst(t *testing.T) {
+	if len(liveBuiltInLists) < 2 {
+		t.Fatalf("内置列表应至少 2 个，实际 %d", len(liveBuiltInLists))
+	}
+	def := liveBuiltInLists[0]
+	if def.ID != "xingwei" || def.Name != "星微精选" {
+		t.Fatalf("首位应为星微精选，实际 %s/%s", def.ID, def.Name)
+	}
+	if len(def.Candidates) != 2 {
+		t.Fatalf("星微精选候选应为 2（jsdelivr+gh-proxy），实际 %d", len(def.Candidates))
+	}
+	for _, want := range []string{
+		"https://cdn.jsdelivr.net/gh/guocheng1378/guoapp@main/lives/xingwei.m3u",
+		"https://gh-proxy.com/https://raw.githubusercontent.com/guocheng1378/guoapp/main/lives/xingwei.m3u",
+	} {
+		found := false
+		for _, got := range def.Candidates {
+			if got == want {
+				found = true
+				break
+			}
+		}
+		if !found {
+			t.Fatalf("星微精选候选缺少 %s", want)
+		}
+	}
+	// guovin 降为第二位但仍在列。
+	if liveBuiltInLists[1].ID != "guovin" {
+		t.Fatalf("第二位应为 guovin，实际 %s", liveBuiltInLists[1].ID)
+	}
+}
+
 // TestLiveFetchTextLimits 验证 16MB 上限拦截。
 func TestLiveFetchTextLimits(t *testing.T) {
 	huge := strings.Repeat("#EXTINF:-1 t,x\nhttp://s/1.m3u8\n", 700000) // ~16MB+
@@ -361,14 +396,29 @@ http://stream.test/cctv1.m3u8
 http://txmov2.a.kwimgs.com/chunwan.mp4
 #EXTINF:-1 group-title="卫视",广东卫视
 http://alimov2.a.kwimgs.com/gd2023.mp4
+#EXTINF:-1 group-title="央视",支持作者
+http://stream.test/author.m3u8
+#EXTINF:-1 group-title="电影频道",周星驰电影
+http://alimov2.a.kwimgs.com/zxc.mp4
+#EXTINF:-1 group-title="电影频道",CHC动作电影
+http://stream.test/chc.m3u8
+#EXTINF:-1 group-title="电影频道",淘剧场
+http://stream.test/taojuchang.m3u8
+#EXTINF:-1 group-title="电影频道",高速电影
+http://jsmov2.a.yximgs.com/gs.mp4
+#EXTINF:-1 group-title="电影频道",人在囧途
+http://live.metshop.top/renzaijiongtu.m3u8
 `
 
 func TestFilterLiveChannels(t *testing.T) {
 	channels := filterLiveChannels(mergeLiveChannels(parseLivePlaylist(liveAdM3U)))
-	// 家有购物（广告词）整频道剔除；湖南卫视 kwimgs 假线剔除、真线保留；
-	// 广东卫视线路全为点播 CDN → 整频道删除；春晚回放豁免保留。
-	if len(channels) != 3 {
-		t.Fatalf("期望 3 个频道，得到 %d：%+v", len(channels), channels)
+	// 家有购物（广告词）/支持作者（作者宣传）/淘剧场（导视）整频道剔除；
+	// 湖南卫视 kwimgs 假线剔除、真线保留；广东卫视线路全为点播 CDN → 整频道删除；
+	// 周星驰电影/高速电影为片名伪频道（kwimgs/yximgs 点播线路，「电影」已不豁免）→ 删除；
+	// 人在囧途为 metshop.top 片名伪频道（重放取证该域 ~66 频道全伪、零正规台）→ 删除；
+	// 春晚回放豁免保留；CHC动作电影正规线路保留。
+	if len(channels) != 4 {
+		t.Fatalf("期望 4 个频道，得到 %d：%+v", len(channels), channels)
 	}
 	if channels[0].Name != "湖南卫视" || len(channels[0].URLs) != 1 || channels[0].URLs[0] != "http://stream.test/hntv.m3u8" {
 		t.Fatalf("湖南卫视应剔 VOD 假线保留真线：%+v", channels[0])
@@ -378,6 +428,15 @@ func TestFilterLiveChannels(t *testing.T) {
 	}
 	if channels[2].Name != "春晚回放" || len(channels[2].URLs) != 1 || !strings.Contains(channels[2].URLs[0], "kwimgs.com") {
 		t.Fatalf("回放频道应豁免保留点播 CDN 线路：%+v", channels[2])
+	}
+	if channels[3].Name != "CHC动作电影" || len(channels[3].URLs) != 1 {
+		t.Fatalf("正规电影频道不应被误杀：%+v", channels[3])
+	}
+	for _, ch := range channels {
+		switch ch.Name {
+		case "支持作者", "淘剧场", "周星驰电影", "高速电影", "人在囧途":
+			t.Fatalf("广告/伪频道应被剔除：%+v", ch)
+		}
 	}
 }
 
@@ -411,12 +470,12 @@ func TestLiveCacheRestoreFiltersAds(t *testing.T) {
 	if !ok {
 		t.Fatal("磁盘缓存未恢复")
 	}
-	if len(entry.Channels) != 3 {
-		t.Fatalf("磁盘缓存恢复应净化为 3 频道，得到 %d：%+v", len(entry.Channels), entry.Channels)
+	if len(entry.Channels) != 4 {
+		t.Fatalf("磁盘缓存恢复应净化为 4 频道，得到 %d：%+v", len(entry.Channels), entry.Channels)
 	}
 	for _, ch := range entry.Channels {
-		if ch.Name == "家有购物" || ch.Name == "广东卫视" {
-			t.Fatalf("广告/纯 VOD 频道应被剔除：%+v", ch)
+		if ch.Name == "家有购物" || ch.Name == "广东卫视" || ch.Name == "支持作者" || ch.Name == "周星驰电影" || ch.Name == "淘剧场" || ch.Name == "高速电影" {
+			t.Fatalf("广告/纯 VOD/伪频道应被剔除：%+v", ch)
 		}
 		if ch.Name == "湖南卫视" && len(ch.URLs) != 1 {
 			t.Fatalf("湖南卫视缓存恢复应只剩真线：%+v", ch)

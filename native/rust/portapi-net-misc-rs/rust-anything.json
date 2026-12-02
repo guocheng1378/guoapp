@@ -1,0 +1,136 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_net_misc.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-net-misc-rs",
+  "classes": [],
+  "js_only": [],
+  "exports": [
+    {
+      "name": "PortBrowserTransportMatchesHost",
+      "file": "core/portapi_net_misc.go",
+      "line": 14,
+      "params": [
+        { "name": "host", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortBrowserTransportMatchesHost(host string) string"
+    },
+    {
+      "name": "PortNativeDownloadValidator",
+      "file": "core/portapi_net_misc.go",
+      "line": 23,
+      "params": [
+        { "name": "etag", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "lastModified", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDownloadValidator(etag, lastModified string) string"
+    },
+    {
+      "name": "PortNativeDownloadRange",
+      "file": "core/portapi_net_misc.go",
+      "line": 37,
+      "params": [
+        { "name": "value", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeDownloadRange(value string) string"
+    },
+    {
+      "name": "PortProviderMediaReferer",
+      "file": "core/portapi_net_misc.go",
+      "line": 44,
+      "params": [
+        { "name": "mediaURL", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "fallback", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderMediaReferer(mediaURL, fallback string) string"
+    },
+    {
+      "name": "PortParseAPIHosts",
+      "file": "core/portapi_net_misc.go",
+      "line": 49,
+      "params": [
+        { "name": "script", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortParseAPIHosts(script string) string"
+    },
+    {
+      "name": "PortNativeRecommendationKey",
+      "file": "core/portapi_net_misc.go",
+      "line": 62,
+      "params": [
+        { "name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "genre", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortNativeRecommendationKey(source, genre string) string"
+    },
+    {
+      "name": "PortHuangguoBrowserHeaders",
+      "file": "core/portapi_net_misc.go",
+      "line": 69,
+      "params": [
+        { "name": "headersJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" },
+        { "name": "requestHost", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortHuangguoBrowserHeaders(headersJSON, requestHost string) string"
+    },
+    {
+      "name": "PortProviderSourceForURL",
+      "file": "core/portapi_net_misc.go",
+      "line": 89,
+      "params": [
+        { "name": "raw", "ts_type": "string", "optional": false, "rest": false, "native_type": "string" }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortProviderSourceForURL(raw string) string"
+    }
+  ]
+}

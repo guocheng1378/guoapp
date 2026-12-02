@@ -7,6 +7,8 @@ import 'package:duanju_app/folme.dart';
 import 'package:duanju_app/home_screen.dart';
 import 'package:duanju_app/local_store.dart';
 import 'package:duanju_app/models.dart';
+import 'package:duanju_app/playback_launch_screen.dart';
+import 'package:duanju_app/player_screen.dart';
 import 'package:duanju_app/saved_library.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -50,6 +52,7 @@ void main() {
       await store.saveWatch(watch(first));
       await store.saveWatch(watch(second));
       await store.setFollowStatus(first, FollowStatus.watched);
+      final opened = <String>[];
       final continued = <String>[];
       await tester.pumpWidget(
         MaterialApp(
@@ -58,12 +61,15 @@ void main() {
               repository: repository,
               store: store,
               history: true,
-              onOpen: (_) {},
+              onOpen: (drama) => opened.add(drama.id),
               onContinue: (drama) => continued.add(drama.id),
             ),
           ),
         ),
       );
+      await tester.pumpAndSettle();
+      // 搜索框默认折叠成标题行图标：点开再输入。
+      await tester.tap(find.byKey(const ValueKey('follow-search-toggle')));
       await tester.pumpAndSettle();
       await tester.enterText(
         find.byKey(const ValueKey('history-search')),
@@ -72,8 +78,11 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byKey(ValueKey('saved-${first.id}')), findsOneWidget);
       expect(find.byKey(ValueKey('saved-${second.id}')), findsNothing);
-      await tester.tap(find.byKey(const ValueKey('continue-watching')));
-      expect(continued, [first.id]);
+      // 最近观看页不再挂「继续观看」卡：列表第一行本身就是它。
+      expect(find.byKey(const ValueKey('continue-watching')), findsNothing);
+      await tester.tap(find.byKey(ValueKey('saved-${first.id}')));
+      expect(opened, [first.id]);
+      expect(continued, isEmpty);
       await tester.tap(find.byKey(ValueKey('drama-actions-${first.id}')));
       await tester.pumpAndSettle();
       await tester.ensureVisible(find.text('删除这条观看记录'));
@@ -87,6 +96,65 @@ void main() {
       await tester.pumpWidget(const SizedBox.shrink());
     },
   );
+
+  testWidgets('follow page keeps its own continue-watching pill', (
+    tester,
+  ) async {
+    viewport(tester, const Size(390, 844));
+    final store = await create();
+    await store.toggleFavorite(first);
+    await store.saveWatch(watch(first));
+    final continued = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: SavedLibrary(
+            repository: LibraryFeatureRepository(),
+            store: store,
+            history: false,
+            onOpen: (_) {},
+            onContinue: (drama) => continued.add(drama.id),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final pill = find.byKey(const ValueKey('continue-watching'));
+    expect(pill, findsOneWidget);
+    expect(find.textContaining('继续追剧'), findsOneWidget);
+    await tester.tap(pill);
+    expect(continued, [first.id]);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
+
+  testWidgets('find-source menu item forwards the drama title', (tester) async {
+    viewport(tester, const Size(390, 844));
+    final store = await create();
+    final repository = LibraryFeatureRepository();
+    await store.setFollowStatus(first, FollowStatus.watching);
+    final found = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: SavedLibrary(
+            repository: repository,
+            store: store,
+            history: false,
+            onOpen: (_) {},
+            onContinue: (_) {},
+            onFindSource: (title) => found.add(title),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(ValueKey('drama-actions-${first.id}')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('换个源找'));
+    await tester.pumpAndSettle();
+    expect(found, [first.title]);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
 
   testWidgets(
     'follow filters show unread updates until explicitly marked read',
@@ -192,7 +260,13 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text('相关推荐'), findsOneWidget);
+    // 2206 起详情页有两处「相关推荐」：系列 chips 段 + 底部横滑卡条，
+    // 这里只断言存在，系列条目仍按下方 key 精确断言。
+    expect(find.text('相关推荐'), findsWidgets);
+    // 系列 chips 默认折叠进「系列多季」入口（5e3c4e9：别让多季胶囊把
+    // 剧集列表挤下一屏），先点开折叠条再断言各季胶囊。
+    await tester.tap(find.byKey(const ValueKey('series-toggle')));
+    await tester.pumpAndSettle();
     expect(find.byKey(ValueKey('series-${seasonOne.id}')), findsOneWidget);
     expect(find.byKey(ValueKey('series-${seasonTwo.id}')), findsOneWidget);
     final seasonTwoChip = find.byKey(ValueKey('series-${seasonTwo.id}'));
@@ -243,14 +317,19 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text('相关推荐'), findsOneWidget);
+    // 2206 起详情页有两处「相关推荐」：系列 chips 段 + 底部横滑卡条，
+    // 这里只断言存在，系列条目仍按下方 key 精确断言。
+    expect(find.text('相关推荐'), findsWidgets);
+    // 系列 chips 默认折叠进「系列多季」入口，先点开折叠条再断言。
+    await tester.tap(find.byKey(const ValueKey('series-toggle')));
+    await tester.pumpAndSettle();
     expect(find.byKey(ValueKey('series-${seasonTwo.id}')), findsOneWidget);
     expect(tester.takeException(), isNull);
     await tester.pumpWidget(const SizedBox.shrink());
   });
 
   testWidgets(
-    'home update uses a shared source job then reloads stale cache without another catalog request',
+    'home pull-to-refresh force-reloads the visible list then runs the shared source job',
     (tester) async {
       viewport(tester, const Size(430, 844));
       final store = await create();
@@ -297,13 +376,43 @@ void main() {
       await tester.pump(const Duration(seconds: 2));
       await tester.pump(const Duration(milliseconds: 150));
       await tester.pumpAndSettle();
-      expect(repository.requests.length, before);
+      // 真机分支现在先 force 重拉可见列表（用户感知得到），再跑后台库更新：
+      // 因此会产生新的 catalog 请求，且带 force=true。
+      expect(repository.requests.length, greaterThan(before));
+      expect(repository.forced.last, isTrue);
       expect(find.text('新发现的合成剧'), findsOneWidget);
       expect(store.following(first.id)!.newEpisodes, 3);
       expect(tester.takeException(), isNull);
       await tester.pumpWidget(const SizedBox.shrink());
     },
   );
+
+  testWidgets('home pull-to-refresh still reloads the list when a source is busy', (
+    tester,
+  ) async {
+    viewport(tester, const Size(430, 844));
+    final store = await create();
+    final repository = LibraryFeatureRepository();
+    // 源处于 running：旧实现命中 `if (any busy) return` 直接静默早退，
+    // 下拉刷新环转一圈但列表/板块一个都不刷——用户完全感知不到。
+    repository.statuses['hongguo'] = repository.running('hongguo');
+    await tester.pumpWidget(
+      MaterialApp(home: HomeScreen(repository: repository, store: store)),
+    );
+    await tester.pumpAndSettle();
+    final requestsBefore = repository.requests.length;
+
+    tester.state<FogRefreshState>(find.byType(FogRefresh).first).show();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
+
+    // 即使源 busy，可见列表也必须强制重拉（不再静默早退）。
+    expect(repository.requests.length, greaterThan(requestsBefore));
+    expect(repository.forced.last, isTrue);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
 
   testWidgets(
     'multi-selection previews all selected dramas before creating any download',
@@ -363,10 +472,11 @@ void main() {
       await tester.tap(find.byKey(ValueKey(first.id)));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 350));
-      expect(find.text('正在进入播放'), findsNothing);
-      expect(find.text('立即播放'), findsNothing);
-      // 轮播大卡与网格 tile 各渲染一份剧名。
-      expect(find.text('合成一号'), findsWidgets);
+      // 方案 B：点卡先进详情页（不起播浮层、也不直接进播放器），
+      // 详情挂起时停在详情加载态，绝不 mount PlayerScreen。
+      expect(find.byType(PlaybackLaunchScreen), findsNothing);
+      expect(find.byType(PlayerScreen), findsNothing);
+      expect(find.byType(DetailScreen), findsOneWidget);
       expect(repository.detailRequests, [first.id]);
       repository.pendingDetail!.complete(
         LibraryFeatureRepository.makeDetail(first, 2),

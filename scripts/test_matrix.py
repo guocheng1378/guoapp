@@ -18,12 +18,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VARIANTS = {'default': [], 'all': ['ALL_SOURCES=true']}
+# 红果鉴（单源）变体已删除：测试矩阵只剩单一变体，不再按 ALL_SOURCES 分跑。
+VARIANTS = {'default': []}
 
 
 def flutter_command() -> str:
-    if shutil.which('flutter'):
-        return 'flutter'
+    # 返回 which 命中的真实路径：Windows 上 PATH 里是 flutter.bat，
+    # 硬编码返回 'flutter' 会让 subprocess 找不到可执行文件（WinError 2）。
+    resolved = shutil.which('flutter')
+    if resolved:
+        return resolved
     for candidate in (Path('C:/flutter/bin/flutter.bat'),):
         if candidate.is_file():
             return str(candidate)
@@ -36,8 +40,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description='分文件实测测试红名单')
     parser.add_argument('--only', help='只跑指定测试文件名')
     parser.add_argument(
-        '--variant', choices=[*VARIANTS, 'both'], default='both',
-        help='变体选择：default / all / both（默认 both）',
+        '--variant', choices=[*VARIANTS], default='default',
+        help='变体选择：仅 default（变体机制已删除，保留参数兼容旧调用）',
     )
     options = parser.parse_args()
 

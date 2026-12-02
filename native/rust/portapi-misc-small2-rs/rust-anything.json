@@ -1,0 +1,101 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/workspace/85c74e39-bc49-48d8-827c-b8440b8c3275/zhenguojian-private/native",
+  "unit": "core/portapi_misc_small2.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "portapi-misc-small2-rs",
+  "exports": [
+    {
+      "name": "PortDecodeModuleBase64",
+      "file": "core/portapi_misc_small2.go",
+      "line": 17,
+      "params": [{"name": "text", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortDecodeModuleBase64(text string) string"
+    },
+    {
+      "name": "PortJsAESCBCEncrypt",
+      "file": "core/portapi_misc_small2.go",
+      "line": 27,
+      "params": [
+        {"name": "keyB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "ivB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "dataB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsAESCBCEncrypt(keyB64, ivB64, dataB64 string) string"
+    },
+    {
+      "name": "PortJsAESCBCDecrypt",
+      "file": "core/portapi_misc_small2.go",
+      "line": 49,
+      "params": [
+        {"name": "keyB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "ivB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "dataB64", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortJsAESCBCDecrypt(keyB64, ivB64, dataB64 string) string"
+    },
+    {
+      "name": "PortRewriteFetchTextURL",
+      "file": "core/portapi_misc_small2.go",
+      "line": 71,
+      "params": [
+        {"name": "address", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"},
+        {"name": "mirror", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}
+      ],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortRewriteFetchTextURL(address, mirror string) string"
+    },
+    {
+      "name": "PortCSV",
+      "file": "core/portapi_misc_small2.go",
+      "line": 82,
+      "params": [{"name": "valuesJSON", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortCSV(valuesJSON string) string"
+    },
+    {
+      "name": "PortSourceFromDramaID",
+      "file": "core/portapi_misc_small2.go",
+      "line": 89,
+      "params": [{"name": "id", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceFromDramaID(id string) string"
+    },
+    {
+      "name": "PortSourceName",
+      "file": "core/portapi_misc_small2.go",
+      "line": 96,
+      "params": [{"name": "source", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortSourceName(source string) string"
+    },
+    {
+      "name": "PortFriendlyError",
+      "file": "core/portapi_misc_small2.go",
+      "line": 103,
+      "params": [{"name": "errText", "ts_type": "string", "optional": false, "rest": false, "native_type": "string"}],
+      "returns": "string",
+      "is_async": false, "is_generator": false, "type_params": [], "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func PortFriendlyError(errText string) string"
+    }
+  ]
+}
