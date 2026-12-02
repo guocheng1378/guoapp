@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2365,
-        "version": "0.2.117-2365",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.117-2365/zhenguojian-0.2.117%2B2365-arm64-v8a.apk",
-        "notes": "本次更新（0.2.117+2365）：\n\n- 长按倍速胶囊按设计稿改版，档位调整为 1.5 / 3 / 6 倍\n- 分源定制改为按站源分类覆盖（短剧类 / 视频类 / 黄果类 / 成人类）\n- 跳过片头片尾补齐：3 秒可取消倒计时、片长保护、续播不跳片头\n- 控制栏两段式隐藏：淡出更快收干净，无操作收起移动端 3.5 秒 / 桌面与电视 2.2 秒\n- 动效令牌收敛与弹层弹簧中断续传：弹层中途关闭折返更顺滑"
+        "build": 2366,
+        "version": "0.2.118-2366",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.118-2366/zhenguojian-0.2.118%2B2366-arm64-v8a.apk",
+        "notes": "# 真果鉴 0.2.118-2366 更新说明\n\n本次更新（0.2.118+2366）：\n\n- TVBox 单站点导入的分类选择补上「黄果类」，与站源管理页改分类口径完全对齐\n- XBPQ 规则站重建时保留分区设置\n- Rust 迁移总账建入仓库，修正 42 处陈旧注释\n\n## 升级说明\n\n- 覆盖安装即可，无需卸载。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
