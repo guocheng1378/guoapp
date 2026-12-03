@@ -1,7 +1,7 @@
 name: duanju_app
 description: 独立运行的多端短剧应用
 publish_to: none
-version: 0.2.119+2367
+version: 0.2.120+2368
 environment:
   sdk: '>=3.12.0 <4.0.0'
 
@@ -26,6 +26,8 @@ dependencies:
   nsd: 5.0.1
   flutter_svg: ^2.0.17
   url_launcher: ^6.3.0
+  # 站源扫码登录：把模块返回的扫码链接渲染成二维码（纯 Dart，无平台通道）。
+  qr_flutter: ^4.1.0
   # 顶栏「渐变模糊」：真·可变半径高斯（fragment shader + ImageFilter.shader），
   # 模糊强度从指定边缘连续淡出到 0，tint wash 与模糊同一条 falloff。
   # 参照 MIUI 主题商店雾面带真值（σ20 起、底缘自然消失）自研雾面的底座。

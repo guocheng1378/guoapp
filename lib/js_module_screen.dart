@@ -1121,6 +1121,7 @@ class _JsModuleScreenState extends State<JsModuleScreen>
               source: id,
               sourceName: (module['name'] as String?) ?? id,
               revision: _revision,
+              store: widget.store,
             ),
           if (module['adult'] == true)
             const Chip(

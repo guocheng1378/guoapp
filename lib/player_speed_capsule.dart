@@ -165,7 +165,9 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
                 ? 'player-speed-lock-ready-capsule'
                 : 'player-speed-boosting-capsule',
           ),
-          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 11),
+          // 尺寸对齐锁定态紧凑胶囊（padding 14/7.5、字号 12.5、图标 13.5），
+          // 避免倍速进行中胶囊比锁定态大一圈、观感突兀。
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7.5),
           decoration: BoxDecoration(
             color: isLockReady
                 ? const Color(0xE013233A)
@@ -195,15 +197,15 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
               const Icon(
                 Icons.chevron_left,
                 color: Color(0xCCFFFFFF),
-                size: 17,
+                size: 13.5, // 与锁定态锁形图标同尺寸，保持两态等高。
               ),
               const SizedBox(width: 6),
               Text(
                 '$speedLabel×',
                 style: const TextStyle(
                   color: Colors.white,
-                  fontSize: 20,
-                  fontWeight: FontWeight.w800,
+                  fontSize: 12.5, // 与锁定态速度文字同字号，两态视觉大小一致。
+                  fontWeight: FontWeight.w600,
                   fontFeatures: [FontFeature.tabularFigures()],
                 ),
               ),
@@ -211,13 +213,13 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
               const Icon(
                 Icons.chevron_right,
                 color: Color(0xCCFFFFFF),
-                size: 17,
+                size: 13.5, // 与左侧尖角对称，同锁定态图标尺寸。
               ),
-              const SizedBox(width: 12),
+              const SizedBox(width: 10),
               const Icon(
                 Icons.keyboard_arrow_up,
                 color: Color(0xCCFFFFFF),
-                size: 15,
+                size: 13.5, // 上滑锁定箭头，同锁定态图标尺寸。
               ),
               const SizedBox(width: 5),
               Text(
@@ -226,7 +228,7 @@ class _PlayerSpeedCapsuleState extends State<PlayerSpeedCapsule> {
                   color: isLockReady
                       ? const Color(0xFF22D3EE)
                       : Colors.white.withValues(alpha: 0.88),
-                  fontSize: 14,
+                  fontSize: 12.5, // 与锁定态文字同字号，两态等大。
                   fontWeight: isLockReady ? FontWeight.w700 : FontWeight.w600,
                 ),
               ),

@@ -1,15 +1,19 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:qr_flutter/qr_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'app_layout.dart';
 import 'core_bridge.dart';
 import 'floating_card.dart';
+import 'local_store.dart';
 import 'models.dart';
 import 'slider_captcha_solver.dart';
 import 'source_account.dart';
+import 'source_cloud_shelf.dart';
 
 /// 站源账号登录/登出 UI（对齐上游 #280 的 source_account_view，按真果鉴
 /// 结构改写：无 FocusRing/翻译层，弹窗走统一的玻璃浮卡）。
@@ -19,6 +23,21 @@ String _resolveSourceName(String source, String? sourceName) {
   if (given.isNotEmpty) return given;
   final siteName = SourceSite.byId(source)?.name.trim() ?? '';
   return siteName.isNotEmpty ? siteName : source;
+}
+
+/// 官方 passport 业务错误码 → 可读提示（1203/1206 语义取自红果同族
+/// 开源实现 hongguoTV 的实测记录：1203=错误次数过多或验证码过期，
+/// 1206=发送太频繁，均需等限流解除；文案避开「验证码」「安全验证」
+/// 触发词，避免被误判为滑块失败；未识别的码原样透出）。
+String _describeAccountError(Object failure) {
+  final message = '$failure';
+  if (message.contains('ACCOUNT_BUSINESS_1203')) {
+    return '尝试次数过多或已过期，平台暂时限制了该号码，请过几小时再试，或改用下方「用 App 扫码登录」';
+  }
+  if (message.contains('ACCOUNT_BUSINESS_1206')) {
+    return '发送太频繁，请稍等几分钟再试，或改用下方「用 App 扫码登录」';
+  }
+  return message;
 }
 
 /// 打开登录弹窗：成功返回登录后的账号快照（取消/失败返回 null）。
@@ -40,6 +59,8 @@ Future<SourceAccount?> showSourceAccountLogin(
 );
 
 /// 模块卡片上的登录/退出按钮：自己拉账号快照，登录走弹窗，退出直接调接口。
+/// 登录态且模块声明 cloudShelf 能力、调用方给了 store 时，点按弹菜单
+/// （云端追剧/退出登录）；其余情况保持点按=登录/退出。
 class SourceAccountButton extends StatefulWidget {
   const SourceAccountButton({
     super.key,
@@ -47,6 +68,7 @@ class SourceAccountButton extends StatefulWidget {
     required this.source,
     this.sourceName,
     this.revision = 0,
+    this.store,
   });
 
   final AppRepository repository;
@@ -55,6 +77,9 @@ class SourceAccountButton extends StatefulWidget {
 
   /// 外部（模块页刷新）递增时强制重拉账号快照。
   final int revision;
+
+  /// 云端追剧进详情页要用的本地存储；未传则不提供云端追剧入口。
+  final LocalStore? store;
 
   @override
   State<SourceAccountButton> createState() => _SourceAccountButtonState();
@@ -124,7 +149,56 @@ class _SourceAccountButtonState extends State<SourceAccountButton> {
   void _toggle() {
     final account = _account;
     if (account == null || _busy) return;
+    // 云端追剧入口：登录态 + 模块声明能力 + 有 store（进详情页要用）。
+    if (account.loggedIn &&
+        account.supportsCloudShelf &&
+        widget.store != null) {
+      _showMenu(account);
+      return;
+    }
     account.loggedIn ? _logout() : _login();
+  }
+
+  Future<void> _showMenu(SourceAccount account) async {
+    final source = widget.source;
+    final action = await showFloatingDialog<String>(
+      context: context,
+      barrierLabel: '站源账号操作',
+      width: 280,
+      title: Text('已登录${_resolveSourceName(source, widget.sourceName)}'),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, 'cloudShelf'),
+            child: const Text('云端追剧'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context, 'logout'),
+            child: const Text('退出登录'),
+          ),
+        ],
+      ),
+    );
+    if (!mounted || action == null || widget.source != source) return;
+    if (action == 'cloudShelf') {
+      await Navigator.push<void>(
+        context,
+        MaterialPageRoute(
+          builder: (_) => SourceCloudShelfScreen(
+            repository: widget.repository,
+            store: widget.store!,
+            source: source,
+            sourceName: _resolveSourceName(source, widget.sourceName),
+          ),
+        ),
+      );
+      // 从追剧页回来重拉快照（会话可能被模块端刷新）。
+      if (mounted) _load();
+      return;
+    }
+    if (action == 'logout') await _logout();
   }
 
   @override
@@ -170,6 +244,18 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
   var _captchaGeneration = 0;
   SliderCaptcha? _captcha;
   String? _error;
+  // 短信验证码倒计时（秒）：发码成功后按模块回执的 retryAfter 起倒计时。
+  var _smsCountdown = 0;
+  var _smsSending = false;
+  Timer? _smsTimer;
+  // 扫码登录会话：qrUrl 渲染成二维码，2 秒轮询一次直到确认或过期。
+  var _qrMode = false;
+  var _qrLoading = false;
+  var _qrWaiting = false;
+  String? _qrToken;
+  String? _qrUrl;
+  DateTime? _qrExpiresAt;
+  Timer? _qrPollTimer;
 
   @override
   void initState() {
@@ -179,6 +265,8 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
 
   @override
   void dispose() {
+    _smsTimer?.cancel();
+    _qrPollTimer?.cancel();
     _clearFieldInputs();
     super.dispose();
   }
@@ -354,7 +442,7 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
       if (mounted) Navigator.pop(context, account);
     } catch (failure) {
       if (!mounted) return;
-      final message = '$failure';
+      final message = _describeAccountError(failure);
       final captchaFailure =
           message.contains('安全验证') || message.contains('验证码');
       setState(() {
@@ -381,6 +469,169 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
     }
   }
 
+  /// 验证码输入框尾部的发送按钮：倒计时中显示剩余秒数并禁用。
+  Widget _smsSendButton() {
+    final counting = _smsCountdown > 0;
+    return TextButton(
+      onPressed:
+          _busy || _smsSending || counting ? null : () => _sendSmsCode(),
+      child: Text(
+        _smsSending ? '发送中' : (counting ? '$_smsCountdown s' : '发送验证码'),
+        style: Theme.of(context).textTheme.labelSmall,
+      ),
+    );
+  }
+
+  /// 发送短信验证码：手机号取表单里 key 为 number 的字段，成功后按模块
+  /// 回执的 retryAfter 起倒计时（缺省 60 秒）。
+  Future<void> _sendSmsCode() async {
+    if (_smsSending || _smsCountdown > 0 || _busy) return;
+    var numberIndex = -1;
+    for (var i = 0; i < _fields.length; i++) {
+      if (_fields[i].key == 'number') {
+        numberIndex = i;
+        break;
+      }
+    }
+    final number = numberIndex >= 0 ? _controllers[numberIndex].text.trim() : '';
+    if (number.isEmpty) {
+      setState(() => _error = '请先输入手机号');
+      if (numberIndex >= 0) _focusNodes[numberIndex].requestFocus();
+      return;
+    }
+    setState(() {
+      _smsSending = true;
+      _error = null;
+    });
+    try {
+      final result = await widget.repository.sourceAccountSmsCode(
+        widget.source,
+        {'number': number},
+      );
+      if (!mounted) return;
+      final retryAfter = result['retryAfter'];
+      final seconds =
+          retryAfter is num && retryAfter > 0 ? retryAfter.toInt() : 60;
+      setState(() {
+        _smsSending = false;
+        _smsCountdown = seconds;
+      });
+      _smsTimer?.cancel();
+      _smsTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+        if (!mounted) {
+          timer.cancel();
+          return;
+        }
+        if (_smsCountdown <= 1) {
+          timer.cancel();
+          setState(() => _smsCountdown = 0);
+        } else {
+          setState(() => _smsCountdown--);
+        }
+      });
+    } catch (failure) {
+      if (!mounted) return;
+      setState(() {
+        _smsSending = false;
+        _error = _describeAccountError(failure);
+      });
+    }
+  }
+
+  /// 进入扫码登录：申请会话、渲染二维码并起轮询（2 秒一次）。
+  Future<void> _enterQrMode() async {
+    if (_qrLoading) return;
+    _qrPollTimer?.cancel();
+    setState(() {
+      _qrMode = true;
+      _qrLoading = true;
+      _qrWaiting = false;
+      _qrToken = null;
+      _qrUrl = null;
+      _qrExpiresAt = null;
+      _error = null;
+    });
+    try {
+      final result = await widget.repository.sourceAccountQr(widget.source);
+      if (!mounted) return;
+      final token = (result['token'] as String? ?? '').trim();
+      final qrUrl = (result['qrUrl'] as String? ?? '').trim();
+      if (token.isEmpty || qrUrl.isEmpty) {
+        throw AppFailure('官方未返回扫码会话');
+      }
+      final expiresAt = result['expiresAt'];
+      setState(() {
+        _qrLoading = false;
+        _qrToken = token;
+        _qrUrl = qrUrl;
+        _qrExpiresAt = expiresAt is num && expiresAt > 0
+            ? DateTime.fromMillisecondsSinceEpoch(expiresAt.toInt() * 1000)
+            : null;
+      });
+      _qrPollTimer = Timer.periodic(const Duration(seconds: 2), (timer) {
+        if (!mounted) {
+          timer.cancel();
+          return;
+        }
+        _pollQrOnce(timer);
+      });
+    } catch (failure) {
+      if (!mounted) return;
+      setState(() {
+        _qrLoading = false;
+        _error = '$failure';
+      });
+    }
+  }
+
+  /// 退出扫码视图：停轮询，回短信表单。
+  void _exitQrMode() {
+    _qrPollTimer?.cancel();
+    setState(() {
+      _qrMode = false;
+      _qrWaiting = false;
+      _qrToken = null;
+      _qrUrl = null;
+      _qrExpiresAt = null;
+      _error = null;
+    });
+  }
+
+  /// 轮询一次扫码结果：确认成功关弹窗回账号快照；单次失败静默等下一轮。
+  Future<void> _pollQrOnce(Timer timer) async {
+    final token = _qrToken;
+    if (token == null || _qrLoading) return;
+    if (_qrExpiresAt != null && DateTime.now().isAfter(_qrExpiresAt!)) {
+      timer.cancel();
+      setState(() => _error = '二维码已过期，请刷新');
+      return;
+    }
+    try {
+      final result = await widget.repository.sourceAccountPoll(
+        widget.source,
+        {'token': token},
+      );
+      if (!mounted) {
+        timer.cancel();
+        return;
+      }
+      if (result is Map && result['loggedIn'] == true) {
+        timer.cancel();
+        if (mounted) {
+          Navigator.pop(
+            context,
+            SourceAccount.fromJson(Map<String, dynamic>.from(result)),
+          );
+        }
+        return;
+      }
+      final status = result is Map ? (result['status'] ?? '').toString() : '';
+      setState(() => _qrWaiting = status == 'waiting');
+    } catch (_) {
+      // 网络抖动不中断轮询，下一轮重试；过期由时间判断兜底。
+    }
+  }
+
   Widget _loadingBody() {
     if (_loadError case final error?) {
       return Text(
@@ -391,6 +642,50 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
     return const SizedBox(
       height: 120,
       child: Center(child: CircularProgressIndicator()),
+    );
+  }
+
+  /// 扫码登录视图：二维码 + 状态提示；过期或失败可刷新。
+  Widget _qrBody() {
+    final colors = Theme.of(context).colorScheme;
+    final qrUrl = _qrUrl;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (_qrLoading)
+          const SizedBox(
+            height: 200,
+            child: Center(child: CircularProgressIndicator()),
+          )
+        else if (qrUrl != null)
+          Center(
+            child: Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: QrImageView(
+                data: qrUrl,
+                version: QrVersions.auto,
+                size: 184,
+              ),
+            ),
+          ),
+        const SizedBox(height: 12),
+        Text(
+          _qrWaiting ? '已扫码，请在手机上确认登录' : '打开番茄小说或红果 App 扫一扫',
+          textAlign: TextAlign.center,
+          style: Theme.of(
+            context,
+          ).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
+        ),
+        if (_error case final error?) ...[
+          const SizedBox(height: 8),
+          Text(error, style: TextStyle(color: colors.error)),
+        ],
+      ],
     );
   }
 
@@ -424,9 +719,13 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
                 ? TextInputType.multiline
                 : _fields[i].url
                 ? TextInputType.url
+                : _fields[i].isSmsCode
+                ? TextInputType.number
                 : null,
-            enableSuggestions: !_fields[i].obscure && !_fields[i].url,
-            autocorrect: !_fields[i].obscure && !_fields[i].url,
+            enableSuggestions:
+                !_fields[i].obscure && !_fields[i].url && !_fields[i].isSmsCode,
+            autocorrect:
+                !_fields[i].obscure && !_fields[i].url && !_fields[i].isSmsCode,
             maxLines: _fields[i].multiline ? 4 : 1,
             maxLength: _fields[i].effectiveMaxLength,
             onFieldSubmitted: _fields[i].multiline
@@ -442,12 +741,21 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
               labelText: _fields[i].label,
               hintText: _fields[i].hint.isEmpty ? null : _fields[i].hint,
               counterText: '',
+              suffixIcon: _fields[i].isSmsCode ? _smsSendButton() : null,
             ),
           ),
           const SizedBox(height: 12),
         ],
         if (_error case final error?)
           Text(error, style: TextStyle(color: colors.error)),
+        if (config.qrLogin)
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton(
+              onPressed: _busy ? null : _enterQrMode,
+              child: const Text('用 App 扫码登录'),
+            ),
+          ),
         if (registerUrl.isNotEmpty)
           Align(
             alignment: Alignment.centerLeft,
@@ -521,6 +829,8 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
                 ? _loadingBody()
                 : _verifying
                 ? _verification()
+                : _qrMode
+                ? _qrBody()
                 : _form(config),
           ),
         ),
@@ -531,6 +841,8 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
             TextButton(
               onPressed: _busy
                   ? null
+                  : _qrMode
+                  ? _exitQrMode
                   : _verifying
                   ? () {
                       ++_captchaGeneration;
@@ -541,10 +853,17 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
                       });
                     }
                   : () => Navigator.pop(context),
-              child: Text(_verifying ? '返回' : '取消'),
+              child: Text(
+                _qrMode ? '返回' : (_verifying ? '返回' : '取消'),
+              ),
             ),
             if (config == null && _loadError != null)
               FilledButton(onPressed: _loadConfig, child: const Text('重试'))
+            else if (_qrMode)
+              TextButton(
+                onPressed: _qrLoading ? null : _enterQrMode,
+                child: const Text('刷新二维码'),
+              )
             else if (_verifying)
               TextButton(
                 onPressed: _busy || _reloading

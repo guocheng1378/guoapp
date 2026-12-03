@@ -236,7 +236,7 @@ void main() {
     testWidgets('boosting 渲染单行长条：速度标签 + 换档/锁定尖角', (tester) async {
       await pumpCapsule(tester, mode: SpeedCapsuleMode.boosting);
       expect(find.byKey(const Key('player-speed-boosting-capsule')), findsOneWidget);
-      // 大号速度标签：整数倍速省小数（2.0 → "2"）。
+      // 速度标签：整数倍速省小数（2.0 → "2"）；尺寸已对齐锁定态紧凑胶囊。
       expect(find.text('2×'), findsOneWidget);
       // 设计稿口径：左右尖角对应横向换档，上尖角 + 文案对应上滑锁定。
       expect(find.text('上滑锁定'), findsOneWidget);

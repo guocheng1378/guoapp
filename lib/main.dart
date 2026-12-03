@@ -35,6 +35,7 @@ import 'player_screen.dart';
 import 'video_enhancement_assets.dart';
 import 'app_icons.dart';
 import 'remote_notice.dart';
+import 'module_update_reminder.dart';
 import 'ui_scale.dart';
 import 'usage_stats.dart';
 
@@ -395,12 +396,16 @@ class DuanjuApp extends StatelessWidget {
             ? ProfilesScreen(store: store!, locked: true)
             : RemoteNoticeTrigger(
                 version: version,
-                child: HomeScreen(
-                  key: ValueKey(
-                    'profile-${store!.profile.id}-${store!.profileEpoch}',
-                  ),
+                // 模块更新提醒再包一层：公告弹窗关闭、回到首页后才核对提醒。
+                child: ModuleUpdateReminderTrigger(
                   repository: repository,
-                  store: store!,
+                  child: HomeScreen(
+                    key: ValueKey(
+                      'profile-${store!.profile.id}-${store!.profileEpoch}',
+                    ),
+                    repository: repository,
+                    store: store!,
+                  ),
                 ),
               ))
         : Scaffold(

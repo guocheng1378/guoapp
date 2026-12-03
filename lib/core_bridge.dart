@@ -488,9 +488,37 @@ abstract class AppRepository {
     Map<String, Object?> payload,
   ) async => throw AppFailure('当前版本不支持登录此站源');
 
+  /// 发送短信验证码（account('smscode')，payload 含 number）。
+  /// 返回 {valid, retryAfter}；仅声明 smscode 字段的模块用到。
+  Future<Map<String, dynamic>> sourceAccountSmsCode(
+    String source,
+    Map<String, Object?> payload,
+  ) async => throw AppFailure('当前版本不支持登录此站源');
+
+  /// 申请扫码登录会话（account('qr')）。
+  /// 返回 {token, qrUrl, expiresAt}：qrUrl 是待渲染成二维码的扫码链接。
+  Future<Map<String, dynamic>> sourceAccountQr(String source) async =>
+      throw AppFailure('当前版本不支持登录此站源');
+
+  /// 轮询扫码结果（account('poll')，payload 含 token）。
+  /// 未确认返回 {status}（new/waiting）；确认成功返回登录后的账号快照。
+  Future<Object?> sourceAccountPoll(
+    String source,
+    Map<String, Object?> payload,
+  ) async => throw AppFailure('当前版本不支持登录此站源');
+
   /// 退出登录（account('logout')）。
   Future<SourceAccount> sourceAccountLogout(String source) async =>
       const SourceAccount();
+
+  /// 站源账号数据动作透传（account(command)，command 为模块引擎的驼峰
+  /// 数据动作，如 favorites/history/favoriteUpdate）。回执原样交给上层
+  /// 解析；默认实现按「不支持」处理。
+  Future<Object?> sourceAccountData(
+    String source,
+    String command,
+    Map<String, Object?> payload,
+  ) async => throw AppFailure('当前版本不支持此站源账号功能');
 
   /// 本机安装标识（游客注册的账号名/密码来源）。
   Future<String> installId() async => '';
@@ -1067,7 +1095,13 @@ class NativeRepository extends AppRepository {
   @override
   Future<SourceAccount> sourceAccount(String source) async =>
       SourceAccount.fromJson(
-        await _call({'action': 'sourceAccount', 'source': source}),
+        // info 动作也要带 command：漏传会让模块收到空动作报「未知账号动作」
+        // （captcha/login/logout 同款字段都在，唯独这里漏了）。
+        await _call({
+          'action': 'sourceAccount',
+          'source': source,
+          'command': 'info',
+        }),
       );
 
   @override
@@ -1099,6 +1133,48 @@ class NativeRepository extends AppRepository {
   }
 
   @override
+  Future<Map<String, dynamic>> sourceAccountSmsCode(
+    String source,
+    Map<String, Object?> payload,
+  ) async {
+    _sourceAccountPermission();
+    final result = await _call({
+      'action': 'sourceAccount',
+      'source': source,
+      'command': 'smscode',
+      'account': payload,
+    });
+    return Map<String, dynamic>.from(result as Map);
+  }
+
+  @override
+  Future<Map<String, dynamic>> sourceAccountQr(String source) async {
+    _sourceAccountPermission();
+    final result = await _call({
+      'action': 'sourceAccount',
+      'source': source,
+      'command': 'qr',
+    });
+    return Map<String, dynamic>.from(result as Map);
+  }
+
+  @override
+  Future<Object?> sourceAccountPoll(
+    String source,
+    Map<String, Object?> payload,
+  ) async {
+    _sourceAccountPermission();
+    final result = await _call({
+      'action': 'sourceAccount',
+      'source': source,
+      'command': 'poll',
+      'account': payload,
+    });
+    // 未确认回执是 {status}；确认成功是账号快照（Map），原样交给上层区分。
+    return result;
+  }
+
+  @override
   Future<SourceAccount> sourceAccountLogout(String source) async {
     _sourceAccountPermission();
     return SourceAccount.fromJson(
@@ -1108,6 +1184,23 @@ class NativeRepository extends AppRepository {
         'command': 'logout',
       }),
     );
+  }
+
+  @override
+  Future<Object?> sourceAccountData(
+    String source,
+    String command,
+    Map<String, Object?> payload,
+  ) async {
+    _sourceAccountPermission();
+    // 数据动作（favorites/history 等）回执由模块 accountParse 解析好原样
+    // 返回：{items: [...]}；上层按动作自行取字段。
+    return _call({
+      'action': 'sourceAccount',
+      'source': source,
+      'command': command,
+      'account': payload,
+    });
   }
 
   @override

@@ -34,8 +34,10 @@ class SourceAccountField {
     final label = (json['label'] as String? ?? '').trim();
     final rawType = (json['type'] as String? ?? 'text').trim().toLowerCase();
     // 类型白名单：认不出的按单行文本处理，避免模块乱标类型炸掉表单。
+    // 'smscode'：短信验证码输入框，带「发送验证码」按钮（点按调
+    // account('smscode', {number})，number 取表单里 key 为 number 的字段）。
     final type = switch (rawType) {
-      'password' || 'url' || 'multiline' => rawType,
+      'password' || 'url' || 'multiline' || 'smscode' => rawType,
       _ => 'text',
     };
     final maxLength = json['maxLength'];
@@ -66,6 +68,7 @@ class SourceAccountField {
   bool get obscure => type == 'password';
   bool get url => type == 'url';
   bool get multiline => type == 'multiline';
+  bool get isSmsCode => type == 'smscode';
   int get effectiveMaxLength => maxLength ?? (multiline ? 4096 : 128);
 }
 
@@ -80,6 +83,8 @@ class SourceAccount {
     this.registerUrl = '',
     this.captcha = '',
     this.guest = false,
+    this.qrLogin = false,
+    this.features = const [],
     this.fields = const [],
   });
 
@@ -96,6 +101,14 @@ class SourceAccount {
         }
       }
     }
+    final parsedFeatures = <String>[];
+    final rawFeatures = json['features'];
+    if (rawFeatures is List) {
+      for (final item in rawFeatures) {
+        final name = '$item'.trim().toLowerCase();
+        if (name.isNotEmpty) parsedFeatures.add(name);
+      }
+    }
     return SourceAccount(
       loggedIn: json['loggedIn'] == true,
       name: (json['name'] as String? ?? '').trim(),
@@ -103,6 +116,8 @@ class SourceAccount {
       registerUrl: (json['registerUrl'] as String? ?? '').trim(),
       captcha: (json['captcha'] as String? ?? '').trim().toLowerCase(),
       guest: json['guest'] == true,
+      qrLogin: json['qrLogin'] == true,
+      features: List.unmodifiable(parsedFeatures),
       fields: List.unmodifiable(parsedFields),
     );
   }
@@ -114,6 +129,17 @@ class SourceAccount {
   final String captcha;
   final bool guest;
   final List<SourceAccountField> fields;
+
+  /// 模块支持扫码登录（info 返回 qrLogin=true）：登录浮卡提供「扫码登录」
+  /// 入口，展示二维码并轮询确认结果。旧版模块缺省该字段按不支持处理。
+  final bool qrLogin;
+
+  /// 模块声明的账号数据能力（info 返回 features）：'cloudShelf' 表示登录后
+  /// 可看云端追剧列表。旧版模块缺省按无能力处理。
+  final List<String> features;
+
+  /// 模块支持云端追剧（登录后可拉官方追剧书架）。
+  bool get supportsCloudShelf => features.contains('cloudshelf');
 
   /// 模块没给表单时回落默认两栏（用户名 + 密码）。
   List<SourceAccountField> get effectiveFields =>
