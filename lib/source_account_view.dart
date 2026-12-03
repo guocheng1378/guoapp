@@ -31,6 +31,9 @@ String _resolveSourceName(String source, String? sourceName) {
 /// 触发词，避免被误判为滑块失败；未识别的码原样透出）。
 String _describeAccountError(Object failure) {
   final message = '$failure';
+  if (message.contains('ACCOUNT_BUSINESS_1105')) {
+    return '平台要求滑块人机验证，暂时无法继续，请改用下方「用 App 扫码登录」';
+  }
   if (message.contains('ACCOUNT_BUSINESS_1203')) {
     return '尝试次数过多或已过期，平台暂时限制了该号码，请过几小时再试，或改用下方「用 App 扫码登录」';
   }
@@ -175,6 +178,10 @@ class _SourceAccountButtonState extends State<SourceAccountButton> {
             child: const Text('云端追剧'),
           ),
           TextButton(
+            onPressed: () => Navigator.pop(context, 'history'),
+            child: const Text('观看历史'),
+          ),
+          TextButton(
             onPressed: () => Navigator.pop(context, 'logout'),
             child: const Text('退出登录'),
           ),
@@ -182,7 +189,7 @@ class _SourceAccountButtonState extends State<SourceAccountButton> {
       ),
     );
     if (!mounted || action == null || widget.source != source) return;
-    if (action == 'cloudShelf') {
+    if (action == 'cloudShelf' || action == 'history') {
       await Navigator.push<void>(
         context,
         MaterialPageRoute(
@@ -191,6 +198,9 @@ class _SourceAccountButtonState extends State<SourceAccountButton> {
             store: widget.store!,
             source: source,
             sourceName: _resolveSourceName(source, widget.sourceName),
+            mode: action == 'history'
+                ? SourceCloudShelfMode.history
+                : SourceCloudShelfMode.shelf,
           ),
         ),
       );
@@ -203,12 +213,34 @@ class _SourceAccountButtonState extends State<SourceAccountButton> {
 
   @override
   Widget build(BuildContext context) {
-    final loggedIn = _account?.loggedIn ?? false;
+    final account = _account;
+    final loggedIn = account?.loggedIn ?? false;
+    // 登录态用带边框的文字按钮（昵称/「已登录」），与未登录的登录图标
+    // 明显区分——此前两态都是图标，用户分不清是否已登录。
+    if (loggedIn) {
+      final name = (account?.name ?? '').trim();
+      return Tooltip(
+        message: '已登录，点按管理',
+        child: OutlinedButton(
+          key: ValueKey('source-account-${widget.source}'),
+          onPressed: _account != null && !_busy ? _toggle : null,
+          style: OutlinedButton.styleFrom(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            minimumSize: const Size(0, 40),
+          ),
+          child: Text(
+            name.isEmpty ? '已登录' : name,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
+        ),
+      );
+    }
     return IconButton(
       key: ValueKey('source-account-${widget.source}'),
-      tooltip: loggedIn ? '退出登录' : '登录',
+      tooltip: '登录',
       onPressed: _account != null && !_busy ? _toggle : null,
-      icon: Icon(loggedIn ? Icons.logout_rounded : Icons.login_rounded),
+      icon: const Icon(Icons.login_rounded),
     );
   }
 }
@@ -252,10 +284,18 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
   var _qrMode = false;
   var _qrLoading = false;
   var _qrWaiting = false;
+  // 轮询防重入：上一轮请求未返回时跳过本轮定时触发，避免慢网络下重复打官方接口。
+  var _qrPolling = false;
   String? _qrToken;
   String? _qrUrl;
   DateTime? _qrExpiresAt;
   Timer? _qrPollTimer;
+  // 二维码有效期仅约 60 秒：过期后自动换新码，用户无感续扫；
+  // 连续自动换码次数封顶，防止官方会话异常时空转刷接口。
+  var _qrAutoRefreshes = 0;
+  static const _qrAutoRefreshLimit = 5;
+  // 自动换码后的中性提示（区别于错误红字）。
+  String? _qrNotice;
 
   @override
   void initState() {
@@ -303,6 +343,9 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
       final config = await widget.repository.sourceAccount(widget.source);
       if (!mounted) return;
       setState(() => _installFields(config));
+      // 模块支持扫码时默认进扫码视图：短信发码受平台限制（滑块拦截），
+      // 扫码才是可靠主路径；短信表单收进扫码页底部的次要入口。
+      if (config.qrLogin) _enterQrMode();
     } catch (failure) {
       if (mounted) setState(() => _loadError = '$failure');
     }
@@ -476,7 +519,13 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
       onPressed:
           _busy || _smsSending || counting ? null : () => _sendSmsCode(),
       child: Text(
-        _smsSending ? '发送中' : (counting ? '$_smsCountdown s' : '发送验证码'),
+        _smsSending
+            ? '发送中'
+            : counting
+            ? (_smsCountdown >= 60
+                  ? '${(_smsCountdown / 60).ceil()} 分钟'
+                  : '$_smsCountdown s')
+            : '发送验证码',
         style: Theme.of(context).textTheme.labelSmall,
       ),
     );
@@ -539,17 +588,21 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
   }
 
   /// 进入扫码登录：申请会话、渲染二维码并起轮询（2 秒一次）。
-  Future<void> _enterQrMode() async {
+  /// [auto] 为 true 表示过期自动续码：保留提示语，不重置连续换码计数。
+  Future<void> _enterQrMode({bool auto = false}) async {
     if (_qrLoading) return;
     _qrPollTimer?.cancel();
     setState(() {
       _qrMode = true;
       _qrLoading = true;
       _qrWaiting = false;
+      _qrPolling = false;
       _qrToken = null;
       _qrUrl = null;
       _qrExpiresAt = null;
       _error = null;
+      _qrNotice = null;
+      if (!auto) _qrAutoRefreshes = 0;
     });
     try {
       final result = await widget.repository.sourceAccountQr(widget.source);
@@ -567,6 +620,7 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
         _qrExpiresAt = expiresAt is num && expiresAt > 0
             ? DateTime.fromMillisecondsSinceEpoch(expiresAt.toInt() * 1000)
             : null;
+        if (auto) _qrNotice = '二维码已更新，请重新扫码';
       });
       _qrPollTimer = Timer.periodic(const Duration(seconds: 2), (timer) {
         if (!mounted) {
@@ -600,12 +654,20 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
   /// 轮询一次扫码结果：确认成功关弹窗回账号快照；单次失败静默等下一轮。
   Future<void> _pollQrOnce(Timer timer) async {
     final token = _qrToken;
-    if (token == null || _qrLoading) return;
+    if (token == null || _qrLoading || _qrPolling) return;
     if (_qrExpiresAt != null && DateTime.now().isAfter(_qrExpiresAt!)) {
       timer.cancel();
-      setState(() => _error = '二维码已过期，请刷新');
+      // 过期自动换新码：正常使用每分钟最多一次；连续换到上限仍失败，
+      // 说明官方会话异常，转手动刷新并如实提示。
+      if (_qrAutoRefreshes >= _qrAutoRefreshLimit) {
+        setState(() => _error = '二维码已过期，请点「刷新二维码」重试');
+        return;
+      }
+      _qrAutoRefreshes++;
+      await _enterQrMode(auto: true);
       return;
     }
+    _qrPolling = true;
     try {
       final result = await widget.repository.sourceAccountPoll(
         widget.source,
@@ -626,9 +688,18 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
         return;
       }
       final status = result is Map ? (result['status'] ?? '').toString() : '';
-      setState(() => _qrWaiting = status == 'waiting');
+      setState(() {
+        _qrWaiting = status == 'waiting';
+        // 已确认但没拿到会话：模块端还在补取（跟跳转回执），如实提示，
+        // 不再静默等下一轮——用户侧此前表现为「扫码后一直没反应」。
+        if (status == 'confirmed') {
+          _qrNotice = '已确认，正在获取登录会话…';
+        }
+      });
     } catch (_) {
       // 网络抖动不中断轮询，下一轮重试；过期由时间判断兜底。
+    } finally {
+      _qrPolling = false;
     }
   }
 
@@ -681,10 +752,28 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
             context,
           ).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
         ),
+        if (_qrNotice case final notice?) ...[
+          const SizedBox(height: 4),
+          Text(
+            notice,
+            textAlign: TextAlign.center,
+            style: Theme.of(
+              context,
+            ).textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
+          ),
+        ],
         if (_error case final error?) ...[
           const SizedBox(height: 8),
           Text(error, style: TextStyle(color: colors.error)),
         ],
+        // 短信登录降级为次要入口：平台滑块拦截解除前发码不可用。
+        Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton(
+            onPressed: _qrLoading ? null : _exitQrMode,
+            child: const Text('用短信验证码登录'),
+          ),
+        ),
       ],
     );
   }
@@ -752,7 +841,7 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
           Align(
             alignment: Alignment.centerLeft,
             child: TextButton(
-              onPressed: _busy ? null : _enterQrMode,
+              onPressed: _busy ? null : () => _enterQrMode(),
               child: const Text('用 App 扫码登录'),
             ),
           ),
@@ -861,7 +950,7 @@ class _SourceLoginFormState extends State<_SourceLoginForm> {
               FilledButton(onPressed: _loadConfig, child: const Text('重试'))
             else if (_qrMode)
               TextButton(
-                onPressed: _qrLoading ? null : _enterQrMode,
+                onPressed: _qrLoading ? null : () => _enterQrMode(),
                 child: const Text('刷新二维码'),
               )
             else if (_verifying)

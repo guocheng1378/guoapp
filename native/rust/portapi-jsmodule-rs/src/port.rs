@@ -1596,11 +1596,13 @@ fn build_host_object<'js>(
             let key = js_arg_string(&args, 0);
             let _ = js_arg_string(&args, 1);
             let trimmed = key.trim();
-            // Go raw string `/\\..\x00` 的字符集：/ \ . x 0。
+            // 对齐 Go 侧 jsStatePath 口径：只拒路径分隔符与 NUL（键拼成单个
+            // 文件名，不含分隔符无法穿越）。此前照抄 Go 修复前的原始字符串
+            // 字面量，把 . x 0 一并误拒；Go 侧已两轮修正，这里同步收敛。
             if trimmed.is_empty()
                 || trimmed
                     .chars()
-                    .any(|c| matches!(c, '/' | '\\' | '.' | 'x' | '0'))
+                    .any(|c| matches!(c, '/' | '\\' | '\0'))
             {
                 return Err::<Value<'js>, _>(throw_go_error(&ctx, "状态键无效"));
             }

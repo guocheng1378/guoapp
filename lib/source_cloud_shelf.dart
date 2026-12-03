@@ -8,8 +8,9 @@ import 'local_store.dart';
 import 'models.dart';
 import 'widgets.dart';
 
-/// 云端追剧（站源账号数据能力）：拉模块的 favorites 动作展示官方追剧
-/// 书架，点按进详情页继续观看。模块未声明 cloudShelf 能力时入口不出现。
+/// 站源账号数据页：拉模块的 favorites（云端追剧书架）或 history（观看
+/// 历史）动作，点按进详情页继续观看。模块未声明 cloudShelf 能力时入口
+/// 不出现。
 class SourceCloudShelfScreen extends StatefulWidget {
   const SourceCloudShelfScreen({
     super.key,
@@ -17,6 +18,7 @@ class SourceCloudShelfScreen extends StatefulWidget {
     required this.store,
     required this.source,
     this.sourceName = '',
+    this.mode = SourceCloudShelfMode.shelf,
   });
 
   final AppRepository repository;
@@ -24,13 +26,20 @@ class SourceCloudShelfScreen extends StatefulWidget {
   final String source;
   final String sourceName;
 
+  /// 页面形态：追剧书架（favorites）或观看历史（history）。
+  final SourceCloudShelfMode mode;
+
   @override
   State<SourceCloudShelfScreen> createState() =>
       _SourceCloudShelfScreenState();
 }
 
-/// 书架条目：模块 accountParse(favorites) 的 items 字段（id/title/cover/
-/// episodes/updatedAt），缺字段按空处理。
+/// 账号数据页形态。
+enum SourceCloudShelfMode { shelf, history }
+
+/// 列表条目：模块 accountParse(favorites/history) 的 items 字段
+/// （id/title/cover/episodes/updatedAt；history 另有 episode=看到第几集），
+/// 缺字段按空处理。
 class _ShelfItem {
   const _ShelfItem({
     required this.id,
@@ -38,6 +47,7 @@ class _ShelfItem {
     this.cover = '',
     this.episodes = 0,
     this.updatedAt = 0,
+    this.episode = 0,
   });
 
   final String id;
@@ -45,6 +55,9 @@ class _ShelfItem {
   final String cover;
   final int episodes;
   final int updatedAt;
+
+  /// 观看历史：看到第几集（模块回执 episode，书架模式为 0）。
+  final int episode;
 
   factory _ShelfItem.fromJson(Map<Object?, Object?> json) {
     String text(Object? value) => '$value'.trim();
@@ -54,6 +67,7 @@ class _ShelfItem {
       cover: text(json['cover']),
       episodes: intValue(json['episodes']),
       updatedAt: intValue(json['updatedAt']),
+      episode: intValue(json['episode']),
     );
   }
 }
@@ -76,12 +90,14 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
     super.dispose();
   }
 
-  Future<void> _load() async {
-    setState(() => _loading = true);
+  /// 拉取账号数据列表。[showSpinner] 仅首次进页为 true（整页转圈）；
+  /// 下拉刷新传 false，保留旧列表靠刷新指示器反馈，避免网格闪没。
+  Future<void> _load({bool showSpinner = false}) async {
+    if (showSpinner) setState(() => _loading = true);
     try {
       final result = await widget.repository.sourceAccountData(
         widget.source,
-        'favorites',
+        widget.mode == SourceCloudShelfMode.history ? 'history' : 'favorites',
         {},
       );
       final rawItems = result is Map ? result['items'] : null;
@@ -140,6 +156,7 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
   }
 
   Widget _body(ColorScheme colors) {
+    final isHistory = widget.mode == SourceCloudShelfMode.history;
     if (_loading) return const Center(child: CircularProgressIndicator());
     if (_items.isEmpty) {
       final failure = _error;
@@ -156,7 +173,7 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
               ),
               const SizedBox(height: 12),
               Text(
-                failure ?? '追剧书架还是空的，去红果 App 收藏几部剧吧',
+                failure ?? (isHistory ? '还没有观看记录，去看几集吧' : '追剧书架还是空的，去红果 App 收藏几部剧吧'),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: colors.onSurfaceVariant),
               ),
@@ -189,7 +206,10 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
         itemCount: _items.length,
         itemBuilder: (context, index) {
           final item = _items[index];
-          final collectedAt = _collectedAt(item);
+          // 历史条目副标题优先显示看到第几集；书架条目显示收藏时间。
+          final subtitle = isHistory && item.episode > 0
+              ? '看到第 ${item.episode} 集'
+              : _collectedAt(item);
           return InkWell(
             borderRadius: BorderRadius.circular(8),
             onTap: () => _open(item),
@@ -220,10 +240,11 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
                   overflow: TextOverflow.ellipsis,
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
-                if (collectedAt.isNotEmpty)
+                if (subtitle.isNotEmpty)
                   Text(
-                    collectedAt,
+                    subtitle,
                     maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: TextStyle(
                       fontSize: 11,
                       color: colors.onSurfaceVariant,
@@ -239,7 +260,12 @@ class _SourceCloudShelfScreenState extends State<SourceCloudShelfScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final subtitle = widget.sourceName.isEmpty ? '云端追剧' : widget.sourceName;
+    final pageTitle = widget.mode == SourceCloudShelfMode.history
+        ? '观看历史'
+        : '云端追剧';
+    final subtitle = widget.sourceName.isEmpty
+        ? pageTitle
+        : '${widget.sourceName} · $pageTitle';
     return AppScaffold(
       titleWidget: Text(subtitle),
       actions: [
