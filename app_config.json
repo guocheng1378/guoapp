@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2367,
-        "version": "0.2.119-2367",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.119-2367/zhenguojian-0.2.119%2B2367-arm64-v8a.apk",
-        "notes": "懂片帝账号登录：站源账号页可直接登录，配额更高；会话过期自动重试一次，不再静默失败到重启；面板兑票画质优先，4K 票能兑到；锁定态锁钮自动隐藏；跨源本地榜清理。"
+        "build": 2368,
+        "version": "0.2.120-2368",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.120-2368/zhenguojian-0.2.120%2B2368-arm64-v8a.apk",
+        "notes": "红果云端追剧：模块卡账号入口新增「云端追剧」，登录后可直接看官方追剧书架、点进详情继续观看；红果扫码登录上线；发码限流/过期改为可读提示并引导扫码。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
@@ -22,6 +22,6 @@
             "https://pku.xxbgwypx.cc"
         ],
         "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-        "moduleIndexUrl": "https://guoapp.dpdns.org/modules/index.json"
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
     }
 }
