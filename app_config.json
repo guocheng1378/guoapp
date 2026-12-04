@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2373,
-        "version": "0.2.125-2373",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.125-2373/zhenguojian-0.2.125%2B2373-arm64-v8a.apk",
-        "notes": "首页分组切换重做：PageView 拖拽跟手、快滑翻页、弹簧下划线，各组独立滚动位置与保活\n分类胶囊浮层修复\n启动通知弹窗卡顿修复（配图预解码、模糊核按 σ 缓存）\n详情页预约下一季入口\n切集黑屏改进：换源前截旧集末帧作定格覆盖层\n弹幕滚动速度与播放倍速解耦\n修云端追剧入口多源登录崩溃"
+        "build": 2374,
+        "version": "0.2.126-2374",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.126-2374/zhenguojian-0.2.126%2B2374-arm64-v8a.apk",
+        "notes": "修详情页灰屏：待上线新季但本地无系列缓存时多季选择器空列表崩溃\n多季选择器并入模块回执全量季：已上线季可点跳详情，改名系列也能对上\n系列多季行搬进播放页简介区：相关推荐上方可看全量季、预约下一季\n修换址规则站预检失效：XBPQ 主页url 替换地址后按真实站点地址补探测\n播放菜单诊断加载、网速读数接异常兜底\n追剧周表加载加代际守卫"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
