@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2376,
-        "version": "0.2.128-2376",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.128-2376/zhenguojian-0.2.128%2B2376-arm64-v8a.apk",
-        "notes": "修电视直播列表 404（公开仓直播数据被源码同步清掉，已恢复并防再发）；修海报卡底栏「看到第 X 集 / 共 N 集」被观看数挤没——左侧优先完整展示；修分组页打开时分组栏不在正中；修白屏很久——分组页空内容加载态可见、目录类请求超时从 70s 收紧到 20s；菜单胶囊未选中态改回清透磨砂配方"
+        "build": 2377,
+        "version": "0.2.129-2377",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.129-2377/zhenguojian-0.2.129%2B2377-arm64-v8a.apk",
+        "notes": "修短剧集播放中遇到广告后重新播（广告剔除守卫兜底 + 播放端时间轴防御）；首页分组剧卡补「共 N 集」角标；弹幕量对齐官方 App（折叠条目计入、渐进翻页拉全量）；官方线免 Referer（高清-官方B 线不再 403）；商店模块 dongpiandi 1.6.20（v2.0.174）同步"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
