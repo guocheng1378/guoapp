@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2372,
-        "version": "0.2.124-2372",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.124-2372/zhenguojian-0.2.124%2B2372-arm64-v8a.apk",
-        "notes": "本次更新（0.2.124，build 2372）\n\n模块更新\n- 懂片帝 1.6.16：修复观看历史无封面、日期显示成 1970-01-22 的问题（字段映射与时间戳口径），详情页 5xx 瞬时错误自动重试一次\n- 红果 1.0.46：观看历史日期加合理性门槛，不再外显异常的 1970 年日期\n\n应用更新\n- 修复追剧页「云端追剧」入口点按无反应：链路失败现在会给出可读提示，不再静默\n- 首页/本周追剧状态角标统一外显为「追剧中」\n- 云端追剧/关注主创空态文案按当前源名指路，不再写死「红果」\n- 移除已失效的「只播官方线路」设置项（该开关早已是空操作）"
+        "build": 2373,
+        "version": "0.2.125-2373",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.125-2373/zhenguojian-0.2.125%2B2373-arm64-v8a.apk",
+        "notes": "首页分组切换重做：PageView 拖拽跟手、快滑翻页、弹簧下划线，各组独立滚动位置与保活\n分类胶囊浮层修复\n启动通知弹窗卡顿修复（配图预解码、模糊核按 σ 缓存）\n详情页预约下一季入口\n切集黑屏改进：换源前截旧集末帧作定格覆盖层\n弹幕滚动速度与播放倍速解耦\n修云端追剧入口多源登录崩溃"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
