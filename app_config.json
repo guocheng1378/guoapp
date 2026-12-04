@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2377,
-        "version": "0.2.129-2377",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.129-2377/zhenguojian-0.2.129%2B2377-arm64-v8a.apk",
-        "notes": "修短剧集播放中遇到广告后重新播（广告剔除守卫兜底 + 播放端时间轴防御）；首页分组剧卡补「共 N 集」角标；弹幕量对齐官方 App（折叠条目计入、渐进翻页拉全量）；官方线免 Referer（高清-官方B 线不再 403）；商店模块 dongpiandi 1.6.20（v2.0.174）同步"
+        "build": 2378,
+        "version": "0.2.130-2378",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.130-2378/zhenguojian-0.2.130%2B2378-arm64-v8a.apk",
+        "notes": "修 4K 播放一顿一顿（HLS 分片并行预读，4 连接聚合带宽，等效约 4 倍单连接速度）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
