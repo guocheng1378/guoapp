@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2387,
-        "version": "0.2.139-2387",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.139-2387/zhenguojian-0.2.139%2B2387-arm64-v8a.apk",
-        "notes": "底栏切换滑动过渡：按下是滑过去不是跳过去；滑动切换扩展到追剧/榜单/直播（主页内容区、榜单页、直播页均可左右滑动切换）；主页顶栏胶囊与吸顶分类条改自带磨砂，对齐榜单页质感"
+        "build": 2388,
+        "version": "0.2.140-2388",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.140-2388/zhenguojian-0.2.140%2B2388-arm64-v8a.apk",
+        "notes": "动效五件套：滚动聚焦（海报网格中心放大边缘缩小）/液态Tab（底栏胶囊拉长收缩回弹）/3D视差（轮播封面纵深）/磁吸交互（底栏图标靠近偏移）/液态形变（跨格拉伸）；微交互七件：追剧按钮弹性反馈/删除可撤销（取消追剧·移除历史·清空搜索）/下载完成弹跳/下拉刷新橡皮筋倾斜/搜索框聚焦微转/空态呼吸"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
