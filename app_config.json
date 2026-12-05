@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2384,
+        "build": 2385,
         "version": "0.2.137-2385",
         "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.137-2385/zhenguojian-0.2.137%2B2385-arm64-v8a.apk",
-        "notes": "启动横条再修：首帧渲染完成即上报系统，ROM 启动动画不再卡在缩放态"
+        "notes": "演员页修复：搜索演员名（如金晨）直达演员页不再报「请求标记无效」"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
