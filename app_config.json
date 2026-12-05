@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2381,
-        "version": "0.2.133-2381",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.133-2381/zhenguojian-0.2.133%2B2381-arm64-v8a.apk",
-        "notes": "启动页修复：部分手机冷启动时启动动画被裁成顶部一条，现已在窗口异常期只显示纯色启动屏、恢复后正常播放"
+        "build": 2382,
+        "version": "0.2.134-2382",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.134-2382/zhenguojian-0.2.134%2B2382-arm64-v8a.apk",
+        "notes": "界面清理：移除首页分组切换下划线指示条，选中态由胶囊实底表达；追剧内部状态遗留清理，局域网冲突提示文案统一为「追剧中/已看」口径"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
