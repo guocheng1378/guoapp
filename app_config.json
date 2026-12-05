@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2380,
-        "version": "0.2.132-2380",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.132-2380/zhenguojian-0.2.132%2B2380-arm64-v8a.apk",
-        "notes": "启动页换新：真实应用图标浅色动画；冷启动秒开不转圈、首页板块不再晚一步弹出；详情页演员行直达演员页、换演员秒开。"
+        "build": 2381,
+        "version": "0.2.133-2381",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.133-2381/zhenguojian-0.2.133%2B2381-arm64-v8a.apk",
+        "notes": "启动页修复：部分手机冷启动时启动动画被裁成顶部一条，现已在窗口异常期只显示纯色启动屏、恢复后正常播放"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
