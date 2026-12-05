@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2385,
+        "build": 2386,
         "version": "0.2.138-2386",
         "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.138-2386/zhenguojian-0.2.138%2B2386-arm64-v8a.apk",
-        "notes": "演员页修复：搜索演员名（如金晨）直达演员页不再报「请求标记无效」"
+        "notes": "启动动画移除：冷启动回纯色启动屏，顶部横条根除；采集站演员页直达：影视工厂/360/模都/电影天堂/红牛/CK/WSY 七站详情页可点演员名进演员页"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
