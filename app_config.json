@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2379,
-        "version": "0.2.131-2379",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.131-2379/zhenguojian-0.2.131%2B2379-arm64-v8a.apk",
-        "notes": "选线升级：清晰度偏好改为择优排序，4K 线不再因偏好档消失；未登录线路面板加解锁提示；省流随择优自然生效；下载仍按所选档位。"
+        "build": 2380,
+        "version": "0.2.132-2380",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.132-2380/zhenguojian-0.2.132%2B2380-arm64-v8a.apk",
+        "notes": "启动页换新：真实应用图标浅色动画；冷启动秒开不转圈、首页板块不再晚一步弹出；详情页演员行直达演员页、换演员秒开。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
