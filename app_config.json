@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2383,
-        "version": "0.2.135-2383",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.135-2383/zhenguojian-0.2.135%2B2383-arm64-v8a.apk",
-        "notes": "启动动画修复加强：启动中窗口被系统改小时立即收起动画回纯色启动屏，恢复后重播，不再出现顶部横条"
+        "build": 2384,
+        "version": "0.2.136-2384",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.136-2384/zhenguojian-0.2.136%2B2384-arm64-v8a.apk",
+        "notes": "启动横条再修：首帧渲染完成即上报系统，ROM 启动动画不再卡在缩放态"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
