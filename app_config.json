@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2392,
-        "version": "0.2.144-2392",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.144-2392/zhenguojian-0.2.144%2B2392-arm64-v8a.apk",
-        "notes": "浏览网格按行自适应行高；电视直播分组条液态流动特效（手机端）"
+        "build": 2393,
+        "version": "0.2.145-2393",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.145-2393/zhenguojian-0.2.145%2B2393-arm64-v8a.apk",
+        "notes": "修复悬浮窗退出假死与浏览网格间隙；榜单页换海报网格；移除不可用的咪咕聚合与 IPv6 备用直播源"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
