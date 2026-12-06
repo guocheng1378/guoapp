@@ -13,7 +13,7 @@
         "build": 2393,
         "version": "0.2.145-2393",
         "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.145-2393/zhenguojian-0.2.145%2B2393-arm64-v8a.apk",
-        "notes": "修复悬浮窗退出假死与浏览网格间隙；榜单页换海报网格；移除不可用的咪咕聚合与 IPv6 备用直播源"
+        "notes": "本版更新\n\n修复\n- 悬浮窗退出假死：展开/关闭悬浮窗后偶发弹幕卡住、点回全屏页面没反应的问题修复\n- 浏览网格间隙不再忽大忽小（移除滚动时的封面缩放动效）\n\n界面\n- 榜单页换装主页同款海报网格：名次角标贴封面右上角（前三名主题色），评分/热度画进封面底栏\n\n直播\n- 移除不可用的内置直播列表「咪咕聚合」与「IPv6 备用」"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
