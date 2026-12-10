@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2401,
-        "version": "0.2.153-2401",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.153-2401/zhenguojian-0.2.153%2B2401-arm64-v8a.apk",
-        "notes": "# 真果·鉴 0.2.153\n\n🎬 本版更新\n\n## 问题修复\n- 懂片帝切集不再卡「站点限流」：撞到 429 限流时自动倒计时重试，不再直接报错中断\n- 懂片帝起播默认走官方 1080 线路，游客与登录用户一致，起播更稳更快\n- 面板选 4K 逻辑不变：4K 仍最优先，兑不到自动落回官方 1080\n\n## 升级说明\n- 覆盖安装即可，数据不丢失\n- 安装包与 SHA256SUMS.txt 一同提供，可自行校验"
+        "build": 2402,
+        "version": "0.2.154-2402",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.154-2402/zhenguojian-0.2.154%2B2402-arm64-v8a.apk",
+        "notes": "# 真果·鉴 0.2.154\n\n🎬 本版更新\n\n## 体验优化\n- 下载提速：HLS 多分片并发下载，长视频下载明显更快\n- 本地搜索提速：万级剧库搜索不再卡顿，全角/半角标点差异不再漏搜\n- 翻页、切源更顺滑：剧库保存不再阻塞界面操作\n- 弱网更稳：记住上次成功的加密 DNS 端点，解析不再每次从头试\n- 封面存储优化：改用标准 .heic 扩展名，旧封面自动迁移，读取更兼容\n\n## 升级说明\n- 覆盖安装即可，数据不丢失\n- 安装包与 SHA256SUMS.txt 一同提供，可自行校验"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
