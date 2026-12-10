@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2403,
-        "version": "0.2.155-2403",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.155-2403/zhenguojian-0.2.155%2B2403-arm64-v8a.apk",
-        "notes": "# 真果·鉴 0.2.155\n\n🎬 本版更新\n\n## 问题修复\n- 更新提醒更可靠：读掉更新后同一部剧再次更新，能正常再弹提醒（此前会被吞掉）\n- 预约上线不漏报：某个站源临时故障时，不再影响其他站源的预约上线提醒\n- 网页站源更稳：站点 CDN 偶发的瞬时 408 自动重试一次，目录/搜索/播放不再整条失败\n\n## 升级说明\n- 覆盖安装即可，数据不丢失\n- 安装包与 SHA256SUMS.txt 一同提供，可自行校验"
+        "build": 2404,
+        "version": "0.2.156-2404",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.156-2404/zhenguojian-0.2.156%2B2404-arm64-v8a.apk",
+        "notes": "# 真果·鉴 0.2.156\n\n🎬 本版更新\n\n## 问题修复\n- 网页站源兼容性修复：168影院、花生等站点只放行手机浏览器标识，此前检测与播放整条失败，现统一按移动浏览器标识请求\n- 野果站源自动跟随域名轮换：站方更换域名后自动登记使用，无需等待发版更新\n- 野果域名白名单补齐站方最新域名\n\n## 升级说明\n- 覆盖安装即可，数据不丢失\n- 安装包与 SHA256SUMS.txt 一同提供，可自行校验"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
