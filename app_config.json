@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2406,
-        "version": "0.2.158-2406",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.158-2406/zhenguojian-0.2.158%2B2406-arm64-v8a.apk",
-        "notes": "主页滑动更顺滑：轮播自动翻页避让列表滚动，停稳 2 秒恢复；新增海报滚动聚焦动效；修复模块更新提醒重复弹窗；封面解密改模块声明制；桌面端宽屏按视频比例自动调窗。"
+        "build": 2407,
+        "version": "0.2.159-2407",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.159-2407/zhenguojian-0.2.159%2B2407-arm64-v8a.apk",
+        "notes": "搜索交互重做：搜索框从顶栏图标位向左拉出占满一行，搜索完成自动回退；收起不清词，结果保留；最近搜索并入建议面板；分类条搜索态常驻吸顶；返回键先收框再退结果。直播五项改造：遥控器数字换台+换台预览防抖；卡流先重连本线再切线；节目单磁盘缓存+请求合并+失败回退+整分钟刷新；频道收藏+组内排序；缓冲分级提示+分辨率角标。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
