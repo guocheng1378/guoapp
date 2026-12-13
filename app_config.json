@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2408,
-        "version": "0.2.160-2408",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.160-2408/zhenguojian-0.2.160%2B2408-arm64-v8a.apk",
-        "notes": "引擎审计收口：Rust 全切 12 批审计修复（红果日期偏移、下载路径校验、配置解码等 11 处问题），站源补资料写盘改合并窗、连续补剧不再卡顿"
+        "build": 2409,
+        "version": "0.2.161-2409",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.161-2409/zhenguojian-0.2.161%2B2409-arm64-v8a.apk",
+        "notes": "云备份双修：大备份体不再被桥接门槛误杀报「请求格式无效」（webdav 上限放宽至 65 MiB）；WebDAV 403 不再被误报成存储权限问题，直接显示真实原因并补坚果云流量线索。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
