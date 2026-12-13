@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2410,
-        "version": "0.2.162-2410",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.162-2410/zhenguojian-0.2.162%2B2410-arm64-v8a.apk",
-        "notes": "精简开播前串行等待：详情页取流解析与门户快照/转场并行，切集存进度与转场截图移出关键路径——切集不再等进度落盘与云端回写，详情页进播放解析提前并行。"
+        "build": 2411,
+        "version": "0.2.163-2411",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.163-2411/zhenguojian-0.2.163%2B2411-arm64-v8a.apk",
+        "notes": "设置页新增「导出诊断日志」：管理员入口一键导出播放与网络诊断日志，远程排查起播慢等问题无需电脑。随包带红果榜单扩容（收藏/热搜/必看/新剧/臻果 5 榜）与榜单翻页修复。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
