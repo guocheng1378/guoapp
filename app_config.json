@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2413,
-        "version": "0.2.165-2413",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.165-2413/zhenguojian-0.2.165%2B2413-arm64-v8a.apk",
-        "notes": "起播提速：进详情页即后台预热解析（继续观看/第一集），点播放直接命中缓存，红果冷起播从约 7.5 秒压到毫秒级；解析请求单飞去重。诊断日志新增预热命中打点。"
+        "build": 2414,
+        "version": "0.2.166-2414",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.166-2414/zhenguojian-0.2.166%2B2414-arm64-v8a.apk",
+        "notes": "点开新视频再提速：弹幕标识查询限时 250 毫秒，超时先用内置推导起播，播放页打开瞬间的模块锁排队不再拖慢起播。新剧首播砍掉 0.5-2.5 秒空窗，锁被占的最坏情况从 7.8 秒降到 0.25 秒。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
