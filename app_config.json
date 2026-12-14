@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2415,
-        "version": "0.2.167-2415",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.167-2415/zhenguojian-0.2.167%2B2415-arm64-v8a.apk",
-        "notes": "预载取消按发起方区分：起播/详情解析不再被预载器连坐取消（修复连播切集弹「暂时无法播放：context canceled」）；依赖锁文件恢复并锁死平台接口版本。"
+        "build": 2416,
+        "version": "0.2.168-2416",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.168-2416/zhenguojian-0.2.168%2B2416-arm64-v8a.apk",
+        "notes": "修复弹幕消失：弹幕标识内置推导补红果分支（250ms 超时兜底此前对红果必然失败）；解析日志带发起方。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
