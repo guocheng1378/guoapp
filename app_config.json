@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2411,
-        "version": "0.2.163-2411",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.163-2411/zhenguojian-0.2.163%2B2411-arm64-v8a.apk",
-        "notes": "设置页新增「导出诊断日志」：管理员入口一键导出播放与网络诊断日志，远程排查起播慢等问题无需电脑。随包带红果榜单扩容（收藏/热搜/必看/新剧/臻果 5 榜）与榜单翻页修复。"
+        "build": 2412,
+        "version": "0.2.164-2412",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.164-2412/zhenguojian-0.2.164%2B2412-arm64-v8a.apk",
+        "notes": "起播分段诊断打点：解析/取流/首帧全程耗时记入诊断日志，定位「快了但还是慢」的剩余瓶颈。黑桃报错透传、云备份目录地址自动补全、榜单角标兜底。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
