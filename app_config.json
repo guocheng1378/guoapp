@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2419,
-        "version": "0.2.171-2419",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.171-2419/zhenguojian-0.2.171%2B2419-arm64-v8a.apk",
-        "notes": "交互链路三件套（桌面图标快捷方式/剧卡菜单分享/搜索长按起播）+ 界面统一三批（错误文案友好化/玻璃弹窗/自绘图标/圆角归档）+ 站源管理借鉴两件（分组折叠持久化/分组整组隐藏）"
+        "build": 2420,
+        "version": "0.2.172-2420",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.172-2420/zhenguojian-0.2.172%2B2420-arm64-v8a.apk",
+        "notes": "云备份密码加密落盘（旧明文自动迁移）+ 设置页清空缓存入口（带占用显示）+ 匿名统计口径说明 + 静态检查告警清零 + 播放页/首页大文件按职责拆分（行为不变）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
