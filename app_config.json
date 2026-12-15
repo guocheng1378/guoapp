@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2421,
-        "version": "0.2.173-2421",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.173-2421/zhenguojian-0.2.173%2B2421-arm64-v8a.apk",
-        "notes": "onewsvod 403 修复（媒体 403 兜底第三步 origin Referer + 已知 host 快速路径单发）+ 播放页被上层路由盖住时暂停底层播放"
+        "build": 2425,
+        "version": "0.2.177-2425",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.177-2425/zhenguojian-0.2.177%2B2425-arm64-v8a.apk",
+        "notes": "## 本次更新（v0.2.177+2425）\n\n- **修复长按分组头隐藏整组站源保存失败**：根因是本地配置登记遗漏，该功能从上线起保存就从未成功过（一直误报「请检查存储空间和权限」）。\n- **同一批顺带修复四个同类隐患**：匿名统计开关、播放器手势提示、播放器宽屏记忆、手动线路记忆此前都记不住，现已全部修复。\n- **保存失败提示改真实原因**：不再一律说「请检查存储空间和权限」，按实际情况提示。\n- **诊断日志瘦身**：指纹成功打点不再落盘；单文件 5MB→2MB（总上限 15MB→6MB）。\n- **日志写入异步化**：重复错误 5 分钟内折叠成一条带次数的汇总，日志不再拖慢播放。\n\n### 回验建议\n- 站源管理页长按分组头 → 隐藏整组 → 杀进程重开，确认隐藏状态保留。\n- 播放器宽屏开关、手动线路选择后重启，确认记忆生效。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
