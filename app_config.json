@@ -1,27 +1,27 @@
 {
-  "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
-  "announcement": {
-    "enabled": true,
-    "title": "欢迎使用真果鉴",
-    "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
-    "button": "我知道了",
-    "link": "https://guoapp.dpdns.org/",
-    "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
-  },
-  "update": {
-    "enabled": true,
-    "build": 2426,
-    "version": "0.2.178-2426",
-    "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.178-2426/zhenguojian-0.2.178%2B2426-arm64-v8a.apk",
-    "notes": "## 本次更新（v0.2.178+2426）\n\n- **修复臻果榜等 5 个红果新榜单报「未知的红果榜单」**：模块引擎通道对新榜失败时误落旧榜单表；现自动回落网页端榜单（红果模块更新到 1.0.61 即生效，不升级 App 也修）。\n- **应用侧同款兜底**：模块取榜失败时记诊断后回落内置网页抓取，旧模块版本同样能看新榜。\n\n### 回验建议\n- 打开榜单页臻果榜/新剧榜/必看榜，确认出榜与翻页正常。"
-  },
-  "sourceConfig": {
-    "huangguoAIMirrors": [
-      "https://www.agdkczeyx.cc",
-      "https://thu.agdkczeyx.cc",
-      "https://pku.xxbgwypx.cc"
-    ],
-    "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-    "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
-  }
+    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
+    "announcement": {
+        "enabled": true,
+        "title": "欢迎使用真果鉴",
+        "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
+        "button": "我知道了",
+        "link": "https://guoapp.dpdns.org/",
+        "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
+    },
+    "update": {
+        "enabled": true,
+        "build": 2426,
+        "version": "0.2.178-2426",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.178-2426/zhenguojian-0.2.178%2B2426-arm64-v8a.apk",
+        "notes": "## 本次更新（v0.2.178+2426）\n\n- **修复臻果榜等 5 个红果新榜单报「未知的红果榜单」**：红果模块更新到 1.0.61 后即可生效（在站源模块页更新红果模块），不升级 App 也修。\n- **应用侧同样加了兜底**：模块引擎通道对新榜失败时，自动回落内置网页端榜单抓取（记诊断日志 ranking.module_failed），不再把模块错误直接亮给用户；内置也失败才报错。旧版本红果模块也能正常看新榜。\n\n### 回验建议\n- 站源模块页更新红果模块到 1.0.61，打开臻果榜确认正常出榜、可翻页。\n- 不更新模块直接打开臻果榜，确认 App 侧兜底生效（同样能出榜）。"
+    },
+    "sourceConfig": {
+        "huangguoAIMirrors": [
+            "https://www.agdkczeyx.cc",
+            "https://thu.agdkczeyx.cc",
+            "https://pku.xxbgwypx.cc"
+        ],
+        "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
+    }
 }
