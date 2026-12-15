@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2420,
-        "version": "0.2.172-2420",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.172-2420/zhenguojian-0.2.172%2B2420-arm64-v8a.apk",
-        "notes": "云备份密码加密落盘（旧明文自动迁移）+ 设置页清空缓存入口（带占用显示）+ 匿名统计口径说明 + 静态检查告警清零 + 播放页/首页大文件按职责拆分（行为不变）"
+        "build": 2421,
+        "version": "0.2.173-2421",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.173-2421/zhenguojian-0.2.173%2B2421-arm64-v8a.apk",
+        "notes": "onewsvod 403 修复（媒体 403 兜底第三步 origin Referer + 已知 host 快速路径单发）+ 播放页被上层路由盖住时暂停底层播放"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
