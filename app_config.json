@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2429,
-        "version": "0.2.181-2429",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.181-2429/zhenguojian-0.2.181%2B2429-arm64-v8a.apk",
-        "notes": "云备份模块段：已装模块随云备份走，恢复时自动装回并报摘要（#51 备份全量化，对齐上游 guoappxp 4d2ec6a）。"
+        "build": 2430,
+        "version": "0.2.182-2430",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.182-2430/zhenguojian-0.2.182%2B2430-arm64-v8a.apk",
+        "notes": "跳过片头片尾增强（预设档位/拖动自动采集/全局默认区间）、弹幕屏蔽词体系、个性化十二项、质感统一第二批、换源残留与封面兜底修复。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
