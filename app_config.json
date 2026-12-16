@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2431,
-        "version": "0.2.183-2431",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.183-2431/zhenguojian-0.2.183%2B2431-arm64-v8a.apk",
-        "notes": "懂片帝面板拉取失败现在会记诊断日志，4K 消失可查原因；设置页滚动卡顿修复（关闭白烧性能的自磨砂）。"
+        "build": 2432,
+        "version": "0.2.184-2432",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.184-2432/zhenguojian-0.2.184%2B2432-arm64-v8a.apk",
+        "notes": "懂片帝兑票限速与限流停手（第二集播放不了缓解）；弹幕限流期指数退避；限流自动重试放宽到 5 次"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
