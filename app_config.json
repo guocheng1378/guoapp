@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2433,
-        "version": "0.2.185-2433",
-        "url": "https://gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.185-2433/zhenguojian-0.2.185%2B2433-arm64-v8a.apk",
-        "notes": "## 更新内容\n\n- **修复整组隐藏短剧类失效**：站源管理页隐藏「短剧类」整组后，主页/发现/搜索仍照常出现该分类。根因是管理页分区 id 与消费侧分类键对不上；已统一口径，此前隐藏过的设备升级后直接生效，无需重新操作。\n- **修复壁纸可读性**：换壁纸后浅色主题下主页文字与下载页图标看不清。可读性保障层改为跟随主题亮度：深色主题压暗、浅色主题提亮。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.185+2433-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.185+2433-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.185+2433-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件：SHA256SUMS.txt"
+        "build": 2434,
+        "version": "0.2.186-2434",
+        "url": "https://gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.186-2434/zhenguojian-0.2.186%2B2434-arm64-v8a.apk",
+        "notes": "## 更新内容\n\n- **修复红果源误报限流**：视频地址失效（403）不再被当成站点限流冻结域名，还没开播就提示「N 秒后重试」的问题修复；链接失效自动换服务器重试。\n- **修复设备互联**：装了模块源的设备打开设备互联报「当前版本不包含此站源」、同步一直卡住的问题修复。\n- **壁纸提亮降档**：浅色主题下壁纸不再被洗白，原图看得清，文字仍有对比度保障。\n- **站源管理三件套**：无效站源自动归组、检测报告一键复制、失效源快捷修复。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.186+2434-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.186+2434-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.186+2434-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件：SHA256SUMS.txt"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
