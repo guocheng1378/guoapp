@@ -13,7 +13,7 @@
         "build": 2437,
         "version": "0.2.189-2437",
         "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.189-2437/zhenguojian-0.2.189%2B2437-arm64-v8a.apk",
-        "notes": "片头提示弹窗不再撑满整屏、「不用了」后同剧不再重复提醒、角标开关切换必清零修复、8 核 CPU 常驻 95% 性能修复、三个历史测试用例修绿"
+        "notes": "模块站源名称跟随 manifest（同 id 模块改名后主页分组同步换名，如 168 影院→影探4k）、播放器关闭链超时修复（退出播放不再被永久堵死，修 1.raster 线程常驻高占用）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
@@ -22,6 +22,6 @@
             "https://pku.xxbgwypx.cc"
         ],
         "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-        "moduleIndexUrl": "https://guoapp.dpdns.org/modules/index.json"
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
     }
 }
