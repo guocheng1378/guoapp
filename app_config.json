@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2435,
-        "version": "0.2.187-2435",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.187-2435/zhenguojian-0.2.187%2B2435-arm64-v8a.apk",
-        "notes": "站源检测进度条、检测记录重启保留、窄视频播放窗口放宽、HLS 分片重试修复、诊断日志关闭死锁修复"
+        "build": 2436,
+        "version": "0.2.188-2436",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.188-2436/zhenguojian-0.2.188%2B2436-arm64-v8a.apk",
+        "notes": "片头提示弹窗不再撑满整屏、「不用了」后同剧不再重复提醒、角标开关切换必清零修复、8 核 CPU 常驻 95% 性能修复、三个历史测试用例修绿"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
