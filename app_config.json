@@ -10,9 +10,9 @@
     },
     "update": {
         "enabled": true,
-        "build": 2436,
-        "version": "0.2.188-2436",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.188-2436/zhenguojian-0.2.188%2B2436-arm64-v8a.apk",
+        "build": 2437,
+        "version": "0.2.189-2437",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.189-2437/zhenguojian-0.2.189%2B2437-arm64-v8a.apk",
         "notes": "片头提示弹窗不再撑满整屏、「不用了」后同剧不再重复提醒、角标开关切换必清零修复、8 核 CPU 常驻 95% 性能修复、三个历史测试用例修绿"
     },
     "sourceConfig": {
