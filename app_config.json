@@ -22,6 +22,6 @@
             "https://pku.xxbgwypx.cc"
         ],
         "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
+        "moduleIndexUrl": "https://guoapp.dpdns.org/modules/index.json"
     }
 }
