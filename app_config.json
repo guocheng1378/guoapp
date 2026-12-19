@@ -13,7 +13,7 @@
         "build": 2447,
         "version": "0.2.192-2447",
         "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.192-2447/zhenguojian-0.2.192%2B2447-arm64-v8a.apk",
-        "notes": "站源管理失效分组与批量卸载；DawnUI 收口：减动效自动降级、主题切换过渡、两处布局溢出修复；播放内核升级（内存泄漏修复）"
+        "notes": "真果鉴 0.2.192+2447\n\n- 站源管理：失效源一键归档「已失效」分组，支持批量勾选卸载与移出恢复\n- DawnUI 收口：系统「减弱动画」时自动退场动效；主题切换平滑过渡；组件复查融合；修复电视首页空态面板与选集面板两处布局溢出\n- 播放内核升级：media_kit 锁上游 main 16ea556（内存泄漏修复 + Flutter 构建适配）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
