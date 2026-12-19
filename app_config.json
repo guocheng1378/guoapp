@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2438,
-        "version": "0.2.190-2438",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.190-2438/zhenguojian-0.2.190%2B2438-arm64-v8a.apk",
-        "notes": "封面底栏优化：总集数固定贴底栏右侧（有进度不被挤离、无进度不贴左）、播放人数下架、分类退出封面；左上角站源小标/VIP/角标按序让位；追剧状态条上移不再遮挡底栏；红果弹幕表情映射补齐 84 条（共 139 条，Go/Rust 双表同步）"
+        "build": 2447,
+        "version": "0.2.192-2447",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.192-2447/zhenguojian-0.2.192%2B2447-arm64-v8a.apk",
+        "notes": "站源管理失效分组与批量卸载；DawnUI 收口：减动效自动降级、主题切换过渡、两处布局溢出修复；播放内核升级（内存泄漏修复）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
