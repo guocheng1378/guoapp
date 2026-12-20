@@ -12,7 +12,7 @@
         "enabled": true,
         "build": 2450,
         "version": "0.2.195-2450",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.195-2450/zhenguojian-0.2.195%2B2450-arm64-v8a.apk",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.195-2450/zhenguojian-0.2.195-2450-arm64-v8a.apk",
         "notes": "0.2.195+2450（仅后端修复，无 UI 改动）\n\n- 修复切后台发烫掉电：HLS 分片预读在会话取消后空转打满 CPU（05f67ea）\n- 预载取消不再记成取流失败、不占重试名额（3445cf3）\n- 指纹通道失败文案不再写死「黄果」（2d4f814）"
     },
     "sourceConfig": {
