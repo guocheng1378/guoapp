@@ -10,10 +10,10 @@
   },
   "update": {
     "enabled": true,
-    "build": 2451,
-    "version": "0.2.196-2451",
-    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.196-2451/zhenguojian-0.2.196-2451-arm64-v8a.apk",
-    "notes": "## 更新内容\n\n- **修复慢 CDN 拖死起播**：模块现在可以为网页媒体准备阶段传入超时时长（timeoutMs），慢速 CDN 不再把起播卡死，超时后按失败快速处理。\n- **弹幕诊断增强**：弹幕 episodeId 改写前后都会记录到诊断日志，便于排查弹幕不匹配类问题。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.196+2451-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.196+2451-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.196+2451-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件：SHA256SUMS.txt"
+    "build": 2452,
+    "version": "0.2.197-2452",
+    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.197-2452/zhenguojian-0.2.197-2452-arm64-v8a.apk",
+    "notes": "## 更新内容\n\n- **修复「每次进详情页都提示重试」**：域名冻结支持模块上报等待秒数，等待时长按站点实际要求执行，不再反复弹重试提示。\n- **限流退避更精准**：退避时间改为按响应体里的秒数执行，不再盲目等待。\n- **稳定性收口**：Flutter 全局错误统一接管，未捕获异常不再直接崩出。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.197-2452-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.197-2452-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.197-2452-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件：SHA256SUMS.txt\n"
   },
   "sourceConfig": {
     "huangguoAIMirrors": [
