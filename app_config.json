@@ -13,7 +13,7 @@
         "build": 2458,
         "version": "0.2.203-2458",
         "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.203-2458/0.2.203-2458-arm64-v8a.apk",
-        "notes": "听歌提速：多音源并发竞速取歌更快，音质 12 档可选。直播 EPG 台名识别补「中央N套」系列写法。稳定性修复：主页音乐快捷条 build 期重建报错等 3 处问题。"
+        "notes": "## 0.2.203+2458 更新内容\n\n- 听歌：多音源并发竞速，取歌更快；音质 12 档可选\n- 直播 EPG：台名识别补「中央N套」系列写法（中央一套~中央十七套、中央五套加）\n- 稳定性：修复主页音乐快捷条 build 期重建报错等 3 处问题\n\n## 安装包适用表\n\n| 文件 | 适用设备 |\n|---|---|\n| 0.2.203-2458-arm64-v8a.apk | 近年主流手机（64 位 ARM） |\n| 0.2.203-2458-armeabi-v7a.apk | 较老手机（32 位 ARM） |\n| 0.2.203-2458-x86_64.apk | 模拟器 / x86 设备 |\n\n校验：见 SHA256SUMS.txt（sha256sum -c SHA256SUMS.txt）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
