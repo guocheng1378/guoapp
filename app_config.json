@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2457,
-        "version": "0.2.202-2457",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.202-2457/0.2.202-2457-arm64-v8a.apk",
-        "notes": "听歌功能上线：在线模块接入听歌音源与电视直播源，界面全面升级（雾面顶栏、胶囊岛、分类条、玻璃迷你条），数据层优化（直链缓存、音源健康记忆、并发下载、播放模式记忆）。修复玻璃弹窗与滚动冲突（下载筛选、电视操作弹窗）、音源缺档时自动降级音质。性能优化：外壳重建收窄、封面缓存免写盘、弹幕测量缓存、选轨去 O(n²)。"
+        "build": 2458,
+        "version": "0.2.203-2458",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.203-2458/0.2.203-2458-arm64-v8a.apk",
+        "notes": "听歌提速：多音源并发竞速取歌更快，音质 12 档可选。直播 EPG 台名识别补「中央N套」系列写法。稳定性修复：主页音乐快捷条 build 期重建报错等 3 处问题。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
