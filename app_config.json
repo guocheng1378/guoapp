@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2454,
-        "version": "0.2.199-2454",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.199-2454/zhenguojian-0.2.199-2454-arm64-v8a.apk",
-        "notes": "## 更新内容\n\n- **听歌入口调整**：长按左上角站源岛或 TV 站源菜单，在电视直播后新增「听歌」条目；分类胶囊长按入口保留。\n- **音源管理页补全**：「添加音源」分区标题与导入入口（文件/粘贴/链接）完整呈现，非管理员提示可用性说明。\n- **界面对齐 DawnUI**：听歌页空状态/错误状态统一为站内状态面板（呼吸光环图标 + 标准排版）。\n- **顶部快捷条升级**：材质与底栏/浮条同配方玻璃瓷面，随深浅主题与玻璃开关；新增「退出播放」按钮，一键停止并收起。\n- **弹窗统一玻璃壳**：音源导入、歌单、音质选择、扫码输入等 10 处弹窗与全 App 同一材质语言与入场动效。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.199-2454-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.199-2454-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.199-2454-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件…"
+        "build": 2455,
+        "version": "0.2.200-2455",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.200-2455/zhenguojian-0.2.200-2455-arm64-v8a.apk",
+        "notes": "## 更新内容\n\n- **修复音源设置页整页灰屏**：听歌内页面跳转统一携带作用域，音源页、播放页、下载页与相关弹窗一次修全。\n- 含此前听歌入口调整、音源管理页补全、快捷条玻璃化与弹窗统一玻璃壳等改进。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.200-2455-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.200-2455-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.200-2455-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件见 SHA256SUMS.txt。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
