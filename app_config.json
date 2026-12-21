@@ -1,27 +1,27 @@
 {
-  "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
-  "announcement": {
-    "enabled": true,
-    "title": "欢迎使用真果鉴",
-    "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
-    "button": "我知道了",
-    "link": "https://guoapp.dpdns.org/",
-    "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
-  },
-  "update": {
-    "enabled": true,
-    "build": 2460,
-    "version": "0.2.205-2460",
-    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.205-2460/0.2.205-2460-arm64-v8a.apk",
-    "notes": "听歌大更新：音频焦点与媒体通知直达播放页、已下载列表、播放队列与睡眠定时、搜索历史管理、歌单排序随机播放、弹幕字号透明度可调等 26 项新功能；修复播放防重入、歌词滚动空转、歌单操作提示等 12 项问题。"
-  },
-  "sourceConfig": {
-    "huangguoAIMirrors": [
-      "https://www.agdkczeyx.cc",
-      "https://thu.agdkczeyx.cc",
-      "https://pku.xxbgwypx.cc"
-    ],
-    "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-    "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
-  }
+    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
+    "announcement": {
+        "enabled": true,
+        "title": "欢迎使用真果鉴",
+        "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
+        "button": "我知道了",
+        "link": "https://guoapp.dpdns.org/",
+        "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
+    },
+    "update": {
+        "enabled": true,
+        "build": 2460,
+        "version": "0.2.205-2460",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.205-2460/0.2.205-2460-arm64-v8a.apk",
+        "notes": "本批为听歌功能大更新，共 26 项新功能与 12 项修复。\n\n## 新功能\n\n听歌（音乐）：\n\n- 音频焦点接管，媒体通知点击直达播放页\n- 已下载列表页、下载角标与退出确认\n- 播放队列页，队列持久化，睡眠定时\n- 搜索历史管理：按用户隔离、可管理清空，无痕模式自动拦截\n- 搜索分页，直播频道搜索\n- 歌单支持移除、拖拽排序、随机播放\n- 单曲喜欢与下载入口，歌曲长按菜单\n- 设置页新增听歌分区，设置页支持搜索\n- 无音源引导，通知权限主动请求\n- 弹幕字号与透明度可调，选集正倒序播放\n- 追平自动清更新提醒，授权到期轻提醒\n- 听歌页接入主页壁纸与顶栏雾面透明\n\n## 修复\n\n- 模块批量操作进度可取消，删除操作增加二次确认\n- 播放防重入；seek 守卫；歌词滚动空转修复\n- 歌单操作错误提示与空名校验；明文接口升级 https\n- 播放页歌手、专辑可点；歌词字号可调\n- 演员页进详情走海报共享元素转场"
+    },
+    "sourceConfig": {
+        "huangguoAIMirrors": [
+            "https://www.agdkczeyx.cc",
+            "https://thu.agdkczeyx.cc",
+            "https://pku.xxbgwypx.cc"
+        ],
+        "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
+    }
 }
