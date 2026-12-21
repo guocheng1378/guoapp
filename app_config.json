@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2456,
-        "version": "0.2.201-2456",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.201-2456/0.2.201-2456-arm64-v8a.apk",
-        "notes": "修复顶部快捷条按钮失灵（点歌名/展开无反应）、玻璃弹窗上下拉满整屏、听歌放歌报播放内核未初始化。"
+        "build": 2457,
+        "version": "0.2.202-2457",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.202-2457/0.2.202-2457-arm64-v8a.apk",
+        "notes": "听歌功能上线：在线模块接入听歌音源与电视直播源，界面全面升级。修复玻璃弹窗与滚动冲突、音源缺档时自动降级音质。性能优化：外壳重建收窄、封面缓存、弹幕测量缓存。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
