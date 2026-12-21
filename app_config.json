@@ -12,7 +12,7 @@
         "enabled": true,
         "build": 2455,
         "version": "0.2.200-2455",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.200-2455/zhenguojian-0.2.200%2B2455-arm64-v8a.apk",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.200-2455/0.2.200-2455-arm64-v8a.apk",
         "notes": "修复音源设置页整页灰屏：听歌内页面跳转统一携带作用域，音源页/播放页/下载页/相关弹窗一次修全；含此前听歌入口与弹窗玻璃壳等改进。"
     },
     "sourceConfig": {
