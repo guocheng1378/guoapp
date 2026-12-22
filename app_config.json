@@ -10,10 +10,10 @@
   },
   "update": {
     "enabled": true,
-    "build": 2468,
-    "version": "0.2.209-2468",
-    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.209-2468/0.2.209-2468-arm64-v8a.apk",
-    "notes": "详情页与直播页卡顿修复：进详情省原生桥往返、相关推荐预取详情、缓存编解码迁后台线程；直播模块列表缓存、列表定义缓存、内置候选源并行竞速；红果坏 CDN 节点熔断。"
+    "build": 2469,
+    "version": "0.2.210-2469",
+    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.210-2469/0.2.210-2469-arm64-v8a.apk",
+    "notes": "弹幕快进冻结修复：快进/缓冲后弹幕不再整屏卡死；滑动切集更快：在途预载直接接管、预载提前发起、切集后控制栏保持隐藏；演员页加载优化：头部立即显示，作品失败不再整页报错。"
   },
   "sourceConfig": {
     "huangguoAIMirrors": [
