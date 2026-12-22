@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2461,
-        "version": "0.2.206-2461",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.206-2461/0.2.206-2461-arm64-v8a.apk",
-        "notes": "体积优化：剔除 quic-go 依赖、清理死代码、归并音乐解析器；修复演员页自动续扫无上限、音乐下载任务无法取消。"
+        "build": 2462,
+        "version": "0.2.207-2462",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.207-2462/0.2.207-2462-arm64-v8a.apk",
+        "notes": "本批为音源与模块稳定性修复。\n\n## 修复\n\n- 音源 init 超时放宽到 20 秒：大音源脚本不再因跑不完导致能力表回填失败\n- 模块域名冲突放行公共镜像域名（jsDelivr / gh-proxy）\n- 账号快照加缓存：不必先打开站源模块页即可看到登录态\n\n## 随上一版（0.2.206）\n\n- 剔除 quic-go 依赖，安装包更小（arm64 约 39.5MB）\n- 清理无入口死代码，归并重复的音乐解析实现\n- 音乐下载任务支持取消；演员页自动续扫加上限与退避"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
