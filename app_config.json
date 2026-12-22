@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2469,
-        "version": "0.2.210-2469",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.210-2469/0.2.210-2469-arm64-v8a.apk",
-        "notes": "弹幕快进冻结修复：快进/缓冲后弹幕不再整屏卡死（seek 结算自愈 + 渲染循环停滞自愈）；滑动切集更快：切集时在途预载直接接管、预载提前至开播 1.2 秒、切集后控制栏保持隐藏；演员页加载优化：头部立即显示，作品加载失败不再整页报错"
+        "build": 2470,
+        "version": "0.2.211-2470",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.211-2470/0.2.211-2470-arm64-v8a.apk",
+        "notes": "「全部」分组页修复：本地内容立即显示、边查边渲染，慢源或失效源不再拖死整页；聚合来源更名：「168 影院」更名为「影探4k」，相关提示文案同步更新；聚合加载失败时不再弹多余提示，刷新失败状态照常提示"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
