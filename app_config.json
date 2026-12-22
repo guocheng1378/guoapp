@@ -13,7 +13,7 @@
         "build": 2461,
         "version": "0.2.206-2461",
         "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.206-2461/0.2.206-2461-arm64-v8a.apk",
-        "notes": "本批为体积优化与体验修复。\n\n## 优化\n\n- 剔除 quic-go 依赖，安装包更小（arm64 约 39.5MB）\n- 清理无入口的死代码，归并重复的音乐解析实现\n\n## 修复\n\n- 音乐下载任务支持取消：单任务可停，批量页可全部取消，取消后可重新下载\n- 演员页自动续扫加上限与退避，不再无限连环请求，可点按继续"
+        "notes": "体积优化：剔除 quic-go 依赖、清理死代码、归并音乐解析器；修复演员页自动续扫无上限、音乐下载任务无法取消。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
