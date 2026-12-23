@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2471,
-        "version": "0.2.212-2471",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.212-2471/0.2.212-2471-arm64-v8a.apk",
-        "notes": "发现页筛选或排序后列表为空时给出明确提示并支持一键清除筛选，手机端与电视端口径一致；演员页接入豆瓣真实头像，磁盘缓存、失败静默保持首字占位、渐显替换不跳布局；修复演员页作品网格固定比例装不下两行标题的溢出，改用与首页同源的自适应行高。"
+        "build": 2472,
+        "version": "0.2.213-2472",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.213-2472/0.2.213-2472-arm64-v8a.apk",
+        "notes": "## 真果鉴 v0.2.213-2472\n\n### 新特性\n- **追剧更新提醒**：看到片尾前（过九成）也算看过该集，已读进度只增不减；旧存档重开自愈。\n\n### 性能\n- 主页上角菜单弹出卡顿修复：动画期跳过无效磨砂。\n- 详情页点太快不再重复推播放器：播放入口加在途防重。\n- 首次起播更快：Android 启动后台 isolate 预热 dlopen。\n\n### 修复\n- 播放器下载 tab 溢出、音源入口用例对齐并页、音源切换行窄屏溢出。\n\n### 安装包\n| 文件 | 适用设备 |\n| --- | --- |\n| 0.2.213-2472-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| 0.2.213-2472-armeabi-v7a.apk | 32 位老手机 |\n| 0.2.213-2472-x86_64.apk | 模拟器 / 平板 |\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
