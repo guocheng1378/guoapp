@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2473,
-        "version": "0.2.214-2473",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.214-2473/zhenguojian-0.2.214%2B2473-arm64-v8a.apk",
-        "notes": "0.2.214：分源画面比例修复、弹幕显示区域、个性化页搜索、设置页与全页面 UI/交互修复、性能优化"
+        "build": 2474,
+        "version": "0.2.215-2474",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.215-2474/zhenguojian-0.2.215%2B2474-arm64-v8a.apk",
+        "notes": "## 🚀 更新内容\n\n- **修复红果短剧详情空包**：根因为 POST 请求被误入浏览器指纹通道，App 签名头与被改写的 UA 自相矛盾被风控；现 POST 仅弹幕接口走指纹，其余回归原生通道。\n- 追剧检测与批量刷新节流。\n- 详情页标签/演员芯片横向撑满修复。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.215+2474-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.215+2474-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
