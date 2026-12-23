@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2470,
-        "version": "0.2.211-2470",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.211-2470/0.2.211-2470-arm64-v8a.apk",
-        "notes": "「全部」分组页修复：本地内容立即显示、边查边渲染，单个慢源或死源不再拖死整页，全部失败时给出重试入口；聚合来源更名：原「168 影院」更名为「影探4k」，相关报错文案同步更新；聚合加载失败时不再弹出多余提示，刷新失败状态照常提示"
+        "build": 2471,
+        "version": "0.2.212-2471",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.212-2471/0.2.212-2471-arm64-v8a.apk",
+        "notes": "发现页筛选或排序后列表为空时给出明确提示并支持一键清除筛选，手机端与电视端口径一致；演员页接入豆瓣真实头像，磁盘缓存、失败静默保持首字占位、渐显替换不跳布局；修复演员页作品网格固定比例装不下两行标题的溢出，改用与首页同源的自适应行高。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
