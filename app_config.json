@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2474,
-        "version": "0.2.215-2474",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.215-2474/zhenguojian-0.2.215%2B2474-arm64-v8a.apk",
-        "notes": "## 🚀 更新内容\n\n- **修复红果短剧详情空包**：根因为 POST 请求被误入浏览器指纹通道，App 签名头与被改写的 UA 自相矛盾被风控；现 POST 仅弹幕接口走指纹，其余回归原生通道。\n- 追剧检测与批量刷新节流。\n- 详情页标签/演员芯片横向撑满修复。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.215+2474-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.215+2474-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
+        "build": 2475,
+        "version": "0.2.216-2475",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.216-2475/zhenguojian-0.2.216%2B2475-arm64-v8a.apk",
+        "notes": "## 🚀 更新内容\n\n- **播放器返回语义改直退**：系统返回从哪里来回哪里去，全屏态不再先落内嵌版式；选集面板开着仍先收起，退出全屏由独立键负责。\n- 详情页新增「重置凭证」自救入口。\n- 目录/搜索在途请求合并：预取与列表并发同请求只发一次，减少重复请求。\n- 详情页标签/演员行改单行横滑，演员 chip 带头像。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.216+2475-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.216+2475-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
