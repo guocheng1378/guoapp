@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2475,
-        "version": "0.2.216-2475",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.216-2475/zhenguojian-0.2.216%2B2475-arm64-v8a.apk",
-        "notes": "## 🚀 更新内容\n\n- **播放器返回语义改直退**：系统返回从哪里来回哪里去，全屏态不再先落内嵌版式；选集面板开着仍先收起，退出全屏由独立键负责。\n- 详情页新增「重置凭证」自救入口。\n- 目录/搜索在途请求合并：预取与列表并发同请求只发一次，减少重复请求。\n- 详情页标签/演员行改单行横滑，演员 chip 带头像。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.216+2475-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.216+2475-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
+        "build": 2476,
+        "version": "0.2.217-2476",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.217-2476/zhenguojian-0.2.217%2B2476-arm64-v8a.apk",
+        "notes": "## 🚀 更新内容\n\n- **修复真机红果取流与设备注册全挂**：DNS 解析失败一律走 DoH 重连——此前 Android 上系统不监听本地 DNS 端口时，原生通道的请求被误判为普通错误直接失败，现改为凡 DNS 解析失败即用 DoH 解析的公网地址重连（含 IP 形式端点，系统 DNS 完全坏掉也能解析）。\n- 详情页「重置凭证」自救入口。\n- 目录/搜索在途请求合并：预取与列表并发同请求只发一次。\n- 详情页标签换播放器简介同款胶囊样式，演员头像圆形裁切。\n- 播放器返回语义改直退：系统返回从哪里来回哪里去。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.217+2476-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.217+2476-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
