@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2477,
-        "version": "0.2.218-2477",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.218-2477/zhenguojian-0.2.218%2B2477-arm64-v8a.apk",
-        "notes": "## 🚀 更新内容\n\n- **修 DoH 兜底真机可用**：0.2.217 放行了 DNS 失败走 DoH 重连，但 DoH 自身在此类设备上三条路全断（223.5.5.5 证书由私有 CA 签发不在设备信任库、8.8.8.8/1.1.1.1 国网超时、dns.alidns.com 依赖已缺失的系统 DNS），请求仍旧发不出去。本版 IP 端点跳过证书校验 + 并发取最快成功，**红果取流（multi_video_model）与设备注册恢复**。\n- 配合红果模块 1.0.94（修发现页封面标签消失），建议一并更新。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.218+2477-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.218+2477-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
+        "build": 2478,
+        "version": "0.2.219-2478",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.219-2478/zhenguojian-0.2.219%2B2478-arm64-v8a.apk",
+        "notes": "## 🚀 更新内容\n\n- **修自动清晰度**：开启自动清晰度时错误地选中最低档（「别人高清我只有 360p」），本版修复为取最高清。\n- **进详情页更快**：去除预取队列 700ms 节流，详情缓存预热明显加快；配合红果模块 1.0.99（修详情页偶发回退网页端只显示 5 集），建议模块一并更新。\n- 内部构建修复（播放内核 vendor 化），对使用无感。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.219+2478-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.219+2478-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
