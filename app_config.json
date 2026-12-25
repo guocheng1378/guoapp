@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2481,
-        "version": "0.2.222-2481",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.222-2481/zhenguojian-0.2.222%2B2481-arm64-v8a.apk",
-        "notes": "## 🎨 界面与体验\n- 发现页封面间隔收紧：分组栏→轮播、轮播→封面节奏统一，整体更紧凑\n- 修复搜索框展开动画过冲导致顶栏整行溢出屏幕的问题\n\n## 🚀 性能\n- 键盘弹出/收起动画期间玻璃效果自动降档，修复「弹出输入法非常慢、收回也慢」的卡顿（跳集弹窗、搜索框均涉及）\n\n## 🐛 修复\n- 模块弹幕表情修复：[送心] 等表情短代码此前原样显示为文字，现统一展开为 emoji，覆盖所有模块\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。"
+        "build": 2482,
+        "version": "0.2.223-2482",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.223-2482/zhenguojian-0.2.223%2B2482-arm64-v8a.apk",
+        "notes": "## 🎨 界面与体验\n- 发现页间距再收紧：分组栏→内容约 10dp，小于轮播→封面 14dp，节奏层次分明；有轮播与无轮播的分组共用同一节奏\n- 封面网格行距 12→8dp，封面排布更紧凑\n\n## 🐛 修复\n- 弹幕表情：旧版缓存的弹幕文件播放时也正常展开表情（此前只有在线拉取才展开）\n- 弹幕表情映射表补录 [尬笑] → 😅\n\n## 🔧 内部\n- 弹幕中出现未登记的表情短代码时自动记录诊断，便于后续补全映射表\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
