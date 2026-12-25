@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2479,
-        "version": "0.2.220-2479",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.220-2479/zhenguojian-0.2.220%2B2479-arm64-v8a.apk",
-        "notes": "12-25 修复批全量：窄屏发现页顶栏修复；已激活屏蔽公告与更新弹窗；iOS 更新卡可选 iosUrl；iOS 图标换安卓同款；播放器播放键缩小与锁定图标按状态显示；起播提速（探测参数收紧+hr-seek 关键帧优先+寻帧丢弃）；缓冲转圈 550ms 防抖；折叠屏/大屏适配三步；详情页与听歌播放页封面背景；个性化壁纸默认每日一图。"
+        "build": 2480,
+        "version": "0.2.221-2480",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.221-2480/zhenguojian-0.2.221%2B2480-arm64-v8a.apk",
+        "notes": "修复三项 12-25 反馈问题：\n- 听歌播放页封面背景纯黑（Scaffold 底色遮挡，恢复透明底色）\n- 系统角标通知点击不跳转（补 contentIntent 拉起应用）\n- 红果模块更新死循环（分发索引 tag/sha256 修正，重新点一次更新即可装上 1.0.112）\n\n完整变更见私有仓 4c3f5ea / 27cf072。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
