@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2480,
-        "version": "0.2.221-2480",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.221-2480/zhenguojian-0.2.221%2B2480-arm64-v8a.apk",
-        "notes": "修复三项 12-25 反馈问题：\n- 听歌播放页封面背景纯黑（Scaffold 底色遮挡，恢复透明底色）\n- 系统角标通知点击不跳转（补 contentIntent 拉起应用）\n- 红果模块更新死循环（分发索引 tag/sha256 修正，重新点一次更新即可装上 1.0.112）\n\n完整变更见私有仓 4c3f5ea / 27cf072。"
+        "build": 2481,
+        "version": "0.2.222-2481",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.222-2481/zhenguojian-0.2.222%2B2481-arm64-v8a.apk",
+        "notes": "## 🎨 界面与体验\n- 发现页封面间隔收紧：分组栏→轮播、轮播→封面节奏统一，整体更紧凑\n- 修复搜索框展开动画过冲导致顶栏整行溢出屏幕的问题\n\n## 🚀 性能\n- 键盘弹出/收起动画期间玻璃效果自动降档，修复「弹出输入法非常慢、收回也慢」的卡顿（跳集弹窗、搜索框均涉及）\n\n## 🐛 修复\n- 模块弹幕表情修复：[送心] 等表情短代码此前原样显示为文字，现统一展开为 emoji，覆盖所有模块\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
