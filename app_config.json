@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2478,
-        "version": "0.2.219-2478",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.219-2478/zhenguojian-0.2.219%2B2478-arm64-v8a.apk",
-        "notes": "## 🚀 更新内容\n\n- **修自动清晰度**：开启自动清晰度时错误地选中最低档（「别人高清我只有 360p」），本版修复为取最高清。\n- **进详情页更快**：去除预取队列 700ms 节流，详情缓存预热明显加快；配合红果模块 1.0.99（修详情页偶发回退网页端只显示 5 集），建议模块一并更新。\n- 内部构建修复（播放内核 vendor 化），对使用无感。\n\n## 📊 安装包适用\n\n| 文件 | 适用设备 |\n| --- | --- |\n| zhenguojian-0.2.219+2478-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| zhenguojian-0.2.219+2478-armeabi-v7a.apk | 32 位老手机 |\n\n## 🔍 校验\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
+        "build": 2479,
+        "version": "0.2.220-2479",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.220-2479/zhenguojian-0.2.220%2B2479-arm64-v8a.apk",
+        "notes": "12-25 修复批全量：窄屏发现页顶栏修复；已激活屏蔽公告与更新弹窗；iOS 更新卡可选 iosUrl；iOS 图标换安卓同款；播放器播放键缩小与锁定图标按状态显示；起播提速（探测参数收紧+hr-seek 关键帧优先+寻帧丢弃）；缓冲转圈 550ms 防抖；折叠屏/大屏适配三步；详情页与听歌播放页封面背景；个性化壁纸默认每日一图。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
