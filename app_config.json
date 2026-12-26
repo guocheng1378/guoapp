@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2482,
-        "version": "0.2.223-2482",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.223-2482/zhenguojian-0.2.223%2B2482-arm64-v8a.apk",
-        "notes": "## 🎨 界面与体验\n- 发现页间距再收紧：分组栏→内容约 10dp，小于轮播→封面 14dp，节奏层次分明；有轮播与无轮播的分组共用同一节奏\n- 封面网格行距 12→8dp，封面排布更紧凑\n\n## 🐛 修复\n- 弹幕表情：旧版缓存的弹幕文件播放时也正常展开表情（此前只有在线拉取才展开）\n- 弹幕表情映射表补录 [尬笑] → 😅\n\n## 🔧 内部\n- 弹幕中出现未登记的表情短代码时自动记录诊断，便于后续补全映射表\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。"
+        "build": 2483,
+        "version": "0.2.224-2483",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.224-2483/zhenguojian-0.2.224%2B2483-arm64-v8a.apk",
+        "notes": "## ✨ 交互手感\n- 横滑切页全程跟手，程序切换可立即改道；选集拖动松手按速度弹簧弹回\n- 顶栏搜索行改手势驱动，动画半路随时能抓回；竖滑换台拖动中显示上一台/下一台预告\n- 开关与勾选瓦片补按压反馈并垫大命中区\n\n## 🎨 界面与布局\n- 搜索态顶栏露出左上角站源胶囊，搜索框两侧往里收，放大镜图标不再贴死左缘\n- 横屏手机顶栏收紧凑档 44px，导航图标、搜索、音乐胶囊控件盒同步收口\n- 榜单页、听歌页横屏顶栏跟随紧凑档\n- 弹窗宽度统一\n- 顶栏到筛选行/吸顶分类条间距收紧，封面背景统一为公共组件\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。\n"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
