@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2484,
-        "version": "0.2.225-2484",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.225-2484/zhenguojian-0.2.225%2B2484-arm64-v8a.apk",
-        "notes": "## 🐛 修复\n- 搜索收起动画被触摸按停后进度过半被误判为「想留」，框弹回展开而逻辑态留在收起，返回键落进二次退出保护退不出；松手先区分真拖动与触碰按停，返回键兜底认视觉状态\n- 搜索框两侧内缩 6dp，圆弧不再被裁掉；继续观看条补 8dp 顶距，不再贴住分组栏\n- 刷新动画落点修正：刷新态改挂独立槽位，在吸顶层底缘与内容顶缘的空隙带内居中，不再压住分类条与内容顶\n\n---\n安装包共 2 个（arm64-v8a / armeabi-v7a），另附 SHA256SUMS.txt，可下载后用 `sha256sum -c SHA256SUMS.txt` 核对完整性。"
+        "build": 2486,
+        "version": "0.2.227-2486",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.227-2486/zhenguojian-0.2.227%2B2486-arm64-v8a.apk",
+        "notes": "本批修复：\n- 搜索结果落页修复：非「全部」分类下搜索直接出结果，不用手动点「全部」\n- 分类条选中胶囊在布局变化（键盘弹出等）时不再闪透明\n- 详情页封面背景未就绪/无封面时不再看穿\n- 搜索结果态按返回键正常退回浏览\n- 恢复详情页「重置凭证」入口（构建期发现被误删，已修复）\n\n全量测试 1297 项通过。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
