@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2487,
-        "version": "0.2.228-2487",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.228-2487/zhenguojian-0.2.228%2B2487-arm64-v8a.apk",
-        "notes": "本批修复：\n- 搜索出结果后按返回键正常退回浏览（弹簧收敛残值吞掉返回键的回归修复）\n- 搜索结果态点搜索图标可重新打开搜索框\n- 中途按停收起动画的脱节态仍能正常收框/退出（不回归 0.2.226 修复）\n\n全量测试 1297 项通过。安装前可用 SHA256SUMS.txt 校验安装包完整性。"
+        "build": 2488,
+        "version": "0.2.229-2488",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.229-2488/zhenguojian-0.2.229%2B2488-arm64-v8a.apk",
+        "notes": "修复：搜索框收起后弹回与返回键退不回浏览；键盘弹出/收起卡顿；模块弹幕表情显示为文字。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
