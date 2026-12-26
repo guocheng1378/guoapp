@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2486,
-        "version": "0.2.227-2486",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.227-2486/zhenguojian-0.2.227%2B2486-arm64-v8a.apk",
-        "notes": "本批修复：\n- 搜索结果落页修复：非「全部」分类下搜索直接出结果，不用手动点「全部」\n- 分类条选中胶囊在布局变化（键盘弹出等）时不再闪透明\n- 详情页封面背景未就绪/无封面时不再看穿\n- 搜索结果态按返回键正常退回浏览\n- 恢复详情页「重置凭证」入口（构建期发现被误删，已修复）\n\n全量测试 1297 项通过。"
+        "build": 2487,
+        "version": "0.2.228-2487",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.228-2487/zhenguojian-0.2.228%2B2487-arm64-v8a.apk",
+        "notes": "本批修复：\n- 搜索出结果后按返回键正常退回浏览（弹簧收敛残值吞掉返回键的回归修复）\n- 搜索结果态点搜索图标可重新打开搜索框\n- 中途按停收起动画的脱节态仍能正常收框/退出（不回归 0.2.226 修复）\n\n全量测试 1297 项通过。安装前可用 SHA256SUMS.txt 校验安装包完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
