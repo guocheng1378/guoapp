@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2490,
-        "version": "0.2.231-2490",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.231-2490/zhenguojian-0.2.231%2B2490-arm64-v8a.apk",
-        "notes": "新增：应用内添加/切换模块仓库，多源合并，更新提醒按安装来源对号。修复：同 id 模块跨源误提醒与漏提醒、手动装包被仓库更新顶掉、内置模块装不上索引新版。"
+        "build": 2491,
+        "version": "0.2.232-2491",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.232-2491/zhenguojian-0.2.232%2B2491-arm64-v8a.apk",
+        "notes": "提速：模块索引提前合并、文件下载并发竞速+命中记忆，分家仓库安装从约9秒降到1秒内。修复：raw 地址 DNS 污染导致装模块失败、添加仓库卡死。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
