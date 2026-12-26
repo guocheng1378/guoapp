@@ -13,7 +13,7 @@
         "build": 2491,
         "version": "0.2.232-2491",
         "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.232-2491/zhenguojian-0.2.232%2B2491-arm64-v8a.apk",
-        "notes": "提速：模块索引提前合并、文件下载并发竞速+命中记忆，分家仓库安装从约9秒降到1秒内。修复：raw 地址 DNS 污染导致装模块失败、添加仓库卡死。"
+        "notes": "模块链路提速：索引宽限收口、代理镜像、文件下载并发竞速+命中记忆、仓库试拉竞速"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
