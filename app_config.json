@@ -1,5 +1,5 @@
 {
-    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
+    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；update.iosUrl 为可选的 iOS 端下载链接（新版 App 支持，旧版忽略）：iOS 端优先使用，未配置时 iOS 不弹更新卡（避免把安卓包链接给苹果用户）；安卓端始终使用 url；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
     "announcement": {
         "enabled": true,
         "title": "欢迎使用真果鉴",
@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2488,
-        "version": "0.2.229-2488",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.229-2488/zhenguojian-0.2.229%2B2488-arm64-v8a.apk",
-        "notes": "修复：搜索框收起后弹回与返回键退不回浏览；键盘弹出/收起卡顿；模块弹幕表情显示为文字。"
+        "build": 2489,
+        "version": "0.2.230-2489",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.230-2489/zhenguojian-0.2.230%2B2489-arm64-v8a.apk",
+        "notes": "新增：应用内切换/添加模块仓库。修复：本机源搜索返回键误退、搜索历史双端不同步、清词不刷新、切分类残留、键盘弹出一半被收、起播切集卡顿。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
