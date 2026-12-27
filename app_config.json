@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2496,
-        "version": "0.2.236-2496",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.236-2496/zhenguojian-0.2.236%2B2496-arm64-v8a.apk",
-        "notes": "修复：直播模块频道列表空白（无直链频道被分组构建丢弃，现按分组回填，直播模块分组恢复显示频道）。\n优化：站源管理模块源卡片新增「去模块管理卸载」直达入口；卸载模块后清理站源开关残留。\n优化：站源菜单条目多时滚动极卡（面板级磨砂 + N² 查表修复）。\n修复：键盘弹出又缩回去与输入法弹出/收起卡慢（随 2495 已含）。"
+        "build": 2497,
+        "version": "0.2.237-2497",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.237-2497/zhenguojian-0.2.237%2B2497-arm64-v8a.apk",
+        "notes": "性能：站源表热点查询建索引（多模块场景全局卡顿主因）、首页站源分组缓存、模块页查表优化、模块缓存落盘合并。交互：发现页左右滑分组预建相邻页，翻页不再慢半拍。重构：站源总管两步收口——卸载过的模块不再被悄悄补回、装卸事件与分类判定一条链。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
