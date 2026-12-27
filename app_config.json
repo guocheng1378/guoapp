@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2494,
-        "version": "0.2.235-2494",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.235-2494/zhenguojian-0.2.235%2B2494-arm64-v8a.apk",
-        "notes": "修复：模块接口上限同步（直播分组恢复）、账号快照命令对齐（登录报错修复）、已装模块分组记忆。新增：漫画/小说/图集登记进首页菜单与站源管理，直播页自动列出模块直播源。"
+        "build": 2495,
+        "version": "0.2.236-2495",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.236-2495/zhenguojian-0.2.236%2B2495-arm64-v8a.apk",
+        "notes": "修复：直播模块平铺频道数组加载失败（zhibo/果鉴直播不再回落内置列表）、键盘弹出又缩回去与输入法弹出/收起卡慢。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
