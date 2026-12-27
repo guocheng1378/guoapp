@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2492,
-        "version": "0.2.233-2492",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.233-2492/zhenguojian-0.2.233%2B2492-arm64-v8a.apk",
-        "notes": "修复：共用网关域名的模块装不上（域名占用误判，对齐上游只查标识/别名）；zhao-zg 模块分类全落短剧类、安装来源记录失效。新增：模块管理可手动改分组，模块页/发现页/管理页一起跟随。"
+        "build": 2493,
+        "version": "0.2.234-2493",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.234-2493/zhenguojian-0.2.234%2B2493-arm64-v8a.apk",
+        "notes": "新增：直播页接入在线模块节目单与播放解析（zhao-zg「直播频道」可装可播、有节目单和正在播）。新增：漫画/小说阅读器与详情页分流。修复：手动改分组后站源分类跟随。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
