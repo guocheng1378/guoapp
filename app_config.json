@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2499,
-        "version": "0.2.239-2499",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.239-2499/zhenguojian-0.2.239%2B2499-arm64-v8a.apk",
-        "notes": "修复：无扩展名 HLS 直链判定（路径段/查询参数形态不再误判 mp4）；直播节目单公共兜底；音乐切后台自动切歌停摆修复；阅读类站源检测口径、模块源单源移除、封面自动补齐"
+        "build": 2500,
+        "version": "0.2.240-2500",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.240-2500/zhenguojian-0.2.240%2B2500-arm64-v8a.apk",
+        "notes": "修复：站源检测闭环与后台化（一键移除失效源、后台检测带进度通知）；发现页死源修复（卸载模块后自动回落可用源）；站源检测误判修复（「全部分组」为空不再误判失效）；漫画/小说打不开修复（模块未声明阅读类型时按导出补判）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
