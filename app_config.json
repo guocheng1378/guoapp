@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2501,
-        "version": "0.2.241-2501",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.241-2501/zhenguojian-0.2.241%2B2501-arm64-v8a.apk",
-        "notes": "新增：糖果布局（发现页/详情页/播放器，设置-个性化-外观开启，默认关闭）、糖果布局电视端变体（整屏海报+遥控器焦点）、品牌启动动画"
+        "build": 2502,
+        "version": "0.2.242-2502",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.242-2502/zhenguojian-0.2.242%2B2502-arm64-v8a.apk",
+        "notes": "糖果布局：全分组同内容修复、Hero板块回落选片补位；发现页顶栏收紧"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
