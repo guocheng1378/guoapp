@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2505,
-        "version": "0.2.245-2505",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.245-2505/zhenguojian-0.2.245%2B2505-arm64-v8a.apk",
-        "notes": "推荐流改站源热度榜（总榜+短剧/剧集/电影/综艺分榜）、换站源后分类横滑带卡住修复、推荐流详情 404 退避重试兜底；含 0.2.244 糖果布局修复。"
+        "build": 2506,
+        "version": "0.2.246-2506",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.246-2506/zhenguojian-0.2.246%2B2506-arm64-v8a.apk",
+        "notes": "修复中文分类页与中文搜索报「请求标记无效」的问题。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
