@@ -10,9 +10,9 @@
     },
     "update": {
         "enabled": true,
-        "build": 2508,
-        "version": "0.2.248-2508",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.248-2508/zhenguojian-0.2.248%2B2508-arm64-v8a.apk",
+        "build": 2509,
+        "version": "0.2.249-2509",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.249-2509/zhenguojian-0.2.249%2B2509-arm64-v8a.apk",
         "notes": "搜索框弹簧回弹闪现搜索行修复；模块管理与站源管理互相直达；卸载模块不再复活、移除单个源立即消失；云追身份对齐（内置模块 1.0.4，取流不再弹验证）；统一管理页交互与文案打磨等审查修复。"
     },
     "sourceConfig": {
