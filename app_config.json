@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2502,
-        "version": "0.2.242-2502",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.242-2502/zhenguojian-0.2.242%2B2502-arm64-v8a.apk",
-        "notes": "糖果布局：全分组同内容修复、Hero板块回落选片补位；发现页顶栏收紧"
+        "build": 2503,
+        "version": "0.2.243-2503",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.243-2503/zhenguojian-0.2.243%2B2503-arm64-v8a.apk",
+        "notes": "糖果布局：Hero 到内容过渡对齐详情页背景；横滑带整排转圈修复；悬浮底栏下滑隐藏修复"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
