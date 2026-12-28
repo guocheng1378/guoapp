@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2500,
-        "version": "0.2.240-2500",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.240-2500/zhenguojian-0.2.240%2B2500-arm64-v8a.apk",
-        "notes": "修复：站源检测闭环与后台化（一键移除失效源、后台检测带进度通知）；发现页死源修复（卸载模块后自动回落可用源）；站源检测误判修复（「全部分组」为空不再误判失效）；漫画/小说打不开修复（模块未声明阅读类型时按导出补判）"
+        "build": 2501,
+        "version": "0.2.241-2501",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.241-2501/zhenguojian-0.2.241%2B2501-arm64-v8a.apk",
+        "notes": "新增：糖果布局（发现页/详情页/播放器，设置-个性化-外观开启，默认关闭）、糖果布局电视端变体（整屏海报+遥控器焦点）、品牌启动动画"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
