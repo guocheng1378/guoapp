@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2513,
-        "version": "0.2.253-2513",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.253-2513/zhenguojian-0.2.253%2B2513-arm64-v8a.apk",
-        "notes": "添加面板补齐直播/音源入口；多选勾选修复；检测报告复制入口补回；已装模块分组默认只展开视频类"
+        "build": 2514,
+        "version": "0.2.254-2514",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.254-2514/zhenguojian-0.2.254%2B2514-arm64-v8a.apk",
+        "notes": "面板精简归位：删直播/音源两分区，自填订阅归直播页顶栏、音源管理归听歌页；批量勾选落点改到勾选区、模块卡片整组勾选；仓库聚焦过滤可清除（手动切页签自动清）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
