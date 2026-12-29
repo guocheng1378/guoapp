@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2512,
-        "version": "0.2.252-2512",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.252-2512/zhenguojian-0.2.252%2B2512-arm64-v8a.apk",
-        "notes": "统一模块管理：站源页签并入已装列表，入口更集中\n顶栏新增批量检测/开启/关闭按钮\n漫画/小说阅读器预取：往后 5 页与下一章提前备好，切章秒开"
+        "build": 2513,
+        "version": "0.2.253-2513",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.253-2513/zhenguojian-0.2.253%2B2513-arm64-v8a.apk",
+        "notes": "添加面板补齐直播/音源入口；多选勾选修复；检测报告复制入口补回；已装模块分组默认只展开视频类"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
