@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2509,
-        "version": "0.2.249-2509",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.249-2509/zhenguojian-0.2.249%2B2509-arm64-v8a.apk",
-        "notes": "发现页分组恢复：热度榜与站点真实分组合并展示，点板块不再报错；失效源操作重做：批量卸载先弹确认、一键停用、移除即卸载模块；顶栏批量按钮改勾选模式，预选受影响源后确认执行。"
+        "build": 2510,
+        "version": "0.2.250-2510",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.250-2510/zhenguojian-0.2.250%2B2510-arm64-v8a.apk",
+        "notes": "本版修复为主，建议升级。\n\n- 修复「XX 没有分类」：15+ 个源检测/浏览不再报「没有分类」，空分类自动取模块默认档\n- 修复视频类源糖果布局点半屏大图报「剧集信息暂时不可用」：现在会弹同名选源面板\n- 修复 DNS 污染假证书：鬼片、911爆料、黄色仓库等报「安全连接验证失败/证书异常」的站可正常打开\n- 修复模块内部调用报错（入骨短剧、中文ASMR 等 TypeError）\n- 补回被覆盖的安装来源/分类记录改动\n- 按钮清理：失效源修复区去掉重复「重新检测」、模块页去掉重复「站源管理」入口、失效指路文案更新\n\n安装包：arm64-v8a / armeabi-v7a，附 SHA256SUMS.txt 校验。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
