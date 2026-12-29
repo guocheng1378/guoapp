@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2510,
-        "version": "0.2.250-2510",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.250-2510/zhenguojian-0.2.250%2B2510-arm64-v8a.apk",
-        "notes": "修复「XX 没有分类」批量检测失败；视频类源糖果布局点半屏大图改弹同名选源面板；DNS 污染假证书站点（鬼片/911爆料/黄色仓库等）可正常打开；模块内部调用报错与按钮清理。"
+        "build": 2511,
+        "version": "0.2.251-2511",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.251-2511/zhenguojian-0.2.251%2B2511-arm64-v8a.apk",
+        "notes": "模块与站源管理深度融合：站源管理整页并入模块页「站源」页签，统一入口；模块卡片就地展开站源并行内操作；长按拖动换组（含边缘自动滚动）；其他站源分区按类型区分；自定义源编辑/批量入口/补图齐备；原站源管理跳转点全部改向模块页。性能优化：模块页惰性行表、首页站源分组缓存、模块共享缓存落盘合并。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
