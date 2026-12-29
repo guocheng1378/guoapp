@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2511,
-        "version": "0.2.251-2511",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.251-2511/zhenguojian-0.2.251%2B2511-arm64-v8a.apk",
-        "notes": "模块与站源管理深度融合：站源管理整页并入模块页「站源」页签，统一入口；模块卡片就地展开站源并行内操作；长按拖动换组（含边缘自动滚动）；其他站源分区按类型区分；自定义源编辑/批量入口/补图齐备；原站源管理跳转点全部改向模块页。性能优化：模块页惰性行表、首页站源分组缓存、模块共享缓存落盘合并。"
+        "build": 2512,
+        "version": "0.2.252-2512",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.252-2512/zhenguojian-0.2.252%2B2512-arm64-v8a.apk",
+        "notes": "统一模块管理：站源页签并入已装列表，入口更集中\n顶栏新增批量检测/开启/关闭按钮\n漫画/小说阅读器预取：往后 5 页与下一章提前备好，切章秒开"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
