@@ -12,7 +12,7 @@
         "enabled": true,
         "build": 2518,
         "version": "0.2.258-2518",
-        "url": "https://8899-agqxwmnnzcndiz2wynoexrkqjm.instabox.tech/zhenguojian-0.2.258+2518-arm64-v8a.apk",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.258-2518/zhenguojian-0.2.258%2B2518-arm64-v8a.apk",
         "notes": "设置页归拢：听歌设置子页、配置备份合并、海报选项条件显示；播放页终点卡新增切季续播（可靠下一季才提示）；下载选集新增按范围选择与超500集分批内联横幅；懂片帝解析缓存修复；追剧页更新提醒节流修复、有更新筛选去重、排序稳定、周表刷新反馈；发现页续页失败可重试、文案统一；榜单页调试日志清理、警告展示修正、电视端行高随字号；直播重名频道Key消歧、换线角标闪回修复；模块页安装弹窗补在线仓库入口、地址安装协议校验与生命周期修复；激活页过期卡显示修正、表外字符明确报错、反馈入口常驻；个性化页搜索分词匹配、清晰度弹窗兜底；设置页/详情页/站源管理一批审查修复"
     },
     "sourceConfig": {
