@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2516,
-        "version": "0.2.256-2516",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.256-2516/zhenguojian-0.2.256%2B2516-arm64-v8a.apk",
-        "notes": "阅读页音量键翻页；添加直播源改订阅专属导入框；模块页加载提速；站源诊断统一入口并直达定位；行内检测结果修复并可复制诊断报告；修复DNS污染导致的封面加载失败"
+        "build": 2517,
+        "version": "0.2.257-2517",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.257-2517/zhenguojian-0.2.257%2B2517-arm64-v8a.apk",
+        "notes": "音量键翻页真机修复；章末翻页进下一章落回开头；沉浸模式自动开启且记忆；顶栏显示书名和章节；小说漫画阅读进浏览历史；自定义模块仓库支持任意 .json 地址；模块检测结果落盘回读+一键移入已失效+行内菜单补全"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
