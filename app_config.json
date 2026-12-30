@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2515,
-        "version": "0.2.255-2515",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.255-2515/zhenguojian-0.2.255%2B2515-arm64-v8a.apk",
-        "notes": "阅读页沉浸模式与下载：小说/漫画阅读点上 1/3 屏上一页、下 1/3 屏下一页，中间调出设置浮层（黑白背景全局记忆、字号、隐藏上下栏只留正文）；漫画可保存本页图片，小说可下载本章/全本离线看。模块管理：分组眼睛改回隐藏整组（隐藏组显示占位行可恢复，整组模糊挪进长按菜单）；勾选模式区头整组勾选；失效模块源归组进无效/已失效分区；缺封面自动补齐。验证弹窗通用化，任意模块遇滑块验证都能弹；修复糖果布局下设置开关不显示。"
+        "build": 2516,
+        "version": "0.2.256-2516",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.256-2516/zhenguojian-0.2.256%2B2516-arm64-v8a.apk",
+        "notes": "阅读页音量键翻页；添加直播源改订阅专属导入框；模块页加载提速；站源诊断统一入口并直达定位；行内检测结果修复并可复制诊断报告；修复DNS污染导致的封面加载失败"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
