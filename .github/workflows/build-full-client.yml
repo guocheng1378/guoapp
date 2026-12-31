@@ -1,0 +1,155 @@
+# 放在公开仓 guoapp 的 .github/workflows/ 下。
+# 公共仓库跑标准运行器不消耗任何 Actions 额度（官方计费规则），
+# 用只读 PAT 拉私有仓源码构建，产物直接挂到本公开仓的 Release。
+#
+# 首次使用前准备（一次性）：
+# 1. GitHub -> Settings -> Developer settings -> Fine-grained personal access tokens
+#    新建只读 token：仅 zhenguojian-private 一个仓库，权限只勾 Contents: Read-only，设过期时间。
+# 2. guoapp 仓库 -> Settings -> Secrets and variables -> Actions
+#    新建 secret，名字必须叫 PRIVATE_REPO_PAT，值为上面的 token。
+#
+# 安全约定（务必保持）：
+# - 只保留 workflow_dispatch 手动触发，永不添加 pull_request 触发器（公开仓防 fork PR 偷跑）。
+# - token 只读、最小权限、设过期；构建日志不打印源码内容。
+# - 产物挂公开仓 Release，与现有发版口径一致。
+
+name: build-full-client
+
+on:
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: '构建平台：windows / macos / ios / all'
+        required: false
+        default: 'all'
+      release_tag:
+        description: '产物要挂到的 Release tag（留空=manual-<平台>-<run_id>）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+env:
+  PUB_HOSTED_URL: https://pub.flutter-io.cn
+
+jobs:
+  windows:
+    if: ${{ inputs.platforms == 'all' || inputs.platforms == 'windows' }}
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: guocheng1378/zhenguojian-private
+          ref: main
+          token: ${{ secrets.PRIVATE_REPO_PAT }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 1.27.2
+          cache: false
+          cache-dependency-path: native/go.sum
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.4
+          channel: stable
+          cache: false
+      - name: Verify lockfile mirror
+        shell: bash
+        run: |
+          if grep -q 'https://pub.dev' pubspec.lock; then
+            echo '::error::pubspec.lock 仍是 pub.dev 源，enforce-lockfile 会失败；请提交镜像源 lock。'
+            exit 1
+          fi
+      - name: Build Windows release
+        run: python scripts/build_windows.py
+        shell: bash
+      - uses: ./.github/actions/attach-release
+        with:
+          platform: windows
+          release_tag: ${{ inputs.release_tag }}
+          artifacts: 'dist/windows/*.zip'
+          notes: 'Windows 桌面版 zip（解压即用）。'
+
+  macos:
+    if: ${{ inputs.platforms == 'all' || inputs.platforms == 'macos' }}
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: guocheng1378/zhenguojian-private
+          ref: main
+          token: ${{ secrets.PRIVATE_REPO_PAT }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 1.27.2
+          cache: false
+          cache-dependency-path: native/go.sum
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.4
+          channel: stable
+          cache: false
+      - name: Verify lockfile mirror
+        shell: bash
+        run: |
+          if grep -q 'https://pub.dev' pubspec.lock; then
+            echo '::error::pubspec.lock 仍是 pub.dev 源，enforce-lockfile 会失败；请提交镜像源 lock。'
+            exit 1
+          fi
+      - name: Build macOS release
+        run: python3 scripts/build_macos.py
+        shell: bash
+      - uses: ./.github/actions/attach-release
+        with:
+          platform: macos
+          release_tag: ${{ inputs.release_tag }}
+          artifacts: 'dist/macos/*.zip'
+          notes: 'macOS 桌面版 zip（arm64+amd64 universal）。'
+
+  ios:
+    if: ${{ inputs.platforms == 'all' || inputs.platforms == 'ios' }}
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: guocheng1378/zhenguojian-private
+          ref: main
+          token: ${{ secrets.PRIVATE_REPO_PAT }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 1.27.2
+          cache: false
+          cache-dependency-path: native/go.sum
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.4
+          channel: stable
+          cache: false
+      - name: Verify lockfile mirror
+        shell: bash
+        run: |
+          if grep -q 'https://pub.dev' pubspec.lock; then
+            echo '::error::pubspec.lock 仍是 pub.dev 源，enforce-lockfile 会失败；请提交镜像源 lock。'
+            exit 1
+          fi
+      - name: Build unsigned ipa
+        run: python3 scripts/build_ios.py
+        shell: bash
+      - uses: ./.github/actions/attach-release
+        with:
+          platform: ios
+          release_tag: ${{ inputs.release_tag }}
+          artifacts: 'dist/ios/*.ipa'
+          notes: 'iOS 未签名包：AltStore / Sideloadly / TrollStore 自签安装。'
