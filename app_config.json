@@ -1,27 +1,27 @@
 {
-  "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
-  "announcement": {
-    "enabled": true,
-    "title": "新年快乐！真果鉴 2027 继续陪你追剧",
-    "message": "过去一个月上新不少——站源检测闭环一键清理失效源、发现页坏源自动回落、糖果布局全新首页、热度榜直达热门好剧、中文分类与搜索更顺手、漫画小说点开即读，另修复多处播放与体验问题。祝新年大吉，追剧愉快！",
-    "button": "新年快乐",
-    "link": "https://guoapp.dpdns.org/",
-    "image": "https://cdn.jsdelivr.net/gh/guocheng1378/guoapp@main/docs/notice_banner_2027.png"
-  },
-  "update": {
-    "enabled": true,
-    "build": 2521,
-    "version": "0.2.261-2521",
-    "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.261-2521/zhenguojian-0.2.261%2B2521-arm64-v8a.apk",
-    "notes": "失效模块自动归入「已失效」分组（检测不过自动沉底，修复后自动回原分类）；弹幕开关门槛修复（任意站源可切换）；弹幕库剧名季数匹配统一（第二季/第2季互通）；弹幕库窗口化拉取（热剧整集弹幕不再被截断）；电视端播放器补齐+糖果布局顶栏让位；桌面端键盘翻页（方向键/PgUp/PgDn）；桌面角标开关仅安卓显示；macOS 正式版沙盒补网络权限；Windows 构建补 Rust 合并库前置。本版先发安卓双架构（arm64-v8a / armeabi-v7a），Windows/macOS/iOS 因 GitHub 账户计费问题暂缺，出包后补齐。"
-  },
-  "sourceConfig": {
-    "huangguoAIMirrors": [
-      "https://www.agdkczeyx.cc",
-      "https://thu.agdkczeyx.cc",
-      "https://pku.xxbgwypx.cc"
-    ],
-    "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-    "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
-  }
+    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
+    "announcement": {
+        "enabled": true,
+        "title": "新年快乐！真果鉴 2027 继续陪你追剧",
+        "message": "过去一个月上新不少——站源检测闭环一键清理失效源、发现页坏源自动回落、糖果布局全新首页、热度榜直达热门好剧、中文分类与搜索更顺手、漫画小说点开即读，另修复多处播放与体验问题。祝新年大吉，追剧愉快！",
+        "button": "新年快乐",
+        "link": "https://guoapp.dpdns.org/",
+        "image": "https://cdn.jsdelivr.net/gh/guocheng1378/guoapp@main/docs/notice_banner_2027.png"
+    },
+    "update": {
+        "enabled": true,
+        "build": 2524,
+        "version": "0.2.264-2524",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.264-2524/0.2.264-2524-arm64-v8a.apk",
+        "notes": "## 本版亮点\n\n- **全新 fvp 播放内核**：media_kit 官方停更，切换到活跃维护的 fvp（mdk 内核），真机验证更流畅\n- **缓冲调优**：点播预读 120 秒 + 已读缓存（回退拖动不再重新拉流），直播保持低延迟小缓冲\n- **直播修复**：换内核后丢失的直播页手势与控制层已补回，遥控/触摸一并恢复\n- **续播修复**：换内核后续播位置丢失的问题已修复，上次看到哪继续从哪播\n- **弹幕修复**：来电/切后台等打断后返回，弹幕立即恢复不再空白\n- **演员页兜底**：站源不支持演员接口时自动按名字搜索匹配作品，不再显示「模块未提供该能力」\n- **失效源自动识别**：播放报错或超时无画面会记入诊断，同一站源连续 3 次播放失败自动标「疑似失效」并持久化，下次检测强制试播\n\n含播放诊断日志：遇到播放问题发反馈会自动附带最近 40 条诊断记录（源地址已脱敏）。"
+    },
+    "sourceConfig": {
+        "huangguoAIMirrors": [
+            "https://www.agdkczeyx.cc",
+            "https://thu.agdkczeyx.cc",
+            "https://pku.xxbgwypx.cc"
+        ],
+        "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
+        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
+    }
 }
