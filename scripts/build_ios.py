@@ -81,6 +81,9 @@ def main():
     if not flutter or not shutil.which('pod'):
         raise SystemExit('请安装 Flutter 和 CocoaPods。')
     run([flutter, 'pub', 'get', '--enforce-lockfile'])
+    # fvp 内核引入 mdk pod：CDN 规格缓存过期会报「None of your spec sources
+    # contain a spec satisfying the dependency: mdk」，先刷新规格仓库再安装。
+    run(['pod', 'repo', 'update'])
     run(['pod', 'install'], cwd=root / 'ios')
     output = root / 'dist' / 'ios'
     output.mkdir(parents=True, exist_ok=True)

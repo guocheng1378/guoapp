@@ -71,6 +71,11 @@ def main():
     with china_mirror_environment(os.environ.copy(), False, gradle=False) as env:
         with mirrored_pub_lockfile(root, env):
             run([flutter, 'pub', 'get', '--enforce-lockfile'], env=env)
+            # fvp 内核引入 mdk pod：CDN 规格缓存过期会让 flutter build 内部的
+            # pod install 报「spec satisfying the dependency: mdk」找不到，
+            # 构建前先刷新规格仓库。
+            if shutil.which('pod'):
+                run(['pod', 'repo', 'update'])
             run([flutter, 'build', 'macos', '--release', '--no-pub',
                  *flutter_arguments()], env=env)
     release_dir = root / 'build' / 'macos' / 'Build' / 'Products' / 'Release'
